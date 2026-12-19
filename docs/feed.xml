@@ -6,8 +6,32 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sat, 19 Dec 2026 18:30:27 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 19:29:36 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-152654 - SonicWall SMA1000 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-152654</link>
+<guid isPermaLink="false">CVE-2026-152654#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 19:29:36 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152654">https://www.cve.org/CVERecord?id=CVE-2026-152654</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152654">https://nvd.nist.gov/vuln/detail/CVE-2026-152654</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-152597 - Woostify Woostify Pro [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-152597</link>
+<guid isPermaLink="false">CVE-2026-152597#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 19:29:36 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Woostify Woostify Pro woostify-pro allows Blind SQL Injection.This issue affects Woostify Pro: from n/a before 1.9.6.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152597">https://www.cve.org/CVERecord?id=CVE-2026-152597</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152597">https://nvd.nist.gov/vuln/detail/CVE-2026-152597</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-152461 - HustleWP Ultra Addons for Contact Form 7 Pro [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-152461</link>
+<guid isPermaLink="false">CVE-2026-152461#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 19:29:36 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>Unrestricted Upload of File with Dangerous Type vulnerability in HustleWP Ultra Addons for Contact Form 7 Pro ultimate-addons-for-contact-form-7-pro allows Upload a Web Shell to a Web Server.This issue affects Ultra Addons for Contact Form 7 Pro: from n/a through 1.8.25.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152461">https://www.cve.org/CVERecord?id=CVE-2026-152461</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152461">https://nvd.nist.gov/vuln/detail/CVE-2026-152461</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-152407 - 8theme.com XStore [CVSS 9.3]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-152407</link>
@@ -792,30 +816,6 @@
 <pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>OS command injection in xtables firewall rule teardown in LXD allows an authenticated user with container creation permissions to execute arbitrary commands as root on the host via shell metacharacters in an instance interface host name.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153034">https://www.cve.org/CVERecord?id=CVE-2026-153034</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153034">https://nvd.nist.gov/vuln/detail/CVE-2026-153034</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-153033 - Canonical LXD [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-153033</link>
-<guid isPermaLink="false">CVE-2026-153033#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Incorrect permission assignment for critical resource in the migration rsync receiver in LXD allows an authenticated user with container creation permissions to access host block devices via transferring device nodes during instance migration.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153033">https://www.cve.org/CVERecord?id=CVE-2026-153033</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153033">https://nvd.nist.gov/vuln/detail/CVE-2026-153033</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-152981 - dinhvh libetpan [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-152981</link>
-<guid isPermaLink="false">CVE-2026-152981#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>libEtPan through 2.0.1 contains an improper certificate validation vulnerability in mailstream_openssl.c that fails to verify server hostnames and skips certificate verification unless mailstream_ssl_set_server_certicate() is called. On-path attackers can present any certificate to intercept IMAP, POP3 and SMTP sessions and capture passwords, OAuth2 tokens and message contents.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152981">https://www.cve.org/CVERecord?id=CVE-2026-152981</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152981">https://nvd.nist.gov/vuln/detail/CVE-2026-152981</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-152749 - Red Hat OpenShift Security Profiles Operator 1 [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-152749</link>
-<guid isPermaLink="false">CVE-2026-152749#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>A privilege escalation flaw was found in the Security Profiles Operator (SPO) when installed through Operator Lifecycle Manager v0 (OLMv0) on clusters where OLMv0 role aggregation is enabled. Through the role-aggregation behavior described in CVE-2026-133354, a user holding namespace-scoped edit or admin permissions inherits write access to SPO custom resources that was never explicitly granted to them. In SPO releases where the profile kinds are namespaced (EOL 0.8.x, 0.9.0 and 0.10.x), such a user can create a RawSelinuxProfile or AppArmorProfile containing arbitrary, unvalidated security policy. The privileged SPO daemon installs this policy into the kernel policy store on every node, which can allow the user or their workloads to escape container confinement and gain node-level privileges. In SPO 1.0.1 with profile recording enabled, a namespace user can create a ProfileRecording that causes the SPO daemon to create or replace cluster-scoped SeccompProfile or SelinuxProfile objects using the operator's own ServiceAccount, without verifying that the recording owns the target profile. Any workload in the cluster that references an overwritten profile then runs under the attacker-controlled security policy.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152749">https://www.cve.org/CVERecord?id=CVE-2026-152749</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152749">https://nvd.nist.gov/vuln/detail/CVE-2026-152749</a></p>]]></description>
 </item>
 </channel>
 </rss>
