@@ -1,0 +1,822 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Early Warning - CVE critiche, sfruttate o con PoC</title>
+<link>https://sabinoabb.github.io/mytelegrambot</link>
+<atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
+<description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
+<language>it-it</language>
+<lastBuildDate>Sat, 19 Dec 2026 10:56:34 +0000</lastBuildDate>
+<ttl>30</ttl>
+<item>
+<title>CVE-2026-97392 - dcostenco prism-coder [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-97392</link>
+<guid isPermaLink="false">CVE-2026-97392#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L</code></p><p>Prism Coder provides persistent session memory for AI coding agents. Prior to version 19.2.5, the HTTP bridge forwards network requests to the internal MCP gateway without authentication. A remote caller who can reach the bridge can read persistent project context and modify stored project memory that future AI sessions use. Version 19.2.5 is listed as patched.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-97392">https://www.cve.org/CVERecord?id=CVE-2026-97392</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-97392">https://nvd.nist.gov/vuln/detail/CVE-2026-97392</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-96240 - Microsoft Microsoft Identity Manager [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-96240</link>
+<guid isPermaLink="false">CVE-2026-96240#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C</code></p><p>Incorrect authorization in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-96240">https://www.cve.org/CVERecord?id=CVE-2026-96240</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-96240">https://nvd.nist.gov/vuln/detail/CVE-2026-96240</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-95855 - CircleCI-Public mcp-server-circleci [CVSS 9.0 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-95855</link>
+<guid isPermaLink="false">CVE-2026-95855#cvss+poc</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.17.0, the local HTTP transport does not validate Host and Origin headers, allowing a malicious webpage to use DNS rebinding to reach a victim local MCP endpoint and invoke tools with the server-held CircleCI Personal Access Token after the victim visits the page. The attacker can run pipelines, rerun workflows, or initiate rollbacks with the victim token permissions. This issue is fixed in version 0.17.0.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ManoelVictorD/mcp-sem-rebinding">https://github.com/ManoelVictorD/mcp-sem-rebinding</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-95855">https://www.cve.org/CVERecord?id=CVE-2026-95855</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-95855">https://nvd.nist.gov/vuln/detail/CVE-2026-95855</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-95855.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-95855.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-86934 - Claris FileMaker Server [CVSS 9.1 | KEV]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-86934</link>
+<guid isPermaLink="false">CVE-2026-86934#cvss+kev</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP); Presente nel CISA KEV dal 2026-12-16</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>An authorization bypass vulnerability in the FileMaker Server Web Publishing Engine allowed requests containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface. This vulnerability is addressed in FileMaker Server version 26.0.3.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-86934">https://www.cve.org/CVERecord?id=CVE-2026-86934</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-86934">https://nvd.nist.gov/vuln/detail/CVE-2026-86934</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-86568 - Microchip eCos [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-86568</link>
+<guid isPermaLink="false">CVE-2026-86568#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>A vulnerability in Microchip eCos, Microchip VSC6810 CEServices, Microchip VSC6812 WebStaX, Microchip VSC6813 SMBStaX, and Microchip VSC6815 IStaX allows Query System for Information. This issue affects eCos: through 3.66; VSC6810 CEServices: before 2026.09; VSC6812 WebStaX: before 2026.09; VSC6813 SMBStaX: before 2026.09; VSC6815 IStaX: before 2026.09.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-86568">https://www.cve.org/CVERecord?id=CVE-2026-86568</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-86568">https://nvd.nist.gov/vuln/detail/CVE-2026-86568</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-86036 - weechat weechat [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-86036</link>
+<guid isPermaLink="false">CVE-2026-86036#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>WeeChat (Wee Enhanced Environment for Chat) is a free chat client. In versions 4.3.0 through 4.9.3, WeeChat's relay password-hash handler has no case for the plain algorithm and returns its initial success result without checking a password. An unauthenticated attacker who can reach a password-protected relay using the affected authentication configuration can obtain an authenticated relay session without knowing the password. Version 4.9.4 is patched.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-86036">https://www.cve.org/CVERecord?id=CVE-2026-86036</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-86036">https://nvd.nist.gov/vuln/detail/CVE-2026-86036</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-85091 - zlib zlib [CVSS 8.3 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-85091</link>
+<guid isPermaLink="false">CVE-2026-85091#poc</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (2 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.3 HIGH<br/><code>CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>zlib 1.2.11 through 1.3.2 contains a heap buffer overflow: after an underlying write() fails, gz_write() returns without resetting strm.next_in, leaving it pointed at the caller's buffer. A later gz* write call then derives a position from the stale pointer and writes past a heap allocation; any write() failure reaches it, including EPIPE on a blocking descriptor, and in versions before 1.3.1.2 the failed write must be followed by a gzclearerr() call.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/coboliqcom/zlib-hardened-c">https://github.com/coboliqcom/zlib-hardened-c</a><br/><a href="https://github.com/coboliqcom/cve-2026-85091-zlib-safe-rust">https://github.com/coboliqcom/cve-2026-85091-zlib-safe-rust</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-85091">https://www.cve.org/CVERecord?id=CVE-2026-85091</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-85091">https://nvd.nist.gov/vuln/detail/CVE-2026-85091</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-85091.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-85091.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-73689 - ICT Innovations ICTBroadcast [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-73689</link>
+<guid isPermaLink="false">CVE-2026-73689#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>ICTBroadcast before 7.3.01 contains an unauthenticated SQL injection vulnerability in the response.php delivery and inbound webhook that allows remote attackers to read and modify the application database. The webhook requires no authentication and is protected only by an MD5 token computed from request-supplied values, which an attacker can forge. The sid (spool_id) parameter is then concatenated without sanitization into SQL queries against the spool table, and the endpoint's OK or Failed response acts as a boolean oracle. Attackers can extract operator and administrator credentials, gateway and SIP secrets, call records and contact lists.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-73689">https://www.cve.org/CVERecord?id=CVE-2026-73689</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-73689">https://nvd.nist.gov/vuln/detail/CVE-2026-73689</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-59493 [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-59493</link>
+<guid isPermaLink="false">CVE-2026-59493#poc</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/daehyuh/CVE-2026-59493">https://github.com/daehyuh/CVE-2026-59493</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59493">https://www.cve.org/CVERecord?id=CVE-2026-59493</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59493">https://nvd.nist.gov/vuln/detail/CVE-2026-59493</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59493.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59493.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-59483 [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-59483</link>
+<guid isPermaLink="false">CVE-2026-59483#poc</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/daehyuh/CVE-2026-59483">https://github.com/daehyuh/CVE-2026-59483</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59483">https://www.cve.org/CVERecord?id=CVE-2026-59483</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59483">https://nvd.nist.gov/vuln/detail/CVE-2026-59483</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59483.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59483.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-59480 [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-59480</link>
+<guid isPermaLink="false">CVE-2026-59480#poc</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/daehyuh/CVE-2026-59480">https://github.com/daehyuh/CVE-2026-59480</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59480">https://www.cve.org/CVERecord?id=CVE-2026-59480</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59480">https://nvd.nist.gov/vuln/detail/CVE-2026-59480</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59480.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59480.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-59465 [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-59465</link>
+<guid isPermaLink="false">CVE-2026-59465#poc</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/daehyuh/CVE-2026-59465">https://github.com/daehyuh/CVE-2026-59465</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59465">https://www.cve.org/CVERecord?id=CVE-2026-59465</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59465">https://nvd.nist.gov/vuln/detail/CVE-2026-59465</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59465.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59465.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-59464 [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-59464</link>
+<guid isPermaLink="false">CVE-2026-59464#poc</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/daehyuh/CVE-2026-59464">https://github.com/daehyuh/CVE-2026-59464</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59464">https://www.cve.org/CVERecord?id=CVE-2026-59464</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59464">https://nvd.nist.gov/vuln/detail/CVE-2026-59464</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59464.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59464.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-59463 [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-59463</link>
+<guid isPermaLink="false">CVE-2026-59463#poc</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/daehyuh/CVE-2026-59463">https://github.com/daehyuh/CVE-2026-59463</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59463">https://www.cve.org/CVERecord?id=CVE-2026-59463</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59463">https://nvd.nist.gov/vuln/detail/CVE-2026-59463</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59463.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59463.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-59462 [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-59462</link>
+<guid isPermaLink="false">CVE-2026-59462#poc</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/daehyuh/CVE-2026-59462">https://github.com/daehyuh/CVE-2026-59462</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59462">https://www.cve.org/CVERecord?id=CVE-2026-59462</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59462">https://nvd.nist.gov/vuln/detail/CVE-2026-59462</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59462.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59462.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-58073 - Veeam Service Provider Console [CVSS 9.5 | KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-58073</link>
+<guid isPermaLink="false">CVE-2026-58073#cvss+kev+poc</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.5 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-16; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.5 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent's credentials.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/BishopFox/CVE-2026-58073-check">https://github.com/BishopFox/CVE-2026-58073-check</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-58073">https://www.cve.org/CVERecord?id=CVE-2026-58073</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-58073">https://nvd.nist.gov/vuln/detail/CVE-2026-58073</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-58073.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-58073.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-58072 - Veeam Service Provider Console [CVSS 9.0 | KEV]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-58072</link>
+<guid isPermaLink="false">CVE-2026-58072#cvss+kev</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-16</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-58072">https://www.cve.org/CVERecord?id=CVE-2026-58072</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-58072">https://nvd.nist.gov/vuln/detail/CVE-2026-58072</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-45493 - Microsoft Microsoft Identity Manager [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-45493</link>
+<guid isPermaLink="false">CVE-2026-45493#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-45493">https://www.cve.org/CVERecord?id=CVE-2026-45493</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-45493">https://nvd.nist.gov/vuln/detail/CVE-2026-45493</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-44816 - Microsoft Microsoft Identity Manager [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-44816</link>
+<guid isPermaLink="false">CVE-2026-44816#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Improper check for dropped privileges in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-44816">https://www.cve.org/CVERecord?id=CVE-2026-44816</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-44816">https://nvd.nist.gov/vuln/detail/CVE-2026-44816</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-41225 - F5 BIG-IP [CVSS 9.1 | KEV]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-41225</link>
+<guid isPermaLink="false">CVE-2026-41225#cvss+kev</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-16</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H</code></p><p>A vulnerability exists in iControl REST where a highly privileged, authenticated attacker with at least the Manager role can create configuration objects that allow running arbitrary commands. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-41225">https://www.cve.org/CVERecord?id=CVE-2026-41225</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-41225">https://nvd.nist.gov/vuln/detail/CVE-2026-41225</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-3012 - Red Hat Red Hat Enterprise Linux 10 [CVSS 8.0 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-3012</link>
+<guid isPermaLink="false">CVE-2026-3012#poc</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.0 HIGH<br/><code>CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N</code></p><p>A flaw was found in Samba’s certificate auto-enrollment Group Policy handling. When certificate auto-enrollment is enabled, Samba may retrieve a CA certificate over an unencrypted HTTP connection and install it into the local trust store without proper verification. An attacker with the ability to intercept or redirect network traffic could exploit this behavior to supply a malicious certificate authority certificate, potentially allowing interception or spoofing of trusted communications.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/sweetpotatohack/CVE-2026-3012">https://github.com/sweetpotatohack/CVE-2026-3012</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-3012">https://www.cve.org/CVERecord?id=CVE-2026-3012</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-3012">https://nvd.nist.gov/vuln/detail/CVE-2026-3012</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-3012.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-3012.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-2340 - Red Hat Red Hat Enterprise Linux 10 [CVSS 6.5 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-2340</link>
+<guid isPermaLink="false">CVE-2026-2340#poc</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 6.5 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N</code></p><p>A flaw was found in Samba’s vfs_worm module. The module is intended to provide write-once, read-many (WORM) protections by preventing modification of files after a configurable grace period. Due to insufficient validation during rename operations, an authenticated user with write access to a share could overwrite a protected file by renaming a newly created file over the existing WORM-protected file.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/sweetpotatohack/CVE-2026-2340">https://github.com/sweetpotatohack/CVE-2026-2340</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-2340">https://www.cve.org/CVERecord?id=CVE-2026-2340</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-2340">https://nvd.nist.gov/vuln/detail/CVE-2026-2340</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-2340.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-2340.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-1933 - Red Hat Red Hat Enterprise Linux 10 [CVSS 7.1 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-1933</link>
+<guid isPermaLink="false">CVE-2026-1933#poc</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.1 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:H</code></p><p>A flaw was found in Samba’s handling of NTFS-style reparse points on shares configured with read only = yes. Due to missing SMB-layer access checks, authenticated users with underlying filesystem write permissions may create or delete reparse point metadata through SMB operations even on read-only exports. This could allow modification of SMB-visible file behavior, including converting files into symbolic links or other reparse point types.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/sweetpotatohack/CVE-2026-1933">https://github.com/sweetpotatohack/CVE-2026-1933</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-1933">https://www.cve.org/CVERecord?id=CVE-2026-1933</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-1933">https://nvd.nist.gov/vuln/detail/CVE-2026-1933</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-1933.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-1933.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-19230 - SourceCodester Photo Share Website [CVSS 5.1 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-19230</link>
+<guid isPermaLink="false">CVE-2026-19230#poc</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 5.1 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P</code></p><p>A vulnerability was identified in SourceCodester Photo Share Website 1.0. This affects an unknown part of the file /social/ajax.php?action=save_upload of the component Comment Input Box. The manipulation of the argument content leads to cross site scripting. The attack may be initiated remotely. The exploit is publicly available and might be used.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Andyov0/cve">https://github.com/Andyov0/cve</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-19230">https://www.cve.org/CVERecord?id=CVE-2026-19230</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-19230">https://nvd.nist.gov/vuln/detail/CVE-2026-19230</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-19230.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-19230.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-18147 - Red Hat Red Hat Enterprise Linux 10 [CVSS 8.1 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-18147</link>
+<guid isPermaLink="false">CVE-2026-18147#poc</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.1 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N</code></p><p>A flaw was found in FreeIPA. An unauthenticated remote attacker could exploit a DOM Cross-Site Scripting (XSS) vulnerability in the FreeIPA/IdM Web UI password reset page. By enticing a victim to click a specially crafted link and complete a password reset, the attacker could inject and execute arbitrary JavaScript code. This allows the attacker to perform actions within the victim's authenticated session, potentially leading to full administrative control if an IdM administrator is targeted.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/sweetpotatohack/CVE-2026-18147">https://github.com/sweetpotatohack/CVE-2026-18147</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-18147">https://www.cve.org/CVERecord?id=CVE-2026-18147</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-18147">https://nvd.nist.gov/vuln/detail/CVE-2026-18147</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-18147.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-18147.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-18088 - IBM Financial Transaction Manager [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-18088</link>
+<guid isPermaLink="false">CVE-2026-18088#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N</code></p><p>IBM Financial Transaction Manager (FTM) 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 - 4.0.11.2 could allow a remote attacker to obtain sensitive information and perform unauthorized actions due to cross-site scripting.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-18088">https://www.cve.org/CVERecord?id=CVE-2026-18088</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-18088">https://nvd.nist.gov/vuln/detail/CVE-2026-18088</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155920 - ggml-org llama.cpp [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155920</link>
+<guid isPermaLink="false">CVE-2026-155920#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Attackers can send a GRAPH_COMPUTE request to ggml-rpc-server with a Q8_0 tensor whose nb[0] is 0 feeding a GGML_OP_DUP node to read and write server process memory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155920">https://www.cve.org/CVERecord?id=CVE-2026-155920</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155920">https://nvd.nist.gov/vuln/detail/CVE-2026-155920</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155919 - lightpanda-io browser [CVSS 7.1 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155919</link>
+<guid isPermaLink="false">CVE-2026-155919#poc</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 7.1 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N</code></p><p>Lightpanda Browser 1.0.2 before 1.0.10 contains an integer overflow vulnerability in the WebCodecs AudioData constructor that allows attackers to bypass buffer length checks via wrapped size calculations. Attackers can serve a crafted page passing numberOfFrames and numberOfChannels of 2^31, then call AudioData.copyTo() with a large planeIndex to trigger an out-of-bounds read that crashes the shared browser process in CDP mode.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Teycir/lightpanda-cve">https://github.com/Teycir/lightpanda-cve</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155919">https://www.cve.org/CVERecord?id=CVE-2026-155919</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155919">https://nvd.nist.gov/vuln/detail/CVE-2026-155919</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155919.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155919.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155912 - LinkPi ENC1 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155912</link>
+<guid isPermaLink="false">CVE-2026-155912#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell metacharacters into the name JSON parameter of the update action, which is passed unescaped to a wget exec call, to execute commands as root.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155912">https://www.cve.org/CVERecord?id=CVE-2026-155912</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155912">https://nvd.nist.gov/vuln/detail/CVE-2026-155912</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155911 - LinkPi ENC1 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155911</link>
+<guid isPermaLink="false">CVE-2026-155911#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arbitrary Link\Ctx class methods via the JSON url parameter. Attackers can call Root::delResFile with a crafted data parameter that is concatenated into an exec() call to execute shell commands as root.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155911">https://www.cve.org/CVERecord?id=CVE-2026-155911</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155911">https://nvd.nist.gov/vuln/detail/CVE-2026-155911</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155908 - Agenta-AI agenta [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155908</link>
+<guid isPermaLink="false">CVE-2026-155908#cvss+poc</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator access when AGENTA_AUTH_KEY is unset or left as 'replace-me'. Attackers can send 'Authorization: Access replace-me' to /api/admin/ routes to reset passwords, create accounts and API keys, transfer organization ownership, and forge Secret tokens for any user.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-155908">https://github.com/googlesky/CVE-2026-155908</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155908">https://www.cve.org/CVERecord?id=CVE-2026-155908</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155908">https://nvd.nist.gov/vuln/detail/CVE-2026-155908</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155908.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155908.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155756 - ConnectWise R1Soft Server Backup Manager; Continuity Backup [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155756</link>
+<guid isPermaLink="false">CVE-2026-155756#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A condition in the R1Soft Server Backup and Continuity Backup Manager agent authentication process involving predictable pseudorandom values may allow an unauthenticated remote party to authenticate as a trusted Backup Manager. Successful authentication may allow commands to be executed with the privileges of the affected agent. Partners with publicly exposed clients can mitigate exposure by restricting inbound access to TCP port 1167 to trusted management networks only. This issue is addressed in R1Soft Server Backup version 6.18.8.275 and Continuity Backup Agent versions 6.18.8.275 (Linux) and 6.18.8.274 (Windows).</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155756">https://www.cve.org/CVERecord?id=CVE-2026-155756</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155756">https://nvd.nist.gov/vuln/detail/CVE-2026-155756</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155716 - Hewlett Packard Enterprise (HPE) HPE Integrated Lights-Out 7 (iLO 7) [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155716</link>
+<guid isPermaLink="false">CVE-2026-155716#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H</code></p><p>A vulnerability in HPE Integrated Lights-Out 7 (iLO 7) Firmware Update Manager (FUM) may allow an authenticated privileged user to cause memory corruption, potentially leading to arbitrary code execution or denial of service through a specially crafted firmware package.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155716">https://www.cve.org/CVERecord?id=CVE-2026-155716</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155716">https://nvd.nist.gov/vuln/detail/CVE-2026-155716</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155706 - Hewlett Packard Enterprise (HPE) HPE Integrated Lights-Out [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155706</link>
+<guid isPermaLink="false">CVE-2026-155706#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>A security vulnerability in HPE Integrated Lights-Out 7, Lights-Out 6, and Lights-Out 5, IPMI-over-LAN under certain conditions may provide unauthenticated access to authentication-related information.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155706">https://www.cve.org/CVERecord?id=CVE-2026-155706</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155706">https://nvd.nist.gov/vuln/detail/CVE-2026-155706</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155698 - xwiki application-blog [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155698</link>
+<guid isPermaLink="false">CVE-2026-155698#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>The Blog Application lets XWiki users create and manage blog posts. It is not bundled with XWiki Standard by default and must be installed manually, so only instances where it is installed are affected. Starting in version 9.4, an attacker with view right can execute arbitrary code with elevated rights by injecting specially crafted code in the reference property of several blog macros: blogPostLayoutCards, blogPostLayoutCompact, blogPostLayoutFull, blogPostLayoutImage, blogPostLayoutLink and blogpostlist. The vulnerability has been patched in Blog Application 9.15.10. The patch from commit 5c5c473fc721d16ba3fa5f440f58f4207543946a https://github.com/xwiki-contrib/application-blog/commit/5c5c473fc721d16ba3fa5f440f58f4207543946a can be applied manually as a workaround.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155698">https://www.cve.org/CVERecord?id=CVE-2026-155698</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155698">https://nvd.nist.gov/vuln/detail/CVE-2026-155698</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155680 - Gurux GuruxDLMS.c [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155680</link>
+<guid isPermaLink="false">CVE-2026-155680#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>GuruxDLMS.c before 9.0.2608.1701 contains an out-of-bounds write vulnerability in apdu_parsePDU() that allows remote unauthenticated attackers to overflow the 8-byte sourceSystemTitle field via unciphered AARQ requests. Attackers can send a crafted AARQ with an oversized calling-AP-title before association to overwrite invokeID, addresses, authentication level, and password descriptor, corrupting security state or crashing the server.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155680">https://www.cve.org/CVERecord?id=CVE-2026-155680</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155680">https://nvd.nist.gov/vuln/detail/CVE-2026-155680</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155645 - gggeek phpxmlrpc [CVSS 9.2 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155645</link>
+<guid isPermaLink="false">CVE-2026-155645#cvss+poc</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>phpxmlrpc before 4.11.7 contains a PHP code injection vulnerability in Wrapper::buildWrapMethodSource that allows malicious XML-RPC servers to execute code by supplying unescaped method names. Attackers controlling or intercepting a server can return a system.listMethods name containing a single quote and PHP code, which executes via eval() when the client wraps that server.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-155645">https://github.com/googlesky/CVE-2026-155645</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155645">https://www.cve.org/CVERecord?id=CVE-2026-155645</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155645">https://nvd.nist.gov/vuln/detail/CVE-2026-155645</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155645.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155645.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155634 - Gurux GuruxDLMS.c [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155634</link>
+<guid isPermaLink="false">CVE-2026-155634#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>GuruxDLMS.c before 9.0.2608.1701 contains a heap-based buffer overflow vulnerability in cosem_copyIP6Address() that allows remote unauthenticated attackers to corrupt memory by sending oversized IPv6 addresses. Attackers can supply crafted DLMS values for IPv6 Setup attributes, copied unbounded into 16-byte IN6_ADDR buffers, to corrupt heap memory and crash the application.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155634">https://www.cve.org/CVERecord?id=CVE-2026-155634</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155634">https://nvd.nist.gov/vuln/detail/CVE-2026-155634</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155632 - Gurux GuruxDLMS.c [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155632</link>
+<guid isPermaLink="false">CVE-2026-155632#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>GuruxDLMS.c before 9.0.2608.1701 contains an out-of-bounds write vulnerability in cosem_setPushSetup() that allows remote unauthenticated attackers to corrupt heap memory via unchecked system title lengths. Attackers can supply a crafted DLMS value for Push Setup attribute 10, such as a malicious meter on an unciphered connection, to overflow 8-byte system title fields and crash the application.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155632">https://www.cve.org/CVERecord?id=CVE-2026-155632</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155632">https://nvd.nist.gov/vuln/detail/CVE-2026-155632</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155599 - voidauth VoidAuth [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155599</link>
+<guid isPermaLink="false">CVE-2026-155599#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>VoidAuth through 1.19.4 contains an authentication bypass vulnerability that allows attackers to skip TOTP multi-factor authentication by enrolling passkeys through password-reset endpoints. Attackers holding a victim's password-reset link can call /api/public/reset_password/passkey/start and /end to register a passkey and log in without the TOTP code.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155599">https://www.cve.org/CVERecord?id=CVE-2026-155599</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155599">https://nvd.nist.gov/vuln/detail/CVE-2026-155599</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155597 - zitadel zitadel [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155597</link>
+<guid isPermaLink="false">CVE-2026-155597#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N</code></p><p>ZITADEL from 4.15.2 before 4.20.8 contains a privilege escalation vulnerability that allows organization administrators to impersonate users in other organizations by creating service users with a chosen existing user ID. Attackers can supply a victim's userId via the Management API or User API v2, then issue personal access tokens, keys, or IdP links to gain the victim's roles, including IAM_OWNER.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155597">https://www.cve.org/CVERecord?id=CVE-2026-155597</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155597">https://nvd.nist.gov/vuln/detail/CVE-2026-155597</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155594 - zitadel zitadel [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155594</link>
+<guid isPermaLink="false">CVE-2026-155594#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>ZITADEL 4.2.0 before 4.20.8 does not validate that admins[].roles values supplied to the Management API V1 project-creation endpoint (POST /management/v1/projects) are project-scoped roles. An authenticated user holding the ORG_PROJECT_CREATOR or organization owner role can assign themselves IAM_OWNER or SYSTEM_OWNER, gaining control of all organizations and the instance, including deleting it.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155594">https://www.cve.org/CVERecord?id=CVE-2026-155594</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155594">https://nvd.nist.gov/vuln/detail/CVE-2026-155594</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155592 - zitadel zitadel [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155592</link>
+<guid isPermaLink="false">CVE-2026-155592#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>ZITADEL from 4.15.2 before 4.22.1 contains an authorization bypass vulnerability that allows organization administrators to take over other organizations' projects by creating a project with an existing project ID. Attackers can supply a known project ID through the Project API v2 or v2beta to modify OIDC application redirect URIs, grant roles to their users, or delete the project.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155592">https://www.cve.org/CVERecord?id=CVE-2026-155592</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155592">https://nvd.nist.gov/vuln/detail/CVE-2026-155592</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155382 - jo-duchan tapflow [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155382</link>
+<guid isPermaLink="false">CVE-2026-155382#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Tapflow is a self-hosted platform for streaming iOS and Android simulators. In versions up to and including 0.26.1, the relay's serveStatic handler joins an unnormalized request path to the dashboard directory without verifying that the resolved path remains inside that directory. An unauthenticated client who can reach the relay can read files available to its process, including the database and persisted JWT secret, which can enable account impersonation and token creation. Version 0.27.0 fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155382">https://www.cve.org/CVERecord?id=CVE-2026-155382</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155382">https://nvd.nist.gov/vuln/detail/CVE-2026-155382</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155294 - TOTOLINK X6000R [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155294</link>
+<guid isPermaLink="false">CVE-2026-155294#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in TOTOLINK X6000R 9.4.0cu.1640_B20260528. This issue affects some unknown processing of the file /cgi-bin/cstecgi.cgi?t=app of the component shttpd. Executing a manipulation of the argument p can lead to authentication bypass using alternate channel. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155294">https://www.cve.org/CVERecord?id=CVE-2026-155294</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155294">https://nvd.nist.gov/vuln/detail/CVE-2026-155294</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155221 - Amazon djl [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155221</link>
+<guid isPermaLink="false">CVE-2026-155221#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Inclusion of functionality from an untrusted source exists in model loading in Amazon Deep Java Library before 0.37.0. This might allow an actor who controls a model package to run arbitrary code in the process that loads the model via Java source files bundled in the package. To remediate this issue, users should upgrade Amazon Deep Java Library to version 0.37.0 or later, where compilation of bundled Java sources is disabled by default and must be explicitly enabled.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155221">https://www.cve.org/CVERecord?id=CVE-2026-155221</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155221">https://nvd.nist.gov/vuln/detail/CVE-2026-155221</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155219 - Linksys LN1400 [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155219</link>
+<guid isPermaLink="false">CVE-2026-155219#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A flaw has been found in Linksys LN1400, MBE7000 and MX6200 1.0.14. Affected is the function stopBlinkingNodeLed of the file setup.lua of the component JNAP StopBlinkingNodeLed. This manipulation of the argument delayTimer causes os command injection. It is possible to initiate the attack remotely. The exploit has been published and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155219">https://www.cve.org/CVERecord?id=CVE-2026-155219</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155219">https://nvd.nist.gov/vuln/detail/CVE-2026-155219</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155218 - Tenda HG9 [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155218</link>
+<guid isPermaLink="false">CVE-2026-155218#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was detected in Tenda HG9 and HG10 56.1.1.11. This impacts the function formImportOMCIShell of the component Boa. The manipulation of the argument File results in os command injection. The attack may be performed from remote. The exploit is now public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155218">https://www.cve.org/CVERecord?id=CVE-2026-155218</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155218">https://nvd.nist.gov/vuln/detail/CVE-2026-155218</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155217 - Tenda HG9 [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155217</link>
+<guid isPermaLink="false">CVE-2026-155217#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security vulnerability has been detected in Tenda HG9 and HG10 3.3.0-250113. This affects the function generic_ate of the file /bin/ate of the component ATE Factory Service. The manipulation leads to os command injection. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155217">https://www.cve.org/CVERecord?id=CVE-2026-155217</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155217">https://nvd.nist.gov/vuln/detail/CVE-2026-155217</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155183 - DrayTek Vigor2960 [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155183</link>
+<guid isPermaLink="false">CVE-2026-155183#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in DrayTek Vigor2960 up to 1.5.1.6. The impacted element is the function sub_14914 of the file /cgi-bin/mainfunction.cgi. This manipulation of the argument mac_addr causes command injection. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version 1.5.1.7 is sufficient to resolve this issue. The affected component should be upgraded. The vendor explains: "1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues."</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155183">https://www.cve.org/CVERecord?id=CVE-2026-155183</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155183">https://nvd.nist.gov/vuln/detail/CVE-2026-155183</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155182 - DrayTek Vigor2960 [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155182</link>
+<guid isPermaLink="false">CVE-2026-155182#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C</code></p><p>A security flaw has been discovered in DrayTek Vigor2960 1.5.1.6. The affected element is an unknown function of the file mainfunction.cgi of the component cvmupload. The manipulation results in os command injection. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks. Upgrading to version 1.5.1.7 is sufficient to fix this issue. You should upgrade the affected component. The vendor explains: "1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues."</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155182">https://www.cve.org/CVERecord?id=CVE-2026-155182</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155182">https://nvd.nist.gov/vuln/detail/CVE-2026-155182</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155178 - DrayTek Vigor2960 [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155178</link>
+<guid isPermaLink="false">CVE-2026-155178#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C</code></p><p>A vulnerability was found in DrayTek Vigor2960 1.5.1.6. This vulnerability affects the function app_guest_export of the file /cgi-bin/mainfunction.cgi. Performing a manipulation of the argument filename results in heap-based buffer overflow. The attack may be initiated remotely. The exploit has been made public and could be used. Upgrading to version 1.5.1.7 is able to resolve this issue. It is recommended to upgrade the affected component. The vendor explains: "1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues."</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155178">https://www.cve.org/CVERecord?id=CVE-2026-155178</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155178">https://nvd.nist.gov/vuln/detail/CVE-2026-155178</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155121 - Mitel MiCollab [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155121</link>
+<guid isPermaLink="false">CVE-2026-155121#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in user and mailbox management functions. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155121">https://www.cve.org/CVERecord?id=CVE-2026-155121</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155121">https://nvd.nist.gov/vuln/detail/CVE-2026-155121</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155120 - Mitel MiCollab [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155120</link>
+<guid isPermaLink="false">CVE-2026-155120#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H</code></p><p>A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the integrity and availability of the system.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155120">https://www.cve.org/CVERecord?id=CVE-2026-155120</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155120">https://nvd.nist.gov/vuln/detail/CVE-2026-155120</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155119 - Mitel MiCollab [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155119</link>
+<guid isPermaLink="false">CVE-2026-155119#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in a user-directory search function. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155119">https://www.cve.org/CVERecord?id=CVE-2026-155119</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155119">https://nvd.nist.gov/vuln/detail/CVE-2026-155119</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155117 - Mitel MiCollab [CVSS 7.8 | KEV]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155117</link>
+<guid isPermaLink="false">CVE-2026-155117#kev</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>KEV</category>
+<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-18</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155117">https://www.cve.org/CVERecord?id=CVE-2026-155117</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155117">https://nvd.nist.gov/vuln/detail/CVE-2026-155117</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155114 - Mitel MiCollab [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155114</link>
+<guid isPermaLink="false">CVE-2026-155114#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H</code></p><p>A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155114">https://www.cve.org/CVERecord?id=CVE-2026-155114</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155114">https://nvd.nist.gov/vuln/detail/CVE-2026-155114</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155112 - Mitel MiCollab [CVSS 8.8 | KEV]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155112</link>
+<guid isPermaLink="false">CVE-2026-155112#kev</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>KEV</category>
+<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-18</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155112">https://www.cve.org/CVERecord?id=CVE-2026-155112</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155112">https://nvd.nist.gov/vuln/detail/CVE-2026-155112</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155111 - Mitel MiCollab [CVSS 8.1 | KEV]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155111</link>
+<guid isPermaLink="false">CVE-2026-155111#kev</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>KEV</category>
+<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-18</p><p><b>CVSS 3.1:</b> 8.1 HIGH<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155111">https://www.cve.org/CVERecord?id=CVE-2026-155111</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155111">https://nvd.nist.gov/vuln/detail/CVE-2026-155111</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155066 - Red Hat Red Hat OpenShift Container Platform 4.22 [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155066</link>
+<guid isPermaLink="false">CVE-2026-155066#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Source review identified potential unauthorized hardware and managed-cluster actions in ORAN O2 IMS. Tenant-created AllocatedNode references can select a BareMetalHost in another namespace, with deletion potentially powering off and wiping the host. A separate NodeAllocationRequest name-based association can attach a tenant resource to another provisioning request and trigger managed-cluster credentials, RBAC or node operations.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155066">https://www.cve.org/CVERecord?id=CVE-2026-155066</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155066">https://nvd.nist.gov/vuln/detail/CVE-2026-155066</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-154903 - Red Hat bpfman Operator [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-154903</link>
+<guid isPermaLink="false">CVE-2026-154903#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>A flaw was found in the Red Hat eBPF Manager Operator (bpfman). When the operator is installed through Operator Lifecycle Manager (OLM) v0 on clusters with role aggregation enabled, a user holding namespace-scoped edit or admin permissions inherits the ability to create BpfApplication custom resources. The operator acts on those resources using its own privileged service account: user-supplied eBPF bytecode can be loaded into the kernel of any node the user names, including control-plane nodes, via an arbitrary OCI image reference or a node filesystem path; cross-namespace Secret reads can be performed with the operator's cluster-wide credentials; and a namespaced BpfApplication can attach eBPF programs to pods in all namespaces. A namespace tenant can use this access to compromise nodes, disclose credentials across tenants, or cause cluster-wide denial of service.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154903">https://www.cve.org/CVERecord?id=CVE-2026-154903</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154903">https://nvd.nist.gov/vuln/detail/CVE-2026-154903</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-154329 - Red Hat Logging Subsystem for Red Hat OpenShift 6.0 [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-154329</link>
+<guid isPermaLink="false">CVE-2026-154329#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>A privilege escalation flaw was found in the Red Hat OpenShift Logging Operator (Cluster Logging Operator). When a ClusterLogForwarder custom resource that declares only receiver-type inputs is created in a tenant namespace, the operator reconciles it using its own cluster-wide privileges without verifying that the creator is authorized: it binds the cluster-wide metadata-reader ClusterRole (get, list, and watch on all pods, namespaces, and nodes across the cluster) to a ServiceAccount named in the custom resource, grants that ServiceAccount use of the logging-scc Security Context Constraints (hostPath volumes, arbitrary UIDs), and deploys a collector DaemonSet on every node. On clusters where OLMv0 role aggregation is enabled, a user with namespace-scoped edit or admin permissions can create such a resource without any explicit grant. This can result in cluster-wide information disclosure, including pod specifications with inline environment variable values, and node-level code execution, potentially up to cluster-administrator access.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154329">https://www.cve.org/CVERecord?id=CVE-2026-154329</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154329">https://nvd.nist.gov/vuln/detail/CVE-2026-154329</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-154269 - Drupal Drupal core [CVSS 5.3 | KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-154269</link>
+<guid isPermaLink="false">CVE-2026-154269#kev+poc</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-17; PoC pubblica su GitHub (2 repository indicizzati)</p><p><b>CVSS 3.1:</b> 5.3 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N</code></p><p>Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/dinosn/CVE-2026-154269">https://github.com/dinosn/CVE-2026-154269</a><br/><a href="https://github.com/tkocon95/CVE-2026-154269">https://github.com/tkocon95/CVE-2026-154269</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154269">https://www.cve.org/CVERecord?id=CVE-2026-154269</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154269">https://nvd.nist.gov/vuln/detail/CVE-2026-154269</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154269.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154269.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-154162 - hessu aprsc [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-154162</link>
+<guid isPermaLink="false">CVE-2026-154162#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>aprsc 2.0.20 before 3.0.2 contains a heap-based out-of-bounds write in filter_parse_one_callsignset() that allows unauthenticated attackers to corrupt memory via extended callsign-set filters. Attackers can send one login line to port 14580 with a long callsign-set filter followed by short same-type filters, crashing the server and corrupting filter list pointers.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154162">https://www.cve.org/CVERecord?id=CVE-2026-154162</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154162">https://nvd.nist.gov/vuln/detail/CVE-2026-154162</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-154140 - Tenda AC18 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-154140</link>
+<guid isPermaLink="false">CVE-2026-154140#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:X/RC:C</code></p><p>A security flaw has been discovered in Tenda AC18 15.03.05.05. This affects the function formGetPortStatus of the file /bin/httpd. The manipulation of the argument wan.ipv6.en results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been released to the public and may be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154140">https://www.cve.org/CVERecord?id=CVE-2026-154140</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154140">https://nvd.nist.gov/vuln/detail/CVE-2026-154140</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-153405 - Tenda AC18 [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-153405</link>
+<guid isPermaLink="false">CVE-2026-153405#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was determined in Tenda AC18 15.03.05.19. Affected is the function tpi_set_user_policy of the component netctrl. Executing a manipulation can lead to os command injection. The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153405">https://www.cve.org/CVERecord?id=CVE-2026-153405</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153405">https://nvd.nist.gov/vuln/detail/CVE-2026-153405</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-153354 - Wikimedia Foundation MediaWiki - ExternalData Extension [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-153354</link>
+<guid isPermaLink="false">CVE-2026-153354#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Improper Control of Generation of Code ('Code Injection') vulnerability in Wikimedia Foundation MediaWiki - ExternalData Extension. This vulnerability is associated with program files includes/EDParsesParams.php. This issue affects MediaWiki - ExternalData Extension: before commit 85bb4a561936.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153354">https://www.cve.org/CVERecord?id=CVE-2026-153354</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153354">https://nvd.nist.gov/vuln/detail/CVE-2026-153354</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-153349 - Tenda AC6 [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-153349</link>
+<guid isPermaLink="false">CVE-2026-153349#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security vulnerability has been detected in Tenda AC6 15.03.05.16. Affected by this issue is some unknown functionality of the file /goform/fast_setting_internet_set of the component httpd. Such manipulation of the argument mac/staticIp leads to os command injection. The attack may be performed from remote. The exploit has been disclosed publicly and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153349">https://www.cve.org/CVERecord?id=CVE-2026-153349</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153349">https://nvd.nist.gov/vuln/detail/CVE-2026-153349</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-153060 - Kubernetes cluster-api-provider-azure [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-153060</link>
+<guid isPermaLink="false">CVE-2026-153060#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>A security issue was discovered in Cluster API Provider Azure (CAPZ) where the namespace field of AzureClusterIdentity.spec.clientSecret was not validated against the identity's own namespace. On management clusters where non-cluster-admin users can create or update AzureClusterIdentity objects, a tenant can reference a service principal credentials Secret in another namespace they cannot read. Because the CAPZ controller has cluster-wide Secret access, it uses those credentials to authenticate to Azure and copies them into &lt;cluster&gt;-aso-secret and azure.json Secrets in the tenant's namespace (allowedNamespaces does not prevent this because the tenant owns the identity). This issue is fixed in v1.26.3, v1.27.2, and v1.28.2.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153060">https://www.cve.org/CVERecord?id=CVE-2026-153060</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153060">https://nvd.nist.gov/vuln/detail/CVE-2026-153060</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-153059 - Kubernetes cluster-api-provider-azure [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-153059</link>
+<guid isPermaLink="false">CVE-2026-153059#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N</code></p><p>A security issue was discovered in Cluster API Provider Azure (CAPZ) versions 1.18.0 and later where setting AzureClusterIdentity.spec.certPath causes the CAPZ controller manager to read an arbitrary file from its own pod filesystem, and the ASO credential controller copies the file contents into the &lt;cluster&gt;-aso-secret Secret in the cluster's namespace. On management clusters where non-cluster-admin users can create or update AzureClusterIdentity objects, a tenant can read any file readable by the controller, including its Kubernetes ServiceAccount token (which can read and write Secrets across the management cluster) and any mounted Azure workload identity token. This issue is fixed in v1.26.3, v1.27.2, and v1.28.2.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153059">https://www.cve.org/CVERecord?id=CVE-2026-153059</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153059">https://nvd.nist.gov/vuln/detail/CVE-2026-153059</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-153056 - Canonical LXD [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-153056</link>
+<guid isPermaLink="false">CVE-2026-153056#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Improper authorization and race conditions in restricted project validation in LXD allow an authenticated user in a restricted project to set disallowed configuration options (such as raw.lxc), attach unauthorized host devices, and access or overwrite cross-project storage resources via concurrent instance or profile updates and unvalidated device or storage operations, resulting in host root privilege escalation.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153056">https://www.cve.org/CVERecord?id=CVE-2026-153056</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153056">https://nvd.nist.gov/vuln/detail/CVE-2026-153056</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-153054 - Canonical LXD [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-153054</link>
+<guid isPermaLink="false">CVE-2026-153054#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Path traversal, symlink following, and race conditions in instance and volume imports, migrations, and refreshes in LXD allow an authenticated user in a restricted project to read, overwrite, or delete arbitrary host files and other projects' volumes via untrusted resource names, crafted symlinks, or concurrent operations, resulting in host root privilege escalation.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153054">https://www.cve.org/CVERecord?id=CVE-2026-153054</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153054">https://nvd.nist.gov/vuln/detail/CVE-2026-153054</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-153053 - Canonical LXD [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-153053</link>
+<guid isPermaLink="false">CVE-2026-153053#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Improper authentication, authorization, and certificate validation in LXD allow a restricted client to bypass project isolation, obtain unrestricted access or cluster secrets, and access cross-project volumes via crafted requests or certificates.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153053">https://www.cve.org/CVERecord?id=CVE-2026-153053</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153053">https://nvd.nist.gov/vuln/detail/CVE-2026-153053</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-153051 - Canonical LXD [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-153051</link>
+<guid isPermaLink="false">CVE-2026-153051#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Improper privilege management and link following in disk devices and user namespace ID mapping in LXD allow an authenticated user in a restricted project (or a local host user) to read or write host files and block devices or map containers to host UID 0 via crafted disk or ID map configurations, resulting in host root privilege escalation.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153051">https://www.cve.org/CVERecord?id=CVE-2026-153051</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153051">https://nvd.nist.gov/vuln/detail/CVE-2026-153051</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-153050 - Canonical LXD [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-153050</link>
+<guid isPermaLink="false">CVE-2026-153050#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:H/A:H</code></p><p>Improper authorization in network device (NIC) handling in LXD allows an authenticated user in a restricted project to attach instances to disallowed host interfaces or networks, hijack IP addresses or network forwards, signal host processes, and disrupt host interfaces via crafted NIC configurations.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153050">https://www.cve.org/CVERecord?id=CVE-2026-153050</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153050">https://nvd.nist.gov/vuln/detail/CVE-2026-153050</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-153047 - Canonical LXD [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-153047</link>
+<guid isPermaLink="false">CVE-2026-153047#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:H/A:H</code></p><p>Improper authorization in OVN network configuration in LXD allows an authenticated user in a restricted project to hijack external or cross-project IP addresses, intercept traffic, announce arbitrary BGP prefixes, and modify or view other projects' network resources via unauthorized addresses, routes, NAT entries, or peerings.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153047">https://www.cve.org/CVERecord?id=CVE-2026-153047</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153047">https://nvd.nist.gov/vuln/detail/CVE-2026-153047</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-153034 - Canonical LXD [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-153034</link>
+<guid isPermaLink="false">CVE-2026-153034#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>OS command injection in xtables firewall rule teardown in LXD allows an authenticated user with container creation permissions to execute arbitrary commands as root on the host via shell metacharacters in an instance interface host name.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153034">https://www.cve.org/CVERecord?id=CVE-2026-153034</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153034">https://nvd.nist.gov/vuln/detail/CVE-2026-153034</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-153033 - Canonical LXD [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-153033</link>
+<guid isPermaLink="false">CVE-2026-153033#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Incorrect permission assignment for critical resource in the migration rsync receiver in LXD allows an authenticated user with container creation permissions to access host block devices via transferring device nodes during instance migration.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153033">https://www.cve.org/CVERecord?id=CVE-2026-153033</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153033">https://nvd.nist.gov/vuln/detail/CVE-2026-153033</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-152981 - dinhvh libetpan [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-152981</link>
+<guid isPermaLink="false">CVE-2026-152981#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>libEtPan through 2.0.1 contains an improper certificate validation vulnerability in mailstream_openssl.c that fails to verify server hostnames and skips certificate verification unless mailstream_ssl_set_server_certicate() is called. On-path attackers can present any certificate to intercept IMAP, POP3 and SMTP sessions and capture passwords, OAuth2 tokens and message contents.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152981">https://www.cve.org/CVERecord?id=CVE-2026-152981</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152981">https://nvd.nist.gov/vuln/detail/CVE-2026-152981</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-152749 - Red Hat OpenShift Security Profiles Operator 1 [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-152749</link>
+<guid isPermaLink="false">CVE-2026-152749#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>A privilege escalation flaw was found in the Security Profiles Operator (SPO) when installed through Operator Lifecycle Manager v0 (OLMv0) on clusters where OLMv0 role aggregation is enabled. Through the role-aggregation behavior described in CVE-2026-133354, a user holding namespace-scoped edit or admin permissions inherits write access to SPO custom resources that was never explicitly granted to them. In SPO releases where the profile kinds are namespaced (EOL 0.8.x, 0.9.0 and 0.10.x), such a user can create a RawSelinuxProfile or AppArmorProfile containing arbitrary, unvalidated security policy. The privileged SPO daemon installs this policy into the kernel policy store on every node, which can allow the user or their workloads to escape container confinement and gain node-level privileges. In SPO 1.0.1 with profile recording enabled, a namespace user can create a ProfileRecording that causes the SPO daemon to create or replace cluster-scoped SeccompProfile or SelinuxProfile objects using the operator's own ServiceAccount, without verifying that the recording owns the target profile. Any workload in the cluster that references an overwritten profile then runs under the attacker-controlled security policy.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152749">https://www.cve.org/CVERecord?id=CVE-2026-152749</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152749">https://nvd.nist.gov/vuln/detail/CVE-2026-152749</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-152319 - Ali Qureshi JSON API User [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-152319</link>
+<guid isPermaLink="false">CVE-2026-152319#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Incorrect Privilege Assignment vulnerability in Ali Qureshi JSON API User json-api-user allows Privilege Escalation.This issue affects JSON API User: from n/a through 4.1.4.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152319">https://www.cve.org/CVERecord?id=CVE-2026-152319</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152319">https://nvd.nist.gov/vuln/detail/CVE-2026-152319</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-152164 - D-Link AQUILA PRO AI M60 [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-152164</link>
+<guid isPermaLink="false">CVE-2026-152164#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security flaw has been discovered in D-Link AQUILA PRO AI M60 1.20.B02/1.87.01. Impacted is an unknown function of the file /usr/bin/httpd of the component flupl Module Upload Handler. The manipulation of the argument filename results in os command injection. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152164">https://www.cve.org/CVERecord?id=CVE-2026-152164</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152164">https://nvd.nist.gov/vuln/detail/CVE-2026-152164</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-152160 - Netis NC63 [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-152160</link>
+<guid isPermaLink="false">CVE-2026-152160#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability has been found in Netis NC63 3.0.0.3327. Affected by this issue is some unknown functionality of the component Wake-on-LAN/WPS-PIN. Such manipulation of the argument wakeup_mac/pin_host leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152160">https://www.cve.org/CVERecord?id=CVE-2026-152160</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152160">https://nvd.nist.gov/vuln/detail/CVE-2026-152160</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-152079 - Acronis Acronis Backup plugin for cPanel &amp; WHM [KEV]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-152079</link>
+<guid isPermaLink="false">CVE-2026-152079#kev</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>KEV</category>
+<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-18</p><p>Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel &amp; WHM (Linux) before build 1.9.3.1039.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152079">https://www.cve.org/CVERecord?id=CVE-2026-152079</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152079">https://nvd.nist.gov/vuln/detail/CVE-2026-152079</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-152070 - Acronis Acronis Backup plugin for cPanel &amp; WHM [KEV]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-152070</link>
+<guid isPermaLink="false">CVE-2026-152070#kev</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>KEV</category>
+<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-18</p><p>Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel &amp; WHM (Linux) before build 1.9.3.1039.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152070">https://www.cve.org/CVERecord?id=CVE-2026-152070</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152070">https://nvd.nist.gov/vuln/detail/CVE-2026-152070</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-152009 - Budibase budibase [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-152009</link>
+<guid isPermaLink="false">CVE-2026-152009#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Budibase is an open-source low-code platform. In affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/fileSystem/plugin.ts uses Node.js require() to load a plugin in the main server process after upload. An authenticated builder able to install a datasource plugin can cause its code to run with the server process's privileges, which may be root in the default container. Version 4.0.0 fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152009">https://www.cve.org/CVERecord?id=CVE-2026-152009</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152009">https://nvd.nist.gov/vuln/detail/CVE-2026-152009</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-151754 - Barracuda Networks Email Security Gateway (ESG) [CVSS 9.2 | KEV]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-151754</link>
+<guid isPermaLink="false">CVE-2026-151754#cvss+kev</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-17</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151754">https://www.cve.org/CVERecord?id=CVE-2026-151754</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151754">https://nvd.nist.gov/vuln/detail/CVE-2026-151754</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-151681 - Red Hat Red Hat Ansible Automation Platform 2.2 [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-151681</link>
+<guid isPermaLink="false">CVE-2026-151681#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>In the Automation Portal Operator (APO), a user with access to portal resources can cause the operator to install the Red Hat Developer Hub operator cluster-wide. The core Ansible Automation Platform (AAP) operators have a separate authorization issue in backup and restore that can affect resources outside the requesting namespace. OLMv0 role aggregation can expose both operator APIs to namespace-scoped users. CVE-2026-133354 covers the shared OLMv0 role aggregation issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151681">https://www.cve.org/CVERecord?id=CVE-2026-151681</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151681">https://nvd.nist.gov/vuln/detail/CVE-2026-151681</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-151621 - Belkin F7D4301 [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-151621</link>
+<guid isPermaLink="false">CVE-2026-151621#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been made available to the public and could be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151621">https://www.cve.org/CVERecord?id=CVE-2026-151621</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151621">https://nvd.nist.gov/vuln/detail/CVE-2026-151621</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-151314 - Wikimedia Foundation MediaWiki - ExternalData Extension [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-151314</link>
+<guid isPermaLink="false">CVE-2026-151314#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Improper Access Control vulnerability in Wikimedia Foundation MediaWiki - ExternalData Extension. This vulnerability is associated with program files i18n/en.json, i18n/qqq.json, includes/parsers/EDParserArchive.php. This issue affects MediaWiki - ExternalData Extension: before commit f3cd4d513d0f.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151314">https://www.cve.org/CVERecord?id=CVE-2026-151314</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151314">https://nvd.nist.gov/vuln/detail/CVE-2026-151314</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-151078 [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-151078</link>
+<guid isPermaLink="false">CVE-2026-151078#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>Clone versions before 0.53 for Perl give new data a stale clone when a tied FETCH frees data already cloned and the new data reuses its address. Clone recursively copies Perl data structures. clone records each copied source by its address and holds a reference to the copy but not to the source. If perl code run during the clone, such as a tied FETCH, frees a recorded source, data allocated later at the same address is given the earlier clone. The clone can hold another record's data, or a value of another type where the source has a hash or scalar. A FETCH that frees a container clone is still walking may also cause reads of freed memory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151078">https://www.cve.org/CVERecord?id=CVE-2026-151078</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151078">https://nvd.nist.gov/vuln/detail/CVE-2026-151078</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-151077 [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-151077</link>
+<guid isPermaLink="false">CVE-2026-151077#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:H</code></p><p>Clone versions before 0.53 for Perl leave data held in threads::shared arrays shared with the clone, so writes to the clone change the original. Clone recursively copies Perl data structures. An element of a threads::shared array, or a shared element passed to clone directly, is read through a proxy. clone does not copy the hash, array or object such an element refers to, so the clone refers to the shared original. Past the recursion limit, an element of a shared array is kept in the clone as the proxy itself, which does not keep the array alive. Writes through the clone change the shared original in every thread. Once the shared array is freed, the clone reads and writes freed memory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151077">https://www.cve.org/CVERecord?id=CVE-2026-151077</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151077">https://nvd.nist.gov/vuln/detail/CVE-2026-151077</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-151056 - PHP Group PHP [CVSS 6.9 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-151056</link>
+<guid isPermaLink="false">CVE-2026-151056#poc</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 6.9 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N</code></p><p>SOAP WSDL schema group references resolved without a depth limit can crash PHP. The SOAP extension follows xsd:group and xsd:attributeGroup references in the schema of a WSDL document without a depth limit. A group that refers back to itself, or a long chain of groups that refer to one another, exhausts the native stack and terminates the PHP process. An attacker who controls a WSDL that an application loads with SoapClient or SoapServer, for example through a malicious SOAP service, a WSDL fetched over plain HTTP or a WSDL location supplied by users, can crash the process handling the request. On thread-based deployments other requests in the same process fail as well. This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Saku0512/CVE-2026-151056-poc">https://github.com/Saku0512/CVE-2026-151056-poc</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151056">https://www.cve.org/CVERecord?id=CVE-2026-151056</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151056">https://nvd.nist.gov/vuln/detail/CVE-2026-151056</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151056.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151056.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-150940 - Christoph Vielgrader Relevanssi Live Ajax Search [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-150940</link>
+<guid isPermaLink="false">CVE-2026-150940#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Christoph Vielgrader Relevanssi Live Ajax Search relevanssi-live-ajax-search allows Blind SQL Injection.This issue affects Relevanssi Live Ajax Search: from n/a through 2.6.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150940">https://www.cve.org/CVERecord?id=CVE-2026-150940</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150940">https://nvd.nist.gov/vuln/detail/CVE-2026-150940</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-150907 - WP Travel Engine WP Travel Engine [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-150907</link>
+<guid isPermaLink="false">CVE-2026-150907#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in WP Travel Engine WP Travel Engine wp-travel-engine allows Blind SQL Injection.This issue affects WP Travel Engine: from n/a through 6.9.2.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150907">https://www.cve.org/CVERecord?id=CVE-2026-150907</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150907">https://nvd.nist.gov/vuln/detail/CVE-2026-150907</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-150849 - Andy Moyle Church Admin [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-150849</link>
+<guid isPermaLink="false">CVE-2026-150849#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Deserialization of Untrusted Data vulnerability in Andy Moyle Church Admin church-admin allows Object Injection.This issue affects Church Admin: from n/a through 5.1.16.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150849">https://www.cve.org/CVERecord?id=CVE-2026-150849</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150849">https://nvd.nist.gov/vuln/detail/CVE-2026-150849</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-150834 - WPZOOM Social Icons Widget &amp; Block by WPZOOM [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-150834</link>
+<guid isPermaLink="false">CVE-2026-150834#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Deserialization of Untrusted Data vulnerability in WPZOOM Social Icons Widget &amp; Block by WPZOOM social-icons-widget-by-wpzoom allows Object Injection.This issue affects Social Icons Widget &amp; Block by WPZOOM: from n/a through 5.0.5.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150834">https://www.cve.org/CVERecord?id=CVE-2026-150834</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150834">https://nvd.nist.gov/vuln/detail/CVE-2026-150834</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-150577 - Apache Software Foundation Apache Traffic Server [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-150577</link>
+<guid isPermaLink="false">CVE-2026-150577#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N</code></p><p>Apache Traffic Server treats a request with two Transfer-Encoding: chunked field lines as bodyless, so the body is parsed as further requests on the same connection. This issue affects Apache Traffic Server: from 9.2.15 through 9.2.16, from 10.1.4 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150577">https://www.cve.org/CVERecord?id=CVE-2026-150577</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150577">https://nvd.nist.gov/vuln/detail/CVE-2026-150577</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-150559 - Pixar Labs Master Addons for Elementor [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-150559</link>
+<guid isPermaLink="false">CVE-2026-150559#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Unrestricted Upload of File with Dangerous Type vulnerability in Pixar Labs Master Addons for Elementor master-addons allows Upload a Web Shell to a Web Server.This issue affects Master Addons for Elementor: from n/a before 3.2.9.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150559">https://www.cve.org/CVERecord?id=CVE-2026-150559</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150559">https://nvd.nist.gov/vuln/detail/CVE-2026-150559</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-150549 - Apache Software Foundation Apache Traffic Server [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-150549</link>
+<guid isPermaLink="false">CVE-2026-150549#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Apache Traffic Server's experimental stale_response plugin lets an unauthenticated client overflow a stack buffer in the proxy with a long X-CCExtensions-Intercept request header. This issue affects Apache Traffic Server: from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150549">https://www.cve.org/CVERecord?id=CVE-2026-150549</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150549">https://nvd.nist.gov/vuln/detail/CVE-2026-150549</a></p>]]></description>
+</item>
+</channel>
+</rss>
