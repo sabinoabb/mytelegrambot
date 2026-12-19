@@ -6,8 +6,104 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sat, 19 Dec 2026 14:59:16 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:32:59 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-91976 - vatesfr xen-orchestra [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-91976</link>
+<guid isPermaLink="false">CVE-2026-91976#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 15:32:59 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Xen Orchestra xo-server-auth-ldap before 0.10.14 contains an authentication bypass vulnerability that allows remote attackers to sign in as any LDAP user by passing a null password to session.signIn. The null value skips empty-password checks and becomes an LDAP unauthenticated simple bind, letting attackers who know a login name gain that account's access, including XO administrator privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-91976">https://www.cve.org/CVERecord?id=CVE-2026-91976</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-91976">https://nvd.nist.gov/vuln/detail/CVE-2026-91976</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-91974 - vatesfr xen-orchestra [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-91974</link>
+<guid isPermaLink="false">CVE-2026-91974#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 15:32:59 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on the /api/updater WebSocket endpoint because xo-server's setUpProxies() forwards WebSocket upgrades without checking the user's session. Unauthenticated attackers can call update() with an attacker-controlled URL serving a malicious npm package and its own SHA-1 digest to execute code as root.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-91974">https://www.cve.org/CVERecord?id=CVE-2026-91974</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-91974">https://nvd.nist.gov/vuln/detail/CVE-2026-91974</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156161 - coder coder [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156161</link>
+<guid isPermaLink="false">CVE-2026-156161#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 15:32:59 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Coder before 2.29.30, 2.30.0 before 2.34.22, 2.35.0 before 2.37.15, 2.38.0 before 2.38.11, and 2.39.0 before 2.39.5 contains a race condition in first-user setup, which checks the user count without a lock before creating the site owner. Unauthenticated attackers can send concurrent POST /api/v2/users/first requests or first-time GitHub/OIDC sign-ins during initial setup to create an extra site owner account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156161">https://www.cve.org/CVERecord?id=CVE-2026-156161</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156161">https://nvd.nist.gov/vuln/detail/CVE-2026-156161</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156144 - grokability snipe-it [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156144</link>
+<guid isPermaLink="false">CVE-2026-156144#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 15:32:59 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>Snipe-IT before 8.8.1 contains a CSS sanitizer bypass vulnerability in show_custom_css() that allows authenticated superusers to load external resources via unsanitized image-set() and image() functions. Attackers can combine attribute selectors with background-image rules to exfiltrate CSRF tokens character-by-character, enabling account takeover of other superusers.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156144">https://www.cve.org/CVERecord?id=CVE-2026-156144</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156144">https://nvd.nist.gov/vuln/detail/CVE-2026-156144</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156125 - grokability snipe-it [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156125</link>
+<guid isPermaLink="false">CVE-2026-156125#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 15:32:59 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Grokability Snipe-IT before 8.8.1 contains an authentication bypass vulnerability in LoginController::loginViaRemoteUser that allows unauthenticated attackers to log in as any user by spoofing HTTP headers. When login_remote_user_header_name is set to an HTTP_-prefixed value, attackers can send the matching header on GET /login to hijack superuser sessions without MFA or audit logging.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156125">https://www.cve.org/CVERecord?id=CVE-2026-156125</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156125">https://nvd.nist.gov/vuln/detail/CVE-2026-156125</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156112 - ToolJet ToolJet [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156112</link>
+<guid isPermaLink="false">CVE-2026-156112#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 15:32:59 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:L/A:N</code></p><p>ToolJet before 4.0.6-LTS contains a server-side request forgery denylist bypass in validateUrlForSSRF that allows attackers to reach internal addresses using bracketed IPv6 literals. Data-source authors, or anonymous visitors via public apps with client-resolved URLs, can request [::1] or [::ffff:169.254.169.254] to reach loopback services and cloud metadata credentials.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156112">https://www.cve.org/CVERecord?id=CVE-2026-156112</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156112">https://nvd.nist.gov/vuln/detail/CVE-2026-156112</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156111 - http4k http4k [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156111</link>
+<guid isPermaLink="false">CVE-2026-156111#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 15:32:59 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>http4k-format-fory from 6.58.0.0 before 6.65.0.0-ee contains an insecure deserialization vulnerability because its standardConfig() disables Fory class registration, allowing unauthenticated attackers to instantiate arbitrary classes. Attackers can embed server-classpath class names in binary HTTP or WebSocket bodies processed by Fory.autoBody(), Fory.asA(), or WsMessage.auto() to invoke gadget constructors for code execution or file access.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156111">https://www.cve.org/CVERecord?id=CVE-2026-156111</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156111">https://nvd.nist.gov/vuln/detail/CVE-2026-156111</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156109 - opentofu opentofu [CVSS 9.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156109</link>
+<guid isPermaLink="false">CVE-2026-156109#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 15:32:59 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OpenTofu before 1.12.13 and 1.13.0 before 1.13.11 does not enforce the configured bastion_host_key in its SSH communicator, because the bastion SSH client configuration is built with the target's host_key instead. Attackers able to impersonate or redirect the bastion endpoint can present a different host key and forward the connection to an attacker-controlled target, receiving provisioner commands and uploaded content.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156109">https://www.cve.org/CVERecord?id=CVE-2026-156109</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156109">https://nvd.nist.gov/vuln/detail/CVE-2026-156109</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156080 - siyuan-note siyuan [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156080</link>
+<guid isPermaLink="false">CVE-2026-156080#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 15:32:59 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject HTML through number formatting text in database fields. Attackers can distribute crafted notebooks that, when imported and opened in database views or the block attribute panel, execute code with the user's permissions in the Electron desktop app.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156080">https://www.cve.org/CVERecord?id=CVE-2026-156080</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156080">https://nvd.nist.gov/vuln/detail/CVE-2026-156080</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156054 - WWBN AVideo [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156054</link>
+<guid isPermaLink="false">CVE-2026-156054#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 15:32:59 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>WWBN AVideo before 29.11.0 contains a stored cross-site scripting vulnerability in the Live plugin restream-logs admin view that allows authenticated streamers to inject scripts via the unescaped logFile value. Attackers owning a restream destination can submit a crafted logFile through the add.json.php restreamer callback to execute JavaScript in an administrator's session and perform administrative actions.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156054">https://www.cve.org/CVERecord?id=CVE-2026-156054</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156054">https://nvd.nist.gov/vuln/detail/CVE-2026-156054</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156044 - WWBN AVideo [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156044</link>
+<guid isPermaLink="false">CVE-2026-156044#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 15:32:59 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>AVideo before 29.11.0 contains a cross-site scripting vulnerability where anonymous socket clients relay forged socketLiveONCallback messages whose html reaches jQuery's element constructor. Attackers can obtain an anonymous WebSocket token and broadcast crafted markup to run JavaScript in every open page including admins, enabling account takeover and plugin-based code execution.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156044">https://www.cve.org/CVERecord?id=CVE-2026-156044</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156044">https://nvd.nist.gov/vuln/detail/CVE-2026-156044</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156043 - WWBN AVideo [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156043</link>
+<guid isPermaLink="false">CVE-2026-156043#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 15:32:59 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>AVideo before 29.11.0 contains a cross-site scripting vulnerability where socket-callback escaping sanitizers fail to handle arrays and double quotes. Unauthenticated attackers obtain anonymous socket tokens and send forged socketUserNotificationCallback or aiSocketMessage messages to run JavaScript in victims' browsers.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156043">https://www.cve.org/CVERecord?id=CVE-2026-156043</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156043">https://nvd.nist.gov/vuln/detail/CVE-2026-156043</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2020-19248 [CVSS 5.1 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2020-19248</link>
@@ -720,103 +816,6 @@
 <pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability has been found in Netis NC63 3.0.0.3327. Affected by this issue is some unknown functionality of the component Wake-on-LAN/WPS-PIN. Such manipulation of the argument wakeup_mac/pin_host leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152160">https://www.cve.org/CVERecord?id=CVE-2026-152160</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152160">https://nvd.nist.gov/vuln/detail/CVE-2026-152160</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-152079 - Acronis Acronis Backup plugin for cPanel &amp; WHM [KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-152079</link>
-<guid isPermaLink="false">CVE-2026-152079#kev</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-18</p><p>Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel &amp; WHM (Linux) before build 1.9.3.1039.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152079">https://www.cve.org/CVERecord?id=CVE-2026-152079</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152079">https://nvd.nist.gov/vuln/detail/CVE-2026-152079</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-152070 - Acronis Acronis Backup plugin for cPanel &amp; WHM [KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-152070</link>
-<guid isPermaLink="false">CVE-2026-152070#kev</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-18</p><p>Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel &amp; WHM (Linux) before build 1.9.3.1039.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152070">https://www.cve.org/CVERecord?id=CVE-2026-152070</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152070">https://nvd.nist.gov/vuln/detail/CVE-2026-152070</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-152009 - Budibase budibase [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-152009</link>
-<guid isPermaLink="false">CVE-2026-152009#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Budibase is an open-source low-code platform. In affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/fileSystem/plugin.ts uses Node.js require() to load a plugin in the main server process after upload. An authenticated builder able to install a datasource plugin can cause its code to run with the server process's privileges, which may be root in the default container. Version 4.0.0 fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152009">https://www.cve.org/CVERecord?id=CVE-2026-152009</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152009">https://nvd.nist.gov/vuln/detail/CVE-2026-152009</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-151754 - Barracuda Networks Email Security Gateway (ESG) [CVSS 9.2 | KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-151754</link>
-<guid isPermaLink="false">CVE-2026-151754#cvss+kev</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-17</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151754">https://www.cve.org/CVERecord?id=CVE-2026-151754</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151754">https://nvd.nist.gov/vuln/detail/CVE-2026-151754</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-151681 - Red Hat Red Hat Ansible Automation Platform 2.2 [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-151681</link>
-<guid isPermaLink="false">CVE-2026-151681#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>In the Automation Portal Operator (APO), a user with access to portal resources can cause the operator to install the Red Hat Developer Hub operator cluster-wide. The core Ansible Automation Platform (AAP) operators have a separate authorization issue in backup and restore that can affect resources outside the requesting namespace. OLMv0 role aggregation can expose both operator APIs to namespace-scoped users. CVE-2026-133354 covers the shared OLMv0 role aggregation issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151681">https://www.cve.org/CVERecord?id=CVE-2026-151681</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151681">https://nvd.nist.gov/vuln/detail/CVE-2026-151681</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-151621 - Belkin F7D4301 [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-151621</link>
-<guid isPermaLink="false">CVE-2026-151621#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been made available to the public and could be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151621">https://www.cve.org/CVERecord?id=CVE-2026-151621</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151621">https://nvd.nist.gov/vuln/detail/CVE-2026-151621</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-151314 - Wikimedia Foundation MediaWiki - ExternalData Extension [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-151314</link>
-<guid isPermaLink="false">CVE-2026-151314#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Improper Access Control vulnerability in Wikimedia Foundation MediaWiki - ExternalData Extension. This vulnerability is associated with program files i18n/en.json, i18n/qqq.json, includes/parsers/EDParserArchive.php. This issue affects MediaWiki - ExternalData Extension: before commit f3cd4d513d0f.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151314">https://www.cve.org/CVERecord?id=CVE-2026-151314</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151314">https://nvd.nist.gov/vuln/detail/CVE-2026-151314</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-151078 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-151078</link>
-<guid isPermaLink="false">CVE-2026-151078#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>Clone versions before 0.53 for Perl give new data a stale clone when a tied FETCH frees data already cloned and the new data reuses its address. Clone recursively copies Perl data structures. clone records each copied source by its address and holds a reference to the copy but not to the source. If perl code run during the clone, such as a tied FETCH, frees a recorded source, data allocated later at the same address is given the earlier clone. The clone can hold another record's data, or a value of another type where the source has a hash or scalar. A FETCH that frees a container clone is still walking may also cause reads of freed memory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151078">https://www.cve.org/CVERecord?id=CVE-2026-151078</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151078">https://nvd.nist.gov/vuln/detail/CVE-2026-151078</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-151077 [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-151077</link>
-<guid isPermaLink="false">CVE-2026-151077#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:H</code></p><p>Clone versions before 0.53 for Perl leave data held in threads::shared arrays shared with the clone, so writes to the clone change the original. Clone recursively copies Perl data structures. An element of a threads::shared array, or a shared element passed to clone directly, is read through a proxy. clone does not copy the hash, array or object such an element refers to, so the clone refers to the shared original. Past the recursion limit, an element of a shared array is kept in the clone as the proxy itself, which does not keep the array alive. Writes through the clone change the shared original in every thread. Once the shared array is freed, the clone reads and writes freed memory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151077">https://www.cve.org/CVERecord?id=CVE-2026-151077</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151077">https://nvd.nist.gov/vuln/detail/CVE-2026-151077</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-151056 - PHP Group PHP [CVSS 6.9 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-151056</link>
-<guid isPermaLink="false">CVE-2026-151056#poc</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 6.9 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N</code></p><p>SOAP WSDL schema group references resolved without a depth limit can crash PHP. The SOAP extension follows xsd:group and xsd:attributeGroup references in the schema of a WSDL document without a depth limit. A group that refers back to itself, or a long chain of groups that refer to one another, exhausts the native stack and terminates the PHP process. An attacker who controls a WSDL that an application loads with SoapClient or SoapServer, for example through a malicious SOAP service, a WSDL fetched over plain HTTP or a WSDL location supplied by users, can crash the process handling the request. On thread-based deployments other requests in the same process fail as well. This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Saku0512/CVE-2026-151056-poc">https://github.com/Saku0512/CVE-2026-151056-poc</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151056">https://www.cve.org/CVERecord?id=CVE-2026-151056</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151056">https://nvd.nist.gov/vuln/detail/CVE-2026-151056</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151056.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151056.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-150940 - Christoph Vielgrader Relevanssi Live Ajax Search [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-150940</link>
-<guid isPermaLink="false">CVE-2026-150940#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Christoph Vielgrader Relevanssi Live Ajax Search relevanssi-live-ajax-search allows Blind SQL Injection.This issue affects Relevanssi Live Ajax Search: from n/a through 2.6.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150940">https://www.cve.org/CVERecord?id=CVE-2026-150940</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150940">https://nvd.nist.gov/vuln/detail/CVE-2026-150940</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-150907 - WP Travel Engine WP Travel Engine [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-150907</link>
-<guid isPermaLink="false">CVE-2026-150907#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in WP Travel Engine WP Travel Engine wp-travel-engine allows Blind SQL Injection.This issue affects WP Travel Engine: from n/a through 6.9.2.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150907">https://www.cve.org/CVERecord?id=CVE-2026-150907</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150907">https://nvd.nist.gov/vuln/detail/CVE-2026-150907</a></p>]]></description>
 </item>
 </channel>
 </rss>
