@@ -1,12 +1,50 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-19T11:58:17Z",
+ "generato": "2026-12-19T12:42:33Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-145952",
+   "primo_inserimento": "2026-12-19T12:42:33Z",
+   "storico": [
+    {
+     "data": "2026-12-19T12:42:33Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-19T12:42:33Z",
+   "pubblicata": "2026-12-16T15:17:46.491Z",
+   "descrizione": "In the Linux kernel, the following vulnerability has been resolved: NFSv4/flexfiles: Hold a device node reference for layoutstats encoding ff_layout_mirror_prepare_stats() records a stripe's device under i_lock, but the layoutstats/layoutreturn XDR encode runs later and dereferences the mirror's pinned device node (for the DS netaddr) with no reference of its own. Once a CHANGE notification can re-point the pinned node, that read becomes use-after-free. Take a node reference at prepare time and carry it with the stripe in a per-devinfo nfs4_ff_layoutstat_priv, released in ff_layout_free_layoutstats(). The priv entries live alongside the devinfo array: co-allocated for LAYOUTSTATS, an additional member of nfs4_flexfile_layoutreturn_args for LAYOUTRETURN.",
+   "titolo_cna": "NFSv4/flexfiles: Hold a device node reference for layoutstats encoding",
+   "assigner": "Linux",
+   "vendor": "Linux",
+   "prodotto": "Linux",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-145952",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-145952"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.1 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-145952#cvss",
+   "titolo": "CVE-2026-145952 - Linux Linux [CVSS 9.1]"
+  },
   {
    "cve": "CVE-2026-97392",
    "primo_inserimento": "2026-12-19T10:56:34Z",
