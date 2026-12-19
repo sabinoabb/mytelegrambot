@@ -1,12 +1,93 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-19T17:55:30Z",
+ "generato": "2026-12-19T18:30:27Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-152407",
+   "primo_inserimento": "2026-12-19T18:30:27Z",
+   "storico": [
+    {
+     "data": "2026-12-19T18:30:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-19T18:30:27Z",
+   "pubblicata": "2026-12-19T18:14:05.248Z",
+   "descrizione": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in 8theme.com XStore xstore allows Blind SQL Injection.This issue affects XStore: from n/a before 9.7.12.",
+   "titolo_cna": "WordPress XStore theme < 9.7.12 - SQL Injection vulnerability",
+   "cwe": [
+    "CWE-89"
+   ],
+   "assigner": "Patchstack",
+   "vendor": "8theme.com",
+   "prodotto": "XStore",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-152407",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-152407"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.3 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-152407#cvss",
+   "titolo": "CVE-2026-152407 - 8theme.com XStore [CVSS 9.3]"
+  },
+  {
+   "cve": "CVE-2026-137380",
+   "primo_inserimento": "2026-12-19T18:30:27Z",
+   "storico": [
+    {
+     "data": "2026-12-19T18:30:27Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-19T18:30:27Z",
+   "pubblicata": "2026-12-17T18:31:30.997Z",
+   "descrizione": "IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 could allow a remote authenticated attacker to obtain sensitive information due to exposure of sensitive information to an unauthorized actor.",
+   "cwe": [
+    "CWE-200"
+   ],
+   "assigner": "ibm",
+   "vendor": "IBM",
+   "prodotto": "WebSphere Extreme Scale",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-137380",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-137380"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.1 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-137380#cvss",
+   "titolo": "CVE-2026-137380 - IBM WebSphere Extreme Scale [CVSS 9.1]"
+  },
   {
    "cve": "CVE-2026-155441",
    "primo_inserimento": "2026-12-19T17:05:57Z",
