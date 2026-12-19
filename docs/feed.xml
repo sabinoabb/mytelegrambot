@@ -6,8 +6,32 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sat, 19 Dec 2026 12:42:33 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 13:35:35 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156015 - ellite Wallos [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156015</link>
+<guid isPermaLink="false">CVE-2026-156015#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 13:35:35 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Wallos before 5.11.3 contains an information disclosure vulnerability that allows unauthenticated attackers to download the SQLite database stored at db/wallos.db inside the web root on Apache deployments. Attackers can request /db/wallos.db to obtain password hashes, plaintext API keys, TOTP secrets, SMTP and OAuth credentials, and notification tokens to take over accounts.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156015">https://www.cve.org/CVERecord?id=CVE-2026-156015</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156015">https://nvd.nist.gov/vuln/detail/CVE-2026-156015</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-146029 - Linux Linux [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-146029</link>
+<guid isPermaLink="false">CVE-2026-146029#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 13:35:35 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>In the Linux kernel, the following vulnerability has been resolved: xfrm: fix selector matching for IPv6 atomic fragments IPv6 atomic fragments contain a complete packet, but XFRM leaves the port, ICMPv6 and GRE selector fields unset. Plaintext can then miss a matching policy. Have ipv6_find_hdr() mark non-atomic Fragment headers. Restore the fields only when every Fragment header is atomic. Use its offset when the transport header is before skb-&gt;data. Read with skb_header_pointer() so decoding does not pull or reallocate the skb.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146029">https://www.cve.org/CVERecord?id=CVE-2026-146029</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146029">https://nvd.nist.gov/vuln/detail/CVE-2026-146029</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-139120 - Linux Linux [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-139120</link>
+<guid isPermaLink="false">CVE-2026-139120#cvss</guid>
+<pubDate>Sat, 19 Dec 2026 13:35:35 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: blk-mq: set up a queue under tag_list_lock blk_mq_init_allocated_queue() only takes tag_list_lock at the end, when it adds the queue to the set. Before that it sizes the queue by set-&gt;nr_hw_queues, hands out set-&gt;tags[], maps by set-&gt;map[], and blk_mq_map_swqueue() frees tags of the set. An update clearing the maps at that time makes the new queue free tags that all the other queues share. An NVMe controller reset during a namespace scan does exactly that. Take the lock before the first look at the set. An update can be part of error handling, so the allocations under the lock must not wait for IO: memalloc_noio_save(), as in add_disk_fwnode().</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-139120">https://www.cve.org/CVERecord?id=CVE-2026-139120</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139120">https://nvd.nist.gov/vuln/detail/CVE-2026-139120</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-145952 - Linux Linux [CVSS 9.1]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-145952</link>
@@ -793,30 +817,6 @@
 <pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Deserialization of Untrusted Data vulnerability in Andy Moyle Church Admin church-admin allows Object Injection.This issue affects Church Admin: from n/a through 5.1.16.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150849">https://www.cve.org/CVERecord?id=CVE-2026-150849</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150849">https://nvd.nist.gov/vuln/detail/CVE-2026-150849</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-150834 - WPZOOM Social Icons Widget &amp; Block by WPZOOM [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-150834</link>
-<guid isPermaLink="false">CVE-2026-150834#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Deserialization of Untrusted Data vulnerability in WPZOOM Social Icons Widget &amp; Block by WPZOOM social-icons-widget-by-wpzoom allows Object Injection.This issue affects Social Icons Widget &amp; Block by WPZOOM: from n/a through 5.0.5.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150834">https://www.cve.org/CVERecord?id=CVE-2026-150834</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150834">https://nvd.nist.gov/vuln/detail/CVE-2026-150834</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-150577 - Apache Software Foundation Apache Traffic Server [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-150577</link>
-<guid isPermaLink="false">CVE-2026-150577#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N</code></p><p>Apache Traffic Server treats a request with two Transfer-Encoding: chunked field lines as bodyless, so the body is parsed as further requests on the same connection. This issue affects Apache Traffic Server: from 9.2.15 through 9.2.16, from 10.1.4 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150577">https://www.cve.org/CVERecord?id=CVE-2026-150577</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150577">https://nvd.nist.gov/vuln/detail/CVE-2026-150577</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-150559 - Pixar Labs Master Addons for Elementor [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-150559</link>
-<guid isPermaLink="false">CVE-2026-150559#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Unrestricted Upload of File with Dangerous Type vulnerability in Pixar Labs Master Addons for Elementor master-addons allows Upload a Web Shell to a Web Server.This issue affects Master Addons for Elementor: from n/a before 3.2.9.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150559">https://www.cve.org/CVERecord?id=CVE-2026-150559</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150559">https://nvd.nist.gov/vuln/detail/CVE-2026-150559</a></p>]]></description>
 </item>
 </channel>
 </rss>
