@@ -1,12 +1,55 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-19T13:35:35Z",
+ "generato": "2026-12-19T14:26:25Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2020-19248",
+   "primo_inserimento": "2026-12-19T14:26:25Z",
+   "storico": [
+    {
+     "data": "2026-12-19T14:26:25Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-19T14:26:25Z",
+   "pubblicata": "2025-02-21T00:00:00.000Z",
+   "descrizione": "SQL Injection vulnerability in PbootCMS 1.4.1 in parsing if statements in templates, resulting in a malicious user's ability to contaminate template content by searching for page contamination URLs, thus triggering vulnerabilities when the program uses eval statements to parse templates.",
+   "assigner": "mitre",
+   "cvss": {
+    "punteggio": 5.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+    "severity": "MEDIUM",
+    "fonte": "CISA-ADP"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/six5coins/pbootcms-1x-ssti-research",
+     "descrizione": "PbootCMS 1.X 模板注入（CVE-2020-19248 系）代码审计与本地靶场复现：漏洞定位、三层过滤绕过、前台入口可达性验证，含审计报告、渗透测试报告与验证脚本",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2020-19248",
+    "https://nvd.nist.gov/vuln/detail/CVE-2020-19248",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2020/CVE-2020-19248.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2020-19248#poc",
+   "titolo": "CVE-2020-19248 [CVSS 5.1 | PoC]"
+  },
   {
    "cve": "CVE-2026-156015",
    "primo_inserimento": "2026-12-19T13:35:35Z",

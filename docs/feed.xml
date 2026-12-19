@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sat, 19 Dec 2026 13:35:35 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 14:26:25 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2020-19248 [CVSS 5.1 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2020-19248</link>
+<guid isPermaLink="false">CVE-2020-19248#poc</guid>
+<pubDate>Sat, 19 Dec 2026 14:26:25 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 5.1 MEDIUM<br/><code>CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N</code></p><p>SQL Injection vulnerability in PbootCMS 1.4.1 in parsing if statements in templates, resulting in a malicious user's ability to contaminate template content by searching for page contamination URLs, thus triggering vulnerabilities when the program uses eval statements to parse templates.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/six5coins/pbootcms-1x-ssti-research">https://github.com/six5coins/pbootcms-1x-ssti-research</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2020-19248">https://www.cve.org/CVERecord?id=CVE-2020-19248</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2020-19248">https://nvd.nist.gov/vuln/detail/CVE-2020-19248</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2020/CVE-2020-19248.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2020/CVE-2020-19248.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-156015 - ellite Wallos [CVSS 9.3]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-156015</link>
@@ -809,14 +817,6 @@
 <pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in WP Travel Engine WP Travel Engine wp-travel-engine allows Blind SQL Injection.This issue affects WP Travel Engine: from n/a through 6.9.2.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150907">https://www.cve.org/CVERecord?id=CVE-2026-150907</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150907">https://nvd.nist.gov/vuln/detail/CVE-2026-150907</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-150849 - Andy Moyle Church Admin [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-150849</link>
-<guid isPermaLink="false">CVE-2026-150849#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Deserialization of Untrusted Data vulnerability in Andy Moyle Church Admin church-admin allows Object Injection.This issue affects Church Admin: from n/a through 5.1.16.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150849">https://www.cve.org/CVERecord?id=CVE-2026-150849</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150849">https://nvd.nist.gov/vuln/detail/CVE-2026-150849</a></p>]]></description>
 </item>
 </channel>
 </rss>
