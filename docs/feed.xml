@@ -6,8 +6,59 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sat, 19 Dec 2026 19:59:59 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 20:35:47 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-30007 [CVSS 6.2 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-30007</link>
+<guid isPermaLink="false">CVE-2026-30007#poc</guid>
+<pubDate>Sat, 19 Dec 2026 20:35:47 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 6.2 MEDIUM<br/><code>CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H</code></p><p>XnSoft NConvert 7.230 is vulnerable to Use-After-Free via a crafted .tiff file</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/lordjerry0x01/nconvert-cve-2026-30007-rce-poc">https://github.com/lordjerry0x01/nconvert-cve-2026-30007-rce-poc</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-30007">https://www.cve.org/CVERecord?id=CVE-2026-30007</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-30007">https://nvd.nist.gov/vuln/detail/CVE-2026-30007</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-30007.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-30007.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-23448 - Linux Linux [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-23448</link>
+<guid isPermaLink="false">CVE-2026-23448#poc</guid>
+<pubDate>Sat, 19 Dec 2026 20:35:47 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>In the Linux kernel, the following vulnerability has been resolved: net: usb: cdc_ncm: add ndpoffset to NDP16 nframes bounds check cdc_ncm_rx_verify_ndp16() validates that the NDP header and its DPE entries fit within the skb. The first check correctly accounts for ndpoffset: if ((ndpoffset + sizeof(struct usb_cdc_ncm_ndp16)) &gt; skb_in-&gt;len) but the second check omits it: if ((sizeof(struct usb_cdc_ncm_ndp16) + ret * (sizeof(struct usb_cdc_ncm_dpe16))) &gt; skb_in-&gt;len) This validates the DPE array size against the total skb length as if the NDP were at offset 0, rather than at ndpoffset. When the NDP is placed near the end of the NTB (large wNdpIndex), the DPE entries can extend past the skb data buffer even though the check passes. cdc_ncm_rx_fixup() then reads out-of-bounds memory when iterating the DPE array. Add ndpoffset to the nframes bounds check and use struct_size_t() to express the NDP-plus-DPE-array size more clearly.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/tobgaertner/cdc-ncm-ndp-bounds-check">https://github.com/tobgaertner/cdc-ncm-ndp-bounds-check</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-23448">https://www.cve.org/CVERecord?id=CVE-2026-23448</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-23448">https://nvd.nist.gov/vuln/detail/CVE-2026-23448</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-23448.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-23448.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-149818 - Google gRPC Python (grpcio) [CVSS 9.2 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-149818</link>
+<guid isPermaLink="false">CVE-2026-149818#cvss+poc</guid>
+<pubDate>Sat, 19 Dec 2026 20:35:47 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>A use after free and an uncaught exception in the AsyncIO server (grpc.aio) of gRPC Python (grpcio) allow a remote attacker who can connect to the server to cause a denial of service and, on servers with registered methods, memory corruption that can lead to remote code execution, via an HTTP/2 request whose :path header (the method name) is not valid UTF-8. The request is processed before server interceptors and handlers run, including any authentication they perform. Turning the memory corruption into code execution also requires other RPCs that the attacker has open on the same server.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/jeanmmiguel/CVE-2026-149818-POC">https://github.com/jeanmmiguel/CVE-2026-149818-POC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149818">https://www.cve.org/CVERecord?id=CVE-2026-149818</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149818">https://nvd.nist.gov/vuln/detail/CVE-2026-149818</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-149818.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-149818.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-147579 - bytedance AIO Sandbox [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-147579</link>
+<guid isPermaLink="false">CVE-2026-147579#cvss+poc</guid>
+<pubDate>Sat, 19 Dec 2026 20:35:47 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to skip API-key checks because the nginx static-file exemption regex matches $request_uri including the query string. Attackers can append ?x=.json to protected GET endpoints like /v1/file/download and /v1/shell/ws to read arbitrary files and obtain a gem user shell with passwordless sudo to root.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/numoru-ia/aio-sandbox-gateway-check">https://github.com/numoru-ia/aio-sandbox-gateway-check</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-147579">https://www.cve.org/CVERecord?id=CVE-2026-147579</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-147579">https://nvd.nist.gov/vuln/detail/CVE-2026-147579</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-147579.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-147579.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-12537 - Google Cloud Gemini CLI [CVSS 10.0 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-12537</link>
+<guid isPermaLink="false">CVE-2026-12537#cvss+poc</guid>
+<pubDate>Sat, 19 Dec 2026 20:35:47 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/U:Clear</code></p><p>Improper Neutralization used in an OS Command in the container launcher in Google Gemini CLI (versions prior to 0.39.1) and run-gemini-cli GitHub Action (versions prior to 0.1.22) on headless CI platforms allows an unprivileged attacker to achieve pre-sandbox host-level code execution a maliciously crafted .gemini/.env file.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/intius/preagent-gate">https://github.com/intius/preagent-gate</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-12537">https://www.cve.org/CVERecord?id=CVE-2026-12537</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-12537">https://nvd.nist.gov/vuln/detail/CVE-2026-12537</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-12537.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-12537.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2021-44595 [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2021-44595</link>
+<guid isPermaLink="false">CVE-2021-44595#poc</guid>
+<pubDate>Sat, 19 Dec 2026 20:35:47 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>Wondershare Dr. Fone Latest version as of 2021-12-06 is vulnerable to Incorrect Access Control. A normal user can send manually crafted packets to the ElevationService.exe and execute arbitrary code without any validation with SYSTEM privileges.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/hackpatato/cve-2021-44595">https://github.com/hackpatato/cve-2021-44595</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2021-44595">https://www.cve.org/CVERecord?id=CVE-2021-44595</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2021-44595">https://nvd.nist.gov/vuln/detail/CVE-2021-44595</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2021/CVE-2021-44595.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2021/CVE-2021-44595.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-152654 - SonicWall SMA1000 [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-152654</link>
@@ -768,54 +819,6 @@
 <pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Improper authorization and race conditions in restricted project validation in LXD allow an authenticated user in a restricted project to set disallowed configuration options (such as raw.lxc), attach unauthorized host devices, and access or overwrite cross-project storage resources via concurrent instance or profile updates and unvalidated device or storage operations, resulting in host root privilege escalation.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153056">https://www.cve.org/CVERecord?id=CVE-2026-153056</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153056">https://nvd.nist.gov/vuln/detail/CVE-2026-153056</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-153054 - Canonical LXD [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-153054</link>
-<guid isPermaLink="false">CVE-2026-153054#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Path traversal, symlink following, and race conditions in instance and volume imports, migrations, and refreshes in LXD allow an authenticated user in a restricted project to read, overwrite, or delete arbitrary host files and other projects' volumes via untrusted resource names, crafted symlinks, or concurrent operations, resulting in host root privilege escalation.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153054">https://www.cve.org/CVERecord?id=CVE-2026-153054</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153054">https://nvd.nist.gov/vuln/detail/CVE-2026-153054</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-153053 - Canonical LXD [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-153053</link>
-<guid isPermaLink="false">CVE-2026-153053#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Improper authentication, authorization, and certificate validation in LXD allow a restricted client to bypass project isolation, obtain unrestricted access or cluster secrets, and access cross-project volumes via crafted requests or certificates.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153053">https://www.cve.org/CVERecord?id=CVE-2026-153053</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153053">https://nvd.nist.gov/vuln/detail/CVE-2026-153053</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-153051 - Canonical LXD [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-153051</link>
-<guid isPermaLink="false">CVE-2026-153051#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Improper privilege management and link following in disk devices and user namespace ID mapping in LXD allow an authenticated user in a restricted project (or a local host user) to read or write host files and block devices or map containers to host UID 0 via crafted disk or ID map configurations, resulting in host root privilege escalation.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153051">https://www.cve.org/CVERecord?id=CVE-2026-153051</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153051">https://nvd.nist.gov/vuln/detail/CVE-2026-153051</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-153050 - Canonical LXD [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-153050</link>
-<guid isPermaLink="false">CVE-2026-153050#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:H/A:H</code></p><p>Improper authorization in network device (NIC) handling in LXD allows an authenticated user in a restricted project to attach instances to disallowed host interfaces or networks, hijack IP addresses or network forwards, signal host processes, and disrupt host interfaces via crafted NIC configurations.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153050">https://www.cve.org/CVERecord?id=CVE-2026-153050</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153050">https://nvd.nist.gov/vuln/detail/CVE-2026-153050</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-153047 - Canonical LXD [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-153047</link>
-<guid isPermaLink="false">CVE-2026-153047#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:H/A:H</code></p><p>Improper authorization in OVN network configuration in LXD allows an authenticated user in a restricted project to hijack external or cross-project IP addresses, intercept traffic, announce arbitrary BGP prefixes, and modify or view other projects' network resources via unauthorized addresses, routes, NAT entries, or peerings.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153047">https://www.cve.org/CVERecord?id=CVE-2026-153047</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153047">https://nvd.nist.gov/vuln/detail/CVE-2026-153047</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-153034 - Canonical LXD [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-153034</link>
-<guid isPermaLink="false">CVE-2026-153034#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>OS command injection in xtables firewall rule teardown in LXD allows an authenticated user with container creation permissions to execute arbitrary commands as root on the host via shell metacharacters in an instance interface host name.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153034">https://www.cve.org/CVERecord?id=CVE-2026-153034</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153034">https://nvd.nist.gov/vuln/detail/CVE-2026-153034</a></p>]]></description>
 </item>
 </channel>
 </rss>

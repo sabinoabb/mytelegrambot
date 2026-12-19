@@ -1,12 +1,284 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-19T19:59:59Z",
+ "generato": "2026-12-19T20:35:47Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-30007",
+   "primo_inserimento": "2026-12-19T20:35:47Z",
+   "storico": [
+    {
+     "data": "2026-12-19T20:35:47Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-19T20:35:47Z",
+   "pubblicata": "2026-03-23T00:00:00.000Z",
+   "descrizione": "XnSoft NConvert 7.230 is vulnerable to Use-After-Free via a crafted .tiff file",
+   "assigner": "mitre",
+   "cvss": {
+    "punteggio": 6.2,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "severity": "MEDIUM",
+    "fonte": "CISA-ADP"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/lordjerry0x01/nconvert-cve-2026-30007-rce-poc",
+     "descrizione": "CVE-2026-30007 NConvert 7.230 Linux x86-64 RCE proof of concept",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-30007",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-30007",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-30007.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-30007#poc",
+   "titolo": "CVE-2026-30007 [CVSS 6.2 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-23448",
+   "primo_inserimento": "2026-12-19T20:35:47Z",
+   "storico": [
+    {
+     "data": "2026-12-19T20:35:47Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-19T20:35:47Z",
+   "pubblicata": "2026-04-03T15:15:31.488Z",
+   "descrizione": "In the Linux kernel, the following vulnerability has been resolved: net: usb: cdc_ncm: add ndpoffset to NDP16 nframes bounds check cdc_ncm_rx_verify_ndp16() validates that the NDP header and its DPE entries fit within the skb. The first check correctly accounts for ndpoffset: if ((ndpoffset + sizeof(struct usb_cdc_ncm_ndp16)) > skb_in->len) but the second check omits it: if ((sizeof(struct usb_cdc_ncm_ndp16) + ret * (sizeof(struct usb_cdc_ncm_dpe16))) > skb_in->len) This validates the DPE array size against the total skb length as if the NDP were at offset 0, rather than at ndpoffset. When the NDP is placed near the end of the NTB (large wNdpIndex), the DPE entries can extend past the skb data buffer even though the check passes. cdc_ncm_rx_fixup() then reads out-of-bounds memory when iterating the DPE array. Add ndpoffset to the nframes bounds check and use struct_size_t() to express the NDP-plus-DPE-array size more clearly.",
+   "titolo_cna": "net: usb: cdc_ncm: add ndpoffset to NDP16 nframes bounds check",
+   "assigner": "Linux",
+   "vendor": "Linux",
+   "prodotto": "Linux",
+   "poc": [
+    {
+     "url": "https://github.com/tobgaertner/cdc-ncm-ndp-bounds-check",
+     "descrizione": "Write-up: an out-of-bounds read in the Linux cdc_ncm USB driver (CVE-2026-23448, CVE-2026-23447), the upstream fix, and a measurement of its real impact",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-23448",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-23448",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-23448.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-23448#poc",
+   "titolo": "CVE-2026-23448 - Linux Linux [PoC]"
+  },
+  {
+   "cve": "CVE-2026-149818",
+   "primo_inserimento": "2026-12-19T20:35:47Z",
+   "storico": [
+    {
+     "data": "2026-12-19T20:35:47Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-19T20:35:47Z",
+   "pubblicata": "2026-12-16T17:43:05.598Z",
+   "descrizione": "A use after free and an uncaught exception in the AsyncIO server (grpc.aio) of gRPC Python (grpcio) allow a remote attacker who can connect to the server to cause a denial of service and, on servers with registered methods, memory corruption that can lead to remote code execution, via an HTTP/2 request whose :path header (the method name) is not valid UTF-8. The request is processed before server interceptors and handlers run, including any authentication they perform. Turning the memory corruption into code execution also requires other RPCs that the attacker has open on the same server.",
+   "titolo_cna": "Remote Code Execution and Denial of Service in gRPC Python (grpcio) AsyncIO Server",
+   "cwe": [
+    "CWE-248",
+    "CWE-416"
+   ],
+   "assigner": "Google",
+   "vendor": "Google",
+   "prodotto": "gRPC Python (grpcio)",
+   "cvss": {
+    "punteggio": 9.2,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/jeanmmiguel/CVE-2026-149818-POC",
+     "descrizione": "",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-149818",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-149818",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-149818.json"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.2 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-149818#cvss+poc",
+   "titolo": "CVE-2026-149818 - Google gRPC Python (grpcio) [CVSS 9.2 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-147579",
+   "primo_inserimento": "2026-12-19T20:35:47Z",
+   "storico": [
+    {
+     "data": "2026-12-19T20:35:47Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-19T20:35:47Z",
+   "pubblicata": "2026-12-08T17:31:54.257Z",
+   "descrizione": "AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to skip API-key checks because the nginx static-file exemption regex matches $request_uri including the query string. Attackers can append ?x=.json to protected GET endpoints like /v1/file/download and /v1/shell/ws to read arbitrary files and obtain a gem user shell with passwordless sudo to root.",
+   "titolo_cna": "AIO Sandbox through 1.11.0 Authentication Bypass via nginx API-Key Gateway",
+   "cwe": [
+    "CWE-288"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "bytedance",
+   "prodotto": "AIO Sandbox",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/numoru-ia/aio-sandbox-gateway-check",
+     "descrizione": "Offline check of deployment files and nginx configs for AIO Sandbox releases hit by CVE-2026-147579 (API key bypass to a root shell), gateway ports open on every interface, and nginx auth maps keyed on $request_uri (Go)",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-147579",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-147579",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-147579.json"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-147579#cvss+poc",
+   "titolo": "CVE-2026-147579 - bytedance AIO Sandbox [CVSS 9.8 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-12537",
+   "primo_inserimento": "2026-12-19T20:35:47Z",
+   "storico": [
+    {
+     "data": "2026-12-19T20:35:47Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-19T20:35:47Z",
+   "pubblicata": "2026-06-24T13:37:21.872Z",
+   "descrizione": "Improper Neutralization used in an OS Command in the container launcher in Google Gemini CLI (versions prior to 0.39.1) and run-gemini-cli GitHub Action (versions prior to 0.1.22) on headless CI platforms allows an unprivileged attacker to achieve pre-sandbox host-level code execution a maliciously crafted .gemini/.env file.",
+   "titolo_cna": "Unauthenticated Remote Code Execution in Gemini CLI CI/CD Workflows",
+   "cwe": [
+    "CWE-20"
+   ],
+   "assigner": "GoogleCloud",
+   "vendor": "Google Cloud",
+   "prodotto": "Gemini CLI",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/U:Clear",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/intius/preagent-gate",
+     "descrizione": "Zero-dependency, fail-closed pre-agent security gate for CI coding agents: blocks config poisoning (CVE-2026-12537 class), sanitizes untrusted GitHub inputs, and emits SARIF 2.1.0.",
+     "stelle": 1
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-12537",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-12537",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-12537.json"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-12537#cvss+poc",
+   "titolo": "CVE-2026-12537 - Google Cloud Gemini CLI [CVSS 10.0 | PoC]"
+  },
+  {
+   "cve": "CVE-2021-44595",
+   "primo_inserimento": "2026-12-19T20:35:47Z",
+   "storico": [
+    {
+     "data": "2026-12-19T20:35:47Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-19T20:35:47Z",
+   "pubblicata": "2022-04-29T11:23:46.000Z",
+   "descrizione": "Wondershare Dr. Fone Latest version as of 2021-12-06 is vulnerable to Incorrect Access Control. A normal user can send manually crafted packets to the ElevationService.exe and execute arbitrary code without any validation with SYSTEM privileges.",
+   "assigner": "mitre",
+   "poc": [
+    {
+     "url": "https://github.com/hackpatato/cve-2021-44595",
+     "descrizione": "cve-2021-44595  expolit",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2021-44595",
+    "https://nvd.nist.gov/vuln/detail/CVE-2021-44595",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2021/CVE-2021-44595.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2021-44595#poc",
+   "titolo": "CVE-2021-44595 [PoC]"
+  },
   {
    "cve": "CVE-2026-152654",
    "primo_inserimento": "2026-12-19T19:29:36Z",
