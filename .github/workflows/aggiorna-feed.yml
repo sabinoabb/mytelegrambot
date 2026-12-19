@@ -1,0 +1,43 @@
+name: Aggiorna feed CVE
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # ogni 30 minuti (orario UTC; GitHub può ritardare di qualche minuto)
+  workflow_dispatch:          # permette di avviarlo a mano dal tab "Actions"
+
+permissions:
+  contents: write             # serve per salvare il feed aggiornato nel repository
+
+concurrency:
+  group: aggiorna-feed
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Scarica il repository
+        uses: actions/checkout@v4
+
+      - name: Installa Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Genera il feed
+        env:
+          FEED_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+        run: python cve_feed.py
+
+      - name: Salva il feed nel repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica."
+          else
+            git commit -m "Aggiornamento feed $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
