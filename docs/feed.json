@@ -1,12 +1,52 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-19T16:29:05Z",
+ "generato": "2026-12-19T17:05:57Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-155441",
+   "primo_inserimento": "2026-12-19T17:05:57Z",
+   "storico": [
+    {
+     "data": "2026-12-19T17:05:57Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-19T17:05:57Z",
+   "pubblicata": "2026-12-19T16:48:22.510Z",
+   "descrizione": "In MIT krb5 (aka Kerberos 5) 1.22.4, an authenticated attacker can cause kadmind to free an invalid pointer during a password-change request.",
+   "cwe": [
+    "CWE-590"
+   ],
+   "assigner": "mitre",
+   "vendor": "MIT",
+   "prodotto": "krb5",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155441",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155441"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-155441#cvss",
+   "titolo": "CVE-2026-155441 - MIT krb5 [CVSS 9.9]"
+  },
   {
    "cve": "CVE-2026-91976",
    "primo_inserimento": "2026-12-19T15:32:59Z",
