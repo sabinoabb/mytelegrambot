@@ -6,8 +6,24 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sun, 20 Dec 2026 06:05:48 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 07:28:09 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-155981 - TRENDnet TEW-921DAP [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155981</link>
+<guid isPermaLink="false">CVE-2026-155981#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 07:28:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was identified in TRENDnet TEW-921DAP up to 2.13B02. Affected by this vulnerability is the function download_pic of the file /www/json/get_func.lua. Such manipulation of the argument url leads to os command injection. The attack may be performed from remote. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155981">https://www.cve.org/CVERecord?id=CVE-2026-155981</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155981">https://nvd.nist.gov/vuln/detail/CVE-2026-155981</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155980 - TRENDnet TEW-921DAP [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155980</link>
+<guid isPermaLink="false">CVE-2026-155980#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 07:28:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was determined in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected is the function handle_request of the file /www/json/ezmesh_connect.lua. This manipulation of the argument dpp_info causes os command injection. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155980">https://www.cve.org/CVERecord?id=CVE-2026-155980</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155980">https://nvd.nist.gov/vuln/detail/CVE-2026-155980</a></p>]]></description>
+</item>
 <item>
 <title>AGGIORNAMENTO: CVE-2026-155970 - MitraStar GPT-2741GNAC [CVSS 9.9 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-155970</link>
@@ -805,22 +821,6 @@
 <category>KEV</category>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-17; PoC pubblica su GitHub (2 repository indicizzati)</p><p><b>CVSS 3.1:</b> 5.3 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N</code></p><p>Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/dinosn/CVE-2026-154269">https://github.com/dinosn/CVE-2026-154269</a><br/><a href="https://github.com/tkocon95/CVE-2026-154269">https://github.com/tkocon95/CVE-2026-154269</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154269">https://www.cve.org/CVERecord?id=CVE-2026-154269</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154269">https://nvd.nist.gov/vuln/detail/CVE-2026-154269</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154269.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154269.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154162 - hessu aprsc [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154162</link>
-<guid isPermaLink="false">CVE-2026-154162#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>aprsc 2.0.20 before 3.0.2 contains a heap-based out-of-bounds write in filter_parse_one_callsignset() that allows unauthenticated attackers to corrupt memory via extended callsign-set filters. Attackers can send one login line to port 14580 with a long callsign-set filter followed by short same-type filters, crashing the server and corrupting filter list pointers.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154162">https://www.cve.org/CVERecord?id=CVE-2026-154162</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154162">https://nvd.nist.gov/vuln/detail/CVE-2026-154162</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154140 - Tenda AC18 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154140</link>
-<guid isPermaLink="false">CVE-2026-154140#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:X/RC:C</code></p><p>A security flaw has been discovered in Tenda AC18 15.03.05.05. This affects the function formGetPortStatus of the file /bin/httpd. The manipulation of the argument wan.ipv6.en results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been released to the public and may be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154140">https://www.cve.org/CVERecord?id=CVE-2026-154140</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154140">https://nvd.nist.gov/vuln/detail/CVE-2026-154140</a></p>]]></description>
 </item>
 </channel>
 </rss>
