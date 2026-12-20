@@ -1,12 +1,54 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-20T12:40:00Z",
+ "generato": "2026-12-20T13:47:21Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-156197",
+   "primo_inserimento": "2026-12-20T13:47:21Z",
+   "storico": [
+    {
+     "data": "2026-12-20T13:47:21Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-20T13:47:21Z",
+   "pubblicata": "2026-12-20T12:45:11.236Z",
+   "descrizione": "A vulnerability was detected in TOTOLINK N600R 4.3.0cu.7866_B20220506. The impacted element is the function setDiagnosisCfg of the component Validity_check. Performing a manipulation of the argument ipDoamin results in os command injection. The attack is possible to be carried out remotely. The exploit is now public and may be used.",
+   "titolo_cna": "TOTOLINK N600R Validity_check setDiagnosisCfg os command injection",
+   "cwe": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "assigner": "VulDB",
+   "vendor": "TOTOLINK",
+   "prodotto": "N600R",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156197",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156197"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-156197#cvss",
+   "titolo": "CVE-2026-156197 - TOTOLINK N600R [CVSS 9.9]"
+  },
   {
    "cve": "CVE-2026-156196",
    "primo_inserimento": "2026-12-20T12:40:00Z",
