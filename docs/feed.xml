@@ -6,8 +6,32 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sun, 20 Dec 2026 11:31:52 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 12:40:00 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156196 - TOTOLINK A720R [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156196</link>
+<guid isPermaLink="false">CVE-2026-156196#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 12:40:00 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The affected element is the function UploadCustomModule of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument File leads to missing authentication. The attack can be executed remotely. The exploit has been disclosed publicly and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156196">https://www.cve.org/CVERecord?id=CVE-2026-156196</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156196">https://nvd.nist.gov/vuln/detail/CVE-2026-156196</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156192 - Symetrix Edge Audio DSP [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156192</link>
+<guid isPermaLink="false">CVE-2026-156192#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 12:40:00 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X</code></p><p>A security flaw has been discovered in Symetrix Edge Audio DSP 1.26. This issue affects the function IsUserAuthenticated of the component arc_mix_cgi/arc_web_cgi/dialer_cgi. The manipulation results in improper authentication. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156192">https://www.cve.org/CVERecord?id=CVE-2026-156192</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156192">https://nvd.nist.gov/vuln/detail/CVE-2026-156192</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156191 - Symetrix Edge Audio DSP [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156191</link>
+<guid isPermaLink="false">CVE-2026-156191#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 12:40:00 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was identified in Symetrix Edge Audio DSP 1.26. This vulnerability affects the function IsUserAuthenticated of the component arc_mix_cgi. The manipulation of the argument Instance leads to stack-based buffer overflow. The attack may be initiated remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156191">https://www.cve.org/CVERecord?id=CVE-2026-156191</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156191">https://nvd.nist.gov/vuln/detail/CVE-2026-156191</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-156190 - Symetrix Edge Audio DSP [CVSS 10.0]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-156190</link>
@@ -799,30 +823,6 @@
 <pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security vulnerability has been detected in Tenda HG9 and HG10 3.3.0-250113. This affects the function generic_ate of the file /bin/ate of the component ATE Factory Service. The manipulation leads to os command injection. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155217">https://www.cve.org/CVERecord?id=CVE-2026-155217</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155217">https://nvd.nist.gov/vuln/detail/CVE-2026-155217</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155183 - DrayTek Vigor2960 [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155183</link>
-<guid isPermaLink="false">CVE-2026-155183#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in DrayTek Vigor2960 up to 1.5.1.6. The impacted element is the function sub_14914 of the file /cgi-bin/mainfunction.cgi. This manipulation of the argument mac_addr causes command injection. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version 1.5.1.7 is sufficient to resolve this issue. The affected component should be upgraded. The vendor explains: "1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues."</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155183">https://www.cve.org/CVERecord?id=CVE-2026-155183</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155183">https://nvd.nist.gov/vuln/detail/CVE-2026-155183</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155182 - DrayTek Vigor2960 [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155182</link>
-<guid isPermaLink="false">CVE-2026-155182#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C</code></p><p>A security flaw has been discovered in DrayTek Vigor2960 1.5.1.6. The affected element is an unknown function of the file mainfunction.cgi of the component cvmupload. The manipulation results in os command injection. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks. Upgrading to version 1.5.1.7 is sufficient to fix this issue. You should upgrade the affected component. The vendor explains: "1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues."</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155182">https://www.cve.org/CVERecord?id=CVE-2026-155182</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155182">https://nvd.nist.gov/vuln/detail/CVE-2026-155182</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155178 - DrayTek Vigor2960 [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155178</link>
-<guid isPermaLink="false">CVE-2026-155178#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C</code></p><p>A vulnerability was found in DrayTek Vigor2960 1.5.1.6. This vulnerability affects the function app_guest_export of the file /cgi-bin/mainfunction.cgi. Performing a manipulation of the argument filename results in heap-based buffer overflow. The attack may be initiated remotely. The exploit has been made public and could be used. Upgrading to version 1.5.1.7 is able to resolve this issue. It is recommended to upgrade the affected component. The vendor explains: "1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues."</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155178">https://www.cve.org/CVERecord?id=CVE-2026-155178</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155178">https://nvd.nist.gov/vuln/detail/CVE-2026-155178</a></p>]]></description>
 </item>
 </channel>
 </rss>
