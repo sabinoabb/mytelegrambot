@@ -6,8 +6,24 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sun, 20 Dec 2026 08:14:12 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 09:07:28 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-155989 - Linksys MR6350 [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155989</link>
+<guid isPermaLink="false">CVE-2026-155989#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 09:07:28 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was identified in Linksys MR6350 1.1.3.216612/1.1.3.216943. This impacts an unknown function of the file /usr/sbin/sct_server. The manipulation leads to os command injection. The attack is possible to be carried out remotely. The exploit is publicly available and might be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155989">https://www.cve.org/CVERecord?id=CVE-2026-155989</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155989">https://nvd.nist.gov/vuln/detail/CVE-2026-155989</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155988 - Linksys MR6350 [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155988</link>
+<guid isPermaLink="false">CVE-2026-155988#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 09:07:28 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C</code></p><p>A vulnerability was determined in Linksys MR6350 1.1.3.216612/1.1.3.216943. This affects an unknown function of the file /usr/sbin/offline-notifier.cron. Executing a manipulation can lead to os command injection. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155988">https://www.cve.org/CVERecord?id=CVE-2026-155988</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155988">https://nvd.nist.gov/vuln/detail/CVE-2026-155988</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-156237 [PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-156237</link>
@@ -807,22 +823,6 @@
 <pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in a user-directory search function. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155119">https://www.cve.org/CVERecord?id=CVE-2026-155119</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155119">https://nvd.nist.gov/vuln/detail/CVE-2026-155119</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155117 - Mitel MiCollab [CVSS 7.8 | KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155117</link>
-<guid isPermaLink="false">CVE-2026-155117#kev</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-18</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155117">https://www.cve.org/CVERecord?id=CVE-2026-155117</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155117">https://nvd.nist.gov/vuln/detail/CVE-2026-155117</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155114 - Mitel MiCollab [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155114</link>
-<guid isPermaLink="false">CVE-2026-155114#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H</code></p><p>A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155114">https://www.cve.org/CVERecord?id=CVE-2026-155114</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155114">https://nvd.nist.gov/vuln/detail/CVE-2026-155114</a></p>]]></description>
 </item>
 </channel>
 </rss>
