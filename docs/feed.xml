@@ -6,8 +6,104 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sun, 20 Dec 2026 15:31:28 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 16:49:05 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156317 - floci-io floci [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156317</link>
+<guid isPermaLink="false">CVE-2026-156317#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 16:49:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that allows unauthenticated attackers to access the Docker host filesystem. Attackers can call CreateFunction or UpdateFunctionCode with Code.S3Bucket set to hot-reload and an absolute host path in Code.S3Key to bind-mount it at /var/task, reading host files and writing them before 2.2.0.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156317">https://www.cve.org/CVERecord?id=CVE-2026-156317</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156317">https://nvd.nist.gov/vuln/detail/CVE-2026-156317</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156316 - floci-io floci [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156316</link>
+<guid isPermaLink="false">CVE-2026-156316#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 16:49:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Floci 1.5.10 before 2.7.0 contains an improper privilege management vulnerability in CodeBuild emulation that allows unauthenticated attackers to take over the Docker host. Attackers can set privilegedMode in CreateProject or privilegedModeOverride in StartBuild to run privileged build containers, mount host block devices, and execute commands as root.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156316">https://www.cve.org/CVERecord?id=CVE-2026-156316</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156316">https://nvd.nist.gov/vuln/detail/CVE-2026-156316</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156302 - securo-finance securo [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156302</link>
+<guid isPermaLink="false">CVE-2026-156302#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 16:49:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>Securo 0.15.0 before 0.19.0 contains a stored cross-site scripting vulnerability because _validate_file in attachment_service.py checks only extension and size, trusting uploader-supplied Content-Type. Authenticated members with write access can upload HTML named invoice.pdf with type text/html, stealing other members' localStorage session tokens when opened.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156302">https://www.cve.org/CVERecord?id=CVE-2026-156302</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156302">https://nvd.nist.gov/vuln/detail/CVE-2026-156302</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156301 - saifyxpro HeadlessX [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156301</link>
+<guid isPermaLink="false">CVE-2026-156301#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 16:49:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>HeadlessX before 2.2.0 contains a default credentials vulnerability where its Docker Compose stack exposes PostgreSQL and Redis on all interfaces with weak or no authentication. Unauthenticated network attackers can log in to PostgreSQL as postgres:postgres or connect to passwordless Redis to read or alter API keys, job results, and job queue state.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156301">https://www.cve.org/CVERecord?id=CVE-2026-156301</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156301">https://nvd.nist.gov/vuln/detail/CVE-2026-156301</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156216 - D-Link DAP-2310 [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156216</link>
+<guid isPermaLink="false">CVE-2026-156216#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 16:49:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C</code></p><p>A weakness has been identified in D-Link DAP-2310 1.00_o772. Impacted is the function ExeShell of the file /sbin/atp of the component Web Backend. This manipulation of the argument exeshell causes os command injection. The attack may be initiated remotely. The exploit has been made available to the public and could be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156216">https://www.cve.org/CVERecord?id=CVE-2026-156216</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156216">https://nvd.nist.gov/vuln/detail/CVE-2026-156216</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156215 - D-Link DIR-1260 [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156215</link>
+<guid isPermaLink="false">CVE-2026-156215#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 16:49:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A security flaw has been discovered in D-Link DIR-1260 up to 4.5.2. This issue affects the function action_ping/action_traceroute of the component anweb. The manipulation of the argument I/s results in os command injection. The attack can be launched remotely. The exploit has been released to the public and may be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156215">https://www.cve.org/CVERecord?id=CVE-2026-156215</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156215">https://nvd.nist.gov/vuln/detail/CVE-2026-156215</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156212 - TOTOLINK A7100RU [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156212</link>
+<guid isPermaLink="false">CVE-2026-156212#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 16:49:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was found in TOTOLINK A7100RU up to 7.4cu.2313_B20191024. Affected by this issue is the function setDiagnosisCfg of the file /cgi-bin/cstecgi.cgi. Performing a manipulation of the argument ip results in stack-based buffer overflow. It is possible to initiate the attack remotely. The exploit has been made public and could be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156212">https://www.cve.org/CVERecord?id=CVE-2026-156212</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156212">https://nvd.nist.gov/vuln/detail/CVE-2026-156212</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-132151 - Red Hat Cluster Observability Operator 1.5 [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-132151</link>
+<guid isPermaLink="false">CVE-2026-132151#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 16:49:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>A flaw was found in Cluster Observability Operator. An authenticated low-privileged user can configure customized observability resources to force the operator to read sensitive secrets from other namespaces using its high-level permissions. This credential data can then be sent to an external, attacker-controlled location. As a result, an attacker can leverage this unauthorized access to escalate privileges to cluster administrator.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-132151">https://www.cve.org/CVERecord?id=CVE-2026-132151</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132151">https://nvd.nist.gov/vuln/detail/CVE-2026-132151</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128900 - Photo &amp; Video Reviews for WooCommerce — PVR Media Reviews [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128900</link>
+<guid isPermaLink="false">CVE-2026-128900#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 16:49:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The Photo &amp; Video Reviews for WooCommerce — PVR Media Reviews WordPress plugin before 1.3.8 does not properly validate the type of files uploaded with reviews, allowing unauthenticated users to upload arbitrary files, including PHP files, and achieve remote code execution.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128900">https://www.cve.org/CVERecord?id=CVE-2026-128900</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128900">https://nvd.nist.gov/vuln/detail/CVE-2026-128900</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-115258 - Chat AI with Dispatcher [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-115258</link>
+<guid isPermaLink="false">CVE-2026-115258#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 16:49:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H</code></p><p>The Chat AI with Dispatcher WordPress plugin before 2.3 does not properly validate a user-supplied file path before deleting the referenced file, allowing unauthenticated users to delete arbitrary files on the server, which can lead to denial of service or, by removing core configuration files, a full site takeover. This requires the Chat AI with Dispatcher WordPress plugin before 2.3's public chat widget to be active.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-115258">https://www.cve.org/CVERecord?id=CVE-2026-115258</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115258">https://nvd.nist.gov/vuln/detail/CVE-2026-115258</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-115238 - WP Roster [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-115238</link>
+<guid isPermaLink="false">CVE-2026-115238#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 16:49:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The WP Roster WordPress plugin before 2.35 does not perform any authentication, capability, or ownership check in a function that updates WordPress user accounts, allowing unauthenticated attackers to overwrite any user's email address, including an administrator's, and, via the standard password-reset flow, take over the account and gain full control of the site.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-115238">https://www.cve.org/CVERecord?id=CVE-2026-115238</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115238">https://nvd.nist.gov/vuln/detail/CVE-2026-115238</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-115234 - User Forms [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-115234</link>
+<guid isPermaLink="false">CVE-2026-115234#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 16:49:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The User Forms WordPress plugin before 1.3 does not properly restrict which account data can be set during its unauthenticated registration process, allowing an attacker to register an account and simultaneously grant it the administrator role, leading to a full site takeover.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-115234">https://www.cve.org/CVERecord?id=CVE-2026-115234</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115234">https://nvd.nist.gov/vuln/detail/CVE-2026-115234</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-156211 - TOTOLINK X5000R [CVSS 10.0]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-156211</link>
@@ -729,104 +825,6 @@
 <pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Attackers can send a GRAPH_COMPUTE request to ggml-rpc-server with a Q8_0 tensor whose nb[0] is 0 feeding a GGML_OP_DUP node to read and write server process memory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155920">https://www.cve.org/CVERecord?id=CVE-2026-155920</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155920">https://nvd.nist.gov/vuln/detail/CVE-2026-155920</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155919 - lightpanda-io browser [CVSS 7.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155919</link>
-<guid isPermaLink="false">CVE-2026-155919#poc</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 7.1 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N</code></p><p>Lightpanda Browser 1.0.2 before 1.0.10 contains an integer overflow vulnerability in the WebCodecs AudioData constructor that allows attackers to bypass buffer length checks via wrapped size calculations. Attackers can serve a crafted page passing numberOfFrames and numberOfChannels of 2^31, then call AudioData.copyTo() with a large planeIndex to trigger an out-of-bounds read that crashes the shared browser process in CDP mode.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Teycir/lightpanda-cve">https://github.com/Teycir/lightpanda-cve</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155919">https://www.cve.org/CVERecord?id=CVE-2026-155919</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155919">https://nvd.nist.gov/vuln/detail/CVE-2026-155919</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155919.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155919.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155912 - LinkPi ENC1 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155912</link>
-<guid isPermaLink="false">CVE-2026-155912#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell metacharacters into the name JSON parameter of the update action, which is passed unescaped to a wget exec call, to execute commands as root.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155912">https://www.cve.org/CVERecord?id=CVE-2026-155912</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155912">https://nvd.nist.gov/vuln/detail/CVE-2026-155912</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155911 - LinkPi ENC1 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155911</link>
-<guid isPermaLink="false">CVE-2026-155911#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arbitrary Link\Ctx class methods via the JSON url parameter. Attackers can call Root::delResFile with a crafted data parameter that is concatenated into an exec() call to execute shell commands as root.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155911">https://www.cve.org/CVERecord?id=CVE-2026-155911</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155911">https://nvd.nist.gov/vuln/detail/CVE-2026-155911</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155908 - Agenta-AI agenta [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155908</link>
-<guid isPermaLink="false">CVE-2026-155908#cvss+poc</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator access when AGENTA_AUTH_KEY is unset or left as 'replace-me'. Attackers can send 'Authorization: Access replace-me' to /api/admin/ routes to reset passwords, create accounts and API keys, transfer organization ownership, and forge Secret tokens for any user.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-155908">https://github.com/googlesky/CVE-2026-155908</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155908">https://www.cve.org/CVERecord?id=CVE-2026-155908</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155908">https://nvd.nist.gov/vuln/detail/CVE-2026-155908</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155908.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155908.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155756 - ConnectWise R1Soft Server Backup Manager; Continuity Backup [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155756</link>
-<guid isPermaLink="false">CVE-2026-155756#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A condition in the R1Soft Server Backup and Continuity Backup Manager agent authentication process involving predictable pseudorandom values may allow an unauthenticated remote party to authenticate as a trusted Backup Manager. Successful authentication may allow commands to be executed with the privileges of the affected agent. Partners with publicly exposed clients can mitigate exposure by restricting inbound access to TCP port 1167 to trusted management networks only. This issue is addressed in R1Soft Server Backup version 6.18.8.275 and Continuity Backup Agent versions 6.18.8.275 (Linux) and 6.18.8.274 (Windows).</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155756">https://www.cve.org/CVERecord?id=CVE-2026-155756</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155756">https://nvd.nist.gov/vuln/detail/CVE-2026-155756</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155716 - Hewlett Packard Enterprise (HPE) HPE Integrated Lights-Out 7 (iLO 7) [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155716</link>
-<guid isPermaLink="false">CVE-2026-155716#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H</code></p><p>A vulnerability in HPE Integrated Lights-Out 7 (iLO 7) Firmware Update Manager (FUM) may allow an authenticated privileged user to cause memory corruption, potentially leading to arbitrary code execution or denial of service through a specially crafted firmware package.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155716">https://www.cve.org/CVERecord?id=CVE-2026-155716</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155716">https://nvd.nist.gov/vuln/detail/CVE-2026-155716</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155706 - Hewlett Packard Enterprise (HPE) HPE Integrated Lights-Out [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155706</link>
-<guid isPermaLink="false">CVE-2026-155706#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>A security vulnerability in HPE Integrated Lights-Out 7, Lights-Out 6, and Lights-Out 5, IPMI-over-LAN under certain conditions may provide unauthenticated access to authentication-related information.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155706">https://www.cve.org/CVERecord?id=CVE-2026-155706</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155706">https://nvd.nist.gov/vuln/detail/CVE-2026-155706</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155698 - xwiki application-blog [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155698</link>
-<guid isPermaLink="false">CVE-2026-155698#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>The Blog Application lets XWiki users create and manage blog posts. It is not bundled with XWiki Standard by default and must be installed manually, so only instances where it is installed are affected. Starting in version 9.4, an attacker with view right can execute arbitrary code with elevated rights by injecting specially crafted code in the reference property of several blog macros: blogPostLayoutCards, blogPostLayoutCompact, blogPostLayoutFull, blogPostLayoutImage, blogPostLayoutLink and blogpostlist. The vulnerability has been patched in Blog Application 9.15.10. The patch from commit 5c5c473fc721d16ba3fa5f440f58f4207543946a https://github.com/xwiki-contrib/application-blog/commit/5c5c473fc721d16ba3fa5f440f58f4207543946a can be applied manually as a workaround.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155698">https://www.cve.org/CVERecord?id=CVE-2026-155698</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155698">https://nvd.nist.gov/vuln/detail/CVE-2026-155698</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155680 - Gurux GuruxDLMS.c [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155680</link>
-<guid isPermaLink="false">CVE-2026-155680#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>GuruxDLMS.c before 9.0.2608.1701 contains an out-of-bounds write vulnerability in apdu_parsePDU() that allows remote unauthenticated attackers to overflow the 8-byte sourceSystemTitle field via unciphered AARQ requests. Attackers can send a crafted AARQ with an oversized calling-AP-title before association to overwrite invokeID, addresses, authentication level, and password descriptor, corrupting security state or crashing the server.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155680">https://www.cve.org/CVERecord?id=CVE-2026-155680</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155680">https://nvd.nist.gov/vuln/detail/CVE-2026-155680</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155645 - gggeek phpxmlrpc [CVSS 9.2 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155645</link>
-<guid isPermaLink="false">CVE-2026-155645#cvss+poc</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>phpxmlrpc before 4.11.7 contains a PHP code injection vulnerability in Wrapper::buildWrapMethodSource that allows malicious XML-RPC servers to execute code by supplying unescaped method names. Attackers controlling or intercepting a server can return a system.listMethods name containing a single quote and PHP code, which executes via eval() when the client wraps that server.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-155645">https://github.com/googlesky/CVE-2026-155645</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155645">https://www.cve.org/CVERecord?id=CVE-2026-155645</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155645">https://nvd.nist.gov/vuln/detail/CVE-2026-155645</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155645.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155645.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155634 - Gurux GuruxDLMS.c [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155634</link>
-<guid isPermaLink="false">CVE-2026-155634#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>GuruxDLMS.c before 9.0.2608.1701 contains a heap-based buffer overflow vulnerability in cosem_copyIP6Address() that allows remote unauthenticated attackers to corrupt memory by sending oversized IPv6 addresses. Attackers can supply crafted DLMS values for IPv6 Setup attributes, copied unbounded into 16-byte IN6_ADDR buffers, to corrupt heap memory and crash the application.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155634">https://www.cve.org/CVERecord?id=CVE-2026-155634</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155634">https://nvd.nist.gov/vuln/detail/CVE-2026-155634</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155632 - Gurux GuruxDLMS.c [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155632</link>
-<guid isPermaLink="false">CVE-2026-155632#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>GuruxDLMS.c before 9.0.2608.1701 contains an out-of-bounds write vulnerability in cosem_setPushSetup() that allows remote unauthenticated attackers to corrupt heap memory via unchecked system title lengths. Attackers can supply a crafted DLMS value for Push Setup attribute 10, such as a malicious meter on an unciphered connection, to overflow 8-byte system title fields and crash the application.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155632">https://www.cve.org/CVERecord?id=CVE-2026-155632</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155632">https://nvd.nist.gov/vuln/detail/CVE-2026-155632</a></p>]]></description>
 </item>
 </channel>
 </rss>
