@@ -6,8 +6,24 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sun, 20 Dec 2026 16:49:05 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 17:46:12 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156219 - Linksys WRT320N [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156219</link>
+<guid isPermaLink="false">CVE-2026-156219#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 17:46:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A flaw has been found in Linksys WRT320N 1.0.05.002. This affects the function validate_forward_single of the file apply.cgi of the component Single Port Forwarding Validator. Executing a manipulation of the argument enable can lead to buffer overflow. The attack can be executed remotely. The exploit has been published and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156219">https://www.cve.org/CVERecord?id=CVE-2026-156219</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156219">https://nvd.nist.gov/vuln/detail/CVE-2026-156219</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156218 - Linksys WRT320N [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156218</link>
+<guid isPermaLink="false">CVE-2026-156218#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 17:46:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C</code></p><p>A vulnerability was detected in Linksys WRT320N 1.0.05.002. The impacted element is the function get_merge_ipaddr of the component httpd. Performing a manipulation results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit is now public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156218">https://www.cve.org/CVERecord?id=CVE-2026-156218</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156218">https://nvd.nist.gov/vuln/detail/CVE-2026-156218</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-156317 - floci-io floci [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-156317</link>
@@ -809,22 +825,6 @@
 <pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.1 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N</code></p><p>A flaw was found in FreeIPA. An unauthenticated remote attacker could exploit a DOM Cross-Site Scripting (XSS) vulnerability in the FreeIPA/IdM Web UI password reset page. By enticing a victim to click a specially crafted link and complete a password reset, the attacker could inject and execute arbitrary JavaScript code. This allows the attacker to perform actions within the victim's authenticated session, potentially leading to full administrative control if an IdM administrator is targeted.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/sweetpotatohack/CVE-2026-18147">https://github.com/sweetpotatohack/CVE-2026-18147</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-18147">https://www.cve.org/CVERecord?id=CVE-2026-18147</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-18147">https://nvd.nist.gov/vuln/detail/CVE-2026-18147</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-18147.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-18147.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-18088 - IBM Financial Transaction Manager [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-18088</link>
-<guid isPermaLink="false">CVE-2026-18088#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N</code></p><p>IBM Financial Transaction Manager (FTM) 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 - 4.0.11.2 could allow a remote attacker to obtain sensitive information and perform unauthorized actions due to cross-site scripting.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-18088">https://www.cve.org/CVERecord?id=CVE-2026-18088</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-18088">https://nvd.nist.gov/vuln/detail/CVE-2026-18088</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155920 - ggml-org llama.cpp [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155920</link>
-<guid isPermaLink="false">CVE-2026-155920#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Attackers can send a GRAPH_COMPUTE request to ggml-rpc-server with a Q8_0 tensor whose nb[0] is 0 feeding a GGML_OP_DUP node to read and write server process memory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155920">https://www.cve.org/CVERecord?id=CVE-2026-155920</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155920">https://nvd.nist.gov/vuln/detail/CVE-2026-155920</a></p>]]></description>
 </item>
 </channel>
 </rss>
