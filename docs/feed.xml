@@ -6,8 +6,60 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sun, 20 Dec 2026 19:35:24 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 20:45:22 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156232 - TOTOLINK A3700R [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156232</link>
+<guid isPermaLink="false">CVE-2026-156232#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 20:45:22 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:X/RC:C</code></p><p>A weakness has been identified in TOTOLINK A3700R 6322. Affected by this issue is the function UploadCustomModule of the file /www/cgi-bin/cstecgi.cgi of the component Custom Module Upload. This manipulation of the argument File causes unrestricted upload. The attack can be initiated remotely. The exploit has been made available to the public and could be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156232">https://www.cve.org/CVERecord?id=CVE-2026-156232</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156232">https://nvd.nist.gov/vuln/detail/CVE-2026-156232</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-155441 - MIT krb5 [CVSS 9.9 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155441</link>
+<guid isPermaLink="false">CVE-2026-155441#cvss+poc</guid>
+<pubDate>Sun, 20 Dec 2026 20:45:22 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>In MIT krb5 (aka Kerberos 5) 1.22.4, an authenticated attacker can cause kadmind to free an invalid pointer during a password-change request.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/gh5sty/CVE-2026-155441-">https://github.com/gh5sty/CVE-2026-155441-</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155441">https://www.cve.org/CVERecord?id=CVE-2026-155441</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155441">https://nvd.nist.gov/vuln/detail/CVE-2026-155441</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155441.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155441.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-152070 - Acronis Acronis Backup plugin for cPanel &amp; WHM [KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-152070</link>
+<guid isPermaLink="false">CVE-2026-152070#kev+poc</guid>
+<pubDate>Sun, 20 Dec 2026 20:45:22 +0000</pubDate>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-18; PoC pubblica su GitHub (1 repository indicizzati)</p><p>Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel &amp; WHM (Linux) before build 1.9.3.1039.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Christbowel/CVE-2026-152070-152079-POC">https://github.com/Christbowel/CVE-2026-152070-152079-POC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152070">https://www.cve.org/CVERecord?id=CVE-2026-152070</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152070">https://nvd.nist.gov/vuln/detail/CVE-2026-152070</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-152070.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-152070.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-143147 - Linux Linux [CVSS 7.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-143147</link>
+<guid isPermaLink="false">CVE-2026-143147#poc</guid>
+<pubDate>Sun, 20 Dec 2026 20:45:22 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (3 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: ipv4: keep XFRM headers out of corked skb lengths __ip_append_data() allocates space for dst.header_len in the first skb, but includes that space in skb-&gt;len until __ip_make_skb() pulls it. Fragment accounting uses an MTU that already excludes the XFRM headers. As a result, the next skb can have a fraggap larger than its capped datalen, and skb_copy_and_csum_bits() can overwrite its shared info. For example, five AH tunnel states can reserve 500 bytes while leaving an effective MTU of 348. With 40 bytes of IPv4 options, the second skb has room for 288 bytes of fragment data but receives a 500-byte gap copy. The overwritten shared info is subsequently consumed by the skb release paths. Reserve the XFRM headers together with the link-layer headroom instead. This keeps skb-&gt;len, the gap-copy offsets and the trim lengths relative to the IPv4 packet throughout corking. The network and transport header addresses and the headroom available to XFRM at output are unchanged. Both paged and linear allocations, including subsequent corked appends, use the corrected accounting.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-1">https://github.com/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-1</a><br/><a href="https://github.com/tsalulsatou/CVE-2026-143147-PoC-pagecache">https://github.com/tsalulsatou/CVE-2026-143147-PoC-pagecache</a><br/><a href="https://github.com/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-2">https://github.com/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-2</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-143147">https://www.cve.org/CVERecord?id=CVE-2026-143147</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143147">https://nvd.nist.gov/vuln/detail/CVE-2026-143147</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-143147.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-143147.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-120017 - SAP_SE SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider) [CVSS 10.0 | KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-120017</link>
+<guid isPermaLink="false">CVE-2026-120017#cvss+kev+poc</guid>
+<pubDate>Sun, 20 Dec 2026 20:45:22 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-16; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/helixml/sap-saml-ebpf-shield">https://github.com/helixml/sap-saml-ebpf-shield</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-120017">https://www.cve.org/CVERecord?id=CVE-2026-120017</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120017">https://nvd.nist.gov/vuln/detail/CVE-2026-120017</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-120017.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-120017.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-117348 [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-117348</link>
+<guid isPermaLink="false">CVE-2026-117348#poc</guid>
+<pubDate>Sun, 20 Dec 2026 20:45:22 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/GuiSchet/CVE-2026-117348-research">https://github.com/GuiSchet/CVE-2026-117348-research</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-117348">https://www.cve.org/CVERecord?id=CVE-2026-117348</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-117348">https://nvd.nist.gov/vuln/detail/CVE-2026-117348</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-117348.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-117348.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-156226 - Netis NC63 [CVSS 10.0]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-156226</link>
@@ -493,14 +545,6 @@
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H</code></p><p>IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 could allow a remote authenticated attacker to obtain sensitive information due to exposure of sensitive information to an unauthorized actor.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-137380">https://www.cve.org/CVERecord?id=CVE-2026-137380</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-137380">https://nvd.nist.gov/vuln/detail/CVE-2026-137380</a></p>]]></description>
 </item>
 <item>
-<title>CVE-2026-155441 - MIT krb5 [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155441</link>
-<guid isPermaLink="false">CVE-2026-155441#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 17:05:57 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>In MIT krb5 (aka Kerberos 5) 1.22.4, an authenticated attacker can cause kadmind to free an invalid pointer during a password-change request.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155441">https://www.cve.org/CVERecord?id=CVE-2026-155441</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155441">https://nvd.nist.gov/vuln/detail/CVE-2026-155441</a></p>]]></description>
-</item>
-<item>
 <title>CVE-2026-91976 - vatesfr xen-orchestra [CVSS 9.2]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-91976</link>
 <guid isPermaLink="false">CVE-2026-91976#cvss</guid>
@@ -784,47 +828,6 @@
 <pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-45493">https://www.cve.org/CVERecord?id=CVE-2026-45493</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-45493">https://nvd.nist.gov/vuln/detail/CVE-2026-45493</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-44816 - Microsoft Microsoft Identity Manager [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-44816</link>
-<guid isPermaLink="false">CVE-2026-44816#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Improper check for dropped privileges in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-44816">https://www.cve.org/CVERecord?id=CVE-2026-44816</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-44816">https://nvd.nist.gov/vuln/detail/CVE-2026-44816</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-41225 - F5 BIG-IP [CVSS 9.1 | KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-41225</link>
-<guid isPermaLink="false">CVE-2026-41225#cvss+kev</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-16</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H</code></p><p>A vulnerability exists in iControl REST where a highly privileged, authenticated attacker with at least the Manager role can create configuration objects that allow running arbitrary commands. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-41225">https://www.cve.org/CVERecord?id=CVE-2026-41225</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-41225">https://nvd.nist.gov/vuln/detail/CVE-2026-41225</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-3012 - Red Hat Red Hat Enterprise Linux 10 [CVSS 8.0 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-3012</link>
-<guid isPermaLink="false">CVE-2026-3012#poc</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.0 HIGH<br/><code>CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N</code></p><p>A flaw was found in Samba’s certificate auto-enrollment Group Policy handling. When certificate auto-enrollment is enabled, Samba may retrieve a CA certificate over an unencrypted HTTP connection and install it into the local trust store without proper verification. An attacker with the ability to intercept or redirect network traffic could exploit this behavior to supply a malicious certificate authority certificate, potentially allowing interception or spoofing of trusted communications.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/sweetpotatohack/CVE-2026-3012">https://github.com/sweetpotatohack/CVE-2026-3012</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-3012">https://www.cve.org/CVERecord?id=CVE-2026-3012</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-3012">https://nvd.nist.gov/vuln/detail/CVE-2026-3012</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-3012.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-3012.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-2340 - Red Hat Red Hat Enterprise Linux 10 [CVSS 6.5 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-2340</link>
-<guid isPermaLink="false">CVE-2026-2340#poc</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 6.5 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N</code></p><p>A flaw was found in Samba’s vfs_worm module. The module is intended to provide write-once, read-many (WORM) protections by preventing modification of files after a configurable grace period. Due to insufficient validation during rename operations, an authenticated user with write access to a share could overwrite a protected file by renaming a newly created file over the existing WORM-protected file.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/sweetpotatohack/CVE-2026-2340">https://github.com/sweetpotatohack/CVE-2026-2340</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-2340">https://www.cve.org/CVERecord?id=CVE-2026-2340</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-2340">https://nvd.nist.gov/vuln/detail/CVE-2026-2340</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-2340.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-2340.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-1933 - Red Hat Red Hat Enterprise Linux 10 [CVSS 7.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-1933</link>
-<guid isPermaLink="false">CVE-2026-1933#poc</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.1 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:H</code></p><p>A flaw was found in Samba’s handling of NTFS-style reparse points on shares configured with read only = yes. Due to missing SMB-layer access checks, authenticated users with underlying filesystem write permissions may create or delete reparse point metadata through SMB operations even on read-only exports. This could allow modification of SMB-visible file behavior, including converting files into symbolic links or other reparse point types.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/sweetpotatohack/CVE-2026-1933">https://github.com/sweetpotatohack/CVE-2026-1933</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-1933">https://www.cve.org/CVERecord?id=CVE-2026-1933</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-1933">https://nvd.nist.gov/vuln/detail/CVE-2026-1933</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-1933.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-1933.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
