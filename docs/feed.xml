@@ -6,8 +6,24 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sun, 20 Dec 2026 18:41:31 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 19:35:24 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156226 - Netis NC63 [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156226</link>
+<guid isPermaLink="false">CVE-2026-156226#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 19:35:24 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A flaw has been found in Netis NC63 3.0.0.3327. The affected element is the function FUN_00402f84 of the file netis.cgi. This manipulation causes stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been published and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156226">https://www.cve.org/CVERecord?id=CVE-2026-156226</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156226">https://nvd.nist.gov/vuln/detail/CVE-2026-156226</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156225 - Edimax BR-6208AC [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156225</link>
+<guid isPermaLink="false">CVE-2026-156225#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 19:35:24 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was detected in Edimax BR-6208AC up to 1.03. Impacted is the function formPPPoESetup of the file /www/form/form_wan.cgi of the component PPPoE Configuration Handler. The manipulation of the argument pppUserName results in stack-based buffer overflow. The attack may be launched remotely. The exploit is now public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156225">https://www.cve.org/CVERecord?id=CVE-2026-156225</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156225">https://nvd.nist.gov/vuln/detail/CVE-2026-156225</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-156219 - Linksys WRT320N [CVSS 9.4]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-156219</link>
@@ -809,22 +825,6 @@
 <pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.1 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:H</code></p><p>A flaw was found in Samba’s handling of NTFS-style reparse points on shares configured with read only = yes. Due to missing SMB-layer access checks, authenticated users with underlying filesystem write permissions may create or delete reparse point metadata through SMB operations even on read-only exports. This could allow modification of SMB-visible file behavior, including converting files into symbolic links or other reparse point types.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/sweetpotatohack/CVE-2026-1933">https://github.com/sweetpotatohack/CVE-2026-1933</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-1933">https://www.cve.org/CVERecord?id=CVE-2026-1933</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-1933">https://nvd.nist.gov/vuln/detail/CVE-2026-1933</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-1933.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-1933.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-19230 - SourceCodester Photo Share Website [CVSS 5.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-19230</link>
-<guid isPermaLink="false">CVE-2026-19230#poc</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 5.1 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P</code></p><p>A vulnerability was identified in SourceCodester Photo Share Website 1.0. This affects an unknown part of the file /social/ajax.php?action=save_upload of the component Comment Input Box. The manipulation of the argument content leads to cross site scripting. The attack may be initiated remotely. The exploit is publicly available and might be used.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Andyov0/cve">https://github.com/Andyov0/cve</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-19230">https://www.cve.org/CVERecord?id=CVE-2026-19230</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-19230">https://nvd.nist.gov/vuln/detail/CVE-2026-19230</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-19230.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-19230.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-18147 - Red Hat Red Hat Enterprise Linux 10 [CVSS 8.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-18147</link>
-<guid isPermaLink="false">CVE-2026-18147#poc</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.1 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N</code></p><p>A flaw was found in FreeIPA. An unauthenticated remote attacker could exploit a DOM Cross-Site Scripting (XSS) vulnerability in the FreeIPA/IdM Web UI password reset page. By enticing a victim to click a specially crafted link and complete a password reset, the attacker could inject and execute arbitrary JavaScript code. This allows the attacker to perform actions within the victim's authenticated session, potentially leading to full administrative control if an IdM administrator is targeted.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/sweetpotatohack/CVE-2026-18147">https://github.com/sweetpotatohack/CVE-2026-18147</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-18147">https://www.cve.org/CVERecord?id=CVE-2026-18147</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-18147">https://nvd.nist.gov/vuln/detail/CVE-2026-18147</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-18147.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-18147.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
