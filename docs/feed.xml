@@ -6,8 +6,40 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sun, 20 Dec 2026 21:42:20 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 22:39:31 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156241 - Linksys Velop LN1100 [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156241</link>
+<guid isPermaLink="false">CVE-2026-156241#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 22:39:31 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security flaw has been discovered in Linksys Velop LN1100 1.0.9.216616. This impacts the function BTRequestGetSmartConnectStatus of the file /etc/init.d/run_central.sh of the component JNAP Action Handler. Performing a manipulation of the argument pin results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156241">https://www.cve.org/CVERecord?id=CVE-2026-156241</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156241">https://nvd.nist.gov/vuln/detail/CVE-2026-156241</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156240 - Linksys Velop LN1100 [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156240</link>
+<guid isPermaLink="false">CVE-2026-156240#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 22:39:31 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was identified in Linksys Velop LN1100 1.0.9.216616. This affects the function BTRequestStartSmartConnectClient of the file /etc/init.d/run_central.sh of the component JNAP Action Handler. Such manipulation of the argument setupAP leads to os command injection. The attack may be performed from remote. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156240">https://www.cve.org/CVERecord?id=CVE-2026-156240</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156240">https://nvd.nist.gov/vuln/detail/CVE-2026-156240</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156239 - Linksys Velop LN1100 [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156239</link>
+<guid isPermaLink="false">CVE-2026-156239#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 22:39:31 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was determined in Linksys Velop LN1100 1.0.9.216616. The impacted element is the function BTRequestGetSmartConnectStatus of the file /etc/init.d/run_central.sh of the component JNAP Action Handler. This manipulation of the argument pin causes os command injection. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156239">https://www.cve.org/CVERecord?id=CVE-2026-156239</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156239">https://nvd.nist.gov/vuln/detail/CVE-2026-156239</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156238 - Linksys Velop LN1100 [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156238</link>
+<guid isPermaLink="false">CVE-2026-156238#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 22:39:31 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C</code></p><p>A vulnerability was found in Linksys Velop LN1100 1.0.9.216616. The affected element is the function Ol_SetSmartConnectServer in the library libolympus_api.so of the component SmartConnect. The manipulation of the argument uuid results in os command injection. The attack can be executed remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156238">https://www.cve.org/CVERecord?id=CVE-2026-156238</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156238">https://nvd.nist.gov/vuln/detail/CVE-2026-156238</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-156232 - TOTOLINK A3700R [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-156232</link>
@@ -793,41 +825,6 @@
 <pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/daehyuh/CVE-2026-59463">https://github.com/daehyuh/CVE-2026-59463</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59463">https://www.cve.org/CVERecord?id=CVE-2026-59463</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59463">https://nvd.nist.gov/vuln/detail/CVE-2026-59463</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59463.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59463.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-59462 [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-59462</link>
-<guid isPermaLink="false">CVE-2026-59462#poc</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/daehyuh/CVE-2026-59462">https://github.com/daehyuh/CVE-2026-59462</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59462">https://www.cve.org/CVERecord?id=CVE-2026-59462</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59462">https://nvd.nist.gov/vuln/detail/CVE-2026-59462</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59462.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59462.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-58073 - Veeam Service Provider Console [CVSS 9.5 | KEV | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-58073</link>
-<guid isPermaLink="false">CVE-2026-58073#cvss+kev+poc</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<category>KEV</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.5 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-16; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.5 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent's credentials.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/BishopFox/CVE-2026-58073-check">https://github.com/BishopFox/CVE-2026-58073-check</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-58073">https://www.cve.org/CVERecord?id=CVE-2026-58073</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-58073">https://nvd.nist.gov/vuln/detail/CVE-2026-58073</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-58073.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-58073.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-58072 - Veeam Service Provider Console [CVSS 9.0 | KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-58072</link>
-<guid isPermaLink="false">CVE-2026-58072#cvss+kev</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-16</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-58072">https://www.cve.org/CVERecord?id=CVE-2026-58072</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-58072">https://nvd.nist.gov/vuln/detail/CVE-2026-58072</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-45493 - Microsoft Microsoft Identity Manager [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-45493</link>
-<guid isPermaLink="false">CVE-2026-45493#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-45493">https://www.cve.org/CVERecord?id=CVE-2026-45493</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-45493">https://nvd.nist.gov/vuln/detail/CVE-2026-45493</a></p>]]></description>
 </item>
 </channel>
 </rss>
