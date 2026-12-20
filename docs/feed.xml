@@ -6,8 +6,59 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sun, 20 Dec 2026 07:28:09 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 08:14:12 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156237 [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156237</link>
+<guid isPermaLink="false">CVE-2026-156237#poc</guid>
+<pubDate>Sun, 20 Dec 2026 08:14:12 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/tyldx/shandong-school-deeplink-jsbridge">https://github.com/tyldx/shandong-school-deeplink-jsbridge</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156237">https://www.cve.org/CVERecord?id=CVE-2026-156237</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156237">https://nvd.nist.gov/vuln/detail/CVE-2026-156237</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156237.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156237.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155984 - TRENDnet TEW-921DAP [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155984</link>
+<guid isPermaLink="false">CVE-2026-155984#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 08:14:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security vulnerability has been detected in TRENDnet TEW-921DAP 2.18B03. This vulnerability affects unknown code of the file /www/cgi/ssi. The manipulation leads to missing authentication. The attack can be initiated remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155984">https://www.cve.org/CVERecord?id=CVE-2026-155984</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155984">https://nvd.nist.gov/vuln/detail/CVE-2026-155984</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155983 - TRENDnet TEW-921DAP [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155983</link>
+<guid isPermaLink="false">CVE-2026-155983#cvss</guid>
+<pubDate>Sun, 20 Dec 2026 08:14:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in TRENDnet TEW-921DAP up to 2.18B03. This affects the function cloud_user_list_add of the file /www/json/get_func.lua of the component JSON Dispatcher. Executing a manipulation of the argument captive_portal.config.cloud_user_list_add can lead to missing authentication. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155983">https://www.cve.org/CVERecord?id=CVE-2026-155983</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155983">https://nvd.nist.gov/vuln/detail/CVE-2026-155983</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-150238 - ByteDance @agent-infra/mcp-server-filesystem [CVSS 5.9 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-150238</link>
+<guid isPermaLink="false">CVE-2026-150238#poc</guid>
+<pubDate>Sun, 20 Dec 2026 08:14:12 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 5.9 MEDIUM<br/><code>CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N</code></p><p>@agent-infra/mcp-server-filesystem through 1.2.29, an MCP filesystem server in the archived ByteDance UI-TARS-desktop project, contains a path traversal vulnerability in validatePath() that allows MCP clients, including AI agents acting on a chat prompt, to read files outside the configured allowed directories through the read_file tool. The allowed-directory check compares the normalized requested path with String.prototype.startsWith() against each allowed directory without enforcing a path separator boundary, so a sibling directory whose name begins with an allowed directory's name passes validation. For example, with --allowed-directories /home/ubuntu/folder, a read_file request for /home/ubuntu/folder_backup/test_backup.txt, or the relative path folder_backup/test_backup.txt, returns the file contents, while paths outside the shared prefix such as /home/ubuntu/another_folder are correctly denied.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ManoelVictorD/pasta-sem-fuga-mcp">https://github.com/ManoelVictorD/pasta-sem-fuga-mcp</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150238">https://www.cve.org/CVERecord?id=CVE-2026-150238</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150238">https://nvd.nist.gov/vuln/detail/CVE-2026-150238</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-150238.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-150238.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-133146 - Ping Identity PingAM [CVSS 9.5 | KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-133146</link>
+<guid isPermaLink="false">CVE-2026-133146#cvss+kev+poc</guid>
+<pubDate>Sun, 20 Dec 2026 08:14:12 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.5 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-17; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.5 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A</code></p><p>An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/foxcornlab/pingam-scanner">https://github.com/foxcornlab/pingam-scanner</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-133146">https://www.cve.org/CVERecord?id=CVE-2026-133146</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133146">https://nvd.nist.gov/vuln/detail/CVE-2026-133146</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133146.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133146.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2025-48572 - Google Android [CVSS 7.8 | KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2025-48572</link>
+<guid isPermaLink="false">CVE-2025-48572#kev+poc</guid>
+<pubDate>Sun, 20 Dec 2026 08:14:12 +0000</pubDate>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2025-12-02; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>In multiple locations, there is a possible way to launch activities from the background due to a permissions bypass. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/StevenCCCCC/CVE-2025-48572-vulnerability-exp">https://github.com/StevenCCCCC/CVE-2025-48572-vulnerability-exp</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-48572">https://www.cve.org/CVERecord?id=CVE-2025-48572</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-48572">https://nvd.nist.gov/vuln/detail/CVE-2025-48572</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-48572.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-48572.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-155981 - TRENDnet TEW-921DAP [CVSS 10.0]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-155981</link>
@@ -772,55 +823,6 @@
 <pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H</code></p><p>A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155114">https://www.cve.org/CVERecord?id=CVE-2026-155114</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155114">https://nvd.nist.gov/vuln/detail/CVE-2026-155114</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155112 - Mitel MiCollab [CVSS 8.8 | KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155112</link>
-<guid isPermaLink="false">CVE-2026-155112#kev</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-18</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155112">https://www.cve.org/CVERecord?id=CVE-2026-155112</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155112">https://nvd.nist.gov/vuln/detail/CVE-2026-155112</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155111 - Mitel MiCollab [CVSS 8.1 | KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155111</link>
-<guid isPermaLink="false">CVE-2026-155111#kev</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-18</p><p><b>CVSS 3.1:</b> 8.1 HIGH<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155111">https://www.cve.org/CVERecord?id=CVE-2026-155111</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155111">https://nvd.nist.gov/vuln/detail/CVE-2026-155111</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155066 - Red Hat Red Hat OpenShift Container Platform 4.22 [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155066</link>
-<guid isPermaLink="false">CVE-2026-155066#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Source review identified potential unauthorized hardware and managed-cluster actions in ORAN O2 IMS. Tenant-created AllocatedNode references can select a BareMetalHost in another namespace, with deletion potentially powering off and wiping the host. A separate NodeAllocationRequest name-based association can attach a tenant resource to another provisioning request and trigger managed-cluster credentials, RBAC or node operations.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155066">https://www.cve.org/CVERecord?id=CVE-2026-155066</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155066">https://nvd.nist.gov/vuln/detail/CVE-2026-155066</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154903 - Red Hat bpfman Operator [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154903</link>
-<guid isPermaLink="false">CVE-2026-154903#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>A flaw was found in the Red Hat eBPF Manager Operator (bpfman). When the operator is installed through Operator Lifecycle Manager (OLM) v0 on clusters with role aggregation enabled, a user holding namespace-scoped edit or admin permissions inherits the ability to create BpfApplication custom resources. The operator acts on those resources using its own privileged service account: user-supplied eBPF bytecode can be loaded into the kernel of any node the user names, including control-plane nodes, via an arbitrary OCI image reference or a node filesystem path; cross-namespace Secret reads can be performed with the operator's cluster-wide credentials; and a namespaced BpfApplication can attach eBPF programs to pods in all namespaces. A namespace tenant can use this access to compromise nodes, disclose credentials across tenants, or cause cluster-wide denial of service.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154903">https://www.cve.org/CVERecord?id=CVE-2026-154903</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154903">https://nvd.nist.gov/vuln/detail/CVE-2026-154903</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154329 - Red Hat Logging Subsystem for Red Hat OpenShift 6.0 [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154329</link>
-<guid isPermaLink="false">CVE-2026-154329#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>A privilege escalation flaw was found in the Red Hat OpenShift Logging Operator (Cluster Logging Operator). When a ClusterLogForwarder custom resource that declares only receiver-type inputs is created in a tenant namespace, the operator reconciles it using its own cluster-wide privileges without verifying that the creator is authorized: it binds the cluster-wide metadata-reader ClusterRole (get, list, and watch on all pods, namespaces, and nodes across the cluster) to a ServiceAccount named in the custom resource, grants that ServiceAccount use of the logging-scc Security Context Constraints (hostPath volumes, arbitrary UIDs), and deploys a collector DaemonSet on every node. On clusters where OLMv0 role aggregation is enabled, a user with namespace-scoped edit or admin permissions can create such a resource without any explicit grant. This can result in cluster-wide information disclosure, including pod specifications with inline environment variable values, and node-level code execution, potentially up to cluster-administrator access.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154329">https://www.cve.org/CVERecord?id=CVE-2026-154329</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154329">https://nvd.nist.gov/vuln/detail/CVE-2026-154329</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154269 - Drupal Drupal core [CVSS 5.3 | KEV | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154269</link>
-<guid isPermaLink="false">CVE-2026-154269#kev+poc</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>KEV</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-17; PoC pubblica su GitHub (2 repository indicizzati)</p><p><b>CVSS 3.1:</b> 5.3 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N</code></p><p>Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/dinosn/CVE-2026-154269">https://github.com/dinosn/CVE-2026-154269</a><br/><a href="https://github.com/tkocon95/CVE-2026-154269">https://github.com/tkocon95/CVE-2026-154269</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154269">https://www.cve.org/CVERecord?id=CVE-2026-154269</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154269">https://nvd.nist.gov/vuln/detail/CVE-2026-154269</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154269.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154269.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
