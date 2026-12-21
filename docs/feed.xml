@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 21 Dec 2026 09:52:33 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 10:46:28 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156354 - D-Link DCS-933L [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156354</link>
+<guid isPermaLink="false">CVE-2026-156354#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 10:46:28 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has been published and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156354">https://www.cve.org/CVERecord?id=CVE-2026-156354</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156354">https://nvd.nist.gov/vuln/detail/CVE-2026-156354</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-99895 - Linux Linux [CVSS 9.1]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-99895</link>
@@ -816,14 +824,6 @@
 <pubDate>Sun, 20 Dec 2026 07:28:09 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was identified in TRENDnet TEW-921DAP up to 2.13B02. Affected by this vulnerability is the function download_pic of the file /www/json/get_func.lua. Such manipulation of the argument url leads to os command injection. The attack may be performed from remote. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155981">https://www.cve.org/CVERecord?id=CVE-2026-155981</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155981">https://nvd.nist.gov/vuln/detail/CVE-2026-155981</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155980 - TRENDnet TEW-921DAP [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155980</link>
-<guid isPermaLink="false">CVE-2026-155980#cvss</guid>
-<pubDate>Sun, 20 Dec 2026 07:28:09 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was determined in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected is the function handle_request of the file /www/json/ezmesh_connect.lua. This manipulation of the argument dpp_info causes os command injection. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155980">https://www.cve.org/CVERecord?id=CVE-2026-155980</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155980">https://nvd.nist.gov/vuln/detail/CVE-2026-155980</a></p>]]></description>
 </item>
 </channel>
 </rss>
