@@ -6,8 +6,40 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 21 Dec 2026 22:33:55 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 23:29:23 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156964 - khoj-ai khoj [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156964</link>
+<guid isPermaLink="false">CVE-2026-156964#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 23:29:23 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Khoj 1.42.0 before 2.0.0 contains an insecure default configuration that exposes the computer service's VNC port 5900 on all interfaces with a hard-coded password. Unauthenticated remote attackers can log in to the VNC desktop and use passwordless sudo to gain root code execution and reach other Khoj services.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156964">https://www.cve.org/CVERecord?id=CVE-2026-156964</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156964">https://nvd.nist.gov/vuln/detail/CVE-2026-156964</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156935 - SModelS smodels [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156935</link>
+<guid isPermaLink="false">CVE-2026-156935#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 23:29:23 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>SModelS before 3.3.0 contains an eval injection vulnerability in DatabaseServer.lookUpResult() that allows unauthenticated attackers to execute code by sending crafted query packets. Attackers who can connect to the unauthenticated database server socket can place Python code in the last colon-separated query field to run code as the server user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156935">https://www.cve.org/CVERecord?id=CVE-2026-156935</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156935">https://nvd.nist.gov/vuln/detail/CVE-2026-156935</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156925 - ikaros-dev ikaros [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156925</link>
+<guid isPermaLink="false">CVE-2026-156925#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 23:29:23 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Ikaros 0.11.0 before 1.2.7 contains a missing authentication vulnerability that allows unauthenticated attackers to access Spring Boot Actuator endpoints because /actuator/** requests match no security filter chain. Attackers can read management data, change logger levels, and retrieve the plaintext super-master password from /actuator/logfile to log in to the /console administration interface.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156925">https://www.cve.org/CVERecord?id=CVE-2026-156925</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156925">https://nvd.nist.gov/vuln/detail/CVE-2026-156925</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156581 - TOTOLINK A3700R [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156581</link>
+<guid isPermaLink="false">CVE-2026-156581#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 23:29:23 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A vulnerability was detected in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function main of the file infostat.cgi. Performing a manipulation results in stack-based buffer overflow. The attack may be initiated remotely. The exploit is now public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156581">https://www.cve.org/CVERecord?id=CVE-2026-156581</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156581">https://nvd.nist.gov/vuln/detail/CVE-2026-156581</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-92292 [CVSS 9.1]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-92292</link>
@@ -785,38 +817,6 @@
 <pubDate>Mon, 21 Dec 2026 07:09:26 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: rnbd-srv: fix use-after-free on two CLOSE messages process_msg_close() looks the sess_dev up with a kref, drops it right away, and only then takes the session mutex for the teardown. A session has several connections handled by different workers, so two CLOSE messages for the same ID both finish the lookup before either one tears the sess_dev down, and the second one works on freed memory. Any host that can open a device on the server can do that. Take the mutex first and look the ID up with xa_load() under it. The second CLOSE then finds nothing.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-139113">https://www.cve.org/CVERecord?id=CVE-2026-139113</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139113">https://nvd.nist.gov/vuln/detail/CVE-2026-139113</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-139112 - Linux Linux [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-139112</link>
-<guid isPermaLink="false">CVE-2026-139112#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 07:09:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: rnbd-srv: publish the sess_dev at the end of OPEN rnbd_sess_dev_alloc() stores the empty sess_dev in the XArray as its first step. An IO message with the new ID from another connection can find it before bdev_file is set, or hold a reference while a failing OPEN frees it after a mere RCU grace period. Both are reachable from any host that can open a device. Reserve the ID with a NULL entry and store the sess_dev once nothing can fail anymore. The error path still erases the ID, and no longer needs synchronize_rcu().</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-139112">https://www.cve.org/CVERecord?id=CVE-2026-139112</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139112">https://nvd.nist.gov/vuln/detail/CVE-2026-139112</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-138871 - Linux Linux [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-138871</link>
-<guid isPermaLink="false">CVE-2026-138871#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 07:09:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: nilfs2: validate directory position after llseek in readdir nilfs_readdir() uses ctx-&gt;pos, which userspace can set to an arbitrary value via llseek, as an offset into the directory folio and parses whatever bytes sit there as a directory entry. A position pointing into the middle of an entry -- or at unused bytes of a corrupted image that the page validator never inspected -- makes dir_emit() copy up to 255 (name_len) bytes from a bogus entry, possibly reading past the end of the folio and returning unrelated memory contents to userspace. Snap unaligned positions onto a valid entry boundary by walking the rec_len chain from the chunk start before parsing, as ext2 does in ext2_validate_entry(). [ryusuke: fixed offset wrap-around in nilfs_validate_entry() and conformed AI tag to guidelines]</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-138871">https://www.cve.org/CVERecord?id=CVE-2026-138871</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138871">https://nvd.nist.gov/vuln/detail/CVE-2026-138871</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-138816 - Linux Linux [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-138816</link>
-<guid isPermaLink="false">CVE-2026-138816#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 07:09:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: nvme-rdma: don't complete a request after a bogus remote invalidation When a remote invalidation names an rkey that is not the one we handed out for this request, nvme_rdma_process_nvme_rsp() logs and schedules error recovery, then falls through to nvme_rdma_end_request(). The request is completed with req-&gt;mr never invalidated, and nvme_rdma_unmap_data() hands it back with ib_mr_pool_put(), which only puts it on a list. The rkey stays valid and still maps the pages the completed read filled, so a controller that sent the bogus invalidation can write into those pages after pread() has returned. Return instead, the way the local invalidation path below already does, and leave the request for error recovery to cancel.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-138816">https://www.cve.org/CVERecord?id=CVE-2026-138816</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138816">https://nvd.nist.gov/vuln/detail/CVE-2026-138816</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-128884 - Red Hat Cert Manager support for Red Hat OpenShift release 1.19 [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-128884</link>
-<guid isPermaLink="false">CVE-2026-128884#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 07:09:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Source review identified potential authorization weaknesses in cert-manager Operator's IstioCSR handling. A tenant-created resource can generate a ServiceAccount with broader ConfigMap permissions. Tenant-supplied labels can also affect generated RBAC aggregation, while namespace references can direct Role creation and Secret reads outside the resource namespace. These actions may grant access beyond the requester's authority.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128884">https://www.cve.org/CVERecord?id=CVE-2026-128884</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128884">https://nvd.nist.gov/vuln/detail/CVE-2026-128884</a></p>]]></description>
 </item>
 </channel>
 </rss>

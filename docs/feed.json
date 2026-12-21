@@ -1,12 +1,177 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-21T22:33:55Z",
+ "generato": "2026-12-21T23:29:23Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-156964",
+   "primo_inserimento": "2026-12-21T23:29:23Z",
+   "storico": [
+    {
+     "data": "2026-12-21T23:29:23Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-21T23:29:23Z",
+   "pubblicata": "2026-12-21T22:45:15.697Z",
+   "descrizione": "Khoj 1.42.0 before 2.0.0 contains an insecure default configuration that exposes the computer service's VNC port 5900 on all interfaces with a hard-coded password. Unauthenticated remote attackers can log in to the VNC desktop and use passwordless sudo to gain root code execution and reach other Khoj services.",
+   "titolo_cna": "Khoj 1.42.0 before 2.0.0 Insecure Default Configuration via Exposed VNC Service",
+   "cwe": [
+    "CWE-1188"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "khoj-ai",
+   "prodotto": "khoj",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156964",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156964"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-156964#cvss",
+   "titolo": "CVE-2026-156964 - khoj-ai khoj [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-156935",
+   "primo_inserimento": "2026-12-21T23:29:23Z",
+   "storico": [
+    {
+     "data": "2026-12-21T23:29:23Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-21T23:29:23Z",
+   "pubblicata": "2026-12-21T22:45:49.061Z",
+   "descrizione": "SModelS before 3.3.0 contains an eval injection vulnerability in DatabaseServer.lookUpResult() that allows unauthenticated attackers to execute code by sending crafted query packets. Attackers who can connect to the unauthenticated database server socket can place Python code in the last colon-separated query field to run code as the server user.",
+   "titolo_cna": "SModelS before 3.3.0 Unauthenticated Code Execution via eval() in databaseServer",
+   "cwe": [
+    "CWE-95"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "SModelS",
+   "prodotto": "smodels",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156935",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156935"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-156935#cvss",
+   "titolo": "CVE-2026-156935 - SModelS smodels [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-156925",
+   "primo_inserimento": "2026-12-21T23:29:23Z",
+   "storico": [
+    {
+     "data": "2026-12-21T23:29:23Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-21T23:29:23Z",
+   "pubblicata": "2026-12-21T22:46:00.340Z",
+   "descrizione": "Ikaros 0.11.0 before 1.2.7 contains a missing authentication vulnerability that allows unauthenticated attackers to access Spring Boot Actuator endpoints because /actuator/** requests match no security filter chain. Attackers can read management data, change logger levels, and retrieve the plaintext super-master password from /actuator/logfile to log in to the /console administration interface.",
+   "titolo_cna": "Ikaros 0.11.0 before 1.2.7 Missing Authentication on Actuator Endpoints",
+   "cwe": [
+    "CWE-306"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "ikaros-dev",
+   "prodotto": "ikaros",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156925",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156925"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-156925#cvss",
+   "titolo": "CVE-2026-156925 - ikaros-dev ikaros [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-156581",
+   "primo_inserimento": "2026-12-21T23:29:23Z",
+   "storico": [
+    {
+     "data": "2026-12-21T23:29:23Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-21T23:29:23Z",
+   "pubblicata": "2026-12-21T23:15:21.233Z",
+   "descrizione": "A vulnerability was detected in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function main of the file infostat.cgi. Performing a manipulation results in stack-based buffer overflow. The attack may be initiated remotely. The exploit is now public and may be used.",
+   "titolo_cna": "TOTOLINK A3700R infostat.cgi main stack-based overflow",
+   "cwe": [
+    "CWE-119",
+    "CWE-121"
+   ],
+   "assigner": "VulDB",
+   "vendor": "TOTOLINK",
+   "prodotto": "A3700R",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156581",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156581"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-156581#cvss",
+   "titolo": "CVE-2026-156581 - TOTOLINK A3700R [CVSS 9.9]"
+  },
   {
    "cve": "CVE-2026-92292",
    "primo_inserimento": "2026-12-21T22:33:55Z",
