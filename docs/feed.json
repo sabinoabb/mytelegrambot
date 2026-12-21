@@ -1,12 +1,327 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-21T07:09:26Z",
+ "generato": "2026-12-21T08:37:30Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-156347",
+   "primo_inserimento": "2026-12-21T08:37:30Z",
+   "storico": [
+    {
+     "data": "2026-12-21T08:37:30Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-21T08:37:30Z",
+   "pubblicata": "2026-12-21T08:00:20.263Z",
+   "descrizione": "A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The affected element is the function parse_upgserver_info of the file /bin/cloudupdate_check of the component cloudupdate_check. The manipulation of the argument magicid/url leads to os command injection. It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used.",
+   "titolo_cna": "TOTOLINK A950RG cloudupdate_check parse_upgserver_info os command injection",
+   "cwe": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "assigner": "VulDB",
+   "vendor": "TOTOLINK",
+   "prodotto": "A950RG",
+   "cvss": {
+    "punteggio": 9.6,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156347",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156347"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.6 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-156347#cvss",
+   "titolo": "CVE-2026-156347 - TOTOLINK A950RG [CVSS 9.6]"
+  },
+  {
+   "cve": "CVE-2026-154815",
+   "primo_inserimento": "2026-12-21T08:37:30Z",
+   "storico": [
+    {
+     "data": "2026-12-21T08:37:30Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-21T08:37:30Z",
+   "pubblicata": "2026-12-17T13:11:05.809Z",
+   "descrizione": "Incorrect Authorization vulnerability in Apache IoTDB MCP Server. This issue affects Apache IoTDB MCP Server: from 0.3.0 before 0.4.0. Users are recommended to upgrade to version 0.4.0, which fixes the issue.",
+   "titolo_cna": "Apache IoTDB MCP Server: IoTDB MCP Server strict read-only mode still lets SELECT ... INTO write data",
+   "cwe": [
+    "CWE-863"
+   ],
+   "assigner": "apache",
+   "vendor": "Apache Software Foundation",
+   "prodotto": "Apache IoTDB MCP Server",
+   "poc": [
+    {
+     "url": "https://github.com/ManoelVictorD/somente-leitura-mcp",
+     "descrizione": "Servidor MCP de consulta somente leitura por construção: parser que aceita só SELECT, WITH e VALUES e nega INTO, DDL e DML em qualquer posição, banco mode=ro com authorizer, auditoria sem SQL em claro (CVE-2026-154815).",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-154815",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-154815",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154815.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-154815#poc",
+   "titolo": "CVE-2026-154815 - Apache Software Foundation Apache IoTDB MCP Server [PoC]"
+  },
+  {
+   "cve": "CVE-2026-146868",
+   "primo_inserimento": "2026-12-19T10:56:34Z",
+   "storico": [
+    {
+     "data": "2026-12-19T10:56:34Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    },
+    {
+     "data": "2026-12-21T08:37:30Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "kev",
+    "poc"
+   ],
+   "evento": "aggiornamento",
+   "aggiornato": "2026-12-21T08:37:30Z",
+   "pubblicata": "2026-12-18T15:00:01.958Z",
+   "descrizione": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. This vulnerability affects MiCollab through 10.3 (10.3.0.18) and MiVoice Business Solution Virtual Instance (MiVB SVI) through 2.1 (2.1.0.9). It was exploited in the wild in December 2026.",
+   "cwe": [
+    "CWE-434"
+   ],
+   "assigner": "mitre",
+   "vendor": "Mitel",
+   "prodotto": "MiCollab",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "kev": {
+    "dateAdded": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "vendorProject": "Mitel",
+    "product": "MiCollab and MiVoice",
+    "vulnerabilityName": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+    "knownRansomwareCampaignUse": "Unknown",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "shortDescription": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services."
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-146868",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146868.json"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)",
+    "Presente nel CISA KEV dal 2026-12-18",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-146868#cvss+kev+poc",
+   "titolo": "AGGIORNAMENTO: CVE-2026-146868 - Mitel MiCollab [CVSS 9.9 | KEV | PoC]",
+   "poc": [
+    {
+     "url": "https://github.com/foxcornlab/mitel-micollab-scanner",
+     "descrizione": "Detection-only triage for Mitel MiCollab CVE-2026-146868 (MISA-2026-0015, CVSS 9.9, CISA KEV due 2026-12-21) + November MISA-2026-0012 - per-CVE grading of all 20 flaws against 10.3 HF1 (10.3.0.105), MiVB SVI grading, campaign hunts. No payloads, no POSTs.",
+     "stelle": 1
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-146477",
+   "primo_inserimento": "2026-12-21T08:37:30Z",
+   "storico": [
+    {
+     "data": "2026-12-21T08:37:30Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-21T08:37:30Z",
+   "pubblicata": "2026-12-15T14:06:56.221Z",
+   "descrizione": "An authentication bypass vulnerability in Security Management Servers and Multi-Domain Servers could expose Remote Access Gateways to unauthorized access.",
+   "titolo_cna": "Certificate enrollment exposure enables attackers to steal valid certificates and impersonate legitimate users via Remote Access VPN or Mobile Access.",
+   "cwe": [
+    "CWE-862"
+   ],
+   "assigner": "checkpoint",
+   "vendor": "checkpoint",
+   "prodotto": "Quantum Security Management",
+   "cvss": {
+    "punteggio": 8.7,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477",
+     "descrizione": "Research & technical write-up for CVE-2026-146477 (GhostCert): unauthenticated certificate issuance in Check Point Internal CA (cpca, TCP/18264).",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-146477",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146477",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146477.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-146477#poc",
+   "titolo": "CVE-2026-146477 - checkpoint Quantum Security Management [CVSS 8.7 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-143551",
+   "primo_inserimento": "2026-12-21T08:37:30Z",
+   "storico": [
+    {
+     "data": "2026-12-21T08:37:30Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-21T08:37:30Z",
+   "pubblicata": "2026-12-07T01:28:05.384Z",
+   "descrizione": "In the Linux kernel, the following vulnerability has been resolved: RDMA/srpt: widen the indirect RDMA context counters srpt_send_ioctx::n_rdma and ::n_rw_ctx are u8, and neither of the values stored in them is bounded by 255. n_rw_ctx counts the INDIRECT descriptors a command carries, and the count guard in srpt_get_desc_tbl() admits data_out_desc_cnt plus data_in_desc_cnt, so up to 510. At 256 descriptors n_rw_ctx wraps to zero, and srpt_release_cmd() frees the contexts only when it is non-zero, so every scatterlist and RDMA context the command allocated leaks. n_rdma is not a descriptor count at all. It is the sum of the rdma_rw_ctx_init() return values, which is the number of work requests each context needs, accumulated by ioctx->n_rdma += ret. A handful of descriptors for large transfers can pass 255 on their own, with no unusual descriptor count involved. A wrapped n_rdma is then handed to atomic_sub_return(ioctx->n_rdma, &ch->sq_wr_avail) and tested by WARN_ON(ioctx->n_rdma <= 0), so the send queue work request accounting drifts too. Make both counters int, the type the values they accumulate already have.",
+   "titolo_cna": "RDMA/srpt: widen the indirect RDMA context counters",
+   "assigner": "Linux",
+   "vendor": "Linux",
+   "prodotto": "Linux",
+   "cvss": {
+    "punteggio": 9.4,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-143551",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-143551"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.4 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-143551#cvss",
+   "titolo": "CVE-2026-143551 - Linux Linux [CVSS 9.4]"
+  },
+  {
+   "cve": "CVE-2026-143522",
+   "primo_inserimento": "2026-12-21T08:37:30Z",
+   "storico": [
+    {
+     "data": "2026-12-21T08:37:30Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-21T08:37:30Z",
+   "pubblicata": "2026-12-07T01:27:35.075Z",
+   "descrizione": "In the Linux kernel, the following vulnerability has been resolved: net: prevent receive header offset overflow during decapsulation Repeated decapsulation can leave skb->data far from skb->head while the remaining packet data is still valid. Since the skb header positions are 16-bit offsets, a later header update can truncate and make header access use unrelated bytes and eventually crash. Limit receive headroom to 32 KiB. This is well beyond the headroom of normal packets while allowing the networking stack to pull enough headers in a single pass without overflowing 16-bit header offsets. Tunnel decapsulation re-enters __netif_receive_skb_core(), so its check protects nested IPIP and GRE. FOU and GUE bypass receive core, so check their IPv4 and IPv6 resubmission paths too. Together, these checks prevent 16-bit header-offset truncation in cases of repeated decapsulation. Report these rejections with the SKB_RX_HEADROOM drop reason.",
+   "titolo_cna": "net: prevent receive header offset overflow during decapsulation",
+   "assigner": "Linux",
+   "vendor": "Linux",
+   "prodotto": "Linux",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-143522",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-143522"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-143522#cvss",
+   "titolo": "CVE-2026-143522 - Linux Linux [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-143211",
+   "primo_inserimento": "2026-12-21T08:37:30Z",
+   "storico": [
+    {
+     "data": "2026-12-21T08:37:30Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-21T08:37:30Z",
+   "pubblicata": "2026-12-03T09:20:32.707Z",
+   "descrizione": "In the Linux kernel, the following vulnerability has been resolved: ptp: kvm: x86: Leak clock_pair page if changing its encryption fails In a confidential guest, kvm_arch_ptp_init() shares the clock_pair page with the host using set_memory_decrypted(), and kvm_arch_ptp_exit() makes it private again with set_memory_encrypted() before freeing it. The untrusted host can make either call fail and leave the page shared. Both paths still free the page: the init error path with __free_page(), and kvm_arch_ptp_exit() after only a WARN_ON(). The page allocator can then hand a page the host can still access to an unrelated user. Leak the page in both cases instead, as was done for the same situation in commit b9fa16949d18 (\"dma-direct: Leak pages on dma_set_decrypted() failure\") and commit 03f5a999adba (\"Drivers: hv: vmbus: Leak pages if set_memory_encrypted() fails\").",
+   "titolo_cna": "ptp: kvm: x86: Leak clock_pair page if changing its encryption fails",
+   "assigner": "Linux",
+   "vendor": "Linux",
+   "prodotto": "Linux",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-143211",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-143211"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.3 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-143211#cvss",
+   "titolo": "CVE-2026-143211 - Linux Linux [CVSS 9.3]"
+  },
   {
    "cve": "CVE-2026-156340",
    "primo_inserimento": "2026-12-21T07:09:26Z",
@@ -10438,59 +10753,6 @@
    ],
    "guid": "CVE-2026-146879#kev",
    "titolo": "CVE-2026-146879 - Mitel MiCollab [CVSS 6.5 | KEV]"
-  },
-  {
-   "cve": "CVE-2026-146868",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss",
-    "kev"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-18T15:00:01.958Z",
-   "descrizione": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. This vulnerability affects MiCollab through 10.3 (10.3.0.18) and MiVoice Business Solution Virtual Instance (MiVB SVI) through 2.1 (2.1.0.9). It was exploited in the wild in December 2026.",
-   "cwe": [
-    "CWE-434"
-   ],
-   "assigner": "mitre",
-   "vendor": "Mitel",
-   "prodotto": "MiCollab",
-   "cvss": {
-    "punteggio": 9.9,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "kev": {
-    "dateAdded": "2026-12-18",
-    "dueDate": "2026-12-21",
-    "vendorProject": "Mitel",
-    "product": "MiCollab and MiVoice",
-    "vulnerabilityName": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-    "knownRansomwareCampaignUse": "Unknown",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "shortDescription": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services."
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-146868",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
-    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)",
-    "Presente nel CISA KEV dal 2026-12-18"
-   ],
-   "guid": "CVE-2026-146868#cvss+kev",
-   "titolo": "CVE-2026-146868 - Mitel MiCollab [CVSS 9.9 | KEV]"
   },
   {
    "cve": "CVE-2026-146859",

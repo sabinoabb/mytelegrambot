@@ -6,8 +6,66 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 21 Dec 2026 07:09:26 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 08:37:30 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156347 - TOTOLINK A950RG [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156347</link>
+<guid isPermaLink="false">CVE-2026-156347#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 08:37:30 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The affected element is the function parse_upgserver_info of the file /bin/cloudupdate_check of the component cloudupdate_check. The manipulation of the argument magicid/url leads to os command injection. It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156347">https://www.cve.org/CVERecord?id=CVE-2026-156347</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156347">https://nvd.nist.gov/vuln/detail/CVE-2026-156347</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-154815 - Apache Software Foundation Apache IoTDB MCP Server [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-154815</link>
+<guid isPermaLink="false">CVE-2026-154815#poc</guid>
+<pubDate>Mon, 21 Dec 2026 08:37:30 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>Incorrect Authorization vulnerability in Apache IoTDB MCP Server. This issue affects Apache IoTDB MCP Server: from 0.3.0 before 0.4.0. Users are recommended to upgrade to version 0.4.0, which fixes the issue.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ManoelVictorD/somente-leitura-mcp">https://github.com/ManoelVictorD/somente-leitura-mcp</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154815">https://www.cve.org/CVERecord?id=CVE-2026-154815</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154815">https://nvd.nist.gov/vuln/detail/CVE-2026-154815</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154815.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154815.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-146868 - Mitel MiCollab [CVSS 9.9 | KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-146868</link>
+<guid isPermaLink="false">CVE-2026-146868#cvss+kev+poc</guid>
+<pubDate>Mon, 21 Dec 2026 08:37:30 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-18; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. This vulnerability affects MiCollab through 10.3 (10.3.0.18) and MiVoice Business Solution Virtual Instance (MiVB SVI) through 2.1 (2.1.0.9). It was exploited in the wild in December 2026.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/foxcornlab/mitel-micollab-scanner">https://github.com/foxcornlab/mitel-micollab-scanner</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146868">https://www.cve.org/CVERecord?id=CVE-2026-146868</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146868">https://nvd.nist.gov/vuln/detail/CVE-2026-146868</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146868.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146868.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-146477 - checkpoint Quantum Security Management [CVSS 8.7 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-146477</link>
+<guid isPermaLink="false">CVE-2026-146477#poc</guid>
+<pubDate>Mon, 21 Dec 2026 08:37:30 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.7 HIGH<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N</code></p><p>An authentication bypass vulnerability in Security Management Servers and Multi-Domain Servers could expose Remote Access Gateways to unauthorized access.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477">https://github.com/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146477">https://www.cve.org/CVERecord?id=CVE-2026-146477</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146477">https://nvd.nist.gov/vuln/detail/CVE-2026-146477</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146477.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146477.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-143551 - Linux Linux [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-143551</link>
+<guid isPermaLink="false">CVE-2026-143551#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 08:37:30 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: RDMA/srpt: widen the indirect RDMA context counters srpt_send_ioctx::n_rdma and ::n_rw_ctx are u8, and neither of the values stored in them is bounded by 255. n_rw_ctx counts the INDIRECT descriptors a command carries, and the count guard in srpt_get_desc_tbl() admits data_out_desc_cnt plus data_in_desc_cnt, so up to 510. At 256 descriptors n_rw_ctx wraps to zero, and srpt_release_cmd() frees the contexts only when it is non-zero, so every scatterlist and RDMA context the command allocated leaks. n_rdma is not a descriptor count at all. It is the sum of the rdma_rw_ctx_init() return values, which is the number of work requests each context needs, accumulated by ioctx-&gt;n_rdma += ret. A handful of descriptors for large transfers can pass 255 on their own, with no unusual descriptor count involved. A wrapped n_rdma is then handed to atomic_sub_return(ioctx-&gt;n_rdma, &amp;ch-&gt;sq_wr_avail) and tested by WARN_ON(ioctx-&gt;n_rdma &lt;= 0), so the send queue work request accounting drifts too. Make both counters int, the type the values they accumulate already have.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-143551">https://www.cve.org/CVERecord?id=CVE-2026-143551</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143551">https://nvd.nist.gov/vuln/detail/CVE-2026-143551</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-143522 - Linux Linux [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-143522</link>
+<guid isPermaLink="false">CVE-2026-143522#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 08:37:30 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: net: prevent receive header offset overflow during decapsulation Repeated decapsulation can leave skb-&gt;data far from skb-&gt;head while the remaining packet data is still valid. Since the skb header positions are 16-bit offsets, a later header update can truncate and make header access use unrelated bytes and eventually crash. Limit receive headroom to 32 KiB. This is well beyond the headroom of normal packets while allowing the networking stack to pull enough headers in a single pass without overflowing 16-bit header offsets. Tunnel decapsulation re-enters __netif_receive_skb_core(), so its check protects nested IPIP and GRE. FOU and GUE bypass receive core, so check their IPv4 and IPv6 resubmission paths too. Together, these checks prevent 16-bit header-offset truncation in cases of repeated decapsulation. Report these rejections with the SKB_RX_HEADROOM drop reason.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-143522">https://www.cve.org/CVERecord?id=CVE-2026-143522</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143522">https://nvd.nist.gov/vuln/detail/CVE-2026-143522</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-143211 - Linux Linux [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-143211</link>
+<guid isPermaLink="false">CVE-2026-143211#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 08:37:30 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: ptp: kvm: x86: Leak clock_pair page if changing its encryption fails In a confidential guest, kvm_arch_ptp_init() shares the clock_pair page with the host using set_memory_decrypted(), and kvm_arch_ptp_exit() makes it private again with set_memory_encrypted() before freeing it. The untrusted host can make either call fail and leave the page shared. Both paths still free the page: the init error path with __free_page(), and kvm_arch_ptp_exit() after only a WARN_ON(). The page allocator can then hand a page the host can still access to an unrelated user. Leak the page in both cases instead, as was done for the same situation in commit b9fa16949d18 ("dma-direct: Leak pages on dma_set_decrypted() failure") and commit 03f5a999adba ("Drivers: hv: vmbus: Leak pages if set_memory_encrypted() fails").</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-143211">https://www.cve.org/CVERecord?id=CVE-2026-143211</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143211">https://nvd.nist.gov/vuln/detail/CVE-2026-143211</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-156340 - TOTOLINK A950RG [CVSS 9.4]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-156340</link>
@@ -771,62 +829,6 @@
 <category>CVSS</category>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/U:Clear</code></p><p>Improper Neutralization used in an OS Command in the container launcher in Google Gemini CLI (versions prior to 0.39.1) and run-gemini-cli GitHub Action (versions prior to 0.1.22) on headless CI platforms allows an unprivileged attacker to achieve pre-sandbox host-level code execution a maliciously crafted .gemini/.env file.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/intius/preagent-gate">https://github.com/intius/preagent-gate</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-12537">https://www.cve.org/CVERecord?id=CVE-2026-12537</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-12537">https://nvd.nist.gov/vuln/detail/CVE-2026-12537</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-12537.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-12537.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2021-44595 [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2021-44595</link>
-<guid isPermaLink="false">CVE-2021-44595#poc</guid>
-<pubDate>Sat, 19 Dec 2026 20:35:47 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>Wondershare Dr. Fone Latest version as of 2021-12-06 is vulnerable to Incorrect Access Control. A normal user can send manually crafted packets to the ElevationService.exe and execute arbitrary code without any validation with SYSTEM privileges.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/hackpatato/cve-2021-44595">https://github.com/hackpatato/cve-2021-44595</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2021-44595">https://www.cve.org/CVERecord?id=CVE-2021-44595</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2021-44595">https://nvd.nist.gov/vuln/detail/CVE-2021-44595</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2021/CVE-2021-44595.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2021/CVE-2021-44595.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-152597 - Woostify Woostify Pro [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-152597</link>
-<guid isPermaLink="false">CVE-2026-152597#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 19:29:36 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Woostify Woostify Pro woostify-pro allows Blind SQL Injection.This issue affects Woostify Pro: from n/a before 1.9.6.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152597">https://www.cve.org/CVERecord?id=CVE-2026-152597</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152597">https://nvd.nist.gov/vuln/detail/CVE-2026-152597</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-152461 - HustleWP Ultra Addons for Contact Form 7 Pro [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-152461</link>
-<guid isPermaLink="false">CVE-2026-152461#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 19:29:36 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>Unrestricted Upload of File with Dangerous Type vulnerability in HustleWP Ultra Addons for Contact Form 7 Pro ultimate-addons-for-contact-form-7-pro allows Upload a Web Shell to a Web Server.This issue affects Ultra Addons for Contact Form 7 Pro: from n/a through 1.8.25.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152461">https://www.cve.org/CVERecord?id=CVE-2026-152461</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152461">https://nvd.nist.gov/vuln/detail/CVE-2026-152461</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-152407 - 8theme.com XStore [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-152407</link>
-<guid isPermaLink="false">CVE-2026-152407#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 18:30:27 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in 8theme.com XStore xstore allows Blind SQL Injection.This issue affects XStore: from n/a before 9.7.12.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152407">https://www.cve.org/CVERecord?id=CVE-2026-152407</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152407">https://nvd.nist.gov/vuln/detail/CVE-2026-152407</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-137380 - IBM WebSphere Extreme Scale [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-137380</link>
-<guid isPermaLink="false">CVE-2026-137380#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 18:30:27 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H</code></p><p>IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 could allow a remote authenticated attacker to obtain sensitive information due to exposure of sensitive information to an unauthorized actor.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-137380">https://www.cve.org/CVERecord?id=CVE-2026-137380</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-137380">https://nvd.nist.gov/vuln/detail/CVE-2026-137380</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-91976 - vatesfr xen-orchestra [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-91976</link>
-<guid isPermaLink="false">CVE-2026-91976#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 15:32:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Xen Orchestra xo-server-auth-ldap before 0.10.14 contains an authentication bypass vulnerability that allows remote attackers to sign in as any LDAP user by passing a null password to session.signIn. The null value skips empty-password checks and becomes an LDAP unauthenticated simple bind, letting attackers who know a login name gain that account's access, including XO administrator privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-91976">https://www.cve.org/CVERecord?id=CVE-2026-91976</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-91976">https://nvd.nist.gov/vuln/detail/CVE-2026-91976</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-91974 - vatesfr xen-orchestra [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-91974</link>
-<guid isPermaLink="false">CVE-2026-91974#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 15:32:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on the /api/updater WebSocket endpoint because xo-server's setUpProxies() forwards WebSocket upgrades without checking the user's session. Unauthenticated attackers can call update() with an attacker-controlled URL serving a malicious npm package and its own SHA-1 digest to execute code as root.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-91974">https://www.cve.org/CVERecord?id=CVE-2026-91974</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-91974">https://nvd.nist.gov/vuln/detail/CVE-2026-91974</a></p>]]></description>
 </item>
 </channel>
 </rss>
