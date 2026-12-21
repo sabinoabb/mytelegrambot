@@ -6,8 +6,67 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 21 Dec 2026 19:39:19 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 20:33:45 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-77230 - Camunda Camunda 8 [CVSS 9.2 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-77230</link>
+<guid isPermaLink="false">CVE-2026-77230#cvss+poc</guid>
+<pubDate>Mon, 21 Dec 2026 20:33:45 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Camunda 8.8.0 before 8.8.47, 8.9.0 before 8.9.29, 8.10.0 before 8.10.10, and 8.11.0-alpha1 contain an insecure deserialization vulnerability in the persistent web session feature, which stores session attributes as Java-serialized data in secondary storage and deserializes them via an ObjectInputStream without an ObjectInputFilter. Attackers with write access to the web session index, such as an unauthenticated Elasticsearch cluster deployed via Camunda's docker-compose files, can plant a crafted serialized object and trigger deserialization by presenting a matching session cookie, which combined with a gadget chain like the bundled Commons Collections 3.1-RC1 library can lead to code execution as the Camunda service account.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-77230">https://github.com/googlesky/CVE-2026-77230</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-77230">https://www.cve.org/CVERecord?id=CVE-2026-77230</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-77230">https://nvd.nist.gov/vuln/detail/CVE-2026-77230</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-77230.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-77230.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-156317 - floci-io floci [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156317</link>
+<guid isPermaLink="false">CVE-2026-156317#cvss+poc</guid>
+<pubDate>Mon, 21 Dec 2026 20:33:45 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that allows unauthenticated attackers to access the Docker host filesystem. Attackers can call CreateFunction or UpdateFunctionCode with Code.S3Bucket set to hot-reload and an absolute host path in Code.S3Key to bind-mount it at /var/task, reading host files and writing them before 2.2.0.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-156317">https://github.com/googlesky/CVE-2026-156317</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156317">https://www.cve.org/CVERecord?id=CVE-2026-156317</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156317">https://nvd.nist.gov/vuln/detail/CVE-2026-156317</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156317.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156317.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-154293 - XStream XStream [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-154293</link>
+<guid isPermaLink="false">CVE-2026-154293#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 20:33:45 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>XStream's RecordConverter incorrectly bypasses the configured type-permission whitelist when deserializing XML into Java records on JDK 14+. It loads attacker-controlled classes directly using Class.forName() without validating them against the SecurityMapper allow-list. This flaw allows an attacker to load arbitrary classpath classes, execute their static initializers, and leverage existing deserialization gadgets. Ultimately, this can lead to remote code execution under the service account privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154293">https://www.cve.org/CVERecord?id=CVE-2026-154293</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154293">https://nvd.nist.gov/vuln/detail/CVE-2026-154293</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-132058 - Perfex Perfex CRM [CVSS 10.0 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-132058</link>
+<guid isPermaLink="false">CVE-2026-132058#cvss+poc</guid>
+<pubDate>Mon, 21 Dec 2026 20:33:45 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Perfex CRM is vulnerable to insecure deserialization of untrusted data at the /admin/authentication/ endpoint. The autologin ("remember me") cookie is passed to PHP's unserialize() before authentication, which allows an unauthenticated remote attacker to submit a crafted cookie and execute arbitrary code, leading to Remote Code Execution. The issue was fixed in 3.4.1. The vendor recommends upgrading to the latest release, 3.4.2, which includes other fixes as well.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/YongSheng109/CVE-2026-132058">https://github.com/YongSheng109/CVE-2026-132058</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-132058">https://www.cve.org/CVERecord?id=CVE-2026-132058</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132058">https://nvd.nist.gov/vuln/detail/CVE-2026-132058</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-132058.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-132058.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-125632 [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-125632</link>
+<guid isPermaLink="false">CVE-2026-125632#poc</guid>
+<pubDate>Mon, 21 Dec 2026 20:33:45 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Dannners/CVE-2026-125632_POC">https://github.com/Dannners/CVE-2026-125632_POC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-125632">https://www.cve.org/CVERecord?id=CVE-2026-125632</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125632">https://nvd.nist.gov/vuln/detail/CVE-2026-125632</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-125632.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-125632.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-124096 - Microsoft Microsoft SharePoint Server Subscription Edition [CVSS 8.1 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-124096</link>
+<guid isPermaLink="false">CVE-2026-124096#poc</guid>
+<pubDate>Mon, 21 Dec 2026 20:33:45 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.1 HIGH<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Heap-based buffer overflow in Microsoft Windows Search Component allows an unauthorized attacker to execute code over a network.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/raikoit/CVE-2026-124096-sharepoint-check">https://github.com/raikoit/CVE-2026-124096-sharepoint-check</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-124096">https://www.cve.org/CVERecord?id=CVE-2026-124096</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-124096">https://nvd.nist.gov/vuln/detail/CVE-2026-124096</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-124096.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-124096.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-114015 [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-114015</link>
+<guid isPermaLink="false">CVE-2026-114015#poc</guid>
+<pubDate>Mon, 21 Dec 2026 20:33:45 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/iCrazeiOS/BoringSSLCertFix">https://github.com/iCrazeiOS/BoringSSLCertFix</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-114015">https://www.cve.org/CVERecord?id=CVE-2026-114015</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-114015">https://nvd.nist.gov/vuln/detail/CVE-2026-114015</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-114015.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-114015.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-85269 - Google Cloud Dataproc Metastore [CVSS 9.3]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-85269</link>
@@ -763,62 +822,6 @@
 <category>KEV</category>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-16; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/helixml/sap-saml-ebpf-shield">https://github.com/helixml/sap-saml-ebpf-shield</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-120017">https://www.cve.org/CVERecord?id=CVE-2026-120017</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120017">https://nvd.nist.gov/vuln/detail/CVE-2026-120017</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-120017.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-120017.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-117348 [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-117348</link>
-<guid isPermaLink="false">CVE-2026-117348#poc</guid>
-<pubDate>Sun, 20 Dec 2026 20:45:22 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/GuiSchet/CVE-2026-117348-research">https://github.com/GuiSchet/CVE-2026-117348-research</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-117348">https://www.cve.org/CVERecord?id=CVE-2026-117348</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-117348">https://nvd.nist.gov/vuln/detail/CVE-2026-117348</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-117348.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-117348.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156226 - Netis NC63 [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156226</link>
-<guid isPermaLink="false">CVE-2026-156226#cvss</guid>
-<pubDate>Sun, 20 Dec 2026 19:35:24 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A flaw has been found in Netis NC63 3.0.0.3327. The affected element is the function FUN_00402f84 of the file netis.cgi. This manipulation causes stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been published and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156226">https://www.cve.org/CVERecord?id=CVE-2026-156226</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156226">https://nvd.nist.gov/vuln/detail/CVE-2026-156226</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156225 - Edimax BR-6208AC [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156225</link>
-<guid isPermaLink="false">CVE-2026-156225#cvss</guid>
-<pubDate>Sun, 20 Dec 2026 19:35:24 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was detected in Edimax BR-6208AC up to 1.03. Impacted is the function formPPPoESetup of the file /www/form/form_wan.cgi of the component PPPoE Configuration Handler. The manipulation of the argument pppUserName results in stack-based buffer overflow. The attack may be launched remotely. The exploit is now public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156225">https://www.cve.org/CVERecord?id=CVE-2026-156225</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156225">https://nvd.nist.gov/vuln/detail/CVE-2026-156225</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156219 - Linksys WRT320N [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156219</link>
-<guid isPermaLink="false">CVE-2026-156219#cvss</guid>
-<pubDate>Sun, 20 Dec 2026 17:46:12 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A flaw has been found in Linksys WRT320N 1.0.05.002. This affects the function validate_forward_single of the file apply.cgi of the component Single Port Forwarding Validator. Executing a manipulation of the argument enable can lead to buffer overflow. The attack can be executed remotely. The exploit has been published and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156219">https://www.cve.org/CVERecord?id=CVE-2026-156219</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156219">https://nvd.nist.gov/vuln/detail/CVE-2026-156219</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156218 - Linksys WRT320N [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156218</link>
-<guid isPermaLink="false">CVE-2026-156218#cvss</guid>
-<pubDate>Sun, 20 Dec 2026 17:46:12 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C</code></p><p>A vulnerability was detected in Linksys WRT320N 1.0.05.002. The impacted element is the function get_merge_ipaddr of the component httpd. Performing a manipulation results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit is now public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156218">https://www.cve.org/CVERecord?id=CVE-2026-156218</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156218">https://nvd.nist.gov/vuln/detail/CVE-2026-156218</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156317 - floci-io floci [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156317</link>
-<guid isPermaLink="false">CVE-2026-156317#cvss</guid>
-<pubDate>Sun, 20 Dec 2026 16:49:05 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that allows unauthenticated attackers to access the Docker host filesystem. Attackers can call CreateFunction or UpdateFunctionCode with Code.S3Bucket set to hot-reload and an absolute host path in Code.S3Key to bind-mount it at /var/task, reading host files and writing them before 2.2.0.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156317">https://www.cve.org/CVERecord?id=CVE-2026-156317</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156317">https://nvd.nist.gov/vuln/detail/CVE-2026-156317</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156316 - floci-io floci [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156316</link>
-<guid isPermaLink="false">CVE-2026-156316#cvss</guid>
-<pubDate>Sun, 20 Dec 2026 16:49:05 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Floci 1.5.10 before 2.7.0 contains an improper privilege management vulnerability in CodeBuild emulation that allows unauthenticated attackers to take over the Docker host. Attackers can set privilegedMode in CreateProject or privilegedModeOverride in StartBuild to run privileged build containers, mount host block devices, and execute commands as root.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156316">https://www.cve.org/CVERecord?id=CVE-2026-156316</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156316">https://nvd.nist.gov/vuln/detail/CVE-2026-156316</a></p>]]></description>
 </item>
 </channel>
 </rss>
