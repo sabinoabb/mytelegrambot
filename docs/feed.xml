@@ -6,8 +6,32 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sun, 20 Dec 2026 23:34:20 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 01:07:40 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156254 - Linksys Velop LN1100 [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156254</link>
+<guid isPermaLink="false">CVE-2026-156254#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 01:07:40 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in Linksys Velop LN1100 1.0.9.216616. This affects the function ExecSysCommand of the component JNAP Diagnostics. This manipulation of the argument cmd/param causes os command injection. It is possible to initiate the attack remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156254">https://www.cve.org/CVERecord?id=CVE-2026-156254</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156254">https://nvd.nist.gov/vuln/detail/CVE-2026-156254</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156245 - TRENDnet TEW-921DAP [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156245</link>
+<guid isPermaLink="false">CVE-2026-156245#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 01:07:40 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A flaw has been found in TRENDnet TEW-921DAP 2.13B02/2.18B03. This affects an unknown part of the file /www/cgi/ssi of the component Action Dispatcher. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156245">https://www.cve.org/CVERecord?id=CVE-2026-156245</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156245">https://nvd.nist.gov/vuln/detail/CVE-2026-156245</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-144471 - dcm4che dcm4che [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-144471</link>
+<guid isPermaLink="false">CVE-2026-144471#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 01:07:40 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>dcm4che through 5.35.2 contains a path traversal vulnerability in the StoreSCP tool (org.dcm4che3.tool.storescp.StoreSCP in dcm4che-tool-storescp) that, when no --filepath format is configured, uses the Affected SOP Instance UID from a C-STORE request as the file name under the storage directory without validating it. Remote unauthenticated attackers who can open a DICOM association to StoreSCP can send a C-STORE request whose Affected SOP Instance UID contains ../ sequences to create or overwrite arbitrary files with the privileges of the StoreSCP process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-144471">https://www.cve.org/CVERecord?id=CVE-2026-144471</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144471">https://nvd.nist.gov/vuln/detail/CVE-2026-144471</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-156241 - Linksys Velop LN1100 [CVSS 9.4]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-156241</link>
@@ -801,30 +825,6 @@
 <pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/daehyuh/CVE-2026-59480">https://github.com/daehyuh/CVE-2026-59480</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59480">https://www.cve.org/CVERecord?id=CVE-2026-59480</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59480">https://nvd.nist.gov/vuln/detail/CVE-2026-59480</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59480.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59480.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-59465 [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-59465</link>
-<guid isPermaLink="false">CVE-2026-59465#poc</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/daehyuh/CVE-2026-59465">https://github.com/daehyuh/CVE-2026-59465</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59465">https://www.cve.org/CVERecord?id=CVE-2026-59465</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59465">https://nvd.nist.gov/vuln/detail/CVE-2026-59465</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59465.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59465.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-59464 [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-59464</link>
-<guid isPermaLink="false">CVE-2026-59464#poc</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/daehyuh/CVE-2026-59464">https://github.com/daehyuh/CVE-2026-59464</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59464">https://www.cve.org/CVERecord?id=CVE-2026-59464</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59464">https://nvd.nist.gov/vuln/detail/CVE-2026-59464</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59464.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59464.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-59463 [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-59463</link>
-<guid isPermaLink="false">CVE-2026-59463#poc</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/daehyuh/CVE-2026-59463">https://github.com/daehyuh/CVE-2026-59463</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59463">https://www.cve.org/CVERecord?id=CVE-2026-59463</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59463">https://nvd.nist.gov/vuln/detail/CVE-2026-59463</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59463.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59463.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
