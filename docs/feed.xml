@@ -6,8 +6,66 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 21 Dec 2026 01:07:40 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 02:28:44 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-5747 - AWS Firecracker [CVSS 8.7 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-5747</link>
+<guid isPermaLink="false">CVE-2026-5747#poc</guid>
+<pubDate>Mon, 21 Dec 2026 02:28:44 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.7 HIGH<br/><code>CVSS:4.0/AV:L/AC:H/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>An out-of-bounds write issue in the virtio PCI transport in Firecracker 1.13.0 through 1.14.3 and 1.15.0 on x86_64 and aarch64 might allow a local guest user with root privileges to crash the Firecracker VMM process or potentially execute arbitrary code on the host via modification of virtio queue configuration registers after device activation. Achieving code execution on the host requires additional preconditions, such as the use of a custom guest kernel or specific snapshot configurations. To remediate this, users should upgrade to Firecracker 1.14.4 or 1.15.1 and later.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/qyz-pi/cve-2026-5747-arm64">https://github.com/qyz-pi/cve-2026-5747-arm64</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-5747">https://www.cve.org/CVERecord?id=CVE-2026-5747</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-5747">https://nvd.nist.gov/vuln/detail/CVE-2026-5747</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-5747.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-5747.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156441 - Quantum CatDV [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156441</link>
+<guid isPermaLink="false">CVE-2026-156441#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 02:28:44 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156441">https://www.cve.org/CVERecord?id=CVE-2026-156441</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156441">https://nvd.nist.gov/vuln/detail/CVE-2026-156441</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156256 - Linksys Velop LN1100 [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156256</link>
+<guid isPermaLink="false">CVE-2026-156256#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 02:28:44 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was detected in Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.216033. Affected is the function sub_13778 of the file /usr/bin/btsetup of the component BLE btsetup Provisioning GATT Service. Performing a manipulation of the argument X-JNAP-Authorization results in os command injection. The attack can be initiated remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156256">https://www.cve.org/CVERecord?id=CVE-2026-156256</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156256">https://nvd.nist.gov/vuln/detail/CVE-2026-156256</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156255 - Linksys Velop LN1100 [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156255</link>
+<guid isPermaLink="false">CVE-2026-156255#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 02:28:44 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C</code></p><p>A security vulnerability has been detected in Linksys Velop LN1100 1.0.9.216616. This impacts an unknown function of the file /cgi-bin/container.cgi?CMD=install of the component Web Interface CGI Handler. Such manipulation of the argument c_name leads to path traversal. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156255">https://www.cve.org/CVERecord?id=CVE-2026-156255</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156255">https://nvd.nist.gov/vuln/detail/CVE-2026-156255</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-156125 - grokability snipe-it [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156125</link>
+<guid isPermaLink="false">CVE-2026-156125#cvss+poc</guid>
+<pubDate>Mon, 21 Dec 2026 02:28:44 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Grokability Snipe-IT before 8.8.1 contains an authentication bypass vulnerability in LoginController::loginViaRemoteUser that allows unauthenticated attackers to log in as any user by spoofing HTTP headers. When login_remote_user_header_name is set to an HTTP_-prefixed value, attackers can send the matching header on GET /login to hijack superuser sessions without MFA or audit logging.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-156125">https://github.com/googlesky/CVE-2026-156125</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156125">https://www.cve.org/CVERecord?id=CVE-2026-156125</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156125">https://nvd.nist.gov/vuln/detail/CVE-2026-156125</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156125.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156125.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-151113 - PHP Group PHP [CVSS 9.2 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-151113</link>
+<guid isPermaLink="false">CVE-2026-151113#cvss+poc</guid>
+<pubDate>Mon, 21 Dec 2026 02:28:44 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (3 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>PHP Apache module use-after-free during internal redirects. PHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, which can crash the worker and may allow arbitrary code execution. Other internal redirects, such as a PHP-backed ErrorDocument 500, need a trigger in the application. PHP-FPM and PHP-CGI are not affected. This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/TheGoauld/php-errdoc-check">https://github.com/TheGoauld/php-errdoc-check</a><br/><a href="https://github.com/CyberTuz/CVE-2026-151113">https://github.com/CyberTuz/CVE-2026-151113</a><br/><a href="https://github.com/everythingBlackkk/CVE-2026-151113-POC">https://github.com/everythingBlackkk/CVE-2026-151113-POC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151113">https://www.cve.org/CVERecord?id=CVE-2026-151113</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151113">https://nvd.nist.gov/vuln/detail/CVE-2026-151113</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151113.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151113.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2024-42483 - espressif esp-now [CVSS 6.5 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2024-42483</link>
+<guid isPermaLink="false">CVE-2024-42483#poc</guid>
+<pubDate>Mon, 21 Dec 2026 02:28:44 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 6.5 MEDIUM<br/><code>CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N</code></p><p>ESP-NOW Component provides a connectionless Wi-Fi communication protocol. An replay attacks vulnerability was discovered in the implementation of the ESP-NOW because the caches is not differentiated by message types, it is a single, shared resource for all kinds of messages, whether they are broadcast or unicast, and regardless of whether they are ciphertext or plaintext. This can result an attacker to clear the cache of its legitimate entries, there by creating an opportunity to re-inject previously captured packets. This vulnerability is fixed in 2.5.2.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/KLOIDx0/ESP-NOW-Cache-Flood-Attack-and-Defense-">https://github.com/KLOIDx0/ESP-NOW-Cache-Flood-Attack-and-Defense-</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2024-42483">https://www.cve.org/CVERecord?id=CVE-2024-42483</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-42483">https://nvd.nist.gov/vuln/detail/CVE-2024-42483</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-42483.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-42483.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-156254 - Linksys Velop LN1100 [CVSS 9.4]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-156254</link>
@@ -633,14 +691,6 @@
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>Snipe-IT before 8.8.1 contains a CSS sanitizer bypass vulnerability in show_custom_css() that allows authenticated superusers to load external resources via unsanitized image-set() and image() functions. Attackers can combine attribute selectors with background-image rules to exfiltrate CSRF tokens character-by-character, enabling account takeover of other superusers.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156144">https://www.cve.org/CVERecord?id=CVE-2026-156144</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156144">https://nvd.nist.gov/vuln/detail/CVE-2026-156144</a></p>]]></description>
 </item>
 <item>
-<title>CVE-2026-156125 - grokability snipe-it [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156125</link>
-<guid isPermaLink="false">CVE-2026-156125#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 15:32:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Grokability Snipe-IT before 8.8.1 contains an authentication bypass vulnerability in LoginController::loginViaRemoteUser that allows unauthenticated attackers to log in as any user by spoofing HTTP headers. When login_remote_user_header_name is set to an HTTP_-prefixed value, attackers can send the matching header on GET /login to hijack superuser sessions without MFA or audit logging.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156125">https://www.cve.org/CVERecord?id=CVE-2026-156125</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156125">https://nvd.nist.gov/vuln/detail/CVE-2026-156125</a></p>]]></description>
-</item>
-<item>
 <title>CVE-2026-156112 - ToolJet ToolJet [CVSS 9.3]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-156112</link>
 <guid isPermaLink="false">CVE-2026-156112#cvss</guid>
@@ -777,54 +827,6 @@
 <pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>A vulnerability in Microchip eCos, Microchip VSC6810 CEServices, Microchip VSC6812 WebStaX, Microchip VSC6813 SMBStaX, and Microchip VSC6815 IStaX allows Query System for Information. This issue affects eCos: through 3.66; VSC6810 CEServices: before 2026.09; VSC6812 WebStaX: before 2026.09; VSC6813 SMBStaX: before 2026.09; VSC6815 IStaX: before 2026.09.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-86568">https://www.cve.org/CVERecord?id=CVE-2026-86568</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-86568">https://nvd.nist.gov/vuln/detail/CVE-2026-86568</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-86036 - weechat weechat [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-86036</link>
-<guid isPermaLink="false">CVE-2026-86036#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>WeeChat (Wee Enhanced Environment for Chat) is a free chat client. In versions 4.3.0 through 4.9.3, WeeChat's relay password-hash handler has no case for the plain algorithm and returns its initial success result without checking a password. An unauthenticated attacker who can reach a password-protected relay using the affected authentication configuration can obtain an authenticated relay session without knowing the password. Version 4.9.4 is patched.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-86036">https://www.cve.org/CVERecord?id=CVE-2026-86036</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-86036">https://nvd.nist.gov/vuln/detail/CVE-2026-86036</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-85091 - zlib zlib [CVSS 8.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-85091</link>
-<guid isPermaLink="false">CVE-2026-85091#poc</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (2 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.3 HIGH<br/><code>CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>zlib 1.2.11 through 1.3.2 contains a heap buffer overflow: after an underlying write() fails, gz_write() returns without resetting strm.next_in, leaving it pointed at the caller's buffer. A later gz* write call then derives a position from the stale pointer and writes past a heap allocation; any write() failure reaches it, including EPIPE on a blocking descriptor, and in versions before 1.3.1.2 the failed write must be followed by a gzclearerr() call.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/coboliqcom/zlib-hardened-c">https://github.com/coboliqcom/zlib-hardened-c</a><br/><a href="https://github.com/coboliqcom/cve-2026-85091-zlib-safe-rust">https://github.com/coboliqcom/cve-2026-85091-zlib-safe-rust</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-85091">https://www.cve.org/CVERecord?id=CVE-2026-85091</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-85091">https://nvd.nist.gov/vuln/detail/CVE-2026-85091</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-85091.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-85091.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-73689 - ICT Innovations ICTBroadcast [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-73689</link>
-<guid isPermaLink="false">CVE-2026-73689#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>ICTBroadcast before 7.3.01 contains an unauthenticated SQL injection vulnerability in the response.php delivery and inbound webhook that allows remote attackers to read and modify the application database. The webhook requires no authentication and is protected only by an MD5 token computed from request-supplied values, which an attacker can forge. The sid (spool_id) parameter is then concatenated without sanitization into SQL queries against the spool table, and the endpoint's OK or Failed response acts as a boolean oracle. Attackers can extract operator and administrator credentials, gateway and SIP secrets, call records and contact lists.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-73689">https://www.cve.org/CVERecord?id=CVE-2026-73689</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-73689">https://nvd.nist.gov/vuln/detail/CVE-2026-73689</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-59493 [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-59493</link>
-<guid isPermaLink="false">CVE-2026-59493#poc</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/daehyuh/CVE-2026-59493">https://github.com/daehyuh/CVE-2026-59493</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59493">https://www.cve.org/CVERecord?id=CVE-2026-59493</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59493">https://nvd.nist.gov/vuln/detail/CVE-2026-59493</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59493.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59493.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-59483 [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-59483</link>
-<guid isPermaLink="false">CVE-2026-59483#poc</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/daehyuh/CVE-2026-59483">https://github.com/daehyuh/CVE-2026-59483</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59483">https://www.cve.org/CVERecord?id=CVE-2026-59483</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59483">https://nvd.nist.gov/vuln/detail/CVE-2026-59483</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59483.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59483.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-59480 [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-59480</link>
-<guid isPermaLink="false">CVE-2026-59480#poc</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/daehyuh/CVE-2026-59480">https://github.com/daehyuh/CVE-2026-59480</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59480">https://www.cve.org/CVERecord?id=CVE-2026-59480</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59480">https://nvd.nist.gov/vuln/detail/CVE-2026-59480</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59480.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59480.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
