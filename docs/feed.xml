@@ -6,8 +6,41 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 21 Dec 2026 14:47:48 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 15:43:18 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-152231 - Apache Software Foundation Apache Syncope [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-152231</link>
+<guid isPermaLink="false">CVE-2026-152231#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 15:43:18 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N</code></p><p>Improper neutralization of special elements used in an expression language statement ('expression language injection') vulnerability in Apache Syncope. Some annotations placed on Groovy Implementations are processed directly by the application framework, outside the sandbox. A delegated administrator with adequate entitlements could therefore craft a Groovy implementation that causes the server to execute arbitrary commands with the privileges of the Syncope process, or to read server configuration values. This issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4. Users are recommended to upgrade to versions 4.1.5 / 4.2.0, which fix the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152231">https://www.cve.org/CVERecord?id=CVE-2026-152231</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152231">https://nvd.nist.gov/vuln/detail/CVE-2026-152231</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-151898 - BaaRai ARTEX [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-151898</link>
+<guid isPermaLink="false">CVE-2026-151898#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 15:43:18 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>BaaRai ARTEX before 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to run shell commands in the panel container by steering worker models to call the unsandboxed Norma Monitor tool. Attackers can plant prompt instructions in scanned target content to read other tasks' transcripts and credentials and modify other tasks' workspaces as uid 10001.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151898">https://www.cve.org/CVERecord?id=CVE-2026-151898</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151898">https://nvd.nist.gov/vuln/detail/CVE-2026-151898</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-151641 - ToolJet ToolJet [CVSS 9.9 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-151641</link>
+<guid isPermaLink="false">CVE-2026-151641#cvss+poc</guid>
+<pubDate>Mon, 21 Dec 2026 15:43:18 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>ToolJet before 4.0.11-lts contains an sql injection vulnerability that allows builder accounts to execute SQL as the ToolJet Database admin by injecting unescaped join and column default values. Attackers can inject SQL through buildJoinQuery() join_tables fields, column defaults, or privilege-check schema names to access other workspaces' tables or execute host commands when superuser.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-151641">https://github.com/googlesky/CVE-2026-151641</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151641">https://www.cve.org/CVERecord?id=CVE-2026-151641</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151641">https://nvd.nist.gov/vuln/detail/CVE-2026-151641</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151641.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151641.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-134176 - Apache Software Foundation Apache Roller [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-134176</link>
+<guid isPermaLink="false">CVE-2026-134176#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 15:43:18 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection') vulnerability in Apache Roller 6.1.6 through 6.1.7. The installer took its page title from the request and looked it up as a message key, and the Struts framework evaluated part of an unknown key as an OGNL expression, so an unauthenticated attacker could run commands on the server with a single request to a site whose setup is complete. Logged-in weblog owners could do the same through other authoring pages. Users are recommended to upgrade to Apache Roller 6.1.8, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-134176">https://www.cve.org/CVERecord?id=CVE-2026-134176</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-134176">https://nvd.nist.gov/vuln/detail/CVE-2026-134176</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-80326 - Ping Identity PingIDM [CVSS 9.3]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-80326</link>
@@ -787,41 +820,6 @@
 <pubDate>Sun, 20 Dec 2026 14:42:57 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/pr0metheusunbound/basercms-conditions-probe">https://github.com/pr0metheusunbound/basercms-conditions-probe</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59872">https://www.cve.org/CVERecord?id=CVE-2026-59872</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59872">https://nvd.nist.gov/vuln/detail/CVE-2026-59872</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59872.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59872.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-155121 - Mitel MiCollab [CVSS 10.0 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155121</link>
-<guid isPermaLink="false">CVE-2026-155121#cvss+poc</guid>
-<pubDate>Sun, 20 Dec 2026 14:42:57 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in user and mailbox management functions. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/dinosn/CVE-2026-155121">https://github.com/dinosn/CVE-2026-155121</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155121">https://www.cve.org/CVERecord?id=CVE-2026-155121</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155121">https://nvd.nist.gov/vuln/detail/CVE-2026-155121</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155121.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155121.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-146888 - Mitel MiCollab [CVSS 9.0 | KEV | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-146888</link>
-<guid isPermaLink="false">CVE-2026-146888#cvss+kev+poc</guid>
-<pubDate>Sun, 20 Dec 2026 14:42:57 +0000</pubDate>
-<category>CVSS</category>
-<category>KEV</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.0 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-18; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/dinosn/CVE-2026-146888">https://github.com/dinosn/CVE-2026-146888</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146888">https://www.cve.org/CVERecord?id=CVE-2026-146888</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146888">https://nvd.nist.gov/vuln/detail/CVE-2026-146888</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146888.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146888.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2025-55680 - Microsoft Windows 10 Version 1809 [CVSS 7.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2025-55680</link>
-<guid isPermaLink="false">CVE-2025-55680#poc</guid>
-<pubDate>Sun, 20 Dec 2026 14:42:57 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (2 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Time-of-check time-of-use (toctou) race condition in Windows Cloud Files Mini Filter Driver allows an authorized attacker to elevate privileges locally.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/y637F9QQ2x/ioctl-amm-pairing">https://github.com/y637F9QQ2x/ioctl-amm-pairing</a><br/><a href="https://github.com/y637F9QQ2x/double-fetch-userbuffer">https://github.com/y637F9QQ2x/double-fetch-userbuffer</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-55680">https://www.cve.org/CVERecord?id=CVE-2025-55680</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-55680">https://nvd.nist.gov/vuln/detail/CVE-2025-55680</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-55680.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-55680.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2019-13627 [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2019-13627</link>
-<guid isPermaLink="false">CVE-2019-13627#poc</guid>
-<pubDate>Sun, 20 Dec 2026 14:42:57 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>It was discovered that there was a ECDSA timing attack in the libgcrypt20 cryptographic library. Version affected: 1.8.4-5, 1.7.6-2+deb9u3, and 1.6.3-2+deb8u4. Versions fixed: 1.8.5-2 and 1.6.3-2+deb8u7.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/adilalperenciftci/libgcrypt-minerva-p256">https://github.com/adilalperenciftci/libgcrypt-minerva-p256</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2019-13627">https://www.cve.org/CVERecord?id=CVE-2019-13627</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2019-13627">https://nvd.nist.gov/vuln/detail/CVE-2019-13627</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2019/CVE-2019-13627.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2019/CVE-2019-13627.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
