@@ -6,8 +6,24 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 21 Dec 2026 12:50:22 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 13:55:49 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156532 - Openpanel-dev openpanel [CVSS 9.5]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156532</link>
+<guid isPermaLink="false">CVE-2026-156532#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 13:55:49 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.5 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.5 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OpenPanel before 3.16.2 decodes images fetched from caller-supplied URLs in its unauthenticated /misc/og and /misc/favicon endpoints with sharp (libvips), which selects its decoder by magic bytes despite a Content-Type check. Remote attackers can serve crafted images that trigger libvips memory corruption, executing code in the API container and accessing secrets and the database.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156532">https://www.cve.org/CVERecord?id=CVE-2026-156532</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156532">https://nvd.nist.gov/vuln/detail/CVE-2026-156532</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156530 - Openpanel-dev openpanel [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156530</link>
+<guid isPermaLink="false">CVE-2026-156530#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 13:55:49 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to execute host-realm code. Attackers can shadow globalThis and Reflect via callback parameters and rebind built-ins under allowlisted method names to reach the host Function, executing commands and reading worker database, ClickHouse and Redis credentials.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156530">https://www.cve.org/CVERecord?id=CVE-2026-156530</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156530">https://nvd.nist.gov/vuln/detail/CVE-2026-156530</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-156447 - Yealink MeetingBar A40 [CVSS 9.6]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-156447</link>
@@ -805,25 +821,6 @@
 <pubDate>Sun, 20 Dec 2026 08:14:12 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 5.9 MEDIUM<br/><code>CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N</code></p><p>@agent-infra/mcp-server-filesystem through 1.2.29, an MCP filesystem server in the archived ByteDance UI-TARS-desktop project, contains a path traversal vulnerability in validatePath() that allows MCP clients, including AI agents acting on a chat prompt, to read files outside the configured allowed directories through the read_file tool. The allowed-directory check compares the normalized requested path with String.prototype.startsWith() against each allowed directory without enforcing a path separator boundary, so a sibling directory whose name begins with an allowed directory's name passes validation. For example, with --allowed-directories /home/ubuntu/folder, a read_file request for /home/ubuntu/folder_backup/test_backup.txt, or the relative path folder_backup/test_backup.txt, returns the file contents, while paths outside the shared prefix such as /home/ubuntu/another_folder are correctly denied.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ManoelVictorD/pasta-sem-fuga-mcp">https://github.com/ManoelVictorD/pasta-sem-fuga-mcp</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150238">https://www.cve.org/CVERecord?id=CVE-2026-150238</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150238">https://nvd.nist.gov/vuln/detail/CVE-2026-150238</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-150238.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-150238.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-133146 - Ping Identity PingAM [CVSS 9.5 | KEV | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-133146</link>
-<guid isPermaLink="false">CVE-2026-133146#cvss+kev+poc</guid>
-<pubDate>Sun, 20 Dec 2026 08:14:12 +0000</pubDate>
-<category>CVSS</category>
-<category>KEV</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.5 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-17; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.5 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A</code></p><p>An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/foxcornlab/pingam-scanner">https://github.com/foxcornlab/pingam-scanner</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-133146">https://www.cve.org/CVERecord?id=CVE-2026-133146</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133146">https://nvd.nist.gov/vuln/detail/CVE-2026-133146</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133146.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133146.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2025-48572 - Google Android [CVSS 7.8 | KEV | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2025-48572</link>
-<guid isPermaLink="false">CVE-2025-48572#kev+poc</guid>
-<pubDate>Sun, 20 Dec 2026 08:14:12 +0000</pubDate>
-<category>KEV</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2025-12-02; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>In multiple locations, there is a possible way to launch activities from the background due to a permissions bypass. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/StevenCCCCC/CVE-2025-48572-vulnerability-exp">https://github.com/StevenCCCCC/CVE-2025-48572-vulnerability-exp</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-48572">https://www.cve.org/CVERecord?id=CVE-2025-48572</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-48572">https://nvd.nist.gov/vuln/detail/CVE-2025-48572</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-48572.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-48572.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
