@@ -6,8 +6,24 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 21 Dec 2026 15:43:18 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 16:41:06 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-136466 - HP Inc. HP Advance AC Prints &amp; Scan [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-136466</link>
+<guid isPermaLink="false">CVE-2026-136466#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 16:41:06 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N</code></p><p>HP has identified potential security vulnerabilities in the HP advance software that may enable elevation of privilege, denial of service, information disclosure and/or remote code execution, under certain conditions, impacting the HP Advance server hosting the software.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-136466">https://www.cve.org/CVERecord?id=CVE-2026-136466</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136466">https://nvd.nist.gov/vuln/detail/CVE-2026-136466</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-136464 - HP Inc. HP Advance AC Prints &amp; Scan [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-136464</link>
+<guid isPermaLink="false">CVE-2026-136464#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 16:41:06 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>HP has identified potential security vulnerabilities in the HP advance software that may enable elevation of privilege, denial of service, information disclosure and/or remote code execution, under certain conditions, impacting the HP Advance server hosting the software.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-136464">https://www.cve.org/CVERecord?id=CVE-2026-136464</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136464">https://nvd.nist.gov/vuln/detail/CVE-2026-136464</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-152231 - Apache Software Foundation Apache Syncope [CVSS 9.6]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-152231</link>
@@ -804,22 +820,6 @@
 <pubDate>Sun, 20 Dec 2026 14:42:57 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 7.8 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:H/SI:L/SA:N</code></p><p>mx-space mx-core before 15.2.0 contains a server-side request forgery vulnerability in the isPrivateIpv6() check of the shared outbound URL guard in apps/core/src/processors/agent-browser/url-guard.ts that allows unauthenticated attackers to reach loopback, private network, and cloud metadata services. The check only recognizes IPv4-mapped IPv6 addresses in dotted-decimal form, so a URL whose host is a hex-compressed IPv4-mapped IPv6 literal such as [::ffff:7f00:1] passes validation. Attackers can send such a URL to GET /api/v3/enrichment/resolve with a spoofed Origin or Referer header and read the Open Graph metadata of internal HTML responses reflected back by the server; the same guard protects other outbound fetchers, including link avatar auditing and markdown image metadata retrieval.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/IlhomjonR/CVE-2026-75127">https://github.com/IlhomjonR/CVE-2026-75127</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-75127">https://www.cve.org/CVERecord?id=CVE-2026-75127</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-75127">https://nvd.nist.gov/vuln/detail/CVE-2026-75127</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-75127.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-75127.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-67601 - visavi Rotor CMS [CVSS 5.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-67601</link>
-<guid isPermaLink="false">CVE-2026-67601#poc</guid>
-<pubDate>Sun, 20 Dec 2026 14:42:57 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 5.3 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N</code></p><p>Rotor CMS before 14.9.0 contains a server-side request forgery vulnerability in the resolveImage method of AjaxController that allows authenticated users with the lowest user role to make the server issue arbitrary outbound requests by supplying a crafted url parameter to the /ajax/resolve-image endpoint. Attackers can target loopback, private network, or cloud metadata addresses, since the url is validated only syntactically and redirects are followed without re-validation, and read the og:image meta content of the fetched internal response from the JSON reply.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/IlhomjonR/CVE-2026-67601">https://github.com/IlhomjonR/CVE-2026-67601</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-67601">https://www.cve.org/CVERecord?id=CVE-2026-67601</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-67601">https://nvd.nist.gov/vuln/detail/CVE-2026-67601</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-67601.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-67601.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-59872 [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-59872</link>
-<guid isPermaLink="false">CVE-2026-59872#poc</guid>
-<pubDate>Sun, 20 Dec 2026 14:42:57 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/pr0metheusunbound/basercms-conditions-probe">https://github.com/pr0metheusunbound/basercms-conditions-probe</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59872">https://www.cve.org/CVERecord?id=CVE-2026-59872</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59872">https://nvd.nist.gov/vuln/detail/CVE-2026-59872</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59872.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59872.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
