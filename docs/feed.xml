@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 21 Dec 2026 10:46:28 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 11:41:00 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156447 - Yealink MeetingBar A40 [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156447</link>
+<guid isPermaLink="false">CVE-2026-156447#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 11:41:00 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>The file transfer service of Yealink Devices does not enforce path scope restrictions. An actor with valid credentials may read sensitive device information or overwrite files accessible within the privilege scope of the service process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156447">https://www.cve.org/CVERecord?id=CVE-2026-156447</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156447">https://nvd.nist.gov/vuln/detail/CVE-2026-156447</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-156354 - D-Link DCS-933L [CVSS 10.0]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-156354</link>
@@ -816,14 +824,6 @@
 <category>KEV</category>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2025-12-02; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>In multiple locations, there is a possible way to launch activities from the background due to a permissions bypass. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/StevenCCCCC/CVE-2025-48572-vulnerability-exp">https://github.com/StevenCCCCC/CVE-2025-48572-vulnerability-exp</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-48572">https://www.cve.org/CVERecord?id=CVE-2025-48572</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-48572">https://nvd.nist.gov/vuln/detail/CVE-2025-48572</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-48572.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-48572.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155981 - TRENDnet TEW-921DAP [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155981</link>
-<guid isPermaLink="false">CVE-2026-155981#cvss</guid>
-<pubDate>Sun, 20 Dec 2026 07:28:09 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was identified in TRENDnet TEW-921DAP up to 2.13B02. Affected by this vulnerability is the function download_pic of the file /www/json/get_func.lua. Such manipulation of the argument url leads to os command injection. The attack may be performed from remote. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155981">https://www.cve.org/CVERecord?id=CVE-2026-155981</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155981">https://nvd.nist.gov/vuln/detail/CVE-2026-155981</a></p>]]></description>
 </item>
 </channel>
 </rss>

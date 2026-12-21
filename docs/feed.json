@@ -1,12 +1,53 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-21T10:46:28Z",
+ "generato": "2026-12-21T11:41:00Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-156447",
+   "primo_inserimento": "2026-12-21T11:41:00Z",
+   "storico": [
+    {
+     "data": "2026-12-21T11:41:00Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-21T11:41:00Z",
+   "pubblicata": "2026-12-21T10:52:03.894Z",
+   "descrizione": "The file transfer service of Yealink Devices does not enforce path scope restrictions. An actor with valid credentials may read sensitive device information or overwrite files accessible within the privilege scope of the service process.",
+   "titolo_cna": "Arbitrary File Read and Write Vulnerability in File Transfer of Yealink Devices",
+   "cwe": [
+    "CWE-22"
+   ],
+   "assigner": "Yealink",
+   "vendor": "Yealink",
+   "prodotto": "MeetingBar A40",
+   "cvss": {
+    "punteggio": 9.6,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156447",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156447"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.6 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-156447#cvss",
+   "titolo": "CVE-2026-156447 - Yealink MeetingBar A40 [CVSS 9.6]"
+  },
   {
    "cve": "CVE-2026-156354",
    "primo_inserimento": "2026-12-21T10:46:28Z",
