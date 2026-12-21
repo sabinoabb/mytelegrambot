@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 21 Dec 2026 04:27:54 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 05:31:52 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156281 - TOTOLINK CA3000X-PoE [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156281</link>
+<guid isPermaLink="false">CVE-2026-156281#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 05:31:52 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in TOTOLINK CA3000X-PoE 9.4.0cu.905. This affects an unknown function of the file /usr/sbin/shttpd of the component shttpd Request Dispatcher. Executing a manipulation of the argument t/p can lead to improper authentication. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156281">https://www.cve.org/CVERecord?id=CVE-2026-156281</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156281">https://nvd.nist.gov/vuln/detail/CVE-2026-156281</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-5747 - AWS Firecracker [CVSS 8.7 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-5747</link>
@@ -819,14 +827,6 @@
 <category>CVSS</category>
 <category>KEV</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP); Presente nel CISA KEV dal 2026-12-16</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>An authorization bypass vulnerability in the FileMaker Server Web Publishing Engine allowed requests containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface. This vulnerability is addressed in FileMaker Server version 26.0.3.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-86934">https://www.cve.org/CVERecord?id=CVE-2026-86934</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-86934">https://nvd.nist.gov/vuln/detail/CVE-2026-86934</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-86568 - Microchip eCos [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-86568</link>
-<guid isPermaLink="false">CVE-2026-86568#cvss</guid>
-<pubDate>Sat, 19 Dec 2026 10:56:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>A vulnerability in Microchip eCos, Microchip VSC6810 CEServices, Microchip VSC6812 WebStaX, Microchip VSC6813 SMBStaX, and Microchip VSC6815 IStaX allows Query System for Information. This issue affects eCos: through 3.66; VSC6810 CEServices: before 2026.09; VSC6812 WebStaX: before 2026.09; VSC6813 SMBStaX: before 2026.09; VSC6815 IStaX: before 2026.09.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-86568">https://www.cve.org/CVERecord?id=CVE-2026-86568</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-86568">https://nvd.nist.gov/vuln/detail/CVE-2026-86568</a></p>]]></description>
 </item>
 </channel>
 </rss>
