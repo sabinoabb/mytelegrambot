@@ -6,8 +6,73 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 21 Dec 2026 21:33:59 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 22:33:55 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-92292 [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-92292</link>
+<guid isPermaLink="false">CVE-2026-92292#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 22:33:55 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Net::SSLeay::Handle versions before 2.00 for Perl allow CRLF injection into the proxy CONNECT request via the host name in make_socket. When a proxy is configured with $Net::SSLeay::proxyhost, make_socket interpolates the host name into the CONNECT request line without rejecting carriage return or line feed characters. An attacker who controls the host name can make the proxy connect to arbitrary hosts and ports and send arbitrary data to them.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-92292">https://www.cve.org/CVERecord?id=CVE-2026-92292</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-92292">https://nvd.nist.gov/vuln/detail/CVE-2026-92292</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-154815 - Apache Software Foundation Apache IoTDB MCP Server [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-154815</link>
+<guid isPermaLink="false">CVE-2026-154815#cvss+poc</guid>
+<pubDate>Mon, 21 Dec 2026 22:33:55 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Incorrect Authorization vulnerability in Apache IoTDB MCP Server. This issue affects Apache IoTDB MCP Server: from 0.3.0 before 0.4.0. Users are recommended to upgrade to version 0.4.0, which fixes the issue.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ManoelVictorD/somente-leitura-mcp">https://github.com/ManoelVictorD/somente-leitura-mcp</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154815">https://www.cve.org/CVERecord?id=CVE-2026-154815</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154815">https://nvd.nist.gov/vuln/detail/CVE-2026-154815</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154815.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154815.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-154311 - Gitea Gitea [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-154311</link>
+<guid isPermaLink="false">CVE-2026-154311#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 22:33:55 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:H</code></p><p>The partial refresh of the Gitea Actions run list accepted any number of run IDs from the client, repeats included, and re-validated and rendered the jobs of a run once per entry. Against a public repository with a pending workflow run that has many jobs, which any user who can commit a workflow file to a public repository can set up, an anonymous visitor could make the server spend about a minute of CPU time with one small request and slow down other requests. The impact is limited to availability. The refresh now accepts at most one page of run IDs and handles each run once.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154311">https://www.cve.org/CVERecord?id=CVE-2026-154311</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154311">https://nvd.nist.gov/vuln/detail/CVE-2026-154311</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-152738 - WebPros Sitejet Builder for cPanel [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-152738</link>
+<guid isPermaLink="false">CVE-2026-152738#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 22:33:55 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Argument injection in Sitejet Builder for cPanel before 4.15.6 allows remote attackers to execute arbitrary commands as the hosting account user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152738">https://www.cve.org/CVERecord?id=CVE-2026-152738</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152738">https://nvd.nist.gov/vuln/detail/CVE-2026-152738</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-152179 - Gitea Gitea [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-152179</link>
+<guid isPermaLink="false">CVE-2026-152179#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 22:33:55 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>The Debian package parser read every control.tar member of an uploaded package, gave each one its own decompression limit, and kept every decompressor allocated until parsing finished. A user who can upload Debian packages, which by default includes any user for their own namespace, could send one small package with many repeated control.tar members and make the server hold gigabytes of memory, which can get the Gitea process killed and the service interrupted for all users. The parsing happens before size limits and quotas are checked. The parser is replaced by an in-tree ar reader that stops after the first control.tar member.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152179">https://www.cve.org/CVERecord?id=CVE-2026-152179</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152179">https://nvd.nist.gov/vuln/detail/CVE-2026-152179</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-150752 - Apache Software Foundation Apache Jena Fuseki [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-150752</link>
+<guid isPermaLink="false">CVE-2026-150752#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 22:33:55 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>A vulnerability in Apache Jena Fuseki allows SERVICE operations to bypass restrictions on administration operations. This issue affects Apache Jena Fuseki: through 6.3.0. Users are recommended to upgrade to version 6.4.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150752">https://www.cve.org/CVERecord?id=CVE-2026-150752</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150752">https://nvd.nist.gov/vuln/detail/CVE-2026-150752</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-150532 - Apache Software Foundation Apache Traffic Server [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-150532</link>
+<guid isPermaLink="false">CVE-2026-150532#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 22:33:55 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Apache Traffic Server's prefetch plugin, with --cmcd-nor enabled, writes past a stack buffer when a client sends a CMCD nor value of a single quote. This issue affects Apache Traffic Server: from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150532">https://www.cve.org/CVERecord?id=CVE-2026-150532</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150532">https://nvd.nist.gov/vuln/detail/CVE-2026-150532</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-150531 - Apache Software Foundation Apache Traffic Server [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-150531</link>
+<guid isPermaLink="false">CVE-2026-150531#cvss</guid>
+<pubDate>Mon, 21 Dec 2026 22:33:55 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Apache Traffic Server can overflow a stack buffer when caching an oversized OCSP response with OCSP stapling enabled. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150531">https://www.cve.org/CVERecord?id=CVE-2026-150531</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150531">https://nvd.nist.gov/vuln/detail/CVE-2026-150531</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-70625 - Teable Teable [CVSS 9.2]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-70625</link>
@@ -582,14 +647,6 @@
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The affected element is the function parse_upgserver_info of the file /bin/cloudupdate_check of the component cloudupdate_check. The manipulation of the argument magicid/url leads to os command injection. It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156347">https://www.cve.org/CVERecord?id=CVE-2026-156347</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156347">https://nvd.nist.gov/vuln/detail/CVE-2026-156347</a></p>]]></description>
 </item>
 <item>
-<title>CVE-2026-154815 - Apache Software Foundation Apache IoTDB MCP Server [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154815</link>
-<guid isPermaLink="false">CVE-2026-154815#poc</guid>
-<pubDate>Mon, 21 Dec 2026 08:37:30 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>Incorrect Authorization vulnerability in Apache IoTDB MCP Server. This issue affects Apache IoTDB MCP Server: from 0.3.0 before 0.4.0. Users are recommended to upgrade to version 0.4.0, which fixes the issue.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ManoelVictorD/somente-leitura-mcp">https://github.com/ManoelVictorD/somente-leitura-mcp</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154815">https://www.cve.org/CVERecord?id=CVE-2026-154815</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154815">https://nvd.nist.gov/vuln/detail/CVE-2026-154815</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154815.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154815.json</a></p>]]></description>
-</item>
-<item>
 <title>AGGIORNAMENTO: CVE-2026-146868 - Mitel MiCollab [CVSS 9.9 | KEV | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-146868</link>
 <guid isPermaLink="false">CVE-2026-146868#cvss+kev+poc</guid>
@@ -760,62 +817,6 @@
 <pubDate>Mon, 21 Dec 2026 07:09:26 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Source review identified potential authorization weaknesses in cert-manager Operator's IstioCSR handling. A tenant-created resource can generate a ServiceAccount with broader ConfigMap permissions. Tenant-supplied labels can also affect generated RBAC aggregation, while namespace references can direct Role creation and Secret reads outside the resource namespace. These actions may grant access beyond the requester's authority.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128884">https://www.cve.org/CVERecord?id=CVE-2026-128884</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128884">https://nvd.nist.gov/vuln/detail/CVE-2026-128884</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-100100 - Linux Linux [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-100100</link>
-<guid isPermaLink="false">CVE-2026-100100#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 07:09:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: nvmet: require authentication before property set I/O queues do not perform independent DH-HMAC-CHAP authentication. They instead rely on authentication of the controller's admin queue. Fabrics property commands, however, are dispatched before the general admin command authentication check. An unauthenticated peer can consequently set CC.EN, connect an I/O queue, and access a namespace after admin CONNECT reported that authentication was required. Reject PROPERTY_SET until the admin queue has authenticated. Targets without a configured authentication key are unchanged. This was found by source review with AI assistance. A localhost NVMe/TCP wire reproducer retrieved a known 4 KiB namespace block in two independent boots without completing AUTH_SEND or AUTH_RECEIVE. With this change, PROPERTY_SET returned NVME_SC_AUTH_REQUIRED and the namespace data was not returned; the no-authentication control continued to work.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-100100">https://www.cve.org/CVERecord?id=CVE-2026-100100</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-100100">https://nvd.nist.gov/vuln/detail/CVE-2026-100100</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-100051 - Linux Linux [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-100051</link>
-<guid isPermaLink="false">CVE-2026-100051#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 07:09:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: rds: fix out-of-bounds conn_path walks via handshake exthdrs Both the lane and the connection-generation negotiation are driven by extension headers in handshake packets, and both are processed unconditionally, even on transports that are not multipath capable. A non-MP connection (t_mp_capable unset) owns exactly one rds_conn_path slot, so a peer claiming up to RDS_MPATH_WORKERS lanes makes every subsequent fan-out walk conn-&gt;c_path[0..7] at 504-byte strides past the single allocated slot (KASAN: "Read of size 8 in rds_conn_path_connect_if_down"); the generation negotiation opens a similar out-of-bounds walk on the same array. Only process handshake extension headers when the connection's transport is multipath capable, so a peer can never make us walk lanes that do not exist. Both call sites in rds_recv_incoming() are gated. This is a port of the Oracle UEK fix for the same issue, picked up where Paula's series of the same change left off. This issue was discovered by Tencent CodeBuddy Security.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-100051">https://www.cve.org/CVERecord?id=CVE-2026-100051</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-100051">https://nvd.nist.gov/vuln/detail/CVE-2026-100051</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156281 - TOTOLINK CA3000X-PoE [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156281</link>
-<guid isPermaLink="false">CVE-2026-156281#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 05:31:52 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in TOTOLINK CA3000X-PoE 9.4.0cu.905. This affects an unknown function of the file /usr/sbin/shttpd of the component shttpd Request Dispatcher. Executing a manipulation of the argument t/p can lead to improper authentication. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156281">https://www.cve.org/CVERecord?id=CVE-2026-156281</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156281">https://nvd.nist.gov/vuln/detail/CVE-2026-156281</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-5747 - AWS Firecracker [CVSS 8.7 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-5747</link>
-<guid isPermaLink="false">CVE-2026-5747#poc</guid>
-<pubDate>Mon, 21 Dec 2026 02:28:44 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.7 HIGH<br/><code>CVSS:4.0/AV:L/AC:H/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>An out-of-bounds write issue in the virtio PCI transport in Firecracker 1.13.0 through 1.14.3 and 1.15.0 on x86_64 and aarch64 might allow a local guest user with root privileges to crash the Firecracker VMM process or potentially execute arbitrary code on the host via modification of virtio queue configuration registers after device activation. Achieving code execution on the host requires additional preconditions, such as the use of a custom guest kernel or specific snapshot configurations. To remediate this, users should upgrade to Firecracker 1.14.4 or 1.15.1 and later.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/qyz-pi/cve-2026-5747-arm64">https://github.com/qyz-pi/cve-2026-5747-arm64</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-5747">https://www.cve.org/CVERecord?id=CVE-2026-5747</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-5747">https://nvd.nist.gov/vuln/detail/CVE-2026-5747</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-5747.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-5747.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156441 - Quantum CatDV [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156441</link>
-<guid isPermaLink="false">CVE-2026-156441#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 02:28:44 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156441">https://www.cve.org/CVERecord?id=CVE-2026-156441</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156441">https://nvd.nist.gov/vuln/detail/CVE-2026-156441</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156256 - Linksys Velop LN1100 [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156256</link>
-<guid isPermaLink="false">CVE-2026-156256#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 02:28:44 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was detected in Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.216033. Affected is the function sub_13778 of the file /usr/bin/btsetup of the component BLE btsetup Provisioning GATT Service. Performing a manipulation of the argument X-JNAP-Authorization results in os command injection. The attack can be initiated remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156256">https://www.cve.org/CVERecord?id=CVE-2026-156256</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156256">https://nvd.nist.gov/vuln/detail/CVE-2026-156256</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156255 - Linksys Velop LN1100 [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156255</link>
-<guid isPermaLink="false">CVE-2026-156255#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 02:28:44 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C</code></p><p>A security vulnerability has been detected in Linksys Velop LN1100 1.0.9.216616. This impacts an unknown function of the file /cgi-bin/container.cgi?CMD=install of the component Web Interface CGI Handler. Such manipulation of the argument c_name leads to path traversal. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156255">https://www.cve.org/CVERecord?id=CVE-2026-156255</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156255">https://nvd.nist.gov/vuln/detail/CVE-2026-156255</a></p>]]></description>
 </item>
 </channel>
 </rss>
