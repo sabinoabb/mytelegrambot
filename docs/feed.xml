@@ -6,8 +6,24 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 21 Dec 2026 23:29:23 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 00:05:42 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156584 - TOTOLINK A3700R [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156584</link>
+<guid isPermaLink="false">CVE-2026-156584#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 00:05:42 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A vulnerability has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. The affected element is the function mac_del_split of the file /www/cgi-bin/cstecgi.cgi. The manipulation leads to out-of-bounds write. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156584">https://www.cve.org/CVERecord?id=CVE-2026-156584</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156584">https://nvd.nist.gov/vuln/detail/CVE-2026-156584</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156583 - TOTOLINK A3700R [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156583</link>
+<guid isPermaLink="false">CVE-2026-156583#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 00:05:42 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Impacted is the function setStaticDhcpRules of the file /www/cgi-bin/cstecgi.cgi. Executing a manipulation of the argument mac can lead to os command injection. The attack may be launched remotely. The exploit has been published and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156583">https://www.cve.org/CVERecord?id=CVE-2026-156583</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156583">https://nvd.nist.gov/vuln/detail/CVE-2026-156583</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-156964 - khoj-ai khoj [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-156964</link>
@@ -801,22 +817,6 @@
 <pubDate>Mon, 21 Dec 2026 07:09:26 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: blk-mq: exit the hctxs of a queue under tag_list_lock blk_mq_update_nr_hw_queues() exits and replaces the hctxs of every queue on set-&gt;tag_list under tag_list_lock. blk_mq_exit_queue() exits its hctxs without the lock and only then takes the queue off the list, so an update running at the same time exits them again and sets up new ones that nobody exits. del_gendisk() is kept away by update_nr_hwq_lock, disk_release() of a never added disk and blk_mq_destroy_queue() are not, and nvme_alloc_ns() drops such a disk when it finds the queues frozen by a reset. Hold tag_list_lock for both steps.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-139121">https://www.cve.org/CVERecord?id=CVE-2026-139121</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139121">https://nvd.nist.gov/vuln/detail/CVE-2026-139121</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-139115 - Linux Linux [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-139115</link>
-<guid isPermaLink="false">CVE-2026-139115#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 07:09:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: block/rnbd-srv: don't free the device on a sysfs error rnbd_srv_create_dev_sysfs() drops the only kobject reference on its error paths, and the release function frees the rnbd_srv_dev. process_msg_open() keeps using it and ends in destroy_device() with a list_del() and a second kfree(). This doesn't need memory pressure: a client opening a device while its last mapping goes away gets -EEXIST from kobject_add() against the old directory. Only undo kobject_add() on failure and leave the reference to destroy_device(). Initialise the kobject once, the next open retries.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-139115">https://www.cve.org/CVERecord?id=CVE-2026-139115</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139115">https://nvd.nist.gov/vuln/detail/CVE-2026-139115</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-139113 - Linux Linux [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-139113</link>
-<guid isPermaLink="false">CVE-2026-139113#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 07:09:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: rnbd-srv: fix use-after-free on two CLOSE messages process_msg_close() looks the sess_dev up with a kref, drops it right away, and only then takes the session mutex for the teardown. A session has several connections handled by different workers, so two CLOSE messages for the same ID both finish the lookup before either one tears the sess_dev down, and the second one works on freed memory. Any host that can open a device on the server can do that. Take the mutex first and look the ID up with xa_load() under it. The second CLOSE then finds nothing.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-139113">https://www.cve.org/CVERecord?id=CVE-2026-139113</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139113">https://nvd.nist.gov/vuln/detail/CVE-2026-139113</a></p>]]></description>
 </item>
 </channel>
 </rss>
