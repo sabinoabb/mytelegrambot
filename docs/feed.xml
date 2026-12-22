@@ -6,8 +6,65 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 22 Dec 2026 18:41:47 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 19:44:13 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-77229 - Camunda Camunda 8 [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-77229</link>
+<guid isPermaLink="false">CVE-2026-77229#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 19:44:13 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Camunda 8.9.0 before 8.9.18 and 8.10.0-alpha4 through 8.10.0-alpha5 contain an insecure deserialization vulnerability in the Zeebe cluster transport, where Namespaces.BASIC registers Kryo's JavaSerializer for the map entry type returned by Guava's Maps.immutableEntry. JavaSerializer delegates to java.io.ObjectInputStream, which ignores Kryo's registration allowlist, so any object graph nested in a map entry key or value is reconstructed despite setRegistrationRequired(true) on the SWIM gossip, cluster event, unicast and Raft paths. Attackers able to reach the unauthenticated cluster ports can send a crafted message that deserializes arbitrary classes and, combined with a gadget chain such as the bundled Commons Collections 3.1-RC1 library, can lead to code execution as the broker service account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-77229">https://www.cve.org/CVERecord?id=CVE-2026-77229</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-77229">https://nvd.nist.gov/vuln/detail/CVE-2026-77229</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-145459 - Apple iOS and iPadOS [CVSS 7.0 | KEV]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-145459</link>
+<guid isPermaLink="false">CVE-2026-145459#kev</guid>
+<pubDate>Tue, 22 Dec 2026 19:44:13 +0000</pubDate>
+<category>KEV</category>
+<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-22</p><p><b>CVSS 3.1:</b> 7.0 HIGH<br/><code>CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H</code></p><p>The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-145459">https://www.cve.org/CVERecord?id=CVE-2026-145459</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145459">https://nvd.nist.gov/vuln/detail/CVE-2026-145459</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-138442 - ServiceNow ServiceNow AI Platform [CVSS 9.3 | KEV]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-138442</link>
+<guid isPermaLink="false">CVE-2026-138442#cvss+kev</guid>
+<pubDate>Tue, 22 Dec 2026 19:44:13 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-22</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-138442">https://www.cve.org/CVERecord?id=CVE-2026-138442</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138442">https://nvd.nist.gov/vuln/detail/CVE-2026-138442</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-132364 - Apple macOS [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-132364</link>
+<guid isPermaLink="false">CVE-2026-132364#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 19:44:13 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3. Mounting a malicious disk image may cause unexpected system termination.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-132364">https://www.cve.org/CVERecord?id=CVE-2026-132364</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132364">https://nvd.nist.gov/vuln/detail/CVE-2026-132364</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-132337 - Apple macOS [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-132337</link>
+<guid isPermaLink="false">CVE-2026-132337#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 19:44:13 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>An issue existed within the path validation logic for symlinks. This issue was addressed with improved path sanitization. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to break out of its sandbox.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-132337">https://www.cve.org/CVERecord?id=CVE-2026-132337</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132337">https://nvd.nist.gov/vuln/detail/CVE-2026-132337</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-132325 - Apple macOS [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-132325</link>
+<guid isPermaLink="false">CVE-2026-132325#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 19:44:13 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination or write kernel memory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-132325">https://www.cve.org/CVERecord?id=CVE-2026-132325</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132325">https://nvd.nist.gov/vuln/detail/CVE-2026-132325</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-107760 - Apache Software Foundation Apache NimBLE [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-107760</link>
+<guid isPermaLink="false">CVE-2026-107760#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 19:44:13 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>Out-of-bounds Read vulnerability in Apache NimBLE controller when processing received extended advertising PDUs. The controller did not check that the extended header length of a received extended advertising PDU covers all header fields indicated as present. A specially crafted PDU sent by a nearby unauthenticated device could cause the controller to read beyond the received data. When active scanning is used, some of those bytes could be transmitted over the air in a scan request. This issue requires extended advertising support to be enabled and the device to be scanning. This issue affects Apache NimBLE: through 1.10.0. Users are recommended to upgrade to version 1.11.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-107760">https://www.cve.org/CVERecord?id=CVE-2026-107760</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107760">https://nvd.nist.gov/vuln/detail/CVE-2026-107760</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-155101 - MongoDB Ops Manager [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-155101</link>
@@ -762,64 +819,6 @@
 <pubDate>Tue, 22 Dec 2026 04:44:57 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Affected by this issue is some unknown functionality of the file /cgi-bin/cstecgi.cgi of the component Web Management Interface. Executing a manipulation can lead to backdoor. The attack can be launched remotely. The exploit has been published and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156605">https://www.cve.org/CVERecord?id=CVE-2026-156605</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156605">https://nvd.nist.gov/vuln/detail/CVE-2026-156605</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156603 - TOTOLINK X6000R [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156603</link>
-<guid isPermaLink="false">CVE-2026-156603#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 03:44:12 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Affected is an unknown function of the file /usr/sbin/cloudupdate_check. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156603">https://www.cve.org/CVERecord?id=CVE-2026-156603</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156603">https://nvd.nist.gov/vuln/detail/CVE-2026-156603</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-157039 - ZONE Wallet Zone Wallet App [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157039</link>
-<guid isPermaLink="false">CVE-2026-157039#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 02:46:27 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The Zone Wallet App developed by ZONE Wallet has a Use of Weak Credentials vulnerability. Unauthenticated remote attackers can forge user identity credentials to replace a target user's biometric verification data, obtain a valid access token for that user and take over the account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157039">https://www.cve.org/CVERecord?id=CVE-2026-157039</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157039">https://nvd.nist.gov/vuln/detail/CVE-2026-157039</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-157037 - ZONE Wallet Zone Wallet App [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157037</link>
-<guid isPermaLink="false">CVE-2026-157037#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 02:46:27 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The Zone Wallet App developed by ZONE Wallet has a Missing Authorization vulnerability. Unauthenticated remote attackers can forge identity credentials and invoke functions not intended for them to change account binding information and take over accounts.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157037">https://www.cve.org/CVERecord?id=CVE-2026-157037</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157037">https://nvd.nist.gov/vuln/detail/CVE-2026-157037</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156840 - CardForest key-path [CVSS 6.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156840</link>
-<guid isPermaLink="false">CVE-2026-156840#poc</guid>
-<pubDate>Tue, 22 Dec 2026 02:46:27 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 6.3 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P</code></p><p>A vulnerability was identified in CardForest key-path up to 0.3.2. Affected is the function compiledGetValueFromFn of the file index.js. The manipulation of the argument pathString leads to code injection. The attack can be initiated remotely. The complexity of an attack is rather high. The exploitability is told to be difficult. The exploit is publicly available and might be used. Upgrading to version 0.4.0 is able to address this issue. The identifier of the patch is 422b677ab898d8ca2dff7378fd7aaf2092271177. Upgrading the affected component is advised.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/CXu0630/CVE-2026-156840_key-path_RCE_Proof-of-Concept">https://github.com/CXu0630/CVE-2026-156840_key-path_RCE_Proof-of-Concept</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156840">https://www.cve.org/CVERecord?id=CVE-2026-156840</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156840">https://nvd.nist.gov/vuln/detail/CVE-2026-156840</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156840.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156840.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-156781 - authlib joserfc [CVSS 9.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156781</link>
-<guid isPermaLink="false">CVE-2026-156781#cvss+poc</guid>
-<pubDate>Tue, 22 Dec 2026 02:46:27 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Authlib joserfc 1.7.7 before 1.8.0 contains an incomplete denylist in OctBinding.import_from_bytes() that accepts certificates and prefixed public keys as HMAC secrets. Unauthenticated attackers who know public key material passed to OctKey.import_key() or an oct JWK k value can forge HS256 tokens the application accepts.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-156781">https://github.com/googlesky/CVE-2026-156781</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156781">https://www.cve.org/CVERecord?id=CVE-2026-156781</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156781">https://nvd.nist.gov/vuln/detail/CVE-2026-156781</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156781.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156781.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-156554 - daptin daptin [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156554</link>
-<guid isPermaLink="false">CVE-2026-156554#cvss+poc</guid>
-<pubDate>Tue, 22 Dec 2026 02:46:27 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Daptin before 0.13.85 contains an authentication bypass vulnerability that allows unauthenticated attackers to impersonate administrators by writing to an exposed, unauthenticated Olric cache listener. Attackers can store forged jwt-prefixed tokens that CheckExtractedJWT() accepts without signature validation, or delete OTP and rate-limit keys to replay one-time codes.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-156554">https://github.com/googlesky/CVE-2026-156554</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156554">https://www.cve.org/CVERecord?id=CVE-2026-156554</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156554">https://nvd.nist.gov/vuln/detail/CVE-2026-156554</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156554.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156554.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156280 - rmalright TRCC [CVSS 4.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156280</link>
-<guid isPermaLink="false">CVE-2026-156280#poc</guid>
-<pubDate>Tue, 22 Dec 2026 02:46:27 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 4.8 MEDIUM<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:L/I:L/A:L/E:X/RL:X/RC:C</code></p><p>A security flaw has been discovered in rmalright TRCC 2.1.8.2. The impacted element is an unknown function of the component Web Background. Performing a manipulation results in os command injection. The attack requires a local approach. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Ard33/CVE-2026-156280">https://github.com/Ard33/CVE-2026-156280</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156280">https://www.cve.org/CVERecord?id=CVE-2026-156280</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156280">https://nvd.nist.gov/vuln/detail/CVE-2026-156280</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156280.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156280.json</a></p>]]></description>
 </item>
 </channel>
 </rss>

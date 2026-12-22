@@ -1,12 +1,312 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-22T18:41:47Z",
+ "generato": "2026-12-22T19:44:13Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-77229",
+   "primo_inserimento": "2026-12-22T19:44:13Z",
+   "storico": [
+    {
+     "data": "2026-12-22T19:44:13Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T19:44:13Z",
+   "pubblicata": "2026-12-22T19:39:33.045Z",
+   "descrizione": "Camunda 8.9.0 before 8.9.18 and 8.10.0-alpha4 through 8.10.0-alpha5 contain an insecure deserialization vulnerability in the Zeebe cluster transport, where Namespaces.BASIC registers Kryo's JavaSerializer for the map entry type returned by Guava's Maps.immutableEntry. JavaSerializer delegates to java.io.ObjectInputStream, which ignores Kryo's registration allowlist, so any object graph nested in a map entry key or value is reconstructed despite setRegistrationRequired(true) on the SWIM gossip, cluster event, unicast and Raft paths. Attackers able to reach the unauthenticated cluster ports can send a crafted message that deserializes arbitrary classes and, combined with a gadget chain such as the bundled Commons Collections 3.1-RC1 library, can lead to code execution as the broker service account.",
+   "titolo_cna": "Camunda 8 Insecure Deserialization via Cluster Transport Kryo JavaSerializer",
+   "cwe": [
+    "CWE-502"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "Camunda",
+   "prodotto": "Camunda 8",
+   "cvss": {
+    "punteggio": 9.2,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-77229",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-77229"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.2 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-77229#cvss",
+   "titolo": "CVE-2026-77229 - Camunda Camunda 8 [CVSS 9.2]"
+  },
+  {
+   "cve": "CVE-2026-145459",
+   "primo_inserimento": "2026-12-22T19:44:13Z",
+   "storico": [
+    {
+     "data": "2026-12-22T19:44:13Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "kev"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T19:44:13Z",
+   "pubblicata": "2026-12-21T20:46:03.450Z",
+   "descrizione": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
+   "assigner": "apple",
+   "vendor": "Apple",
+   "prodotto": "iOS and iPadOS",
+   "cvss": {
+    "punteggio": 7.0,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "severity": "HIGH",
+    "fonte": "CISA-ADP"
+   },
+   "kev": {
+    "dateAdded": "2026-12-22",
+    "dueDate": "2026-12-25",
+    "vendorProject": "Apple",
+    "product": "iOS and iPadOS",
+    "vulnerabilityName": "Apple iOS and iPadOS SQL Injection Vulnerability",
+    "knownRansomwareCampaignUse": "Unknown",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "shortDescription": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution."
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-145459",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+   ],
+   "motivi": [
+    "Presente nel CISA KEV dal 2026-12-22"
+   ],
+   "guid": "CVE-2026-145459#kev",
+   "titolo": "CVE-2026-145459 - Apple iOS and iPadOS [CVSS 7.0 | KEV]"
+  },
+  {
+   "cve": "CVE-2026-138442",
+   "primo_inserimento": "2026-12-19T10:56:34Z",
+   "storico": [
+    {
+     "data": "2026-12-19T10:56:34Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    },
+    {
+     "data": "2026-12-22T19:44:13Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio KEV"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "kev"
+   ],
+   "evento": "aggiornamento",
+   "aggiornato": "2026-12-22T19:44:13Z",
+   "pubblicata": "2026-12-17T19:46:43.482Z",
+   "descrizione": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
+   "titolo_cna": "Unauthenticated Sandbox Escape in ServiceNow AI Platform",
+   "cwe": [
+    "CWE-470"
+   ],
+   "assigner": "SN",
+   "vendor": "ServiceNow",
+   "prodotto": "ServiceNow AI Platform",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-138442",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.3 (>= 9.0, fonte CNA)",
+    "Presente nel CISA KEV dal 2026-12-22"
+   ],
+   "guid": "CVE-2026-138442#cvss+kev",
+   "titolo": "AGGIORNAMENTO: CVE-2026-138442 - ServiceNow ServiceNow AI Platform [CVSS 9.3 | KEV]",
+   "kev": {
+    "dateAdded": "2026-12-22",
+    "dueDate": "2026-12-25",
+    "vendorProject": "ServiceNow",
+    "product": "ServiceNow AI Platform",
+    "vulnerabilityName": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+    "knownRansomwareCampaignUse": "Unknown",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "shortDescription": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance."
+   }
+  },
+  {
+   "cve": "CVE-2026-132364",
+   "primo_inserimento": "2026-12-22T19:44:13Z",
+   "storico": [
+    {
+     "data": "2026-12-22T19:44:13Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T19:44:13Z",
+   "pubblicata": "2026-12-14T21:21:44.872Z",
+   "descrizione": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3. Mounting a malicious disk image may cause unexpected system termination.",
+   "assigner": "apple",
+   "vendor": "Apple",
+   "prodotto": "macOS",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-132364",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-132364"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-132364#cvss",
+   "titolo": "CVE-2026-132364 - Apple macOS [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-132337",
+   "primo_inserimento": "2026-12-22T19:44:13Z",
+   "storico": [
+    {
+     "data": "2026-12-22T19:44:13Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T19:44:13Z",
+   "pubblicata": "2026-12-14T21:21:42.252Z",
+   "descrizione": "An issue existed within the path validation logic for symlinks. This issue was addressed with improved path sanitization. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to break out of its sandbox.",
+   "assigner": "apple",
+   "vendor": "Apple",
+   "prodotto": "macOS",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-132337",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-132337"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.1 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-132337#cvss",
+   "titolo": "CVE-2026-132337 - Apple macOS [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-132325",
+   "primo_inserimento": "2026-12-22T19:44:13Z",
+   "storico": [
+    {
+     "data": "2026-12-22T19:44:13Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T19:44:13Z",
+   "pubblicata": "2026-12-14T21:21:41.088Z",
+   "descrizione": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination or write kernel memory.",
+   "assigner": "apple",
+   "vendor": "Apple",
+   "prodotto": "macOS",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-132325",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-132325"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-132325#cvss",
+   "titolo": "CVE-2026-132325 - Apple macOS [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-107760",
+   "primo_inserimento": "2026-12-22T19:44:13Z",
+   "storico": [
+    {
+     "data": "2026-12-22T19:44:13Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T19:44:13Z",
+   "pubblicata": "2026-12-22T11:34:35.629Z",
+   "descrizione": "Out-of-bounds Read vulnerability in Apache NimBLE controller when processing received extended advertising PDUs. The controller did not check that the extended header length of a received extended advertising PDU covers all header fields indicated as present. A specially crafted PDU sent by a nearby unauthenticated device could cause the controller to read beyond the received data. When active scanning is used, some of those bytes could be transmitted over the air in a scan request. This issue requires extended advertising support to be enabled and the device to be scanning. This issue affects Apache NimBLE: through 1.10.0. Users are recommended to upgrade to version 1.11.0, which fixes the issue.",
+   "titolo_cna": "Apache NimBLE: Out-of-bounds read in extended advertising PDU handling in NimBLE controller",
+   "cwe": [
+    "CWE-125"
+   ],
+   "assigner": "apache",
+   "vendor": "Apache Software Foundation",
+   "prodotto": "Apache NimBLE",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-107760",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-107760"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.1 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-107760#cvss",
+   "titolo": "CVE-2026-107760 - Apache Software Foundation Apache NimBLE [CVSS 9.1]"
+  },
   {
    "cve": "CVE-2026-155101",
    "primo_inserimento": "2026-12-22T18:41:47Z",
@@ -20751,47 +21051,6 @@
    "titolo": "CVE-2026-138673 - EticSoft Bilgi Teknolojileri Anonim Şirketi SanalPosPRO PrestaShop Payment Module [CVSS 9.8]"
   },
   {
-   "cve": "CVE-2026-138442",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-17T19:46:43.482Z",
-   "descrizione": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
-   "titolo_cna": "Unauthenticated Sandbox Escape in ServiceNow AI Platform",
-   "cwe": [
-    "CWE-470"
-   ],
-   "assigner": "SN",
-   "vendor": "ServiceNow",
-   "prodotto": "ServiceNow AI Platform",
-   "cvss": {
-    "punteggio": 9.3,
-    "versione": "4.0",
-    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-138442",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
-   ],
-   "motivi": [
-    "CVSS 4.0 9.3 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-138442#cvss",
-   "titolo": "CVE-2026-138442 - ServiceNow ServiceNow AI Platform [CVSS 9.3]"
-  },
-  {
    "cve": "CVE-2026-138351",
    "primo_inserimento": "2026-12-19T10:56:34Z",
    "storico": [
@@ -21575,290 +21834,6 @@
    ],
    "guid": "CVE-2026-132409#poc",
    "titolo": "CVE-2026-132409 - Apple HomeView Software [CVSS 7.8 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-131897",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-17T19:06:42.451Z",
-   "descrizione": "A command injection vulnerability exists in Tenable Security Center versions prior to 6.10.0 in the import of archive files. File names inside an uploaded archive are executed without proper escaping, allowing an authenticated, remote user with administrative privileges to execute arbitrary operating system commands as the Security Center service account.",
-   "titolo_cna": "Command Injection in Tenable Security Center",
-   "cwe": [
-    "CWE-78"
-   ],
-   "assigner": "tenable",
-   "vendor": "Tenable, Inc.",
-   "prodotto": "Security Center",
-   "cvss": {
-    "punteggio": 9.1,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-131897",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-131897"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.1 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-131897#cvss",
-   "titolo": "CVE-2026-131897 - Tenable, Inc. Security Center [CVSS 9.1]"
-  },
-  {
-   "cve": "CVE-2026-131664",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-08T17:56:09.239Z",
-   "descrizione": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
-   "titolo_cna": "Microsoft Exchange Online Remote Code Execution Vulnerability",
-   "cwe": [
-    "CWE-122"
-   ],
-   "assigner": "microsoft",
-   "vendor": "Microsoft",
-   "prodotto": "Microsoft Exchange Online",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-131664",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-131664"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-131664#cvss",
-   "titolo": "CVE-2026-131664 - Microsoft Microsoft Exchange Online [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-131524",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "aggiunta al KEV"
-    }
-   ],
-   "criteri": [
-    "cvss",
-    "kev",
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-16T16:22:30.168Z",
-   "descrizione": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device.",
-   "titolo_cna": "Cisco Secure Firewall Adaptive Security Appliance Software and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability",
-   "cwe": [
-    "CWE-122"
-   ],
-   "assigner": "cisco",
-   "vendor": "Cisco",
-   "prodotto": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
-   "cvss": {
-    "punteggio": 10.0,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "kev": {
-    "dateAdded": "2026-12-16",
-    "dueDate": "2026-12-19",
-    "vendorProject": "Cisco",
-    "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
-    "vulnerabilityName": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-    "knownRansomwareCampaignUse": "Unknown",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "shortDescription": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device."
-   },
-   "poc": [
-    {
-     "url": "https://github.com/pjcampbe11/asaftd-vpn-detection",
-     "descrizione": "Hunt and detection content for Cisco ASA/FTD VPN CVE-2026-131524 and the other 2026 ASA/FTD/FMC exploited bugs: KQL, SPL, CrowdStrike, SentinelOne, Sigma, read-only triage script.",
-     "stelle": 3
-    },
-    {
-     "url": "https://github.com/raikoit/CVE-2026-131524-cisco-asa-check",
-     "descrizione": "Check Cisco ASA / Firepower (FTD) remote-access VPNs for CVE-2026-131524 (CVSS 10.0, exploited). Read-only nmap-based scanner by Raiko IT.",
-     "stelle": 0
-    },
-    {
-     "url": "https://github.com/MrMusaaa/cve-2026-131524-recon",
-     "descrizione": "Defensive version, config exposure, log-gap & passive TLS/header auditor for Cisco Secure Firewall ASA & FTD (CVE-2026-131524). Authorized defensive use only.",
-     "stelle": 0
-    },
-    {
-     "url": "https://github.com/foxcornlab/cisco-asa-ftd-scanner",
-     "descrizione": "Detection-only per-CVE triage for Cisco ASA/FTD CVE-2026-131524 (CVSS 10.0, exploited, CISA KEV due 2026-12-19) plus SSL VPN siblings CVE-2026-131525/26/27/29. September builds close the 10.0 only; December builds close all five; affected hot fixes above the fixed number grade VULNERABLE.",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-131524",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-131524.json"
-   ],
-   "motivi": [
-    "CVSS 3.1 10.0 (>= 9.0, fonte CNA)",
-    "Presente nel CISA KEV dal 2026-12-16",
-    "PoC pubblica su GitHub (4 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-131524#cvss+kev+poc",
-   "titolo": "CVE-2026-131524 - Cisco Cisco Secure Firewall Adaptive Security Appliance (ASA) Software [CVSS 10.0 | KEV | PoC]"
-  },
-  {
-   "cve": "CVE-2026-130196",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-08T17:55:25.715Z",
-   "descrizione": "Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.",
-   "titolo_cna": "Microsoft Office SharePoint Remote Code Execution Vulnerability",
-   "cwe": [
-    "CWE-502"
-   ],
-   "assigner": "microsoft",
-   "vendor": "Microsoft",
-   "prodotto": "Microsoft SharePoint Server Subscription Edition",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-130196",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-130196"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-130196#cvss",
-   "titolo": "CVE-2026-130196 - Microsoft Microsoft SharePoint Server Subscription Edition [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-130098",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-08T17:54:55.901Z",
-   "descrizione": "Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
-   "titolo_cna": "Microsoft Office Visio Remote Code Execution Vulnerability",
-   "cwe": [
-    "CWE-416"
-   ],
-   "assigner": "microsoft",
-   "vendor": "Microsoft",
-   "prodotto": "Microsoft 365 Apps for Enterprise",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-130098",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-130098"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-130098#cvss",
-   "titolo": "CVE-2026-130098 - Microsoft Microsoft 365 Apps for Enterprise [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-130095",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-08T17:54:54.591Z",
-   "descrizione": "Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
-   "titolo_cna": "Microsoft Office Visio Remote Code Execution Vulnerability",
-   "cwe": [
-    "CWE-416"
-   ],
-   "assigner": "microsoft",
-   "vendor": "Microsoft",
-   "prodotto": "Microsoft 365 Apps for Enterprise",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-130095",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-130095"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-130095#cvss",
-   "titolo": "CVE-2026-130095 - Microsoft Microsoft 365 Apps for Enterprise [CVSS 9.8]"
   }
  ]
 }
