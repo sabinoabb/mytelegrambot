@@ -6,8 +6,88 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 22 Dec 2026 10:42:36 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 11:38:02 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-151466 - yii2-grid yii2-grid [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-151466</link>
+<guid isPermaLink="false">CVE-2026-151466#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L</code></p><p>yii2-grid is vulnerable to an unrestricted file upload in its export download endpoint. The endpoint has no access control, and its only integrity check is an HMAC signature that can be easily obtained: key defaults to a hard-coded value in the library, the request itself controls whether the export settings are covered by the signature, and a failed signature check returns an error message containing the correct signature. An unauthenticated remote attacker can submit a crafted export request that causes the PDF renderer to write a file to a chosen path. Writing a PHP file into the web root can lead to remote code execution. Maintainers of this project were notified early about this vulnerability, but did not respond with the details of the vulnerability or vulnerable version range. Only versions 3.1.8, 3.3.5 and 3.5.3 were tested and confirmed as vulnerable, other versions were not tested but might also be vulnerable.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151466">https://www.cve.org/CVERecord?id=CVE-2026-151466</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151466">https://nvd.nist.gov/vuln/detail/CVE-2026-151466</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-149109 - BookStack BookStack [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-149109</link>
+<guid isPermaLink="false">CVE-2026-149109#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>BookStack 0.28.0 before 26.12.1 contains an improper certificate validation vulnerability that allows man-in-the-middle attackers to supply malicious SAML2 IdP metadata because Saml2Service::getToolkit() fetches metadata without verifying TLS peer certificates. Attackers can inject their own X.509 signing certificate into the metadata and forge signed SAML assertions to log in as any user, including administrators.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149109">https://www.cve.org/CVERecord?id=CVE-2026-149109</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149109">https://nvd.nist.gov/vuln/detail/CVE-2026-149109</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-134857 - Red Hat Red Hat OpenShift AI (RHOAI) [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-134857</link>
+<guid isPermaLink="false">CVE-2026-134857#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>A flaw was found in trustyai-service-operator. Overly permissive role-based access control (RBAC) permissions and missing pod specification validation allow an authenticated user to achieve privilege escalation up to full cluster administrator access. By creating an evaluation job in any cluster namespace with arbitrary volume mounts and custom containers, an attacker can access sensitive data, including cluster secrets and cryptographic signing keys.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-134857">https://www.cve.org/CVERecord?id=CVE-2026-134857</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-134857">https://nvd.nist.gov/vuln/detail/CVE-2026-134857</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2021-48010 - yibn2008 find-process [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2021-48010</link>
+<guid isPermaLink="false">CVE-2021-48010#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>find-process 1.0.1 before 1.4.5 contains an OS command injection vulnerability in lib/find_process.js that allows attackers to execute shell commands through an unvalidated pid value. Attackers controlling the pid passed to find('pid', value) can inject shell metacharacters like semicolons, backticks or $() into the ps command to run commands with Node.js process privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2021-48010">https://www.cve.org/CVERecord?id=CVE-2021-48010</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2021-48010">https://nvd.nist.gov/vuln/detail/CVE-2021-48010</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2020-37293 - keymetrics vizion [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2020-37293</link>
+<guid isPermaLink="false">CVE-2020-37293#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Keymetrics vizion before 2.1.0 contains an OS command injection vulnerability in git.revert() that concatenates the revertTo() revision value into a git reset command. Attackers controlling the revision argument can inject shell metacharacters like semicolons, backticks, or $() to execute operating system commands with Node.js process privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2020-37293">https://www.cve.org/CVERecord?id=CVE-2020-37293</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2020-37293">https://nvd.nist.gov/vuln/detail/CVE-2020-37293</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2020-37292 - sh0ji git-tags-remote [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2020-37292</link>
+<guid isPermaLink="false">CVE-2020-37292#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>git-tags-remote before 1.0.4 contains an OS command injection vulnerability in the lsRemoteTags() helper that allows attackers to execute commands by supplying a crafted repository argument to get() or latest(). Attackers can include shell metacharacters such as semicolons, backticks, or $() in the repository string passed to child_process.exec() to run operating system commands with Node.js process privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2020-37292">https://www.cve.org/CVERecord?id=CVE-2020-37292</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2020-37292">https://nvd.nist.gov/vuln/detail/CVE-2020-37292</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2019-25789 - friedrith node-wifi [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2019-25789</link>
+<guid isPermaLink="false">CVE-2019-25789#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>node-wifi before 2.0.12 contains an OS command injection vulnerability that allows attackers to execute operating system commands by supplying crafted ssid or password values to connect() or deleteConnection(). Attackers can close the quoted argument in nmcli, networksetup or netsh command strings run via child_process.exec() and append shell metacharacters to execute commands with Node.js process privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2019-25789">https://www.cve.org/CVERecord?id=CVE-2019-25789</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2019-25789">https://nvd.nist.gov/vuln/detail/CVE-2019-25789</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2019-25788 - WardCunningham wiki-plugin-datalog [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2019-25788</link>
+<guid isPermaLink="false">CVE-2019-25788#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>wiki-plugin-datalog 0.1.0 before 0.1.6 contains an unauthenticated OS command injection vulnerability in the GET /plugin/datalog/curl route in server/server.js. Attackers can send a url parameter containing a single quote followed by shell commands to execute commands with the wiki server process privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2019-25788">https://www.cve.org/CVERecord?id=CVE-2019-25788</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2019-25788">https://nvd.nist.gov/vuln/detail/CVE-2019-25788</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2019-25787 - luoshaohua require-node [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2019-25787</link>
+<guid isPermaLink="false">CVE-2019-25787#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>require-node 1.1.5 before 1.3.4 and 2.0.0 before 2.0.4 contains a path traversal vulnerability in getModuleInstance() in index.js that allows unauthenticated attackers to load arbitrary modules. Attackers can send ../ sequences in the POST body module name to invoke exported functions with controlled arguments, executing commands as the Node.js process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2019-25787">https://www.cve.org/CVERecord?id=CVE-2019-25787</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2019-25787">https://nvd.nist.gov/vuln/detail/CVE-2019-25787</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2017-20293 - espadrine localeval [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2017-20293</link>
+<guid isPermaLink="false">CVE-2017-20293#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>localeval before 15.3.0 contains a sandbox escape vulnerability in localeval() and the child.js message handler that allows attackers supplying evaluated code to break out of vm.runInNewContext(). Attackers can reach the host Function constructor through this.constructor.constructor, obtain the process object, and load child_process to execute operating system commands with Node.js process privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2017-20293">https://www.cve.org/CVERecord?id=CVE-2017-20293</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2017-20293">https://nvd.nist.gov/vuln/detail/CVE-2017-20293</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-156833 - D-Link DIR-882 [CVSS 10.0]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-156833</link>
@@ -198,12 +278,12 @@
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The Zone Wallet App developed by ZONE Wallet has a Missing Authorization vulnerability. Unauthenticated remote attackers can forge identity credentials and invoke functions not intended for them to change account binding information and take over accounts.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157037">https://www.cve.org/CVERecord?id=CVE-2026-157037</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157037">https://nvd.nist.gov/vuln/detail/CVE-2026-157037</a></p>]]></description>
 </item>
 <item>
-<title>CVE-2026-156840 [PoC]</title>
+<title>CVE-2026-156840 - CardForest key-path [CVSS 6.3 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-156840</link>
 <guid isPermaLink="false">CVE-2026-156840#poc</guid>
 <pubDate>Tue, 22 Dec 2026 02:46:27 +0000</pubDate>
 <category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/CXu0630/CVE-2026-156840_key-path_RCE_Proof-of-Concept">https://github.com/CXu0630/CVE-2026-156840_key-path_RCE_Proof-of-Concept</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156840">https://www.cve.org/CVERecord?id=CVE-2026-156840</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156840">https://nvd.nist.gov/vuln/detail/CVE-2026-156840</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156840.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156840.json</a></p>]]></description>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 6.3 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P</code></p><p>A vulnerability was identified in CardForest key-path up to 0.3.2. Affected is the function compiledGetValueFromFn of the file index.js. The manipulation of the argument pathString leads to code injection. The attack can be initiated remotely. The complexity of an attack is rather high. The exploitability is told to be difficult. The exploit is publicly available and might be used. Upgrading to version 0.4.0 is able to address this issue. The identifier of the patch is 422b677ab898d8ca2dff7378fd7aaf2092271177. Upgrading the affected component is advised.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/CXu0630/CVE-2026-156840_key-path_RCE_Proof-of-Concept">https://github.com/CXu0630/CVE-2026-156840_key-path_RCE_Proof-of-Concept</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156840">https://www.cve.org/CVERecord?id=CVE-2026-156840</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156840">https://nvd.nist.gov/vuln/detail/CVE-2026-156840</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156840.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156840.json</a></p>]]></description>
 </item>
 <item>
 <title>AGGIORNAMENTO: CVE-2026-156781 - authlib joserfc [CVSS 9.1 | PoC]</title>
@@ -742,86 +822,6 @@
 <pubDate>Mon, 21 Dec 2026 18:39:52 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The WooCommerce Live Preview WordPress plugin before 3.0.0 does not validate the type or extension of uploaded files before writing them to a publicly accessible directory, allowing unauthenticated users to upload arbitrary files, including PHP ones, and run code on the server. On hosts that prevent PHP execution in the uploads directory, the same flaw still allows arbitrary HTML and SVG files to be hosted on the site, leading to stored XSS.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-87751">https://www.cve.org/CVERecord?id=CVE-2026-87751</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-87751">https://nvd.nist.gov/vuln/detail/CVE-2026-87751</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-86704 - PasswordFree [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-86704</link>
-<guid isPermaLink="false">CVE-2026-86704#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 18:39:52 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The PasswordFree WordPress plugin before 1.1.8 does not correctly verify the login code on one of its REST routes, allowing unauthenticated attackers to obtain a session for any user of the site, including administrators.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-86704">https://www.cve.org/CVERecord?id=CVE-2026-86704</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-86704">https://nvd.nist.gov/vuln/detail/CVE-2026-86704</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155390 - ShaneIsrael fireshare [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155390</link>
-<guid isPermaLink="false">CVE-2026-155390#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 18:39:52 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:L</code></p><p>Fireshare facilitates self-hosted media and link sharing. Prior to version 1.7.9, an SSRF vulnerability where logged-in people can direct the server to send GET requests to arbitrary IP addresses or websites and even obtain the info downloaded through a separate API call, causing undesired information leaks and actions by malicious actors. If LDAP is not enabled, admin privilege is required to exploit this vulnerability. If LDAP is enabled with LDAP_ADMIN_GROUP properly set, then both non-admins and admins can exploit this vulnerability. This issue has been patched in version 1.7.9.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155390">https://www.cve.org/CVERecord?id=CVE-2026-155390</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155390">https://nvd.nist.gov/vuln/detail/CVE-2026-155390</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155389 - ShaneIsrael fireshare [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155389</link>
-<guid isPermaLink="false">CVE-2026-155389#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 18:39:52 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Fireshare facilitates self-hosted media and link sharing. Prior to version 1.7.8, an unauthenticated LDAP Injection in app/server/fireshare/auth.py for the username field, allowing authentication bypass and directory enumeration. This issue has been patched in version 1.7.8.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155389">https://www.cve.org/CVERecord?id=CVE-2026-155389</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155389">https://nvd.nist.gov/vuln/detail/CVE-2026-155389</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-150277 - dedicatedcode reitti [CVSS 9.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-150277</link>
-<guid isPermaLink="false">CVE-2026-150277#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 18:39:52 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H</code></p><p>Reitti is a personal location tracking and analysis application. Reitti allows users to create custom map styles. Prior to version 5.8.0, two independent flaws combine into a complete attack chain. First, missing authorization check on the `shared` parameter.`MapStylesSettingsController.buildFromParams()` reads `shared` directly from request parameters and does not check the caller's role. An ordinary `ROLE_USER` can create a style with `shared=TRUE`. Second, style names cause stored XSS. `MapStyleControllerAdvice` serializes all styles to JSON, and six templates write that JSON into a `&lt;script&gt;` block using the unescaped Thymeleaf expression `/*[(${mapStylesJson})]*/`. A style name containing `&lt;/script&gt;&lt;script&gt;...&lt;/script&gt;` closes the script block and executes arbitrary JavaScript. Because `findAll()` returns shared styles to all users, an ordinary user can plant persistent script that executes in other users' sessions, including administrators'. The attacker does not need to send a link or lure the victim into clicking an attacker-controlled link; the victim only needs to use Reitti normally. Version 5.8.0 patches the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150277">https://www.cve.org/CVERecord?id=CVE-2026-150277</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150277">https://nvd.nist.gov/vuln/detail/CVE-2026-150277</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156789 - Hacker-Valley-Media Interceptor [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156789</link>
-<guid isPermaLink="false">CVE-2026-156789#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 17:35:53 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>Interceptor before 2.1.2 contains a missing origin validation vulnerability in startWsServer that allows remote attackers to control the browser extension by connecting to daemon WebSocket port 19222 without Origin checks or credentials. Attackers can lure users to a malicious web page, or reach the port from the local network before 1.0.3, to send evaluate, cookies_get and screenshot actions to run script in tabs and read cookies and page content.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156789">https://www.cve.org/CVERecord?id=CVE-2026-156789</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156789">https://nvd.nist.gov/vuln/detail/CVE-2026-156789</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154685 - joomcoder.com JoomCCK extension for Joomla [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154685</link>
-<guid isPermaLink="false">CVE-2026-154685#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 17:35:53 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Joomla Extension - joomcoder.com - Privilege escalation through user group selection in Register field in JoomCCK extension 1.0-6.4.4 - The Register field of the Extended version accepted the user group of a new account from the request, allowing unauthenticated users to register an account in any user group, including Super Users, on sites that use the field in a form. The issue is fixed in version 6.4.5.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154685">https://www.cve.org/CVERecord?id=CVE-2026-154685</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154685">https://nvd.nist.gov/vuln/detail/CVE-2026-154685</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154684 - joomcoder.com JoomCCK extension for Joomla [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154684</link>
-<guid isPermaLink="false">CVE-2026-154684#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 17:35:53 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Joomla Extension - joomcoder.com - Unauthenticated SQL injection in Multi-level select and Geo fields in JoomCCK extension 1.0-6.4.4 - Methods of the Multi-level select field and the Geo field of the Extended version could be called through the field AJAX endpoints without a permission check and used request values in database queries without proper escaping, allowing unauthenticated users to inject SQL. The issue is fixed in version 6.4.5.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154684">https://www.cve.org/CVERecord?id=CVE-2026-154684</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154684">https://nvd.nist.gov/vuln/detail/CVE-2026-154684</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154683 - joomcoder.com JoomCCK extension for Joomla [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154683</link>
-<guid isPermaLink="false">CVE-2026-154683#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 17:35:53 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Joomla Extension - joomcoder.com - Unauthenticated OS command injection in Audio field in JoomCCK extension 1.0-6.4.4 - The file conversion method of the Audio field could be called through the field AJAX endpoints without a permission check and passed a file name to the shell without escaping, allowing unauthenticated users to execute operating system commands. The issue is fixed in version 6.4.5.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154683">https://www.cve.org/CVERecord?id=CVE-2026-154683</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154683">https://nvd.nist.gov/vuln/detail/CVE-2026-154683</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154392 - Sonatype Nexus Repository 3 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154392</link>
-<guid isPermaLink="false">CVE-2026-154392#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 17:35:53 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Nexus Repository 3 does not properly invalidate format-specific bearer tokens when a local user account is deleted. If an account with the same user ID is created later, a token issued for the deleted account can authenticate as the new account and gain its privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154392">https://www.cve.org/CVERecord?id=CVE-2026-154392</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154392">https://nvd.nist.gov/vuln/detail/CVE-2026-154392</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-136466 - HP Inc. HP Advance AC Prints &amp; Scan [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-136466</link>
-<guid isPermaLink="false">CVE-2026-136466#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 16:41:06 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N</code></p><p>HP has identified potential security vulnerabilities in the HP advance software that may enable elevation of privilege, denial of service, information disclosure and/or remote code execution, under certain conditions, impacting the HP Advance server hosting the software.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-136466">https://www.cve.org/CVERecord?id=CVE-2026-136466</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136466">https://nvd.nist.gov/vuln/detail/CVE-2026-136466</a></p>]]></description>
 </item>
 </channel>
 </rss>
