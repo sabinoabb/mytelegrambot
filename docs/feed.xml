@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 22 Dec 2026 21:29:11 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 22:12:25 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-113805 - Cloud Inventory Nextworld ScanWorkX [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-113805</link>
+<guid isPermaLink="false">CVE-2026-113805#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 22:12:25 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Deserialization of untrusted data in the LabelArchive handler (AXInterface.LabelArchive.StringToObject) in Nextworld ScanWorkX 7.13.0.1 on Windows allows an unauthenticated remote attacker to execute arbitrary code in the context of the ScanWorkX service account via a crafted length-prefixed XML request to TCP port 20001 containing a base64-encoded .NET BinaryFormatter payload in the LabelArchive element, which is deserialized with no type restriction.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-113805">https://www.cve.org/CVERecord?id=CVE-2026-113805</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-113805">https://nvd.nist.gov/vuln/detail/CVE-2026-113805</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-146670 - Evidian Web Access Manager [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-146670</link>
@@ -809,15 +817,6 @@
 <pubDate>Tue, 22 Dec 2026 07:59:21 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ManoelVictorD/sessao-com-prazo-mcp">https://github.com/ManoelVictorD/sessao-com-prazo-mcp</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59490">https://www.cve.org/CVERecord?id=CVE-2026-59490</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59490">https://nvd.nist.gov/vuln/detail/CVE-2026-59490</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59490.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59490.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-157031 - joeferner redis-commander [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157031</link>
-<guid isPermaLink="false">CVE-2026-157031#cvss+poc</guid>
-<pubDate>Tue, 22 Dec 2026 07:59:21 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Redis-commander 0.7.0 before 1.0.2 contains a missing authentication vulnerability in createApp() that disables authentication when only SSO JWT sign-in is configured without static HTTP Basic credentials. Unauthenticated attackers can call API v3 and legacy routes directly or obtain session tokens via /api/v3/auth/sso or empty-credential signin to read, modify, delete keys and run Redis commands.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-157031">https://github.com/googlesky/CVE-2026-157031</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157031">https://www.cve.org/CVERecord?id=CVE-2026-157031</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157031">https://nvd.nist.gov/vuln/detail/CVE-2026-157031</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157031.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157031.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
