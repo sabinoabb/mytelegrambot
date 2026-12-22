@@ -6,8 +6,205 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 22 Dec 2026 13:55:07 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 14:44:35 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-67467 - NVIDIA Dynamo [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-67467</link>
+<guid isPermaLink="false">CVE-2026-67467#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>NVIDIA Dynamo for Linux contains a vulnerability where an unauthenticated network attacker could cause deserialization of untrusted data. A successful exploit of this vulnerability might lead to code execution, data tampering, denial of service, and information disclosure.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-67467">https://www.cve.org/CVERecord?id=CVE-2026-67467</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-67467">https://nvd.nist.gov/vuln/detail/CVE-2026-67467</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-47607 - NVIDIA UFM Enterprise - GA [CVSS 9.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-47607</link>
+<guid isPermaLink="false">CVE-2026-47607#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.0 CRITICAL<br/><code>CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>NVIDIA UFM Enterprise for InfiniBand platforms contains a vulnerability in the SHARP_AM component, where a user on the compute node could cause a stack-based buffer overflow by sending crafted messages. A successful exploit of this vulnerability might lead to code execution.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-47607">https://www.cve.org/CVERecord?id=CVE-2026-47607</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-47607">https://nvd.nist.gov/vuln/detail/CVE-2026-47607</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157866 - LibVNC LibVNCServer [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157866</link>
+<guid isPermaLink="false">CVE-2026-157866#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>LibVNCServer through 0.9.15 contains a heap-based buffer overflow in the Tight encoder that allows connected VNC clients to read and write past buffer bounds via an inconsistent pixel format. Attackers can send SetPixelFormat with 8 or 16 bits per pixel and depth 24, select Tight or TightPNG encoding, and request framebuffer updates to leak heap memory, crash the server, or execute code.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157866">https://www.cve.org/CVERecord?id=CVE-2026-157866</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157866">https://nvd.nist.gov/vuln/detail/CVE-2026-157866</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157312 - Proxmox Server Solutions GmbH spiceterm [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157312</link>
+<guid isPermaLink="false">CVE-2026-157312#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Proxmox VE spiceterm before 3.4.3 contains an integer overflow in init_spiceterm() that allows users with VM.Console permission to overflow the heap by sending unclamped terminal dimensions. Attackers can send a crafted VD_AGENT_MONITORS_CONFIG message over a SPICE console to wrap the cell buffer size and execute commands as root on the host.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157312">https://www.cve.org/CVERecord?id=CVE-2026-157312</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157312">https://nvd.nist.gov/vuln/detail/CVE-2026-157312</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157311 - Proxmox Server Solutions GmbH spiceterm [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157311</link>
+<guid isPermaLink="false">CVE-2026-157311#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:H</code></p><p>Proxmox VE spiceterm before 3.4.3 contains an out-of-bounds write vulnerability in its CSI escape sequence parser that allows guest or console users to corrupt heap memory via unbounded parameters. Attackers can print crafted DCH or ICH escape sequences to a VM or container console to read and write heap memory of the root-owned spiceterm process, crashing or corrupting it.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157311">https://www.cve.org/CVERecord?id=CVE-2026-157311</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157311">https://nvd.nist.gov/vuln/detail/CVE-2026-157311</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157310 - Proxmox Server Solutions GmbH vncterm [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157310</link>
+<guid isPermaLink="false">CVE-2026-157310#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:H</code></p><p>Proxmox VE vncterm before 1.9.3 contains an out-of-bounds write vulnerability in its CSI escape sequence parser that allows guest or console users to corrupt heap memory by sending unbounded parameters. Attackers can print crafted DCH or ICH escape sequences to a VM or container console to read and write heap memory of the root vncterm process, crashing or corrupting it.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157310">https://www.cve.org/CVERecord?id=CVE-2026-157310</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157310">https://nvd.nist.gov/vuln/detail/CVE-2026-157310</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157298 - Axigen Axigen Mail Server [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157298</link>
+<guid isPermaLink="false">CVE-2026-157298#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Axigen Mail Server before 10.6.43 and 10.7.6 contains a weak pseudo-random number generator vulnerability that exposes generator output used for security tokens to unauthenticated clients. Remote unauthenticated attackers can observe the exposed output to predict future password recovery tokens and take over accounts with a recovery method configured.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157298">https://www.cve.org/CVERecord?id=CVE-2026-157298</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157298">https://nvd.nist.gov/vuln/detail/CVE-2026-157298</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157283 - doobidoo mcp-memory-service [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157283</link>
+<guid isPermaLink="false">CVE-2026-157283#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>mcp-memory-service before 13.6.0 contains a stored cross-site scripting vulnerability in the web dashboard app.js, where showDocumentChunks() and viewDocumentMemory() insert page labels without encoding. Attackers with write access to the memory store can save memories with HTML in page labels to execute script when users open document views, exposing API keys or OAuth tokens in localStorage.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157283">https://www.cve.org/CVERecord?id=CVE-2026-157283</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157283">https://nvd.nist.gov/vuln/detail/CVE-2026-157283</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157281 - doobidoo mcp-memory-service [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157281</link>
+<guid isPermaLink="false">CVE-2026-157281#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>mcp-memory-service 8.5.7 before 12.1.1 contains a stored cross-site scripting vulnerability in the web dashboard app.js that inserts memory tags and types without encoding. Attackers with write access to the memory store can save memories with HTML-laden tags that execute script in Tag Management or Analytics views, exposing API keys or OAuth tokens in localStorage.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157281">https://www.cve.org/CVERecord?id=CVE-2026-157281</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157281">https://nvd.nist.gov/vuln/detail/CVE-2026-157281</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157280 - doobidoo mcp-memory-service [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157280</link>
+<guid isPermaLink="false">CVE-2026-157280#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>mcp-memory-service 7.2.1 before 12.1.0 contains a stored cross-site scripting vulnerability in the web dashboard app.js because escapeHtml() does not encode quote characters. Attackers with memory store write access can save tags that break out of data-tag attributes and inject event handlers, stealing API keys or OAuth tokens from localStorage.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157280">https://www.cve.org/CVERecord?id=CVE-2026-157280</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157280">https://nvd.nist.gov/vuln/detail/CVE-2026-157280</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157279 - doobidoo mcp-memory-service [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157279</link>
+<guid isPermaLink="false">CVE-2026-157279#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L</code></p><p>mcp-memory-service before 11.15.0 contains a missing authentication vulnerability in the mcp-memory-server streamable HTTP entry point that ignores configured API key or OAuth settings. When bound to a non-loopback address via MCP_HTTP_HOST, unauthenticated network attackers can call store_memory, retrieve_memory, list_memories and delete_memory to read, plant and delete memories.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157279">https://www.cve.org/CVERecord?id=CVE-2026-157279</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157279">https://nvd.nist.gov/vuln/detail/CVE-2026-157279</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157278 - doobidoo mcp-memory-service [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157278</link>
+<guid isPermaLink="false">CVE-2026-157278#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L</code></p><p>mcp-memory-service 5.0.4 before 13.0.0 contains a use of default credentials vulnerability in tools/docker/docker-compose.http.yml that sets MCP_API_KEY to a documented placeholder value. Unauthenticated network attackers can present the documented key to the HTTP API exposed on port 8000 to read, modify, and delete stored memories.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157278">https://www.cve.org/CVERecord?id=CVE-2026-157278</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157278">https://nvd.nist.gov/vuln/detail/CVE-2026-157278</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157277 - doobidoo mcp-memory-service [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157277</link>
+<guid isPermaLink="false">CVE-2026-157277#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L</code></p><p>mcp-memory-service before 11.11.0 contains a missing authentication vulnerability in _handle_client_credentials_grant() that issues read-write tokens to any registered confidential client without the owner's API key. Unauthenticated attackers can register a client_credentials client via /oauth/register when MCP_DCR_REGISTRATION_KEY is unset, then obtain tokens to read, modify and delete stored memories.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157277">https://www.cve.org/CVERecord?id=CVE-2026-157277</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157277">https://nvd.nist.gov/vuln/detail/CVE-2026-157277</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157276 - doobidoo mcp-memory-service [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157276</link>
+<guid isPermaLink="false">CVE-2026-157276#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L</code></p><p>mcp-memory-service before 11.11.0 contains a missing authentication vulnerability in the SSE transport started by run_sse() that serves /sse and /messages/ without API key or OAuth checks. When MCP_SSE_HOST binds to a non-loopback address, unauthenticated network attackers can call every MCP tool, including memory_harvest and memory_ingest, to read, store, delete memories and read host files.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157276">https://www.cve.org/CVERecord?id=CVE-2026-157276</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157276">https://nvd.nist.gov/vuln/detail/CVE-2026-157276</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157275 - doobidoo mcp-memory-service [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157275</link>
+<guid isPermaLink="false">CVE-2026-157275#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L</code></p><p>mcp-memory-service 10.20.0 before 11.8.2 contains an incorrect authorization vulnerability in _handle_client_credentials_grant() that issues read write tokens without validating client grant types. Unauthenticated attackers can register a client via open Dynamic Client Registration, exchange its credentials for a bearer token, and read, modify, or delete stored memories.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157275">https://www.cve.org/CVERecord?id=CVE-2026-157275</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157275">https://nvd.nist.gov/vuln/detail/CVE-2026-157275</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157272 - cms-sw cmssw [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157272</link>
+<guid isPermaLink="false">CVE-2026-157272#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>CMSSW through CMSSW_20_0_0_patch2 contains an OS command injection vulnerability in the ECAL CondDB web application's plot.php via the run parameter. Unauthenticated attackers can inject shell metacharacters that reach popen() through get_rootplot_handle() unquoted, executing commands with web server privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157272">https://www.cve.org/CVERecord?id=CVE-2026-157272</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157272">https://nvd.nist.gov/vuln/detail/CVE-2026-157272</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157075 [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157075</link>
+<guid isPermaLink="false">CVE-2026-157075#poc</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/xiaobai718-ab/CVE-2026-157075">https://github.com/xiaobai718-ab/CVE-2026-157075</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157075">https://www.cve.org/CVERecord?id=CVE-2026-157075</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157075">https://nvd.nist.gov/vuln/detail/CVE-2026-157075</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157075.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157075.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-157032 - OpenSignLabs OpenSign [CVSS 9.3 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157032</link>
+<guid isPermaLink="false">CVE-2026-157032#cvss+poc</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>OpenSign before 3.3.1 contains an improper restriction of excessive authentication attempts vulnerability in the AuthLoginAsMail cloud function that allows unauthenticated attackers to obtain session tokens. Attackers who know a victim's email can request an OTP via SendOTPMailV1 and brute-force the 4-digit code to take over any account, including administrators.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-157032">https://github.com/googlesky/CVE-2026-157032</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157032">https://www.cve.org/CVERecord?id=CVE-2026-157032</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157032">https://nvd.nist.gov/vuln/detail/CVE-2026-157032</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157032.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157032.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156901 - GL.iNet GL-MT3000 [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156901</link>
+<guid isPermaLink="false">CVE-2026-156901#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200, GL-X3000, GL-XE3000, GL-AXT1800, GL-X2000, GL-MT2500, GL-MT2500A, GL-A1300, GL-X300B, GL-AR750, GL-AR300M, GL-AR300M16, GL-E750, GL-E750V2, GL-MT300N-V2, GL-XE300, GL-AR750S-EXT, GL-B1300, GL-MT1300, GL-X750, GL-AP1300, RM1, RM1V2, RM10, RM10RC, RM1PE, RM4PE and RMQ1. This issue affects the function commands.astrowarp.virtual_ip_info of the file cloud/astrowarp.lua of the component AstroWarp. This manipulation causes os command injection. It is possible to initiate the attack remotely. The exploit has been made available to the public and could be used for attacks. The affected component should be upgraded. The vendor was contacted early about this disclosure.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156901">https://www.cve.org/CVERecord?id=CVE-2026-156901</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156901">https://nvd.nist.gov/vuln/detail/CVE-2026-156901</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-152556 - Ahmad Majestic Support [CVSS 4.3 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-152556</link>
+<guid isPermaLink="false">CVE-2026-152556#poc</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 4.3 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N</code></p><p>Missing Authorization vulnerability in Ahmad Majestic Support majestic-support allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Majestic Support: from n/a before 1.2.8.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/0xZep0/CVE-2026-152556">https://github.com/0xZep0/CVE-2026-152556</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152556">https://www.cve.org/CVERecord?id=CVE-2026-152556</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152556">https://nvd.nist.gov/vuln/detail/CVE-2026-152556</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-152556.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-152556.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-138046 - Apache Software Foundation Apache Tomcat [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-138046</link>
+<guid isPermaLink="false">CVE-2026-138046#cvss+poc</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Authentication bypass using an alternate path or channel vulnerability in Apache Tomcat processing requests with a trailing slash on WebDAV PUT/DELETE/PROPPATCH bypasses exact-path and extension constraints. This issue affects Apache Tomcat: from 11.0.1 through 11.0.29, from 10.1.32 through 10.1.62, from 9.0.97 through 9.0.124. Users are recommended to upgrade to version 11.0.30, 10.1.63, 9.0.125, which fix the issue.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Xeyalm/CVE-2026-138046">https://github.com/Xeyalm/CVE-2026-138046</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-138046">https://www.cve.org/CVERecord?id=CVE-2026-138046</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138046">https://nvd.nist.gov/vuln/detail/CVE-2026-138046</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138046.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138046.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-136453 - browser-use browser-use [CVSS 7.1 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-136453</link>
+<guid isPermaLink="false">CVE-2026-136453#poc</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 7.1 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N</code></p><p>browser-use before 1.0.0 contains an allowlist bypass vulnerability in the SecurityWatchdog's _is_url_match function that allows attackers to bypass domain restrictions by exploiting a raw-string startswith() comparison instead of parsed hostname validation. Attackers can craft URLs using userinfo injection or domain prefix confusion (e.g. example.com@attacker.com or example.com.attacker.com) to redirect an LLM-controlled navigation to an arbitrary host, exfiltrating sensitive data such as secrets embedded in the URL to an attacker-controlled endpoint.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/pr0metheusunbound/url-allowlist-check">https://github.com/pr0metheusunbound/url-allowlist-check</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-136453">https://www.cve.org/CVERecord?id=CVE-2026-136453</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136453">https://nvd.nist.gov/vuln/detail/CVE-2026-136453</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-136453.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-136453.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2025-65015 - authlib joserfc [CVSS 9.2 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2025-65015</link>
+<guid isPermaLink="false">CVE-2025-65015#cvss+poc</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H</code></p><p>joserfc is a Python library that provides an implementation of several JSON Object Signing and Encryption (JOSE) standards. In versions from 1.3.3 to before 1.3.5 and from 1.4.0 to before 1.4.2, the ExceededSizeError exception messages are embedded with non-decoded JWT token parts and may cause Python logging to record an arbitrarily large, forged JWT payload. In situations where a misconfigured — or entirely absent — production-grade web server sits in front of a Python web application, an attacker may be able to send arbitrarily large bearer tokens in the HTTP request headers. When this occurs, Python logging or diagnostic tools (e.g., Sentry) may end up processing extremely large log messages containing the full JWT header during the joserfc.jwt.decode() operation. The same behavior also appears when validating claims and signature payload sizes, as the library raises joserfc.errors.ExceededSizeError() with the full payload embedded in the exception message. Since the payload is already fully loaded into memory at this stage, the library cannot prevent or reject it. This issue has been patched in versions 1.3.5 and 1.4.2.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/mahdirakizadeh/CVE-2025-65015">https://github.com/mahdirakizadeh/CVE-2025-65015</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-65015">https://www.cve.org/CVERecord?id=CVE-2025-65015</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-65015">https://nvd.nist.gov/vuln/detail/CVE-2025-65015</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-65015.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-65015.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2025-46337 - ADOdb ADOdb [CVSS 10.0 | KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2025-46337</link>
+<guid isPermaLink="false">CVE-2025-46337#cvss+kev+poc</guid>
+<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-16; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:L</code></p><p>ADOdb is a PHP database class library that provides abstractions for performing queries and managing databases. Prior to version 5.22.9, improper escaping of a query parameter may allow an attacker to execute arbitrary SQL statements when the code using ADOdb connects to a PostgreSQL database and calls pg_insert_id() with user-supplied data. This issue has been patched in version 5.22.9.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/mahdirakizadeh/CVE-2025-46337">https://github.com/mahdirakizadeh/CVE-2025-46337</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-46337">https://www.cve.org/CVERecord?id=CVE-2025-46337</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-46337">https://nvd.nist.gov/vuln/detail/CVE-2025-46337</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-46337.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-46337.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-156898 - GL.iNet GL-MT3000 [CVSS 9.0]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-156898</link>
@@ -300,14 +497,6 @@
 <pubDate>Tue, 22 Dec 2026 04:44:57 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Affected by this issue is some unknown functionality of the file /cgi-bin/cstecgi.cgi of the component Web Management Interface. Executing a manipulation can lead to backdoor. The attack can be launched remotely. The exploit has been published and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156605">https://www.cve.org/CVERecord?id=CVE-2026-156605</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156605">https://nvd.nist.gov/vuln/detail/CVE-2026-156605</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-157032 - OpenSignLabs OpenSign [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157032</link>
-<guid isPermaLink="false">CVE-2026-157032#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 03:44:12 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>OpenSign before 3.3.1 contains an improper restriction of excessive authentication attempts vulnerability in the AuthLoginAsMail cloud function that allows unauthenticated attackers to obtain session tokens. Attackers who know a victim's email can request an OTP via SendOTPMailV1 and brute-force the 4-digit code to take over any account, including administrators.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157032">https://www.cve.org/CVERecord?id=CVE-2026-157032</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157032">https://nvd.nist.gov/vuln/detail/CVE-2026-157032</a></p>]]></description>
 </item>
 <item>
 <title>CVE-2026-156603 - TOTOLINK X6000R [CVSS 10.0]</title>
@@ -635,192 +824,6 @@
 <category>CVSS</category>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Incorrect Authorization vulnerability in Apache IoTDB MCP Server. This issue affects Apache IoTDB MCP Server: from 0.3.0 before 0.4.0. Users are recommended to upgrade to version 0.4.0, which fixes the issue.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ManoelVictorD/somente-leitura-mcp">https://github.com/ManoelVictorD/somente-leitura-mcp</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154815">https://www.cve.org/CVERecord?id=CVE-2026-154815</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154815">https://nvd.nist.gov/vuln/detail/CVE-2026-154815</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154815.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154815.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154311 - Gitea Gitea [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154311</link>
-<guid isPermaLink="false">CVE-2026-154311#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 22:33:55 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:H</code></p><p>The partial refresh of the Gitea Actions run list accepted any number of run IDs from the client, repeats included, and re-validated and rendered the jobs of a run once per entry. Against a public repository with a pending workflow run that has many jobs, which any user who can commit a workflow file to a public repository can set up, an anonymous visitor could make the server spend about a minute of CPU time with one small request and slow down other requests. The impact is limited to availability. The refresh now accepts at most one page of run IDs and handles each run once.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154311">https://www.cve.org/CVERecord?id=CVE-2026-154311</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154311">https://nvd.nist.gov/vuln/detail/CVE-2026-154311</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-152738 - WebPros Sitejet Builder for cPanel [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-152738</link>
-<guid isPermaLink="false">CVE-2026-152738#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 22:33:55 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Argument injection in Sitejet Builder for cPanel before 4.15.6 allows remote attackers to execute arbitrary commands as the hosting account user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152738">https://www.cve.org/CVERecord?id=CVE-2026-152738</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152738">https://nvd.nist.gov/vuln/detail/CVE-2026-152738</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-152179 - Gitea Gitea [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-152179</link>
-<guid isPermaLink="false">CVE-2026-152179#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 22:33:55 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>The Debian package parser read every control.tar member of an uploaded package, gave each one its own decompression limit, and kept every decompressor allocated until parsing finished. A user who can upload Debian packages, which by default includes any user for their own namespace, could send one small package with many repeated control.tar members and make the server hold gigabytes of memory, which can get the Gitea process killed and the service interrupted for all users. The parsing happens before size limits and quotas are checked. The parser is replaced by an in-tree ar reader that stops after the first control.tar member.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152179">https://www.cve.org/CVERecord?id=CVE-2026-152179</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152179">https://nvd.nist.gov/vuln/detail/CVE-2026-152179</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-150752 - Apache Software Foundation Apache Jena Fuseki [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-150752</link>
-<guid isPermaLink="false">CVE-2026-150752#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 22:33:55 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>A vulnerability in Apache Jena Fuseki allows SERVICE operations to bypass restrictions on administration operations. This issue affects Apache Jena Fuseki: through 6.3.0. Users are recommended to upgrade to version 6.4.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150752">https://www.cve.org/CVERecord?id=CVE-2026-150752</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150752">https://nvd.nist.gov/vuln/detail/CVE-2026-150752</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-150532 - Apache Software Foundation Apache Traffic Server [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-150532</link>
-<guid isPermaLink="false">CVE-2026-150532#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 22:33:55 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Apache Traffic Server's prefetch plugin, with --cmcd-nor enabled, writes past a stack buffer when a client sends a CMCD nor value of a single quote. This issue affects Apache Traffic Server: from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150532">https://www.cve.org/CVERecord?id=CVE-2026-150532</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150532">https://nvd.nist.gov/vuln/detail/CVE-2026-150532</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-150531 - Apache Software Foundation Apache Traffic Server [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-150531</link>
-<guid isPermaLink="false">CVE-2026-150531#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 22:33:55 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Apache Traffic Server can overflow a stack buffer when caching an oversized OCSP response with OCSP stapling enabled. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150531">https://www.cve.org/CVERecord?id=CVE-2026-150531</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150531">https://nvd.nist.gov/vuln/detail/CVE-2026-150531</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-70625 - Teable Teable [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-70625</link>
-<guid isPermaLink="false">CVE-2026-70625#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 21:33:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Teable self-hosted 1.7.0 through 1.10.0, including release build release.2026-12-19T13-35-10Z.4428, contains an insecure default initialization vulnerability in the backend authentication configuration that allows unauthenticated remote attackers to forge valid authentication tokens. When neither BACKEND_JWT_SECRET nor SECRET_KEY is set, the backend signs and verifies JWTs with a built-in secret that is published in the project's public source code, and the instance starts with only a log warning. The vendor's standalone Docker example ships with SECRET_KEY commented out. An attacker who knows a valid user ID or base ID can sign a token with the public secret to impersonate that user, including an instance administrator, or to obtain owner permissions on that base, allowing them to read, modify, and delete its data.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-70625">https://www.cve.org/CVERecord?id=CVE-2026-70625</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-70625">https://nvd.nist.gov/vuln/detail/CVE-2026-70625</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155046 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155046</link>
-<guid isPermaLink="false">CVE-2026-155046#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 21:33:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>Template::Stash::XS versions before 3.107 for Perl write below the Perl argument stack when method calls fail during a dotted variable lookup. Template::Stash::XS is the default XS implementation of the Template Toolkit variable store. When a method call made during a lookup dies and the stash treats the error as a missing method, it pops a value the failed call never left on the stack. Each such failure lowers the stack pointer by one slot. A long dotted variable over objects whose methods fail this way moves it below the start of the stack, and later pushes write there. For long method names the error text the stash compares against is truncated before the package name, so Perl's own missing-method error from an AUTOLOAD that delegates to another object also matches. A template that looks up such a variable corrupts memory in the rendering process, which can crash it.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155046">https://www.cve.org/CVERecord?id=CVE-2026-155046</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155046">https://nvd.nist.gov/vuln/detail/CVE-2026-155046</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155042 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155042</link>
-<guid isPermaLink="false">CVE-2026-155042#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 21:33:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Parser versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a single-quoted string ending in a backslash. Template::Parser compiles templates into Perl code. A single-quoted string in a template is copied into the generated Perl without escaping a trailing backslash. In a string such as 'a\' the backslash escapes the closing quote in Perl, so the string runs on and the following template text is compiled as Perl code. BLOCK names, file names and CONSTANTS values were emitted with similarly incomplete escaping. Anyone who can write a template can run arbitrary Perl in the rendering process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155042">https://www.cve.org/CVERecord?id=CVE-2026-155042</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155042">https://nvd.nist.gov/vuln/detail/CVE-2026-155042</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155041 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155041</link>
-<guid isPermaLink="false">CVE-2026-155041#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 21:33:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Stash versions before 3.107 for Perl allow templates to call any loaded Perl function through package-qualified method names. Template::Stash stores template variables and resolves dotted variable names, calling object methods by name. Both the Perl and the XS stash call a variable's item as a method of the object without refusing names that contain "::". Perl resolves such a name in the named package, so a method name such as File::Path::remove_tree calls that function with the template's arguments. Calling can() from a template also returns a code reference to a method whose name starts with an underscore, which the template can then call although the stash refuses such methods. A template author can call any function loaded in the process, such as deleting directories with File::Path.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155041">https://www.cve.org/CVERecord?id=CVE-2026-155041</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155041">https://nvd.nist.gov/vuln/detail/CVE-2026-155041</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155040 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155040</link>
-<guid isPermaLink="false">CVE-2026-155040#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 21:33:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Directive versions before 3.107 for Perl allow request data to run Perl through a list value in an interpolated variable name. Template::Directive generates the Perl code for template directives. The interpolated form ${name} looks up the value of name and uses it as a variable name. When that value is an array reference, the stash walks it as a variable path of names and arguments instead, so the value chooses which methods are called and with what arguments. A path through the template variable reaches the Template::Document constructor, which compiles Perl from its argument. An attacker who can make that value a list, for example through a decoded JSON body, can call methods on template variables with chosen arguments and run Perl with EVAL_PERL disabled.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155040">https://www.cve.org/CVERecord?id=CVE-2026-155040</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155040">https://nvd.nist.gov/vuln/detail/CVE-2026-155040</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155037 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155037</link>
-<guid isPermaLink="false">CVE-2026-155037#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 21:33:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>Template::App::ttree versions before 3.107 for Perl keep the setuid bit after a failed chown with --preserve and write through destination symlinks with --link. Template::App::ttree is the backend of the ttree command, which processes a directory tree of templates. With --preserve, ttree sets each file's mode after calling chown, even when the chown failed. A setuid or setgid source file then becomes a setuid or setgid file owned by the user running ttree. With --link, ttree copies the file when the hard link fails, and the copy follows a symbolic link already present at the destination. A user who can write to the source or destination tree can obtain a setuid program owned by the user running ttree, or overwrite files that user can write.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155037">https://www.cve.org/CVERecord?id=CVE-2026-155037</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155037">https://nvd.nist.gov/vuln/detail/CVE-2026-155037</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155036 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155036</link>
-<guid isPermaLink="false">CVE-2026-155036#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 21:33:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Plugin::String versions before 3.107 for Perl allow request data passed to String() to select output filters that run code. Template::Plugin::String provides an object interface for string manipulation in templates. When the value passed to String() is a hash reference, the plugin reads it as its configuration, including the filter option that sets output filters. Request data shaped as a hash, such as a decoded JSON field, can select the evaltt, perl or redirect filter, which is applied when the string is rendered. An attacker can run template code with access to the application's template variables, write files through redirect where OUTPUT_PATH is set, or run Perl where EVAL_PERL is enabled.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155036">https://www.cve.org/CVERecord?id=CVE-2026-155036</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155036">https://nvd.nist.gov/vuln/detail/CVE-2026-155036</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155035 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155035</link>
-<guid isPermaLink="false">CVE-2026-155035#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 21:33:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Provider versions before 3.107 for Perl write and load compiled templates outside COMPILE_DIR via parent-directory elements in a template name. Template::Provider loads and compiles templates. The compiled file name is the template's path appended to COMPILE_DIR. With ABSOLUTE or RELATIVE enabled, ".." elements in a template name are kept, so the compiled Perl is written to, and later loaded from, a path outside COMPILE_DIR. On Windows, the RELATIVE check and the redirect filter's parent-directory check look only for "/", so names using "..\" or a drive-relative "C:x" are not refused. An attacker who controls a template name can make the application write compiled Perl outside COMPILE_DIR, and load and run any compiled template file found at the resulting path.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155035">https://www.cve.org/CVERecord?id=CVE-2026-155035</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155035">https://nvd.nist.gov/vuln/detail/CVE-2026-155035</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155034 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155034</link>
-<guid isPermaLink="false">CVE-2026-155034#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 21:33:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>Template::Stash::XS versions before 3.107 for Perl read freed memory when code run during a variable lookup frees the value being read. Template::Stash::XS is the default XS implementation of the Template Toolkit variable store. A lookup can run Perl code, such as an overloaded key object or a code reference in the stash, and that code can free the value being read. The XS stash takes a key's string before its overload code runs, and uses a hash slice's hash, the intermediate values of a dotted variable and the list join separator without holding a reference to them. Reading freed or out-of-bounds memory can crash the rendering process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155034">https://www.cve.org/CVERecord?id=CVE-2026-155034</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155034">https://nvd.nist.gov/vuln/detail/CVE-2026-155034</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-133962 - Apache Software Foundation Apache SpamAssassin [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-133962</link>
-<guid isPermaLink="false">CVE-2026-133962#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 21:33:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>A user who can set their own preferences for spamd can call internal functions of spamd, and so end scans of other users' mail, in SpamAssassin. This issue affects Apache SpamAssassin: from 3.4.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-133962">https://www.cve.org/CVERecord?id=CVE-2026-133962</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133962">https://nvd.nist.gov/vuln/detail/CVE-2026-133962</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-133550 - Apache Software Foundation Apache SpamAssassin [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-133550</link>
-<guid isPermaLink="false">CVE-2026-133550#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 21:33:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Malicious rule configuration files can make sa-compile run arbitrary code in SpamAssassin. This issue affects Apache SpamAssassin: from 3.4.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-133550">https://www.cve.org/CVERecord?id=CVE-2026-133550</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133550">https://nvd.nist.gov/vuln/detail/CVE-2026-133550</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-133529 - Apache Software Foundation Apache SpamAssassin [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-133529</link>
-<guid isPermaLink="false">CVE-2026-133529#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 21:33:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A rules update channel can make SpamAssassin load and run code from its update even when sa-update is run without the option that allows plugins. This issue affects Apache SpamAssassin: from 3.2.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-133529">https://www.cve.org/CVERecord?id=CVE-2026-133529</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133529">https://nvd.nist.gov/vuln/detail/CVE-2026-133529</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-133506 - Apache Software Foundation Apache SpamAssassin [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-133506</link>
-<guid isPermaLink="false">CVE-2026-133506#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 21:33:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>An attacker who can tamper with the DNS answers that sa-update receives can make it install unsigned rule files in SpamAssassin. This issue affects Apache SpamAssassin: from 3.4.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-133506">https://www.cve.org/CVERecord?id=CVE-2026-133506</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133506">https://nvd.nist.gov/vuln/detail/CVE-2026-133506</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-120393 - Apache Software Foundation Apache SpamAssassin [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-120393</link>
-<guid isPermaLink="false">CVE-2026-120393#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 21:33:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>A user who can set their own preferences for spamd can control or disable the DNS-based tests applied to other users' mail in SpamAssassin. This issue affects Apache SpamAssassin: from 3.3.1 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-120393">https://www.cve.org/CVERecord?id=CVE-2026-120393</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120393">https://nvd.nist.gov/vuln/detail/CVE-2026-120393</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-120392 - Apache Software Foundation Apache SpamAssassin [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-120392</link>
-<guid isPermaLink="false">CVE-2026-120392#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 21:33:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>A user who can set their own preferences for spamd can add senders to other users' welcomelists in SpamAssassin. This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-120392">https://www.cve.org/CVERecord?id=CVE-2026-120392</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120392">https://nvd.nist.gov/vuln/detail/CVE-2026-120392</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-77230 - Camunda Camunda 8 [CVSS 9.2 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-77230</link>
-<guid isPermaLink="false">CVE-2026-77230#cvss+poc</guid>
-<pubDate>Mon, 21 Dec 2026 20:33:45 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Camunda 8.8.0 before 8.8.47, 8.9.0 before 8.9.29, 8.10.0 before 8.10.10, and 8.11.0-alpha1 contain an insecure deserialization vulnerability in the persistent web session feature, which stores session attributes as Java-serialized data in secondary storage and deserializes them via an ObjectInputStream without an ObjectInputFilter. Attackers with write access to the web session index, such as an unauthenticated Elasticsearch cluster deployed via Camunda's docker-compose files, can plant a crafted serialized object and trigger deserialization by presenting a matching session cookie, which combined with a gadget chain like the bundled Commons Collections 3.1-RC1 library can lead to code execution as the Camunda service account.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-77230">https://github.com/googlesky/CVE-2026-77230</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-77230">https://www.cve.org/CVERecord?id=CVE-2026-77230</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-77230">https://nvd.nist.gov/vuln/detail/CVE-2026-77230</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-77230.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-77230.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-156317 - floci-io floci [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156317</link>
-<guid isPermaLink="false">CVE-2026-156317#cvss+poc</guid>
-<pubDate>Mon, 21 Dec 2026 20:33:45 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that allows unauthenticated attackers to access the Docker host filesystem. Attackers can call CreateFunction or UpdateFunctionCode with Code.S3Bucket set to hot-reload and an absolute host path in Code.S3Key to bind-mount it at /var/task, reading host files and writing them before 2.2.0.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-156317">https://github.com/googlesky/CVE-2026-156317</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156317">https://www.cve.org/CVERecord?id=CVE-2026-156317</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156317">https://nvd.nist.gov/vuln/detail/CVE-2026-156317</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156317.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156317.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
