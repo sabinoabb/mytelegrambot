@@ -6,8 +6,49 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 22 Dec 2026 15:42:37 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 16:42:39 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156912 - Edimax BR-6428NS [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156912</link>
+<guid isPermaLink="false">CVE-2026-156912#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 16:42:39 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was determined in Edimax BR-6428NS 1.16. Affected is the function formUploadConfig of the file /bin/webs of the component Web Interface. This manipulation causes missing authentication. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156912">https://www.cve.org/CVERecord?id=CVE-2026-156912</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156912">https://nvd.nist.gov/vuln/detail/CVE-2026-156912</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156546 - Red Hat Red Hat OpenStack Platform 18.0 [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156546</link>
+<guid isPermaLink="false">CVE-2026-156546#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 16:42:39 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>A flaw was found in the OpenStack meta-operator. The operator reconciles its namespaced OpenStack custom resource from any namespace on the cluster and identifies the single authoritative instance by resource name alone, without considering the namespace it lives in. An authenticated user who holds only the standard edit or admin role in one project can create a matching resource there and cause the operator to rewrite cluster-wide role bindings and admission webhook configurations so that they point at the user's own project. This can disrupt the OpenStack control plane and allows the user to obtain permissions far beyond their project, up to full administrative control of the cluster.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156546">https://www.cve.org/CVERecord?id=CVE-2026-156546</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156546">https://nvd.nist.gov/vuln/detail/CVE-2026-156546</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-154499 - icagenda.com iCagenda extension for Joomla [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-154499</link>
+<guid isPermaLink="false">CVE-2026-154499#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 16:42:39 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Joomla Extension - icagenda.com - Authentication bypass via password hash used as login token in the Autologin plugin in iCagenda extension 3.2.0-4.0.18 - The approval email for events submitted in the frontend contained a link with the recipient's username and stored password hash. The Autologin system plugin logged in any request with a matching username and hash, without expiry or single-use limit, also in the administrator application.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154499">https://www.cve.org/CVERecord?id=CVE-2026-154499</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154499">https://nvd.nist.gov/vuln/detail/CVE-2026-154499</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-109470 - Microsoft Windows App Client for Windows Desktop [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-109470</link>
+<guid isPermaLink="false">CVE-2026-109470#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 16:42:39 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Trust boundary violation in Remote Desktop Client allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-109470">https://www.cve.org/CVERecord?id=CVE-2026-109470</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-109470">https://nvd.nist.gov/vuln/detail/CVE-2026-109470</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-105519 - Microsoft Microsoft Visual Studio 2017 version 15.9 [CVSS 8.1 | KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-105519</link>
+<guid isPermaLink="false">CVE-2026-105519#kev+poc</guid>
+<pubDate>Tue, 22 Dec 2026 16:42:39 +0000</pubDate>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-10; PoC pubblica su GitHub (5 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.1 HIGH<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C</code></p><p>Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/dinosn/CVE-2026-105519">https://github.com/dinosn/CVE-2026-105519</a><br/><a href="https://github.com/tc4dy/CVE-2026-105519-PoC-Exploit">https://github.com/tc4dy/CVE-2026-105519-PoC-Exploit</a><br/><a href="https://github.com/hasankokk/NemesIISGuard">https://github.com/hasankokk/NemesIISGuard</a><br/><a href="https://github.com/cve-2026-105519/cve-2026-105519">https://github.com/cve-2026-105519/cve-2026-105519</a><br/><a href="https://github.com/rafaelscheel/CVE-2026-105519-checker">https://github.com/rafaelscheel/CVE-2026-105519-checker</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-105519">https://www.cve.org/CVERecord?id=CVE-2026-105519</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105519">https://nvd.nist.gov/vuln/detail/CVE-2026-105519</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-105519.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-105519.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-157933 - teamhanko hanko [CVSS 9.3]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-157933</link>
@@ -783,46 +824,6 @@
 <pubDate>Tue, 22 Dec 2026 01:40:19 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C</code></p><p>A vulnerability was detected in D-Link DCS-1100 and DCS-1130L 1.08.8707. This affects the function doIt of the file /var/www/infMain.sh of the component Web Interface. The manipulation of the argument QUERY_STRING results in os command injection. The attack can be launched remotely. The exploit is now public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156591">https://www.cve.org/CVERecord?id=CVE-2026-156591</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156591">https://nvd.nist.gov/vuln/detail/CVE-2026-156591</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156590 - D-Link DIR-868L [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156590</link>
-<guid isPermaLink="false">CVE-2026-156590#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 01:40:19 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security vulnerability has been detected in D-Link DIR-868L 2.03B01/2.05B02. Affected by this issue is some unknown functionality of the file IPV4.DSLITE.php of the component DS-Lite DHCPv6 AFTR Configuration Scripts. The manipulation leads to os command injection. The attack can be initiated remotely. The exploit has been disclosed publicly and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156590">https://www.cve.org/CVERecord?id=CVE-2026-156590</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156590">https://nvd.nist.gov/vuln/detail/CVE-2026-156590</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156589 - TRENDnet TV-IP751WIC [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156589</link>
-<guid isPermaLink="false">CVE-2026-156589#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 01:40:19 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in TRENDnet TV-IP751WIC 1.03.03. Affected by this vulnerability is the function landap_authentication of the file /bin/lanconfig. Executing a manipulation can lead to stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156589">https://www.cve.org/CVERecord?id=CVE-2026-156589</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156589">https://nvd.nist.gov/vuln/detail/CVE-2026-156589</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156588 - TRENDnet TEW-751DR [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156588</link>
-<guid isPermaLink="false">CVE-2026-156588#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 01:40:19 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security flaw has been discovered in TRENDnet TEW-751DR 1.03B03. Affected is the function genacgi_main of the file /htdocs/cgibin of the component UPnP Event Handler. Performing a manipulation of the argument service results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156588">https://www.cve.org/CVERecord?id=CVE-2026-156588</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156588">https://nvd.nist.gov/vuln/detail/CVE-2026-156588</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156587 - TRENDnet TV-IP121W [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156587</link>
-<guid isPermaLink="false">CVE-2026-156587#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 01:40:19 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was identified in TRENDnet TV-IP121W 1.1.1 Build 36. This impacts an unknown function. Such manipulation leads to hard-coded credentials. The attack may be performed from remote. The exploit is publicly available and might be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156587">https://www.cve.org/CVERecord?id=CVE-2026-156587</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156587">https://nvd.nist.gov/vuln/detail/CVE-2026-156587</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156586 - TOTOLINK A3700R [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156586</link>
-<guid isPermaLink="false">CVE-2026-156586#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 01:40:19 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A vulnerability was determined in TOTOLINK A3700R 9.1.2u.6322_20220609. This affects the function setWiFiScheduleCfg of the file /www/cgi-bin/cstecgi.cgi. This manipulation causes stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156586">https://www.cve.org/CVERecord?id=CVE-2026-156586</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156586">https://nvd.nist.gov/vuln/detail/CVE-2026-156586</a></p>]]></description>
 </item>
 </channel>
 </rss>
