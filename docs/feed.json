@@ -1,12 +1,381 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-22T04:44:57Z",
+ "generato": "2026-12-22T05:43:31Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-147724",
+   "primo_inserimento": "2026-12-22T05:43:31Z",
+   "storico": [
+    {
+     "data": "2026-12-22T05:43:31Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T05:43:31Z",
+   "pubblicata": "2026-12-22T04:39:01.579Z",
+   "descrizione": "The Bricksforge plugin for WordPress is vulnerable to Unauthenticated Arbitrary File Upload leading to Remote Code Execution in all versions up to, and including, 4.1.0. Bricksforge's 3D Model element registers an 'add_attachment' hook that, for any newly created attachment ending in .zip, extracts the archive server-side with ZipArchive::extractTo() into the web-served directory wp-content/uploads/bricksforge/models/{attachment_id}/ (which has no .htaccess or index.php guard). The plugin only CHECKS that one archive entry name contains '.glb'/'.gltf'; it then extracts ALL entries - arbitrary .php files included - without validating entry names or extensions. Separately, the Pro Forms upload routes /wp-json/bricksforge/v1/form_file_upload and /form_submit are gated only by a wp_rest nonce, which is exposed to unauthenticated visitors. Chaining both, an unauthenticated attacker submits a crafted ZIP (a dummy .glb plus a PHP webshell) through a public Pro Form whose file field accepts the 'zip' type; the file is added to the Media Library, add_attachment fires, unzip_model() extracts the webshell to a publicly reachable path, and requesting it yields remote code execution in the web-server context.",
+   "titolo_cna": "Bricksforge <= 4.1.0 - Unauthenticated Arbitrary File Upload to Remote Code Execution via 3D Model ZIP Extraction",
+   "cwe": [
+    "CWE-434"
+   ],
+   "assigner": "Wordfence",
+   "vendor": "Bricksforge",
+   "prodotto": "Bricksforge",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-147724",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-147724"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-147724#cvss",
+   "titolo": "CVE-2026-147724 - Bricksforge Bricksforge [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-140457",
+   "primo_inserimento": "2026-12-22T05:43:31Z",
+   "storico": [
+    {
+     "data": "2026-12-22T05:43:31Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T05:43:31Z",
+   "pubblicata": "2026-12-22T05:27:53.124Z",
+   "descrizione": "Missing Authentication for Critical Functionality Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.",
+   "titolo_cna": "Missing Authentication for Critical Functionality Vulnerability in Hitachi Replication Manager",
+   "cwe": [
+    "CWE-306"
+   ],
+   "assigner": "Hitachi",
+   "vendor": "Hitachi",
+   "prodotto": "Hitachi Replication Manager",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-140457",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-140457"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-140457#cvss",
+   "titolo": "CVE-2026-140457 - Hitachi Hitachi Replication Manager [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-140456",
+   "primo_inserimento": "2026-12-22T05:43:31Z",
+   "storico": [
+    {
+     "data": "2026-12-22T05:43:31Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T05:43:31Z",
+   "pubblicata": "2026-12-22T05:27:27.354Z",
+   "descrizione": "Heap-based Buffer Overflow Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.",
+   "titolo_cna": "Heap-based Buffer Overflow Vulnerability in Hitachi Replication Manager",
+   "cwe": [
+    "CWE-122"
+   ],
+   "assigner": "Hitachi",
+   "vendor": "Hitachi",
+   "prodotto": "Hitachi Replication Manager",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-140456",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-140456"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-140456#cvss",
+   "titolo": "CVE-2026-140456 - Hitachi Hitachi Replication Manager [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-140455",
+   "primo_inserimento": "2026-12-22T05:43:31Z",
+   "storico": [
+    {
+     "data": "2026-12-22T05:43:31Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T05:43:31Z",
+   "pubblicata": "2026-12-22T05:26:57.307Z",
+   "descrizione": "Stack-based Buffer Overflow Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.",
+   "titolo_cna": "Stack-based Buffer Overflow Vulnerability in Hitachi Replication Manager",
+   "cwe": [
+    "CWE-121"
+   ],
+   "assigner": "Hitachi",
+   "vendor": "Hitachi",
+   "prodotto": "Hitachi Replication Manager",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-140455",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-140455"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-140455#cvss",
+   "titolo": "CVE-2026-140455 - Hitachi Hitachi Replication Manager [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-140454",
+   "primo_inserimento": "2026-12-22T05:43:31Z",
+   "storico": [
+    {
+     "data": "2026-12-22T05:43:31Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T05:43:31Z",
+   "pubblicata": "2026-12-22T05:26:35.048Z",
+   "descrizione": "Improper Neutralization of Special Elements used in an OS Command Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.",
+   "titolo_cna": "Improper Neutralization of Special Elements used in an OS Command Vulnerability in Hitachi Replication Manager",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "Hitachi",
+   "vendor": "Hitachi",
+   "prodotto": "Hitachi Replication Manager",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-140454",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-140454"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-140454#cvss",
+   "titolo": "CVE-2026-140454 - Hitachi Hitachi Replication Manager [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-140453",
+   "primo_inserimento": "2026-12-22T05:43:31Z",
+   "storico": [
+    {
+     "data": "2026-12-22T05:43:31Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T05:43:31Z",
+   "pubblicata": "2026-12-22T05:26:05.963Z",
+   "descrizione": "External Control of File Name Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.",
+   "titolo_cna": "External Control of File Name Vulnerability in Hitachi Replication Manager",
+   "cwe": [
+    "CWE-73"
+   ],
+   "assigner": "Hitachi",
+   "vendor": "Hitachi",
+   "prodotto": "Hitachi Replication Manager",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-140453",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-140453"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-140453#cvss",
+   "titolo": "CVE-2026-140453 - Hitachi Hitachi Replication Manager [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-140452",
+   "primo_inserimento": "2026-12-22T05:43:31Z",
+   "storico": [
+    {
+     "data": "2026-12-22T05:43:31Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T05:43:31Z",
+   "pubblicata": "2026-12-22T05:25:44.449Z",
+   "descrizione": "External Control of File Name Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.",
+   "titolo_cna": "External Control of File Name Vulnerability in Hitachi Replication Manager",
+   "cwe": [
+    "CWE-73"
+   ],
+   "assigner": "Hitachi",
+   "vendor": "Hitachi",
+   "prodotto": "Hitachi Replication Manager",
+   "cvss": {
+    "punteggio": 9.4,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-140452",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-140452"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.4 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-140452#cvss",
+   "titolo": "CVE-2026-140452 - Hitachi Hitachi Replication Manager [CVSS 9.4]"
+  },
+  {
+   "cve": "CVE-2026-140451",
+   "primo_inserimento": "2026-12-22T05:43:31Z",
+   "storico": [
+    {
+     "data": "2026-12-22T05:43:31Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T05:43:31Z",
+   "pubblicata": "2026-12-22T05:25:22.467Z",
+   "descrizione": "External Control of File Name Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.",
+   "titolo_cna": "External Control of File Name Vulnerability in Hitachi Replication Manager",
+   "cwe": [
+    "CWE-73"
+   ],
+   "assigner": "Hitachi",
+   "vendor": "Hitachi",
+   "prodotto": "Hitachi Replication Manager",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-140451",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-140451"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.1 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-140451#cvss",
+   "titolo": "CVE-2026-140451 - Hitachi Hitachi Replication Manager [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-140450",
+   "primo_inserimento": "2026-12-22T05:43:31Z",
+   "storico": [
+    {
+     "data": "2026-12-22T05:43:31Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T05:43:31Z",
+   "pubblicata": "2026-12-22T05:24:45.845Z",
+   "descrizione": "Improper Limitation of a Pathname to a Restricted Directory Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.",
+   "titolo_cna": "Improper Limitation of a Pathname to a Restricted Directory Vulnerability in Hitachi Replication Manager",
+   "cwe": [
+    "CWE-22"
+   ],
+   "assigner": "Hitachi",
+   "vendor": "Hitachi",
+   "prodotto": "Hitachi Replication Manager",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-140450",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-140450"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-140450#cvss",
+   "titolo": "CVE-2026-140450 - Hitachi Hitachi Replication Manager [CVSS 9.8]"
+  },
   {
    "cve": "CVE-2026-156605",
    "primo_inserimento": "2026-12-22T04:44:57Z",

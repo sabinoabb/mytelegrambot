@@ -6,8 +6,80 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 22 Dec 2026 04:44:57 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 05:43:31 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-147724 - Bricksforge Bricksforge [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-147724</link>
+<guid isPermaLink="false">CVE-2026-147724#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 05:43:31 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The Bricksforge plugin for WordPress is vulnerable to Unauthenticated Arbitrary File Upload leading to Remote Code Execution in all versions up to, and including, 4.1.0. Bricksforge's 3D Model element registers an 'add_attachment' hook that, for any newly created attachment ending in .zip, extracts the archive server-side with ZipArchive::extractTo() into the web-served directory wp-content/uploads/bricksforge/models/{attachment_id}/ (which has no .htaccess or index.php guard). The plugin only CHECKS that one archive entry name contains '.glb'/'.gltf'; it then extracts ALL entries - arbitrary .php files included - without validating entry names or extensions. Separately, the Pro Forms upload routes /wp-json/bricksforge/v1/form_file_upload and /form_submit are gated only by a wp_rest nonce, which is exposed to unauthenticated visitors. Chaining both, an unauthenticated attacker submits a crafted ZIP (a dummy .glb plus a PHP webshell) through a public Pro Form whose file field accepts the 'zip' type; the file is added to the Media Library, add_attachment fires, unzip_model() extracts the webshell to a publicly reachable path, and requesting it yields remote code execution in the web-server context.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-147724">https://www.cve.org/CVERecord?id=CVE-2026-147724</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-147724">https://nvd.nist.gov/vuln/detail/CVE-2026-147724</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-140457 - Hitachi Hitachi Replication Manager [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-140457</link>
+<guid isPermaLink="false">CVE-2026-140457#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 05:43:31 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Missing Authentication for Critical Functionality Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-140457">https://www.cve.org/CVERecord?id=CVE-2026-140457</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140457">https://nvd.nist.gov/vuln/detail/CVE-2026-140457</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-140456 - Hitachi Hitachi Replication Manager [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-140456</link>
+<guid isPermaLink="false">CVE-2026-140456#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 05:43:31 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Heap-based Buffer Overflow Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-140456">https://www.cve.org/CVERecord?id=CVE-2026-140456</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140456">https://nvd.nist.gov/vuln/detail/CVE-2026-140456</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-140455 - Hitachi Hitachi Replication Manager [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-140455</link>
+<guid isPermaLink="false">CVE-2026-140455#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 05:43:31 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Stack-based Buffer Overflow Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-140455">https://www.cve.org/CVERecord?id=CVE-2026-140455</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140455">https://nvd.nist.gov/vuln/detail/CVE-2026-140455</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-140454 - Hitachi Hitachi Replication Manager [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-140454</link>
+<guid isPermaLink="false">CVE-2026-140454#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 05:43:31 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Improper Neutralization of Special Elements used in an OS Command Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-140454">https://www.cve.org/CVERecord?id=CVE-2026-140454</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140454">https://nvd.nist.gov/vuln/detail/CVE-2026-140454</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-140453 - Hitachi Hitachi Replication Manager [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-140453</link>
+<guid isPermaLink="false">CVE-2026-140453#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 05:43:31 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>External Control of File Name Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-140453">https://www.cve.org/CVERecord?id=CVE-2026-140453</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140453">https://nvd.nist.gov/vuln/detail/CVE-2026-140453</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-140452 - Hitachi Hitachi Replication Manager [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-140452</link>
+<guid isPermaLink="false">CVE-2026-140452#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 05:43:31 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:H</code></p><p>External Control of File Name Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-140452">https://www.cve.org/CVERecord?id=CVE-2026-140452</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140452">https://nvd.nist.gov/vuln/detail/CVE-2026-140452</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-140451 - Hitachi Hitachi Replication Manager [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-140451</link>
+<guid isPermaLink="false">CVE-2026-140451#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 05:43:31 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>External Control of File Name Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-140451">https://www.cve.org/CVERecord?id=CVE-2026-140451</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140451">https://nvd.nist.gov/vuln/detail/CVE-2026-140451</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-140450 - Hitachi Hitachi Replication Manager [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-140450</link>
+<guid isPermaLink="false">CVE-2026-140450#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 05:43:31 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Improper Limitation of a Pathname to a Restricted Directory Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-140450">https://www.cve.org/CVERecord?id=CVE-2026-140450</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140450">https://nvd.nist.gov/vuln/detail/CVE-2026-140450</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-156605 - TOTOLINK A3700R [CVSS 10.0]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-156605</link>
@@ -746,79 +818,6 @@
 <pubDate>Mon, 21 Dec 2026 14:47:48 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N</code></p><p>Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-80325">https://www.cve.org/CVERecord?id=CVE-2026-80325</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-80325">https://nvd.nist.gov/vuln/detail/CVE-2026-80325</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-27604 - FOSSBilling FOSSBilling [CVSS 10.0 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-27604</link>
-<guid isPermaLink="false">CVE-2026-27604#cvss+poc</guid>
-<pubDate>Mon, 21 Dec 2026 14:47:48 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>FOSSBilling is a free, open-source billing and client management system. Starting in version 0.5.4 and prior to version 0.8.0, an authorization bypass in the API role handling allows unauthenticated access to privileged `/api/system/*` endpoints. Because `system` resolves to the cron admin identity, attackers can invoke admin API methods without valid credentials, session, or CSRF token. Version 0.8.0 patches the issue. Some workarounds are available. Block external access to `/api/system/*` at reverse proxy/WAF, restrict API access by trusted source IPs only (`api.allowed_ips`), rotate all admin/client API tokens immediately, invalidate active sessions and reset high-privilege credentials, and/or review API request logs for suspicious `/api/system/` access and treat as potential incident.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/daveningfr/FOSSBilling-v0.7.2-unauth-rce-chain">https://github.com/daveningfr/FOSSBilling-v0.7.2-unauth-rce-chain</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-27604">https://www.cve.org/CVERecord?id=CVE-2026-27604</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-27604">https://nvd.nist.gov/vuln/detail/CVE-2026-27604</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-27604.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-27604.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156577 - alerta alerta [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156577</link>
-<guid isPermaLink="false">CVE-2026-156577#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 14:47:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Alerta 8.6.0 before 9.1.1 contains a missing authorization vulnerability in the permission decorator that lets unauthenticated attackers reach write and admin API routes. When AUTH_REQUIRED and ALLOW_READONLY are enabled, attackers can call routes like DELETE /key/&lt;key&gt; and PUT /perm/&lt;perm_id&gt;, list users, and reset administrator passwords to take over the instance.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156577">https://www.cve.org/CVERecord?id=CVE-2026-156577</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156577">https://nvd.nist.gov/vuln/detail/CVE-2026-156577</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156570 - xtekky gpt4free [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156570</link>
-<guid isPermaLink="false">CVE-2026-156570#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 14:47:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>gpt4free through 9.2.8 contains a missing authentication vulnerability in the POST /mcp JSON-RPC endpoint that allows unauthenticated remote attackers to execute shell commands via the shell_execute tool. Attackers can send a tools/call request to containerized deployments lacking G4F_API_KEY, where safe mode is disabled, to run arbitrary commands as the container user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156570">https://www.cve.org/CVERecord?id=CVE-2026-156570</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156570">https://nvd.nist.gov/vuln/detail/CVE-2026-156570</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156569 - webmin webmin [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156569</link>
-<guid isPermaLink="false">CVE-2026-156569#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 14:47:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Webmin through 2.680 contains an authentication bypass vulnerability in miniserv's full PAM conversation login that allows unauthenticated attackers to forge successful logins via whitespace field injection. Attackers can insert spaces and extra fields into the Host header or username so a failed PAM login is parsed as success, gaining root sessions and executing OS commands.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156569">https://www.cve.org/CVERecord?id=CVE-2026-156569</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156569">https://nvd.nist.gov/vuln/detail/CVE-2026-156569</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156555 - WGDashboard WGDashboard [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156555</link>
-<guid isPermaLink="false">CVE-2026-156555#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 14:47:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>WGDashboard before 4.3.5 contains a race condition in the auth_req hook that stores API key validation in process-wide DashboardConfig.APIAccessed state, enabling authentication bypass. Unauthenticated attackers can send invalid login requests to POST /api/authenticate while a valid API key request runs concurrently, obtaining an administrator session.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156555">https://www.cve.org/CVERecord?id=CVE-2026-156555</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156555">https://nvd.nist.gov/vuln/detail/CVE-2026-156555</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156537 - Guard-Core guard-core [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156537</link>
-<guid isPermaLink="false">CVE-2026-156537#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 14:47:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Guard Core before 3.13.0 contains an authentication bypass vulnerability in the require_auth and api_key_auth decorators because validate_auth_header accepts any Bearer or Basic prefixed value without validating credentials. Unauthenticated remote attackers can send arbitrary Bearer, Basic, or API-key header values to access protected endpoints in FastAPI Guard and other adapter applications.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156537">https://www.cve.org/CVERecord?id=CVE-2026-156537</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156537">https://nvd.nist.gov/vuln/detail/CVE-2026-156537</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-149801 - TUXEDO Computers TUXEDO Control Center [CVSS 8.5 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-149801</link>
-<guid isPermaLink="false">CVE-2026-149801#poc</guid>
-<pubDate>Mon, 21 Dec 2026 14:47:48 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.5 HIGH<br/><code>CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>TUXEDO Control Center 2.1.8 before 3.0.10 contains an OS command injection vulnerability in the root tccd daemon that allows local unprivileged users to execute commands as root via harvested environment variables. Attackers can start a process with shell metacharacters in DISPLAY or XAUTHORITY, which XDisplayRefreshRateController reads from /proc/&lt;pid&gt;/environ and interpolates into execSync() calls.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/yuwkaaa/CVE-2026-149801">https://github.com/yuwkaaa/CVE-2026-149801</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149801">https://www.cve.org/CVERecord?id=CVE-2026-149801</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149801">https://nvd.nist.gov/vuln/detail/CVE-2026-149801</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-149801.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-149801.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-146654 - datahub-project datahub [CVSS 7.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-146654</link>
-<guid isPermaLink="false">CVE-2026-146654#poc</guid>
-<pubDate>Mon, 21 Dec 2026 14:47:48 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 7.1 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>DataHub from 0.8.34.2 before 1.9.0.3 contains a path traversal vulnerability in the Kafka source's PROTOBUF schema handling that allows schema registrants to write files outside the temporary directory. Attackers can register schema references with absolute paths or '../' names in the Schema Registry to create or overwrite files writable by the ingestion process.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/rahulreddykarne/CVE-2026-146654-DataHub">https://github.com/rahulreddykarne/CVE-2026-146654-DataHub</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146654">https://www.cve.org/CVERecord?id=CVE-2026-146654</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146654">https://nvd.nist.gov/vuln/detail/CVE-2026-146654</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146654.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146654.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-145404 - Apple Safari [CVSS 8.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-145404</link>
-<guid isPermaLink="false">CVE-2026-145404#poc</guid>
-<pubDate>Mon, 21 Dec 2026 14:47:48 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H</code></p><p>A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/speedyfriend433/CVE-2026-145404-PoC">https://github.com/speedyfriend433/CVE-2026-145404-PoC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-145404">https://www.cve.org/CVERecord?id=CVE-2026-145404</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145404">https://nvd.nist.gov/vuln/detail/CVE-2026-145404</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145404.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145404.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
