@@ -6,8 +6,64 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 22 Dec 2026 22:12:25 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 23:03:15 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-158298 - OpenVoiceOS ovos-tts-plugin-cotovia [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158298</link>
+<guid isPermaLink="false">CVE-2026-158298#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 23:03:15 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>ovos-tts-plugin-cotovia before 0.5.1a1 contains an OS command injection vulnerability in CotoviaTTSPlugin.get_tts() that interpolates the text to synthesize into a shell command run with subprocess.call(shell=True). Attackers who control spoken text, such as unauthenticated ovos-tts-server clients, can include $() or backtick command substitution to execute commands as the TTS process user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158298">https://www.cve.org/CVERecord?id=CVE-2026-158298</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158298">https://nvd.nist.gov/vuln/detail/CVE-2026-158298</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-158278 - avitorio outstatic [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158278</link>
+<guid isPermaLink="false">CVE-2026-158278#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 23:03:15 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site scripting vulnerability in the /api/outstatic/media/* route that serves fetched GitHub files without Content-Type or CSP headers. Attackers can send signed-in editors a media link to attacker-hosted HTML or SVG files, executing script that steals the editor's session and repo-scoped GitHub token.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158278">https://www.cve.org/CVERecord?id=CVE-2026-158278</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158278">https://nvd.nist.gov/vuln/detail/CVE-2026-158278</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-158271 - rConfig rConfig Core [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158271</link>
+<guid isPermaLink="false">CVE-2026-158271#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 23:03:15 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>rConfig Core 8.0.0 before 8.3.10 and rConfig Pro 8.0.0 before 8.5.1 contain a cross-site scripting vulnerability via client-side Vue template injection on sign-in pages, allowing attackers to execute script in victims' browsers. Authenticated users can store Vue expressions in the login banner via PATCH /api/settings/banner/1, and unauthenticated attackers can craft /password/reset/{token} links to steal sign-in credentials and act within victim sessions.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158271">https://www.cve.org/CVERecord?id=CVE-2026-158271</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158271">https://nvd.nist.gov/vuln/detail/CVE-2026-158271</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-158270 - rConfig rConfig Core [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158270</link>
+<guid isPermaLink="false">CVE-2026-158270#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 23:03:15 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>rConfig Core 8.0.0 before 8.3.9 contains an improper certificate validation vulnerability in SocialiteController::redirect() that disables TLS verification when downloading SAML2 identity provider metadata. Network-positioned attackers can serve metadata containing a signing certificate they control to forge SAML sign-ins as any SSO-linked account, including administrators.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158270">https://www.cve.org/CVERecord?id=CVE-2026-158270</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158270">https://nvd.nist.gov/vuln/detail/CVE-2026-158270</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-158251 - Proxmox Server Solutions GmbH libpve-network-api-perl [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158251</link>
+<guid isPermaLink="false">CVE-2026-158251#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 23:03:15 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing inconsistent subnet identifier parsing. Attackers holding the PVESDNAdmin role can create a subnet with shell metacharacters interpolated into ifupdown2 route or SNAT lines, executing commands as root on every cluster node.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158251">https://www.cve.org/CVERecord?id=CVE-2026-158251</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158251">https://nvd.nist.gov/vuln/detail/CVE-2026-158251</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-158243 - kalcaddle kodbox [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158243</link>
+<guid isPermaLink="false">CVE-2026-158243#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 23:03:15 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Kodbox before 1.71.04 contains an authentication bypass vulnerability in KodSSO::checkToken() that allows unauthenticated attackers to forge identities by spoofing the Host header. Attackers can point the Host, X-Forwarded-Host, or X-Forwarded-Server header at a controlled server returning forged administrator JSON to reach the bundled Adminer database manager.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158243">https://www.cve.org/CVERecord?id=CVE-2026-158243</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158243">https://nvd.nist.gov/vuln/detail/CVE-2026-158243</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157164 - usmannasir cyberpanel [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157164</link>
+<guid isPermaLink="false">CVE-2026-157164#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 23:03:15 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was found in usmannasir cyberpanel up to 1.9.1. Affected by this issue is the function leaveSwarm of the file highAvailability/haManager.py of the component Cloud API. The manipulation of the argument commands results in os command injection. The attack may be performed from remote. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157164">https://www.cve.org/CVERecord?id=CVE-2026-157164</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157164">https://nvd.nist.gov/vuln/detail/CVE-2026-157164</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-113805 - Cloud Inventory Nextworld ScanWorkX [CVSS 9.3]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-113805</link>
@@ -761,62 +817,6 @@
 <pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Keymetrics vizion before 2.1.0 contains an OS command injection vulnerability in git.revert() that concatenates the revertTo() revision value into a git reset command. Attackers controlling the revision argument can inject shell metacharacters like semicolons, backticks, or $() to execute operating system commands with Node.js process privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2020-37293">https://www.cve.org/CVERecord?id=CVE-2020-37293</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2020-37293">https://nvd.nist.gov/vuln/detail/CVE-2020-37293</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2020-37292 - sh0ji git-tags-remote [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2020-37292</link>
-<guid isPermaLink="false">CVE-2020-37292#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>git-tags-remote before 1.0.4 contains an OS command injection vulnerability in the lsRemoteTags() helper that allows attackers to execute commands by supplying a crafted repository argument to get() or latest(). Attackers can include shell metacharacters such as semicolons, backticks, or $() in the repository string passed to child_process.exec() to run operating system commands with Node.js process privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2020-37292">https://www.cve.org/CVERecord?id=CVE-2020-37292</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2020-37292">https://nvd.nist.gov/vuln/detail/CVE-2020-37292</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2019-25789 - friedrith node-wifi [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2019-25789</link>
-<guid isPermaLink="false">CVE-2019-25789#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>node-wifi before 2.0.12 contains an OS command injection vulnerability that allows attackers to execute operating system commands by supplying crafted ssid or password values to connect() or deleteConnection(). Attackers can close the quoted argument in nmcli, networksetup or netsh command strings run via child_process.exec() and append shell metacharacters to execute commands with Node.js process privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2019-25789">https://www.cve.org/CVERecord?id=CVE-2019-25789</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2019-25789">https://nvd.nist.gov/vuln/detail/CVE-2019-25789</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2019-25788 - WardCunningham wiki-plugin-datalog [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2019-25788</link>
-<guid isPermaLink="false">CVE-2019-25788#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>wiki-plugin-datalog 0.1.0 before 0.1.6 contains an unauthenticated OS command injection vulnerability in the GET /plugin/datalog/curl route in server/server.js. Attackers can send a url parameter containing a single quote followed by shell commands to execute commands with the wiki server process privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2019-25788">https://www.cve.org/CVERecord?id=CVE-2019-25788</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2019-25788">https://nvd.nist.gov/vuln/detail/CVE-2019-25788</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2019-25787 - luoshaohua require-node [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2019-25787</link>
-<guid isPermaLink="false">CVE-2019-25787#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>require-node 1.1.5 before 1.3.4 and 2.0.0 before 2.0.4 contains a path traversal vulnerability in getModuleInstance() in index.js that allows unauthenticated attackers to load arbitrary modules. Attackers can send ../ sequences in the POST body module name to invoke exported functions with controlled arguments, executing commands as the Node.js process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2019-25787">https://www.cve.org/CVERecord?id=CVE-2019-25787</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2019-25787">https://nvd.nist.gov/vuln/detail/CVE-2019-25787</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2017-20293 - espadrine localeval [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2017-20293</link>
-<guid isPermaLink="false">CVE-2017-20293#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>localeval before 15.3.0 contains a sandbox escape vulnerability in localeval() and the child.js message handler that allows attackers supplying evaluated code to break out of vm.runInNewContext(). Attackers can reach the host Function constructor through this.constructor.constructor, obtain the process object, and load child_process to execute operating system commands with Node.js process privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2017-20293">https://www.cve.org/CVERecord?id=CVE-2017-20293</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2017-20293">https://nvd.nist.gov/vuln/detail/CVE-2017-20293</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156833 - D-Link DIR-882 [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156833</link>
-<guid isPermaLink="false">CVE-2026-156833#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 09:44:44 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in D-Link DIR-882 4.0.1. This vulnerability affects the function stun_udp_conn_req_handle of the file /sbin/tr069 of the component TR-069 CWMP Client. Executing a manipulation can lead to stack-based buffer overflow. The attack may be launched remotely. The exploit has been made available to the public and could be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156833">https://www.cve.org/CVERecord?id=CVE-2026-156833</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156833">https://nvd.nist.gov/vuln/detail/CVE-2026-156833</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-59490 [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-59490</link>
-<guid isPermaLink="false">CVE-2026-59490#poc</guid>
-<pubDate>Tue, 22 Dec 2026 07:59:21 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ManoelVictorD/sessao-com-prazo-mcp">https://github.com/ManoelVictorD/sessao-com-prazo-mcp</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59490">https://www.cve.org/CVERecord?id=CVE-2026-59490</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59490">https://nvd.nist.gov/vuln/detail/CVE-2026-59490</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59490.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59490.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
