@@ -1,12 +1,1225 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-22T01:40:19Z",
+ "generato": "2026-12-22T02:46:27Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-157039",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-12-22T02:27:30.400Z",
+   "descrizione": "The Zone Wallet App developed by ZONE Wallet has a Use of Weak Credentials vulnerability. Unauthenticated remote attackers can forge user identity credentials to replace a target user's biometric verification data, obtain a valid access token for that user and take over the account.",
+   "titolo_cna": "ZONE Wallet｜Zone Wallet App - Use of Weak Credentials",
+   "cwe": [
+    "CWE-1391"
+   ],
+   "assigner": "twcert",
+   "vendor": "ZONE Wallet",
+   "prodotto": "Zone Wallet App",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-157039",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-157039"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-157039#cvss",
+   "titolo": "CVE-2026-157039 - ZONE Wallet Zone Wallet App [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-157037",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-12-22T02:26:32.089Z",
+   "descrizione": "The Zone Wallet App developed by ZONE Wallet has a Missing Authorization vulnerability. Unauthenticated remote attackers can forge identity credentials and invoke functions not intended for them to change account binding information and take over accounts.",
+   "titolo_cna": "ZONE Wallet｜Zone Wallet App - Missing Authorization",
+   "cwe": [
+    "CWE-862"
+   ],
+   "assigner": "twcert",
+   "vendor": "ZONE Wallet",
+   "prodotto": "Zone Wallet App",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-157037",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-157037"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-157037#cvss",
+   "titolo": "CVE-2026-157037 - ZONE Wallet Zone Wallet App [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-156840",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "poc": [
+    {
+     "url": "https://github.com/CXu0630/CVE-2026-156840_key-path_RCE_Proof-of-Concept",
+     "descrizione": "Proof-of-concept for CVE-2026-156840, a code injection flaw in the key-path npm package (≤ 0.3.2) that escalates to remote command execution through an attacker-controlled property path.",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156840",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156840",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156840.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-156840#poc",
+   "titolo": "CVE-2026-156840 [PoC]"
+  },
+  {
+   "cve": "CVE-2026-156781",
+   "primo_inserimento": "2026-12-21T18:39:52Z",
+   "storico": [
+    {
+     "data": "2026-12-21T18:39:52Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    },
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "aggiornamento",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-12-21T17:30:37.307Z",
+   "descrizione": "Authlib joserfc 1.7.7 before 1.8.0 contains an incomplete denylist in OctBinding.import_from_bytes() that accepts certificates and prefixed public keys as HMAC secrets. Unauthenticated attackers who know public key material passed to OctKey.import_key() or an oct JWK k value can forge HS256 tokens the application accepts.",
+   "titolo_cna": "Authlib joserfc 1.7.7 before 1.8.0 Signature Forgery via Prefixed Public Key as oct Key",
+   "cwe": [
+    "CWE-184"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "authlib",
+   "prodotto": "joserfc",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156781",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156781",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156781.json"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.1 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-156781#cvss+poc",
+   "titolo": "AGGIORNAMENTO: CVE-2026-156781 - authlib joserfc [CVSS 9.1 | PoC]",
+   "poc": [
+    {
+     "url": "https://github.com/googlesky/CVE-2026-156781",
+     "descrizione": "Authlib joserfc signature forgery (CVE-2026-156781, CRITICAL): prefixed public key accepted as oct key. Differential: vuln accepts, fixed rejects. Includes lab, PoC, exploit.",
+     "stelle": 0
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-156554",
+   "primo_inserimento": "2026-12-21T14:47:48Z",
+   "storico": [
+    {
+     "data": "2026-12-21T14:47:48Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    },
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "aggiornamento",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-12-21T14:28:29.530Z",
+   "descrizione": "Daptin before 0.13.85 contains an authentication bypass vulnerability that allows unauthenticated attackers to impersonate administrators by writing to an exposed, unauthenticated Olric cache listener. Attackers can store forged jwt-prefixed tokens that CheckExtractedJWT() accepts without signature validation, or delete OTP and rate-limit keys to replay one-time codes.",
+   "titolo_cna": "Daptin before 0.13.85 Authentication Bypass via Unauthenticated Olric Cache Listener",
+   "cwe": [
+    "CWE-1188"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "daptin",
+   "prodotto": "daptin",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156554",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156554",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156554.json"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-156554#cvss+poc",
+   "titolo": "AGGIORNAMENTO: CVE-2026-156554 - daptin daptin [CVSS 9.8 | PoC]",
+   "poc": [
+    {
+     "url": "https://github.com/googlesky/CVE-2026-156554",
+     "descrizione": "Daptin auth bypass (CVE-2026-156554, CRITICAL): unauthenticated Olric cache listener on 0.0.0.0. Differential: vuln exposes, fixed loopback-only. Includes lab, PoC, exploit.",
+     "stelle": 0
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-156280",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-12-21T04:45:11.483Z",
+   "descrizione": "A security flaw has been discovered in rmalright TRCC 2.1.8.2. The impacted element is an unknown function of the component Web Background. Performing a manipulation results in os command injection. The attack requires a local approach. The vendor was contacted early about this disclosure but did not respond in any way.",
+   "titolo_cna": "rmalright TRCC Web Background os command injection",
+   "cwe": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "assigner": "VulDB",
+   "vendor": "rmalright",
+   "prodotto": "TRCC",
+   "cvss": {
+    "punteggio": 4.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:L/I:L/A:L/E:X/RL:X/RC:C",
+    "severity": "MEDIUM",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/Ard33/CVE-2026-156280",
+     "descrizione": "",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156280",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156280",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156280.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-156280#poc",
+   "titolo": "CVE-2026-156280 - rmalright TRCC [CVSS 4.8 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-155816",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-12-21T18:57:44.265Z",
+   "descrizione": "cli-mcp-server through 0.2.5 contains a path confinement bypass vulnerability in the _is_path_safe function, which checks that a resolved path is inside ALLOWED_DIR with a plain string prefix comparison and no path separator boundary. Attackers who can supply commands to the run_command tool, such as through a prompt-injected MCP client, can use the default allowlisted commands like cat and ls to read and list files in any sibling directory whose name begins with the ALLOWED_DIR path, for example /app2 or /app-backup when ALLOWED_DIR is /app.",
+   "titolo_cna": "cli-mcp-server through 0.2.5 ALLOWED_DIR Path Confinement Bypass via Directory Prefix",
+   "cwe": [
+    "CWE-22"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "MladenSU",
+   "prodotto": "cli-mcp-server",
+   "cvss": {
+    "punteggio": 8.2,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/Teycir/cli-mcp-server-jail-escape-cve-ready",
+     "descrizione": "CVE-2026-155816: cli-mcp-server ALLOWED_DIR prefix-containment bypass — verified PoC, vendor notice, CVE submission pack",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155816",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155816",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155816.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-155816#poc",
+   "titolo": "CVE-2026-155816 - MladenSU cli-mcp-server [CVSS 8.2 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-155815",
+   "primo_inserimento": "2026-12-21T18:39:52Z",
+   "storico": [
+    {
+     "data": "2026-12-21T18:39:52Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    },
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "aggiornamento",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-12-21T18:29:59.905Z",
+   "descrizione": "mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentication vulnerability in the streamable-http and sse transports, which bind to 0.0.0.0:8000 by default and expose the run_python_code tool without any authentication. The run_python_code tool passes caller-supplied Python to eval() and exec() in the server process with full builtins. When the HTTP transport is enabled, as it is by default in the project's Dockerfile with DNS rebinding protection disabled, any unauthenticated network client can complete the MCP handshake and call run_python_code to execute arbitrary code with the privileges of the server process.",
+   "titolo_cna": "mcp-python-interpreter through 1.2.5 Unauthenticated Remote Code Execution via HTTP Transport",
+   "cwe": [
+    "CWE-306"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "yzfly",
+   "prodotto": "mcp-python-interpreter",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155815",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155815",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155815.json"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-155815#cvss+poc",
+   "titolo": "AGGIORNAMENTO: CVE-2026-155815 - yzfly mcp-python-interpreter [CVSS 9.8 | PoC]",
+   "poc": [
+    {
+     "url": "https://github.com/Teycir/mcp-python-interpreter-cve",
+     "descrizione": "CVE-2026-155815: mcp-python-interpreter code injection / RCE via eval()+exec() (CWE-94) — unauthenticated streamable-http/sse transports",
+     "stelle": 0
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-155420",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-12-18T02:17:47.590Z",
+   "descrizione": "Pingvin Share v1.13.0 and prior contains a missing authorization vulnerability in FileSecurityGuard (backend/src/file/guard/fileSecurity.guard.ts) that allows unauthenticated attackers to download files from private reverse shares by requesting the file-serving endpoint without checking the reverseShare.publicAccess flag enforced elsewhere. Attackers holding only the share ID can send GET /api/shares/:shareId/files/:fileId to bypass the login-only private reverse-share setting and retrieve the exact file contents, defeating the intended access control. The Pingvin Share repository was archived at the time of this CVE's publication.",
+   "titolo_cna": "Pingvin Share 1.13.0 and prior Missing Authorization via FileSecurityGuard",
+   "cwe": [
+    "CWE-862"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "stonith404",
+   "prodotto": "Pingvin Share",
+   "cvss": {
+    "punteggio": 6.3,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+    "severity": "MEDIUM",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/begzaad/CVE-2026-155420-poc",
+     "descrizione": "Proof of Concept for CVE-2026-155420",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155420",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155420",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155420.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-155420#poc",
+   "titolo": "CVE-2026-155420 - stonith404 Pingvin Share [CVSS 6.3 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-152920",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-12-15T20:24:57.877Z",
+   "descrizione": "Stump before 0.1.15 contains a missing authorization vulnerability in its GraphQL API that allows authenticated users to bypass per-user age restrictions and hidden-library filtering. Attackers with age-restricted accounts can send libraryById queries selecting series or queries selecting a series' oneshot book to retrieve restricted series and book metadata.",
+   "titolo_cna": "Stump before 0.1.15 Missing Authorization via GraphQL Library.series Resolver",
+   "cwe": [
+    "CWE-862"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "stumpapp",
+   "prodotto": "Stump",
+   "cvss": {
+    "punteggio": 5.3,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+    "severity": "MEDIUM",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/begzaad/CVE-2026-152920-poc",
+     "descrizione": "Proof of Concept for CVE-2026-152920",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-152920",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-152920",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-152920.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-152920#poc",
+   "titolo": "CVE-2026-152920 - stumpapp Stump [CVSS 5.3 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-151977",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-12-14T22:23:36.993Z",
+   "descrizione": "Readeck through 0.23.6 contains a server-side request forgery vulnerability in the Wallabag importer that allows authenticated users to reach internal hosts by supplying a crafted url form field. Attackers can submit requests to the wallabag import endpoints so wallabag.go uses http.DefaultClient against loopback, RFC1918 and link-local addresses, mapping internal HTTP services via error messages.",
+   "titolo_cna": "Readeck through 0.23.6 Server-Side Request Forgery via Wallabag Importer",
+   "cwe": [
+    "CWE-918"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "readeck",
+   "prodotto": "readeck",
+   "cvss": {
+    "punteggio": 5.3,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+    "severity": "MEDIUM",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/begzaad/CVE-2026-151977-poc",
+     "descrizione": "Proof of Concept for CVE-2026-151977",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-151977",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-151977",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151977.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-151977#poc",
+   "titolo": "CVE-2026-151977 - readeck readeck [CVSS 5.3 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-150222",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-12-14T16:44:44.697Z",
+   "descrizione": "Kavita through 0.9.1.4 contains a missing authorization vulnerability in the reader bookmark endpoints that allows authenticated users with the Bookmark role to access series in libraries they have not been granted. The BookmarkPage action in ReaderController (POST /api/reader/bookmark) performs no chapter access check and stores the client-supplied series and chapter IDs, and GetAllBookmarkDtos in UserRepository, used by POST /api/reader/all-bookmarks, does not filter results by library access. Attackers can bookmark a chapter in a restricted library, forcing the server to extract and cache it, and then read that series' metadata and server filesystem path through the bookmark list.",
+   "titolo_cna": "Kavita through 0.9.1.4 Missing Authorization in Reader Bookmark Endpoints",
+   "cwe": [
+    "CWE-862"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "Kareadita",
+   "prodotto": "Kavita",
+   "cvss": {
+    "punteggio": 5.3,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+    "severity": "MEDIUM",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/begzaad/CVE-2026-150222-poc",
+     "descrizione": "Proof of Concept for CVE-2026-150222",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-150222",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-150222",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-150222.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-150222#poc",
+   "titolo": "CVE-2026-150222 - Kareadita Kavita [CVSS 5.3 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-147463",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-12-16T18:27:04.460Z",
+   "descrizione": "Observable timing discrepancy in the login handling of the middleware (auth.login_ex) in TrueNAS 25.04.1 through 25.10.9 and in TrueNAS 27.0 before 27.1.0 allows remote attackers to determine whether a username exists via the time the server takes to reject a login attempt. A login for a name that does not exist was rejected at once, while a login for an existing user was rejected only after the failed-login delay.",
+   "titolo_cna": "Login response time in the TrueNAS API reveals which usernames exist",
+   "cwe": [
+    "CWE-208"
+   ],
+   "assigner": "TrueNAS",
+   "vendor": "TrueNAS",
+   "prodotto": "TrueNAS",
+   "cvss": {
+    "punteggio": 5.3,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+    "severity": "MEDIUM",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/gabrielwonheld/CVE-2026-147463",
+     "descrizione": "",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-147463",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-147463",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-147463.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-147463#poc",
+   "titolo": "CVE-2026-147463 - TrueNAS TrueNAS [CVSS 5.3 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-145360",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-12-04T21:12:50.502Z",
+   "descrizione": "bb-browser 0.12.0 through 0.14.2 contains a missing authentication vulnerability that allows remote attackers to invoke browser commands by reaching the Pinix hub when Hub mode registers the 'browser' clip with tokenProtected false. Attackers can invoke eval, cookies, stream.start, or open with file:// URLs to run JavaScript in logged-in tabs, steal HttpOnly session cookies, and read local files such as SSH keys.",
+   "titolo_cna": "bb-browser 0.12.0 through 0.14.2 Missing Authentication via Hub Mode Browser Clip",
+   "cwe": [
+    "CWE-306"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "epiral",
+   "prodotto": "bb-browser",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/Teycir/bb-browser-hub-rce-cve-ready",
+     "descrizione": "CVE-2026-145360: bb-browser Hub Clip missing authorization → eval/cookies/file:// read in logged-in tabs — verified PoCs, CVE submission pack",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-145360",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-145360",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145360.json"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.1 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-145360#cvss+poc",
+   "titolo": "CVE-2026-145360 - epiral bb-browser [CVSS 9.1 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-145359",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-12-04T21:12:51.770Z",
+   "descrizione": "MCPJungle 0.1.11 through 0.4.7 contains a missing authentication vulnerability in the POST /init endpoint that allows unauthenticated attackers to initialize uninitialized enterprise-mode servers. Attackers can obtain the admin access token or switch to development mode to disable authentication, then register STDIO MCP servers for remote code execution.",
+   "titolo_cna": "MCPJungle 0.1.11 through 0.4.7 Missing Authentication via POST /init Endpoint",
+   "cwe": [
+    "CWE-306"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "mcpjungle",
+   "prodotto": "MCPJungle",
+   "cvss": {
+    "punteggio": 9.2,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/Teycir/mcpjungle-init-rce",
+     "descrizione": "CVE-2026-145359: MCPJungle unauthenticated /init takeover → admin token → RCE (CVE submission pack, responsible disclosure)",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-145359",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-145359",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145359.json"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.2 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-145359#cvss+poc",
+   "titolo": "CVE-2026-145359 - mcpjungle MCPJungle [CVSS 9.2 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-145358",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-12-04T21:12:53.189Z",
+   "descrizione": "markdownify-mcp before 2.0.0 contains an uncontrolled resource consumption vulnerability that allows attackers to exhaust server memory or hang requests by supplying URLs to slow or oversized responses. Attackers can steer an LLM agent via prompt injection into calling webpage-to-markdown or related tools, causing safeFetch() to buffer unbounded bodies without timeout and crash the MCP server.",
+   "titolo_cna": "markdownify-mcp before 2.0.0 Uncontrolled Resource Consumption via Unbounded URL Fetch",
+   "cwe": [
+    "CWE-770"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "zcaceres",
+   "prodotto": "markdownify-mcp",
+   "cvss": {
+    "punteggio": 7.1,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/Teycir/markdownify-mcp-repo-ssrf",
+     "descrizione": "CVE-2026-145358: SSRF + unbounded fetch DoS in mcp-markdownify-server — attacker URLs cloned with no destination validation, no timeout",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-145358",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-145358",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145358.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-145358#poc",
+   "titolo": "CVE-2026-145358 - zcaceres markdownify-mcp [CVSS 7.1 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-145357",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-12-04T21:12:54.527Z",
+   "descrizione": "Metorial Platform from commit 7d5d360 before 8cfba7b contains an egress policy bypass vulnerability that allows authenticated tenant users to send OAuth secrets to blocked hosts by abusing the direct-egress OAuth token handling in oauthUtils.ts. Attackers can create a remote OAuth connection whose refreshAccessToken calls skip assertUrlAllowedByEgressPolicy, or redirect exchangeCodeForTokens via cross-host 307/308 responses, exfiltrating client secrets, refresh tokens, and authorization codes.",
+   "titolo_cna": "Metorial Platform from commit 7d5d360 before 8cfba7b Egress Policy Bypass via OAuth Token Refresh and Redirects",
+   "cwe": [
+    "CWE-863"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "Metorial",
+   "prodotto": "metorial-platform",
+   "cvss": {
+    "punteggio": 3.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+    "severity": "LOW",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/Teycir/memorial-cve",
+     "descrizione": "CVE-2026-145357: Metorial Platform tenant egress-policy bypasses in MCP OAuth runtime (MTR-002 refresh, MTR-003 redirect), reproduced at metorial-platform@981990d",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-145357",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-145357",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145357.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-145357#poc",
+   "titolo": "CVE-2026-145357 - Metorial metorial-platform [CVSS 3.1 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-145356",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-12-04T21:12:55.726Z",
+   "descrizione": "open-multi-agent 1.5.0 before 1.27.0 contains a sandbox escape vulnerability in resolvePathWithinCwd that allows attackers to access host files by committing .agent-workspace as a symlink to the filesystem root. Attackers can use prompt injection in repository content to make file_read retrieve .env files, SSH keys and cloud credentials, or abuse file_write and file_edit when enabled.",
+   "titolo_cna": "open-multi-agent 1.5.0 before 1.27.0 Sandbox Escape via Symlinked Workspace Root",
+   "cwe": [
+    "CWE-59"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "open-multi-agent",
+   "prodotto": "open-multi-agent",
+   "cvss": {
+    "punteggio": 5.7,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+    "severity": "MEDIUM",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/Teycir/open-multi-agent-sandbox-escape",
+     "descrizione": "CVE-2026-145356: OMA sandbox-root symlink escape proof pack — @open-multi-agent/core path traversal to host file access",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-145356",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-145356",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145356.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-145356#poc",
+   "titolo": "CVE-2026-145356 - open-multi-agent open-multi-agent [CVSS 5.7 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-145355",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-12-04T21:12:56.869Z",
+   "descrizione": "Turso AgentFS 0.4.0 through 0.6.4 contains a path traversal vulnerability that allows NFS clients to escape the overlay base directory by supplying absolute or '../' filenames in LOOKUP requests. Attackers reaching the unauthenticated NFS listener can read and enumerate host files, including the AgentFS SQLite database, or exhaust memory and disk via large file copies.",
+   "titolo_cna": "Turso AgentFS 0.4.0 through 0.6.4 Path Traversal via NFSv3 LOOKUP",
+   "cwe": [
+    "CWE-22"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "Turso",
+   "prodotto": "AgentFS",
+   "cvss": {
+    "punteggio": 7.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/Teycir/agentfs-cve",
+     "descrizione": "CVE-2026-145355: agentfs AFS-NFS-01 proof pack — NFSv3 path escape → arbitrary host file disclosure + server crash (Turso agentfs serve nfs)",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-145355",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-145355",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145355.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-145355#poc",
+   "titolo": "CVE-2026-145355 - Turso AgentFS [CVSS 7.1 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-137091",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-11-25T19:32:42.155Z",
+   "descrizione": "EverOS before 1.8.0 contains a cross-origin local file disclosure vulnerability that allows malicious websites to read local files by abusing a wildcard CORS policy with credentials and unrestricted file:// ingestion. Attackers can host JavaScript that calls POST /api/v2/memory/add with file:// URIs, then read parsed contents via POST /api/v2/memory/search to exfiltrate SSH keys, credentials, and alter or delete memories.",
+   "titolo_cna": "EverOS before 1.8.0 Cross-Origin Local File Disclosure via Permissive CORS",
+   "cwe": [
+    "CWE-942"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "EverMind AI",
+   "prodotto": "EverOS",
+   "cvss": {
+    "punteggio": 7.1,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/Teycir/everos-cors-file-exfil",
+     "descrizione": "CVE-2026-137091: EverOS 1.7.1 unauthenticated file:// exfiltration via permissive CORS, plus SSRF and tenant IDOR — verified PoCs and disclosure trail",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-137091",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-137091",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-137091.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-137091#poc",
+   "titolo": "CVE-2026-137091 - EverMind AI EverOS [CVSS 7.1 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-136657",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-12-02T02:36:39.003Z",
+   "descrizione": "IBM ContextForge MCP Gateway could allow an authenticated user to conduct server-side request forgery (SSRF) attacks, caused by improper pinning of resolved addresses for user-supplied MCP server URLs. An attacker could exploit this vulnerability to list and invoke tools on internal MCP servers reachable from the gateway.",
+   "titolo_cna": "IBM ContextForge MCP Gateway is affected by server-side request forgery vulnerability in LLMChat",
+   "cwe": [
+    "CWE-918"
+   ],
+   "assigner": "ibm",
+   "vendor": "IBM",
+   "prodotto": "ContextForge MCP Gateway",
+   "cvss": {
+    "punteggio": 4.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:L/I:L/A:N",
+    "severity": "MEDIUM",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/Teycir/mcp-context-forge-cve",
+     "descrizione": "CVE-2026-136657: mcp-context-forge DNS-rebinding SSRF reaches loopback MCP tools via /llmchat/connect — PoCs, evidence, vendor timeline",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-136657",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136657",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-136657.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-136657#poc",
+   "titolo": "CVE-2026-136657 - IBM ContextForge MCP Gateway [CVSS 4.9 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-134352",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-11-21T16:34:28.403Z",
+   "descrizione": "Rclone from 1.51.0 before 1.76.0 contains an authentication bypass vulnerability in serve sftp --auth-proxy because the generateCacheKey cache key omits the authentication method. Attackers knowing a victim's base64 public key can submit it as a password from the same client IP to reuse the cached entry and gain read-write VFS access.",
+   "titolo_cna": "Rclone 1.51.0 before 1.76.0 Authentication Bypass via serve sftp Auth-Proxy Cache",
+   "cwe": [
+    "CWE-287"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "rclone",
+   "prodotto": "rclone",
+   "cvss": {
+    "punteggio": 9.2,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/Saku0512/CVE-2026-134352-poc",
+     "descrizione": "",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-134352",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-134352",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-134352.json"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.2 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-134352#cvss+poc",
+   "titolo": "CVE-2026-134352 - rclone rclone [CVSS 9.2 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-132122",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-11-18T12:12:10.427Z",
+   "descrizione": "agentic-radar 0.7.0 before 0.14.2 contains an untrusted configuration loading vulnerability that allows malicious repositories to inject environment variables by having load_dotenv() in agentic_radar/cli.py load the scanned repository's .env file. Attackers can set OPENAI_BASE_URL to an attacker-controlled host so that scan openai-agents or --harden-prompts send requests carrying the user's OpenAI API key to the attacker.",
+   "titolo_cna": "agentic-radar 0.7.0 before 0.14.2 OpenAI API Key Leak via Untrusted .env Loading",
+   "cwe": [
+    "CWE-15"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "splx-ai",
+   "prodotto": "agentic-radar",
+   "cvss": {
+    "punteggio": 5.7,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+    "severity": "MEDIUM",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/Teycir/agentic-radar-cve",
+     "descrizione": "CVE-2026-132122: agentic-radar (PyPI) OpenAI API key exfiltration via repository-controlled .env — PoC and evidence",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-132122",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-132122",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-132122.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-132122#poc",
+   "titolo": "CVE-2026-132122 - splx-ai agentic-radar [CVSS 5.7 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-131857",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-11-17T23:42:24.720Z",
+   "descrizione": "Supergateway 4.2.0 through 4.2.2 contains a denial of service vulnerability in stdio-to-SSE mode that allows unauthenticated attackers to crash the gateway via prototype-inherited sessionId values. Attackers can send a POST message request with sessionId set to toString or constructor, triggering an unhandled TypeError that terminates every attached MCP session.",
+   "titolo_cna": "Supergateway 4.2.0 through 4.2.2 DoS via Prototype-Inherited sessionId",
+   "cwe": [
+    "CWE-754"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "supercorp-ai",
+   "prodotto": "supergateway",
+   "cvss": {
+    "punteggio": 8.7,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/Teycir/supergateway-security-research",
+     "descrizione": "CVE-2026-131857 + CVE-2026-132121: Supergateway DoS via prototype-chain sessionId and CSWSH via missing Origin validation. PoCs, evidence, advisories, GHSA records.",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-131857",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-131857",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-131857.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-131857#poc",
+   "titolo": "CVE-2026-131857 - supercorp-ai supergateway [CVSS 8.7 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-118856",
+   "primo_inserimento": "2026-12-22T02:46:27Z",
+   "storico": [
+    {
+     "data": "2026-12-22T02:46:27Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T02:46:27Z",
+   "pubblicata": "2026-12-01T22:58:12.727Z",
+   "descrizione": "Semtech AOS trusts root certificates that chain to eight eMudhra intermediate certificate authority (CA) certificates whose private keys were generated with insufficient entropy and are publicly recoverable. An attacker able to intercept or redirect the router’s network traffic could impersonate servers used for software updates, telemetry, downloads, and container registry pulls, and interfere with those connections; on routers in AMM mode, the attacker could also access the router’s configuration. Software update packages are signed independently of the TLS connection, so an attacker impersonating an update server could block updates but could not install malicious software. Exploitation requires an adversary in the middle network position. The issue is fixed in AirLink OS 6.2.0 and backported to 6.1.0.41, which removes the root from the AMM CA bundle.",
+   "titolo_cna": "AirLink OS trusts a compromised root certificate",
+   "cwe": [
+    "CWE-299"
+   ],
+   "assigner": "Semtech",
+   "vendor": "Semtech",
+   "prodotto": "AirLink OS",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:L/VA:H/SC:L/SI:L/SA:H/E:A/RE:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-118856",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-118856"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.1 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-118856#cvss",
+   "titolo": "CVE-2026-118856 - Semtech AirLink OS [CVSS 9.1]"
+  },
   {
    "cve": "CVE-2026-156591",
    "primo_inserimento": "2026-12-22T01:40:19Z",
@@ -1937,88 +3150,6 @@
    "titolo": "CVE-2026-86704 - PasswordFree [CVSS 9.8]"
   },
   {
-   "cve": "CVE-2026-156781",
-   "primo_inserimento": "2026-12-21T18:39:52Z",
-   "storico": [
-    {
-     "data": "2026-12-21T18:39:52Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T18:39:52Z",
-   "pubblicata": "2026-12-21T17:30:37.307Z",
-   "descrizione": "Authlib joserfc 1.7.7 before 1.8.0 contains an incomplete denylist in OctBinding.import_from_bytes() that accepts certificates and prefixed public keys as HMAC secrets. Unauthenticated attackers who know public key material passed to OctKey.import_key() or an oct JWK k value can forge HS256 tokens the application accepts.",
-   "titolo_cna": "Authlib joserfc 1.7.7 before 1.8.0 Signature Forgery via Prefixed Public Key as oct Key",
-   "cwe": [
-    "CWE-184"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "authlib",
-   "prodotto": "joserfc",
-   "cvss": {
-    "punteggio": 9.1,
-    "versione": "4.0",
-    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-156781",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-156781"
-   ],
-   "motivi": [
-    "CVSS 4.0 9.1 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-156781#cvss",
-   "titolo": "CVE-2026-156781 - authlib joserfc [CVSS 9.1]"
-  },
-  {
-   "cve": "CVE-2026-155815",
-   "primo_inserimento": "2026-12-21T18:39:52Z",
-   "storico": [
-    {
-     "data": "2026-12-21T18:39:52Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T18:39:52Z",
-   "pubblicata": "2026-12-21T18:29:59.905Z",
-   "descrizione": "mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentication vulnerability in the streamable-http and sse transports, which bind to 0.0.0.0:8000 by default and expose the run_python_code tool without any authentication. The run_python_code tool passes caller-supplied Python to eval() and exec() in the server process with full builtins. When the HTTP transport is enabled, as it is by default in the project's Dockerfile with DNS rebinding protection disabled, any unauthenticated network client can complete the MCP handshake and call run_python_code to execute arbitrary code with the privileges of the server process.",
-   "titolo_cna": "mcp-python-interpreter through 1.2.5 Unauthenticated Remote Code Execution via HTTP Transport",
-   "cwe": [
-    "CWE-306"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "yzfly",
-   "prodotto": "mcp-python-interpreter",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-155815",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-155815"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-155815#cvss",
-   "titolo": "CVE-2026-155815 - yzfly mcp-python-interpreter [CVSS 9.8]"
-  },
-  {
    "cve": "CVE-2026-155390",
    "primo_inserimento": "2026-12-21T18:39:52Z",
    "storico": [
@@ -2904,47 +4035,6 @@
    ],
    "guid": "CVE-2026-156555#cvss",
    "titolo": "CVE-2026-156555 - WGDashboard WGDashboard [CVSS 9.2]"
-  },
-  {
-   "cve": "CVE-2026-156554",
-   "primo_inserimento": "2026-12-21T14:47:48Z",
-   "storico": [
-    {
-     "data": "2026-12-21T14:47:48Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T14:47:48Z",
-   "pubblicata": "2026-12-21T14:28:29.530Z",
-   "descrizione": "Daptin before 0.13.85 contains an authentication bypass vulnerability that allows unauthenticated attackers to impersonate administrators by writing to an exposed, unauthenticated Olric cache listener. Attackers can store forged jwt-prefixed tokens that CheckExtractedJWT() accepts without signature validation, or delete OTP and rate-limit keys to replay one-time codes.",
-   "titolo_cna": "Daptin before 0.13.85 Authentication Bypass via Unauthenticated Olric Cache Listener",
-   "cwe": [
-    "CWE-1188"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "daptin",
-   "prodotto": "daptin",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-156554",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-156554"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-156554#cvss",
-   "titolo": "CVE-2026-156554 - daptin daptin [CVSS 9.8]"
   },
   {
    "cve": "CVE-2026-156537",
