@@ -6,8 +6,64 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 22 Dec 2026 00:05:42 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 01:40:19 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156591 - D-Link DCS-1100 [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156591</link>
+<guid isPermaLink="false">CVE-2026-156591#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 01:40:19 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C</code></p><p>A vulnerability was detected in D-Link DCS-1100 and DCS-1130L 1.08.8707. This affects the function doIt of the file /var/www/infMain.sh of the component Web Interface. The manipulation of the argument QUERY_STRING results in os command injection. The attack can be launched remotely. The exploit is now public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156591">https://www.cve.org/CVERecord?id=CVE-2026-156591</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156591">https://nvd.nist.gov/vuln/detail/CVE-2026-156591</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156590 - D-Link DIR-868L [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156590</link>
+<guid isPermaLink="false">CVE-2026-156590#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 01:40:19 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security vulnerability has been detected in D-Link DIR-868L 2.03B01/2.05B02. Affected by this issue is some unknown functionality of the file IPV4.DSLITE.php of the component DS-Lite DHCPv6 AFTR Configuration Scripts. The manipulation leads to os command injection. The attack can be initiated remotely. The exploit has been disclosed publicly and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156590">https://www.cve.org/CVERecord?id=CVE-2026-156590</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156590">https://nvd.nist.gov/vuln/detail/CVE-2026-156590</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156589 - TRENDnet TV-IP751WIC [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156589</link>
+<guid isPermaLink="false">CVE-2026-156589#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 01:40:19 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in TRENDnet TV-IP751WIC 1.03.03. Affected by this vulnerability is the function landap_authentication of the file /bin/lanconfig. Executing a manipulation can lead to stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156589">https://www.cve.org/CVERecord?id=CVE-2026-156589</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156589">https://nvd.nist.gov/vuln/detail/CVE-2026-156589</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156588 - TRENDnet TEW-751DR [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156588</link>
+<guid isPermaLink="false">CVE-2026-156588#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 01:40:19 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security flaw has been discovered in TRENDnet TEW-751DR 1.03B03. Affected is the function genacgi_main of the file /htdocs/cgibin of the component UPnP Event Handler. Performing a manipulation of the argument service results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156588">https://www.cve.org/CVERecord?id=CVE-2026-156588</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156588">https://nvd.nist.gov/vuln/detail/CVE-2026-156588</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156587 - TRENDnet TV-IP121W [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156587</link>
+<guid isPermaLink="false">CVE-2026-156587#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 01:40:19 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was identified in TRENDnet TV-IP121W 1.1.1 Build 36. This impacts an unknown function. Such manipulation leads to hard-coded credentials. The attack may be performed from remote. The exploit is publicly available and might be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156587">https://www.cve.org/CVERecord?id=CVE-2026-156587</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156587">https://nvd.nist.gov/vuln/detail/CVE-2026-156587</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156586 - TOTOLINK A3700R [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156586</link>
+<guid isPermaLink="false">CVE-2026-156586#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 01:40:19 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A vulnerability was determined in TOTOLINK A3700R 9.1.2u.6322_20220609. This affects the function setWiFiScheduleCfg of the file /www/cgi-bin/cstecgi.cgi. This manipulation causes stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156586">https://www.cve.org/CVERecord?id=CVE-2026-156586</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156586">https://nvd.nist.gov/vuln/detail/CVE-2026-156586</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-123004 - CyberPower Systems PowerPanel Business [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-123004</link>
+<guid isPermaLink="false">CVE-2026-123004#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 01:40:19 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>A path traversal vulnerability exists in the profile import functionality that could allow an authenticated administrator to achieve arbitrary code execution with elevated privileges on Windows systems. The vulnerability stems from insufficient validation of executable file paths contained within imported profile data. An attacker with administrative access can craft a malicious profile that specifies an executable path outside of the application's intended command directory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-123004">https://www.cve.org/CVERecord?id=CVE-2026-123004</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-123004">https://nvd.nist.gov/vuln/detail/CVE-2026-123004</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-156584 - TOTOLINK A3700R [CVSS 9.9]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-156584</link>
@@ -759,64 +815,6 @@
 <pubDate>Mon, 21 Dec 2026 07:09:26 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. This affects the function setPortForwardRules in the library /lib/cste_modules/firewall.so of the component Firewall. Such manipulation of the argument Comment leads to stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156338">https://www.cve.org/CVERecord?id=CVE-2026-156338</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156338">https://nvd.nist.gov/vuln/detail/CVE-2026-156338</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156337 - TOTOLINK A950RG [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156337</link>
-<guid isPermaLink="false">CVE-2026-156337#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 07:09:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A flaw has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The impacted element is the function setWiFiRepeaterConfig in the library /lib/cste_modules/wireless.so. This manipulation of the argument apcliKey causes stack-based buffer overflow. It is possible to initiate the attack remotely. The exploit has been published and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156337">https://www.cve.org/CVERecord?id=CVE-2026-156337</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156337">https://nvd.nist.gov/vuln/detail/CVE-2026-156337</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-152697 - Red Hat OpenShift Compliance Operator 1 [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-152697</link>
-<guid isPermaLink="false">CVE-2026-152697#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 07:09:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>A privilege escalation flaw was found in the Compliance Operator. A user with permission to create or modify certain Compliance Operator custom resources in a namespace watched by the operator can cause it to perform cluster-level actions using its privileged service account. For example, a crafted ComplianceRemediation can cause the operator to apply a cluster-scoped resource that the user could not modify directly. Depending on the operator’s permissions and configuration, this may result in node or cluster compromise, or cluster-wide disruption. The required resource permissions may be obtained through OLMv0 role aggregation or explicit role bindings.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152697">https://www.cve.org/CVERecord?id=CVE-2026-152697</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152697">https://nvd.nist.gov/vuln/detail/CVE-2026-152697</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-143156 - Linux Linux [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-143156</link>
-<guid isPermaLink="false">CVE-2026-143156#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 07:09:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: xprtrdma: serialize unmap_sync with xprt_disconnect frwr_unmap_sync() posts LOCAL_INV Work Requests to the QP and waits for the matching CQE. This can race with rpcrdma_xprt_disconnect(): 1. frwr_unmap_sync() samples r_xprt-&gt;rx_ep 2. rpcrdma_xprt_disconnect() drains the QP 3. frwr_unmap_sync() posts LOCAL_INV WRs after the drain 4. No CQE arrives, so wait_for_completion() blocks indefinitely The hung task appears in the rpciod workqueue: Workqueue: rpciod rpc_async_schedule [sunrpc] wait_for_completion() frwr_unmap_sync() xprt_rdma_free() xprt_release() Serialize synchronous MR invalidation against QP teardown with rx_unmap_rwsem. frwr_unmap_sync() holds the read side while it builds and submits the LOCAL_INV chain. Disconnect holds the write side across QP drain and resource teardown. Drop the read side before waiting so disconnect can drain the submitted Work Requests and deliver their CQEs. Disconnect can reset a request while frwr_unmap_sync() waits for the read side. Recheck rl_registered after acquiring the rwsem and return without posting if the request has already been reset. Move the synchronous invalidation completion from the final MR to the request, whose lifetime covers xprt_rdma_free(). This allows disconnect to destroy MRs after draining the QP while frwr_unmap_sync() is still waiting. On a post failure, call rpcrdma_force_disconnect() before dropping the read side so the endpoint is not dereferenced after disconnect can run. frwr_unmap_async() runs inline from Receive completion processing. rpcrdma_xprt_drain() drains the Receive Queue before the Send Queue, so asynchronous LOCAL_INV Work Requests are submitted before Send Queue drain. frwr_unmap_sync(), however, runs from xprt_rdma_free() after the transport send lock has been released, so it is not ordered against disconnect. Tested on v7.4-rc1 under pNFS load with repeated data server restarts to provoke rapid QP disconnect/reconnect cycling. Without the fix, a hung task in frwr_unmap_sync() reproduced twice in six attempts. With the fix, no hang occurred across 200 cycles. Also observed on v6.8 and v6.18.34.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-143156">https://www.cve.org/CVERecord?id=CVE-2026-143156</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143156">https://nvd.nist.gov/vuln/detail/CVE-2026-143156</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-143152 - Linux Linux [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-143152</link>
-<guid isPermaLink="false">CVE-2026-143152#cvss+poc</guid>
-<pubDate>Mon, 21 Dec 2026 07:09:26 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: tcp: do not coalesce segments after FIN A FIN consumes a sequence number. If another FIN segment is coalesced into an skb that already carries FIN, end_seq advances to account for the additional FIN, but tcp_flags still contains only one FIN bit. When the preceding gap is filled and tcp_ofo_queue() processes the coalesced skb, rcv_nxt advances to the skb's end_seq. When the receive path consumes all data in the skb, copied_seq advances by the data length and one sequence number for FIN. If three or more FIN segments have been coalesced into one skb, tcp_inq() can still return a positive value after the receive queue becomes empty and the SOCK_DONE adjustment is applied. TCP_ZEROCOPY_RECEIVE is another consumer affected by this state. tcp_zerocopy_receive() takes its length from tcp_inq() and follows skb-&gt;next without checking for the end of the receive queue. Software kTLS receive is one consumer affected by this state. When strp-&gt;copy_mode is false, tls_strp_msg_consume() calls the TCP helper tcp_read_done() to consume the current TLS record. In the reproducer, tcp_read_done() consumed the record data and one FIN before freeing the receive skb. When kTLS looked for the next record, tcp_inq() reported at least TLS_HEADER_SIZE bytes even though the receive queue was empty. tcp_recv_skb() returned NULL, so tls_strp_load_anchor_with_queue() hit WARN_ON_ONCE() and returned without updating the anchor. Since tcp_inq() had reported at least TLS_HEADER_SIZE, tls_strp_read_sock() proceeded to tls_strp_check_queue_ok(). skb_shinfo(strp-&gt;anchor)-&gt;frag_list still pointed to the freed receive skb. tls_strp_check_queue_ok() then read TCP_SKB_CB(first)-&gt;seq through the stale pointer, causing a use-after-free. The reproducer followed this call path: tls_rx_rec_done() tls_strp_msg_consume() tcp_read_done() // frees the receive skb tls_strp_check_rcv() tls_strp_read_sock() tls_strp_load_anchor_with_queue() // returns after WARN_ON_ONCE() tcp_recv_skb() == NULL tls_strp_check_queue_ok() TCP_SKB_CB(first)-&gt;seq // reads the freed receive skb KASAN reported: BUG: KASAN: slab-use-after-free in tls_strp_check_queue_ok.isra.0+0x5f/0x100 Read of size 4 at addr ffff888103169ca8 by task ktls-server/71 ... Call Trace: &lt;TASK&gt; ... tls_strp_check_queue_ok.isra.0+0x5f/0x100 tls_strp_check_rcv+0x2a9/0x400 ... tls_sw_recvmsg+0x3ce/0xa10 ... sock_recvmsg+0xea/0x100 __sys_recvfrom+0x142/0x1f0 ... __x64_sys_recvfrom+0x76/0x90 do_syscall_64+0xdd/0x4a0 entry_SYSCALL_64_after_hwframe+0x77/0x7f ... &lt;/TASK&gt; ... Freed by task 71: ... napi_skb_cache_put+0x24/0xf0 skb_attempt_defer_free+0x183/0x3b0 tcp_read_done+0x2d4/0x340 tls_strp_msg_consume+0x45/0x80 tls_sw_recvmsg+0x3c4/0xa10 ... In tcp_try_coalesce(), skip coalescing when the destination skb already carries FIN. tcp_add_backlog() calls skb_try_coalesce() directly instead of using this helper, so add the same check there. Since both paths check only the destination skb, a final segment carrying data and FIN can still be coalesced into an skb without FIN when the other coalescing checks pass.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152">https://github.com/CaptainAI-Labs/CaptainAI-LPE-CVE-2026-143152</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-143152">https://www.cve.org/CVERecord?id=CVE-2026-143152</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143152">https://nvd.nist.gov/vuln/detail/CVE-2026-143152</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-143152.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-143152.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-139768 - Linux Linux [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-139768</link>
-<guid isPermaLink="false">CVE-2026-139768#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 07:09:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: dlm: fix buffer overflow from negative len in dlm_search_rsb_tree commit 080e5563f878c ("dlm: validate length in dlm_search_rsb_tree") only checks for len &gt; DLM_RESNAME_MAXLEN, which does not catch negative values. While the input 'len' can be negative and a negative int passed to memcpy() is implicitly converted to a large size_t, causing a stack buffer overflow on the key[] array. Fix this by changing the 'len' parameter type from int to unsigned int. This ensures negative values from callers are implicitly converted to large unsigned values that are caught by the existing len &gt; DLM_RESNAME_MAXLEN check.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-139768">https://www.cve.org/CVERecord?id=CVE-2026-139768</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139768">https://nvd.nist.gov/vuln/detail/CVE-2026-139768</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-139281 - Linux Linux [CVSS 9.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-139281</link>
-<guid isPermaLink="false">CVE-2026-139281#cvss+poc</guid>
-<pubDate>Mon, 21 Dec 2026 07:09:26 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (5 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset find_prev_fhdr() returns the offset of the Next Header field before an IPv6 Fragment header through an int pointer, but stores the offset in a u8 local. An extension header chain can put this field beyond byte 255, causing the offset to wrap before it is saved in the fragment queue. Reassembly later uses the wrapped value to update the preceding Next Header field. This overwrites another byte in the IPv6 header chain and can make conntrack parse a different transport tuple from the one used by IPv6 local delivery. A two-fragment packet can, for example, be recorded as UDP destination port 53 while its payload is delivered to UDP port 9999. Use int for the working offset, matching the output argument and the other offset variables in this path.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/coboliqcom/cve-2026-139281-ipv6-conntrack-safe-rust">https://github.com/coboliqcom/cve-2026-139281-ipv6-conntrack-safe-rust</a><br/><a href="https://github.com/techdevfun/fraggate">https://github.com/techdevfun/fraggate</a><br/><a href="https://github.com/Quaerendir/cve-2026-139281-99362-netfs-audit">https://github.com/Quaerendir/cve-2026-139281-99362-netfs-audit</a><br/><a href="https://github.com/inputloop/frag6-healer">https://github.com/inputloop/frag6-healer</a><br/><a href="https://github.com/muba76ma/cve-2026-139281-linux-ipv6-firewall-bypass">https://github.com/muba76ma/cve-2026-139281-linux-ipv6-firewall-bypass</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-139281">https://www.cve.org/CVERecord?id=CVE-2026-139281</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139281">https://nvd.nist.gov/vuln/detail/CVE-2026-139281</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-139281.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-139281.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-139121 - Linux Linux [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-139121</link>
-<guid isPermaLink="false">CVE-2026-139121#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 07:09:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: blk-mq: exit the hctxs of a queue under tag_list_lock blk_mq_update_nr_hw_queues() exits and replaces the hctxs of every queue on set-&gt;tag_list under tag_list_lock. blk_mq_exit_queue() exits its hctxs without the lock and only then takes the queue off the list, so an update running at the same time exits them again and sets up new ones that nobody exits. del_gendisk() is kept away by update_nr_hwq_lock, disk_release() of a never added disk and blk_mq_destroy_queue() are not, and nvme_alloc_ns() drops such a disk when it finds the queues frozen by a reset. Hold tag_list_lock for both steps.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-139121">https://www.cve.org/CVERecord?id=CVE-2026-139121</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139121">https://nvd.nist.gov/vuln/detail/CVE-2026-139121</a></p>]]></description>
 </item>
 </channel>
 </rss>
