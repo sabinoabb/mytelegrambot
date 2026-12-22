@@ -1,12 +1,53 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-22T05:43:31Z",
+ "generato": "2026-12-22T06:53:09Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-86329",
+   "primo_inserimento": "2026-12-22T06:53:09Z",
+   "storico": [
+    {
+     "data": "2026-12-22T06:53:09Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T06:53:09Z",
+   "pubblicata": "2026-12-09T07:46:32.351Z",
+   "descrizione": "A flaw was found in the account_api.create_account endpoint of NooBaa, the Multi-Cloud Object Gateway used in OpenShift Data Foundation. The management API fails to require authentication or verify existing administrative state before allowing the creation of new accounts. An unauthenticated remote attacker can exploit this to create a new account with administrative privileges, obtaining a valid JSON Web Token (JWT) that grants full control over the NooBaa management interface and its data.",
+   "titolo_cna": "Noobaa-core: noobaa-core: authentication bypass via unauthenticated account creation in account_api",
+   "cwe": [
+    "CWE-287"
+   ],
+   "assigner": "redhat",
+   "vendor": "Red Hat",
+   "prodotto": "Red Hat Openshift Data Foundation 4.16",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-86329",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-86329"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-86329#cvss",
+   "titolo": "CVE-2026-86329 - Red Hat Red Hat Openshift Data Foundation 4.16 [CVSS 9.8]"
+  },
   {
    "cve": "CVE-2026-147724",
    "primo_inserimento": "2026-12-22T05:43:31Z",

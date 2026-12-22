@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 22 Dec 2026 05:43:31 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 06:53:09 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-86329 - Red Hat Red Hat Openshift Data Foundation 4.16 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-86329</link>
+<guid isPermaLink="false">CVE-2026-86329#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 06:53:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A flaw was found in the account_api.create_account endpoint of NooBaa, the Multi-Cloud Object Gateway used in OpenShift Data Foundation. The management API fails to require authentication or verify existing administrative state before allowing the creation of new accounts. An unauthenticated remote attacker can exploit this to create a new account with administrative privileges, obtaining a valid JSON Web Token (JWT) that grants full control over the NooBaa management interface and its data.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-86329">https://www.cve.org/CVERecord?id=CVE-2026-86329</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-86329">https://nvd.nist.gov/vuln/detail/CVE-2026-86329</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-147724 - Bricksforge Bricksforge [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-147724</link>
@@ -810,14 +818,6 @@
 <pubDate>Mon, 21 Dec 2026 14:47:48 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N</code></p><p>Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-80326">https://www.cve.org/CVERecord?id=CVE-2026-80326</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-80326">https://nvd.nist.gov/vuln/detail/CVE-2026-80326</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-80325 - Ping Identity PingIDM [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-80325</link>
-<guid isPermaLink="false">CVE-2026-80325#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 14:47:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N</code></p><p>Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-80325">https://www.cve.org/CVERecord?id=CVE-2026-80325</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-80325">https://nvd.nist.gov/vuln/detail/CVE-2026-80325</a></p>]]></description>
 </item>
 </channel>
 </rss>
