@@ -1,6 +1,6 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-22T09:44:44Z",
+ "generato": "2026-12-22T10:42:36Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
@@ -13474,14 +13474,14 @@
     "versione": "3.1",
     "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
     "severity": "CRITICAL",
-    "fonte": "CISA-ADP"
+    "fonte": "CNA"
    },
    "riferimenti": [
     "https://www.cve.org/CVERecord?id=CVE-2026-155066",
     "https://nvd.nist.gov/vuln/detail/CVE-2026-155066"
    ],
    "motivi": [
-    "CVSS 3.1 9.9 (>= 9.0, fonte CISA-ADP)"
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
    ],
    "guid": "CVE-2026-155066#cvss",
    "titolo": "CVE-2026-155066 - Red Hat Red Hat OpenShift Container Platform 4.22 [CVSS 9.9]"
