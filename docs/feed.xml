@@ -6,8 +6,41 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 22 Dec 2026 20:37:26 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 21:29:11 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-146670 - Evidian Web Access Manager [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-146670</link>
+<guid isPermaLink="false">CVE-2026-146670#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 21:29:11 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Missing authentication in the WebAuthn/FIDO2 REST API of Evidian Web Access Manager (WAM) in both on-premise and SaaS deployments. A remote attacker could register an attacker-controlled FIDO2 authenticator on an arbitrary existing account and then successfully authenticate as that user, leading to account takeover.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146670">https://www.cve.org/CVERecord?id=CVE-2026-146670</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146670">https://nvd.nist.gov/vuln/detail/CVE-2026-146670</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-142621 - Grafana Grafana OSS [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-142621</link>
+<guid isPermaLink="false">CVE-2026-142621#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 21:29:11 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewer role, or an anonymous visitor where anonymous access with the Viewer role is enabled, could submit a crafted SQL expression using a recursive common table expression in a grouped query, which could crash the Grafana server and could be used to execute arbitrary code as the Grafana process. SQL expressions are enabled by default from Grafana 13.1.0. Earlier affected versions are vulnerable only when the sqlExpressions feature toggle is enabled. Disabling the sqlExpressions feature toggle prevents the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-142621">https://www.cve.org/CVERecord?id=CVE-2026-142621</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-142621">https://nvd.nist.gov/vuln/detail/CVE-2026-142621</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-115422 - Red Hat Red Hat Directory Server 11.5 E4S for RHEL 8 [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-115422</link>
+<guid isPermaLink="false">CVE-2026-115422#cvss+poc</guid>
+<pubDate>Tue, 22 Dec 2026 21:29:11 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list construction evaluates LDAP search filters without enforcing attribute access controls, then publishes the resulting candidate count in the VLV response control. A client permitted to issue VLV requests can submit chosen ordering assertions against protected attributes and observe changes in contentCount, disclosing protected attribute values without read or search permission on those attributes.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/sweetpotatohack/CVE-2026-115422">https://github.com/sweetpotatohack/CVE-2026-115422</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-115422">https://www.cve.org/CVERecord?id=CVE-2026-115422</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115422">https://nvd.nist.gov/vuln/detail/CVE-2026-115422</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-115422.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-115422.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-102738 - ZoeyVid NPMplus [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-102738</link>
+<guid isPermaLink="false">CVE-2026-102738#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 21:29:11 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N</code></p><p>NPMplus is a fork of Nginx Proxy Manager with expanded features. In versions 2025-12-29-b1 up to but not including 2026-07-23-r1, inconsistent trailing slashes in the nginx alias for the local avatar cache allow an unauthenticated remote attacker to read files outside the cache but within its parent directory tree. These files can include JWT signing keys, the user database, and DNS provider credentials, if present. Version 2026-07-23-r1 fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-102738">https://www.cve.org/CVERecord?id=CVE-2026-102738</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-102738">https://nvd.nist.gov/vuln/detail/CVE-2026-102738</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-158192 - Red Hat Confidential Compute Attestation [CVSS 9.9]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-158192</link>
@@ -785,41 +818,6 @@
 <category>CVSS</category>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Redis-commander 0.7.0 before 1.0.2 contains a missing authentication vulnerability in createApp() that disables authentication when only SSO JWT sign-in is configured without static HTTP Basic credentials. Unauthenticated attackers can call API v3 and legacy routes directly or obtain session tokens via /api/v3/auth/sso or empty-credential signin to read, modify, delete keys and run Redis commands.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-157031">https://github.com/googlesky/CVE-2026-157031</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157031">https://www.cve.org/CVERecord?id=CVE-2026-157031</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157031">https://nvd.nist.gov/vuln/detail/CVE-2026-157031</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157031.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157031.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-156964 - khoj-ai khoj [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156964</link>
-<guid isPermaLink="false">CVE-2026-156964#cvss+poc</guid>
-<pubDate>Tue, 22 Dec 2026 07:59:21 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Khoj 1.42.0 before 2.0.0 contains an insecure default configuration that exposes the computer service's VNC port 5900 on all interfaces with a hard-coded password. Unauthenticated remote attackers can log in to the VNC desktop and use passwordless sudo to gain root code execution and reach other Khoj services.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-156964">https://github.com/googlesky/CVE-2026-156964</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156964">https://www.cve.org/CVERecord?id=CVE-2026-156964</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156964">https://nvd.nist.gov/vuln/detail/CVE-2026-156964</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156964.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156964.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-156569 - webmin webmin [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156569</link>
-<guid isPermaLink="false">CVE-2026-156569#cvss+poc</guid>
-<pubDate>Tue, 22 Dec 2026 07:59:21 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Webmin through 2.680 contains an authentication bypass vulnerability in miniserv's full PAM conversation login that allows unauthenticated attackers to forge successful logins via whitespace field injection. Attackers can insert spaces and extra fields into the Host header or username so a failed PAM login is parsed as success, gaining root sessions and executing OS commands.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/0x45dd/CVE-2026-156569">https://github.com/0x45dd/CVE-2026-156569</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156569">https://www.cve.org/CVERecord?id=CVE-2026-156569</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156569">https://nvd.nist.gov/vuln/detail/CVE-2026-156569</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156569.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156569.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-156441 - Quantum CatDV [CVSS 9.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156441</link>
-<guid isPermaLink="false">CVE-2026-156441#cvss+poc</guid>
-<pubDate>Tue, 22 Dec 2026 07:59:21 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/foxcornlab/catdv-scanner">https://github.com/foxcornlab/catdv-scanner</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156441">https://www.cve.org/CVERecord?id=CVE-2026-156441</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156441">https://nvd.nist.gov/vuln/detail/CVE-2026-156441</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156441.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156441.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-133410 - ahmadmj Majestic Support – The Leading-Edge Help Desk &amp; Customer Support Plugin [CVSS 6.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-133410</link>
-<guid isPermaLink="false">CVE-2026-133410#poc</guid>
-<pubDate>Tue, 22 Dec 2026 07:59:21 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 6.1 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N</code></p><p>The Majestic Support – The Leading-Edge Help Desk &amp; Customer Support Plugin plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'mjsupport_message' parameter in all versions up to, and including, 1.2.5 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires that a legitimate image attachment be present in a prior reply on the same ticket, as the injected anchor element must join an existing VenoBox gallery; in the default configuration this condition is trivially met since unauthenticated visitors can both create tickets and post replies without any capability check. Successful exploitation additionally requires an action by an administrator — the attacker cannot trigger the vulnerability on their own.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/hjkim-secutest/majestic-support-venobox-xss-poc">https://github.com/hjkim-secutest/majestic-support-venobox-xss-poc</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-133410">https://www.cve.org/CVERecord?id=CVE-2026-133410</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133410">https://nvd.nist.gov/vuln/detail/CVE-2026-133410</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133410.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133410.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
