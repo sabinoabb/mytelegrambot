@@ -6,8 +6,32 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 22 Dec 2026 12:47:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 13:55:07 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156898 - GL.iNet GL-MT3000 [CVSS 9.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156898</link>
+<guid isPermaLink="false">CVE-2026-156898#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 13:55:07 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A</code></p><p>A vulnerability was identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200, GL-X3000, GL-XE3000, GL-AXT1800, GL-X2000, GL-MT2500, GL-MT2500A, GL-A1300, GL-X300B, GL-AR750, GL-AR300M, GL-AR300M16, GL-E750, GL-E750V2, GL-MT300N-V2, GL-XE300, GL-AR750S-EXT, GL-B1300, GL-MT1300, GL-X750, GL-AP1300, RM1, RM1V2, RM10, RM10RC, RM1PE, RM4PE and RMQ1. This affects an unknown part of the component EMQX MQTT Message Handler. The manipulation leads to incorrect authorization. The attack is possible to be carried out remotely. The attack is considered to have high complexity. It is indicated that the exploitability is difficult. Upgrading to version 3.19.14 is able to mitigate this issue. It is advisable to upgrade the affected component.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156898">https://www.cve.org/CVERecord?id=CVE-2026-156898</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156898">https://nvd.nist.gov/vuln/detail/CVE-2026-156898</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-121844 - Red Hat Red Hat Build of Apache Camel 3.40.1.SP1 [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-121844</link>
+<guid isPermaLink="false">CVE-2026-121844#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 13:55:07 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>A flaw was found in the Quarkus HTTP security component, which is used to protect web applications and services. The issue occurs because the security layer and the web router handle special characters in web addresses differently. An attacker can use specially crafted addresses with encoded slashes and matrix parameters to trick the security system into allowing access to protected parts of the application without authentication.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-121844">https://www.cve.org/CVERecord?id=CVE-2026-121844</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-121844">https://nvd.nist.gov/vuln/detail/CVE-2026-121844</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-121840 - Red Hat Red Hat Build of Apache Camel 3.40.1.SP1 [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-121840</link>
+<guid isPermaLink="false">CVE-2026-121840#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 13:55:07 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>A flaw was found in the Quarkus HTTP security component, which is used to manage access controls for web applications. The issue occurs when the system incorrectly merges different security policies for the same web path, causing it to ignore required authentication rules in favor of public access rules. An unauthenticated attacker could exploit this to bypass security protections and access restricted parts of the application.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-121840">https://www.cve.org/CVERecord?id=CVE-2026-121840</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-121840">https://nvd.nist.gov/vuln/detail/CVE-2026-121840</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-157253 - Hamlib Hamlib [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-157253</link>
@@ -797,31 +821,6 @@
 <category>CVSS</category>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that allows unauthenticated attackers to access the Docker host filesystem. Attackers can call CreateFunction or UpdateFunctionCode with Code.S3Bucket set to hot-reload and an absolute host path in Code.S3Key to bind-mount it at /var/task, reading host files and writing them before 2.2.0.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-156317">https://github.com/googlesky/CVE-2026-156317</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156317">https://www.cve.org/CVERecord?id=CVE-2026-156317</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156317">https://nvd.nist.gov/vuln/detail/CVE-2026-156317</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156317.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156317.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154293 - XStream XStream [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154293</link>
-<guid isPermaLink="false">CVE-2026-154293#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 20:33:45 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>XStream's RecordConverter incorrectly bypasses the configured type-permission whitelist when deserializing XML into Java records on JDK 14+. It loads attacker-controlled classes directly using Class.forName() without validating them against the SecurityMapper allow-list. This flaw allows an attacker to load arbitrary classpath classes, execute their static initializers, and leverage existing deserialization gadgets. Ultimately, this can lead to remote code execution under the service account privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154293">https://www.cve.org/CVERecord?id=CVE-2026-154293</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154293">https://nvd.nist.gov/vuln/detail/CVE-2026-154293</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-132058 - Perfex Perfex CRM [CVSS 10.0 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-132058</link>
-<guid isPermaLink="false">CVE-2026-132058#cvss+poc</guid>
-<pubDate>Mon, 21 Dec 2026 20:33:45 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Perfex CRM is vulnerable to insecure deserialization of untrusted data at the /admin/authentication/ endpoint. The autologin ("remember me") cookie is passed to PHP's unserialize() before authentication, which allows an unauthenticated remote attacker to submit a crafted cookie and execute arbitrary code, leading to Remote Code Execution. The issue was fixed in 3.4.1. The vendor recommends upgrading to the latest release, 3.4.2, which includes other fixes as well.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/YongSheng109/CVE-2026-132058">https://github.com/YongSheng109/CVE-2026-132058</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-132058">https://www.cve.org/CVERecord?id=CVE-2026-132058</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132058">https://nvd.nist.gov/vuln/detail/CVE-2026-132058</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-132058.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-132058.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-125632 - Red Hat Red Hat Enterprise Linux 10 [CVSS 7.5 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-125632</link>
-<guid isPermaLink="false">CVE-2026-125632#poc</guid>
-<pubDate>Mon, 21 Dec 2026 20:33:45 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.5 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N</code></p><p>A **heap-based buffer over-read** vulnerability has been found in the _svcctl_QueryServiceStatusEx function in srv_svcctl_nt.c of the svcctl service in the **Samba** package. The server stores the service status in a short internal buffer, and the reply sends the full length the client requested from that buffer. A network attacker or user can connect to the server without an account and request the status of a built-in service. When that request asks for more than 36 bytes, up to 8192 bytes, the reply includes the service status and a limited amount of other memory from the process that handled the request. This discloses that memory to the attacker which may include sensitive data.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Dannners/CVE-2026-125632_POC">https://github.com/Dannners/CVE-2026-125632_POC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-125632">https://www.cve.org/CVERecord?id=CVE-2026-125632</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125632">https://nvd.nist.gov/vuln/detail/CVE-2026-125632</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-125632.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-125632.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
