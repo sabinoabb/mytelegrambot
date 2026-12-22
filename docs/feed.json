@@ -1,12 +1,380 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-22T06:53:09Z",
+ "generato": "2026-12-22T07:59:21Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-59490",
+   "primo_inserimento": "2026-12-22T07:59:21Z",
+   "storico": [
+    {
+     "data": "2026-12-22T07:59:21Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T07:59:21Z",
+   "poc": [
+    {
+     "url": "https://github.com/ManoelVictorD/sessao-com-prazo-mcp",
+     "descrizione": "Servidor MCP Streamable HTTP com teto de sessões configurável, expiração por ociosidade, vida máxima, despejo auditado e métrica de sessão ativa (CVE-2026-59490).",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-59490",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-59490",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59490.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-59490#poc",
+   "titolo": "CVE-2026-59490 [PoC]"
+  },
+  {
+   "cve": "CVE-2026-157031",
+   "primo_inserimento": "2026-12-22T03:44:12Z",
+   "storico": [
+    {
+     "data": "2026-12-22T03:44:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    },
+    {
+     "data": "2026-12-22T07:59:21Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "aggiornamento",
+   "aggiornato": "2026-12-22T07:59:21Z",
+   "pubblicata": "2026-12-22T02:56:14.825Z",
+   "descrizione": "Redis-commander 0.7.0 before 1.0.2 contains a missing authentication vulnerability in createApp() that disables authentication when only SSO JWT sign-in is configured without static HTTP Basic credentials. Unauthenticated attackers can call API v3 and legacy routes directly or obtain session tokens via /api/v3/auth/sso or empty-credential signin to read, modify, delete keys and run Redis commands.",
+   "titolo_cna": "Redis Commander 0.7.0 before 1.0.2 Missing Authentication via SSO-Only Configuration",
+   "cwe": [
+    "CWE-306"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "joeferner",
+   "prodotto": "redis-commander",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-157031",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-157031",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157031.json"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-157031#cvss+poc",
+   "titolo": "AGGIORNAMENTO: CVE-2026-157031 - joeferner redis-commander [CVSS 9.8 | PoC]",
+   "poc": [
+    {
+     "url": "https://github.com/googlesky/CVE-2026-157031",
+     "descrizione": "Redis Commander missing auth (CVE-2026-157031, CRITICAL): SSO-only config disables all auth. Differential: vuln unauth, fixed enforced. Includes lab, PoC, exploit.",
+     "stelle": 0
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-156964",
+   "primo_inserimento": "2026-12-21T23:29:23Z",
+   "storico": [
+    {
+     "data": "2026-12-21T23:29:23Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    },
+    {
+     "data": "2026-12-22T07:59:21Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "aggiornamento",
+   "aggiornato": "2026-12-22T07:59:21Z",
+   "pubblicata": "2026-12-21T22:45:15.697Z",
+   "descrizione": "Khoj 1.42.0 before 2.0.0 contains an insecure default configuration that exposes the computer service's VNC port 5900 on all interfaces with a hard-coded password. Unauthenticated remote attackers can log in to the VNC desktop and use passwordless sudo to gain root code execution and reach other Khoj services.",
+   "titolo_cna": "Khoj 1.42.0 before 2.0.0 Insecure Default Configuration via Exposed VNC Service",
+   "cwe": [
+    "CWE-1188"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "khoj-ai",
+   "prodotto": "khoj",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156964",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156964",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156964.json"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-156964#cvss+poc",
+   "titolo": "AGGIORNAMENTO: CVE-2026-156964 - khoj-ai khoj [CVSS 9.8 | PoC]",
+   "poc": [
+    {
+     "url": "https://github.com/googlesky/CVE-2026-156964",
+     "descrizione": "Khoj insecure default VNC (CVE-2026-156964, CRITICAL): VNC on 0.0.0.0 with hard-coded password, root RCE. Differential: vuln exposes, fixed loopback. Includes lab, PoC, exploit.",
+     "stelle": 0
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-156569",
+   "primo_inserimento": "2026-12-21T14:47:48Z",
+   "storico": [
+    {
+     "data": "2026-12-21T14:47:48Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    },
+    {
+     "data": "2026-12-22T07:59:21Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "aggiornamento",
+   "aggiornato": "2026-12-22T07:59:21Z",
+   "pubblicata": "2026-12-21T14:28:12.540Z",
+   "descrizione": "Webmin through 2.680 contains an authentication bypass vulnerability in miniserv's full PAM conversation login that allows unauthenticated attackers to forge successful logins via whitespace field injection. Attackers can insert spaces and extra fields into the Host header or username so a failed PAM login is parsed as success, gaining root sessions and executing OS commands.",
+   "titolo_cna": "Webmin through 2.680 Authentication Bypass via PAM Conversation Login Field Injection",
+   "cwe": [
+    "CWE-287"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "webmin",
+   "prodotto": "webmin",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156569",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156569",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156569.json"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-156569#cvss+poc",
+   "titolo": "AGGIORNAMENTO: CVE-2026-156569 - webmin webmin [CVSS 9.8 | PoC]",
+   "poc": [
+    {
+     "url": "https://github.com/0x45dd/CVE-2026-156569",
+     "descrizione": "CVE-2026-156569: Webmin through 2.680 PAM authentication bypass leading to root access. Analysis, read-only exposure check and mitigation.",
+     "stelle": 6
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-156441",
+   "primo_inserimento": "2026-12-21T02:28:44Z",
+   "storico": [
+    {
+     "data": "2026-12-21T02:28:44Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    },
+    {
+     "data": "2026-12-22T07:59:21Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "aggiornamento",
+   "aggiornato": "2026-12-22T07:59:21Z",
+   "pubblicata": "2026-12-21T01:45:39.178Z",
+   "descrizione": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
+   "cwe": [
+    "CWE-306"
+   ],
+   "assigner": "mitre",
+   "vendor": "Quantum",
+   "prodotto": "CatDV",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156441",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156441.json"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.1 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-156441#cvss+poc",
+   "titolo": "AGGIORNAMENTO: CVE-2026-156441 - Quantum CatDV [CVSS 9.1 | PoC]",
+   "poc": [
+    {
+     "url": "https://github.com/foxcornlab/catdv-scanner",
+     "descrizione": "Detection-only triage for Quantum CatDV Server CVE-2026-156441 (9.1 unauthenticated admin account creation) and CVE-2026-156442 (7.7 SQL injection), both exploited Dec 2026, fixed 10.8.1",
+     "stelle": 0
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-133410",
+   "primo_inserimento": "2026-12-22T07:59:21Z",
+   "storico": [
+    {
+     "data": "2026-12-22T07:59:21Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T07:59:21Z",
+   "pubblicata": "2026-12-09T11:27:03.897Z",
+   "descrizione": "The Majestic Support – The Leading-Edge Help Desk & Customer Support Plugin plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'mjsupport_message' parameter in all versions up to, and including, 1.2.5 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires that a legitimate image attachment be present in a prior reply on the same ticket, as the injected anchor element must join an existing VenoBox gallery; in the default configuration this condition is trivially met since unauthenticated visitors can both create tickets and post replies without any capability check. Successful exploitation additionally requires an action by an administrator — the attacker cannot trigger the vulnerability on their own.",
+   "titolo_cna": "Majestic Support <= 1.2.5 - Unauthenticated Stored DOM-Based Cross-Site Scripting via 'mjsupport_message' Parameter",
+   "cwe": [
+    "CWE-79"
+   ],
+   "assigner": "Wordfence",
+   "vendor": "ahmadmj",
+   "prodotto": "Majestic Support – The Leading-Edge Help Desk & Customer Support Plugin",
+   "cvss": {
+    "punteggio": 6.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+    "severity": "MEDIUM",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/hjkim-secutest/majestic-support-venobox-xss-poc",
+     "descrizione": "PoC & write-up: unauthenticated stored XSS via VenoBox gallery title in Majestic Support <= 1.2.5 (CVE-2026-133410, CWE-79)",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-133410",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-133410",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133410.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-133410#poc",
+   "titolo": "CVE-2026-133410 - ahmadmj Majestic Support – The Leading-Edge Help Desk & Customer Support Plugin [CVSS 6.1 | PoC]"
+  },
+  {
+   "cve": "CVE-2022-32793",
+   "primo_inserimento": "2026-12-19T10:56:34Z",
+   "storico": [
+    {
+     "data": "2026-12-19T10:56:34Z",
+     "evento": "nuova",
+     "dettaglio": "aggiunta al KEV"
+    },
+    {
+     "data": "2026-12-22T07:59:21Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio PoC"
+    }
+   ],
+   "criteri": [
+    "kev",
+    "poc"
+   ],
+   "evento": "aggiornamento",
+   "aggiornato": "2026-12-22T07:59:21Z",
+   "pubblicata": "2022-08-24T00:00:00.000Z",
+   "descrizione": "Multiple out-of-bounds write issues were addressed with improved bounds checking. This issue is fixed in macOS Monterey 12.5, watchOS 8.7, tvOS 15.6, iOS 15.6 and iPadOS 15.6. An app may be able to disclose kernel memory.",
+   "assigner": "apple",
+   "vendor": "Apple",
+   "prodotto": "macOS",
+   "cvss": {
+    "punteggio": 7.5,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "severity": "HIGH",
+    "fonte": "CISA-ADP"
+   },
+   "kev": {
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "vendorProject": "Apple",
+    "product": "Multiple Products",
+    "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "knownRansomwareCampaignUse": "Unknown",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "shortDescription": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory."
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2022-32793",
+    "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2022/CVE-2022-32793.json"
+   ],
+   "motivi": [
+    "Presente nel CISA KEV dal 2026-12-16",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2022-32793#kev+poc",
+   "titolo": "AGGIORNAMENTO: CVE-2022-32793 - Apple macOS [CVSS 7.5 | KEV | PoC]",
+   "poc": [
+    {
+     "url": "https://github.com/0x45dd/CVE-2022-32793",
+     "descrizione": "CVE-2022-32793 - analysis and detection. CVE-2022-32793 is a high-severity security vulnerability in Apple macOS, carrying a CVSS score of 7.5.",
+     "stelle": 0
+    }
+   ]
+  },
   {
    "cve": "CVE-2026-86329",
    "primo_inserimento": "2026-12-22T06:53:09Z",
@@ -498,47 +866,6 @@
    ],
    "guid": "CVE-2026-157032#cvss",
    "titolo": "CVE-2026-157032 - OpenSignLabs OpenSign [CVSS 9.3]"
-  },
-  {
-   "cve": "CVE-2026-157031",
-   "primo_inserimento": "2026-12-22T03:44:12Z",
-   "storico": [
-    {
-     "data": "2026-12-22T03:44:12Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-22T03:44:12Z",
-   "pubblicata": "2026-12-22T02:56:14.825Z",
-   "descrizione": "Redis-commander 0.7.0 before 1.0.2 contains a missing authentication vulnerability in createApp() that disables authentication when only SSO JWT sign-in is configured without static HTTP Basic credentials. Unauthenticated attackers can call API v3 and legacy routes directly or obtain session tokens via /api/v3/auth/sso or empty-credential signin to read, modify, delete keys and run Redis commands.",
-   "titolo_cna": "Redis Commander 0.7.0 before 1.0.2 Missing Authentication via SSO-Only Configuration",
-   "cwe": [
-    "CWE-306"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "joeferner",
-   "prodotto": "redis-commander",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-157031",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-157031"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-157031#cvss",
-   "titolo": "CVE-2026-157031 - joeferner redis-commander [CVSS 9.8]"
   },
   {
    "cve": "CVE-2026-156603",
@@ -2171,47 +2498,6 @@
    ],
    "guid": "CVE-2026-156583#cvss",
    "titolo": "CVE-2026-156583 - TOTOLINK A3700R [CVSS 9.4]"
-  },
-  {
-   "cve": "CVE-2026-156964",
-   "primo_inserimento": "2026-12-21T23:29:23Z",
-   "storico": [
-    {
-     "data": "2026-12-21T23:29:23Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T23:29:23Z",
-   "pubblicata": "2026-12-21T22:45:15.697Z",
-   "descrizione": "Khoj 1.42.0 before 2.0.0 contains an insecure default configuration that exposes the computer service's VNC port 5900 on all interfaces with a hard-coded password. Unauthenticated remote attackers can log in to the VNC desktop and use passwordless sudo to gain root code execution and reach other Khoj services.",
-   "titolo_cna": "Khoj 1.42.0 before 2.0.0 Insecure Default Configuration via Exposed VNC Service",
-   "cwe": [
-    "CWE-1188"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "khoj-ai",
-   "prodotto": "khoj",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-156964",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-156964"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-156964#cvss",
-   "titolo": "CVE-2026-156964 - khoj-ai khoj [CVSS 9.8]"
   },
   {
    "cve": "CVE-2026-156935",
@@ -4530,47 +4816,6 @@
    "titolo": "CVE-2026-156570 - xtekky gpt4free [CVSS 9.8]"
   },
   {
-   "cve": "CVE-2026-156569",
-   "primo_inserimento": "2026-12-21T14:47:48Z",
-   "storico": [
-    {
-     "data": "2026-12-21T14:47:48Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T14:47:48Z",
-   "pubblicata": "2026-12-21T14:28:12.540Z",
-   "descrizione": "Webmin through 2.680 contains an authentication bypass vulnerability in miniserv's full PAM conversation login that allows unauthenticated attackers to forge successful logins via whitespace field injection. Attackers can insert spaces and extra fields into the Host header or username so a failed PAM login is parsed as success, gaining root sessions and executing OS commands.",
-   "titolo_cna": "Webmin through 2.680 Authentication Bypass via PAM Conversation Login Field Injection",
-   "cwe": [
-    "CWE-287"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "webmin",
-   "prodotto": "webmin",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-156569",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-156569"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-156569#cvss",
-   "titolo": "CVE-2026-156569 - webmin webmin [CVSS 9.8]"
-  },
-  {
    "cve": "CVE-2026-156555",
    "primo_inserimento": "2026-12-21T14:47:48Z",
    "storico": [
@@ -6576,46 +6821,6 @@
    ],
    "guid": "CVE-2026-5747#poc",
    "titolo": "CVE-2026-5747 - AWS Firecracker [CVSS 8.7 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-156441",
-   "primo_inserimento": "2026-12-21T02:28:44Z",
-   "storico": [
-    {
-     "data": "2026-12-21T02:28:44Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T02:28:44Z",
-   "pubblicata": "2026-12-21T01:45:39.178Z",
-   "descrizione": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
-   "cwe": [
-    "CWE-306"
-   ],
-   "assigner": "mitre",
-   "vendor": "Quantum",
-   "prodotto": "CatDV",
-   "cvss": {
-    "punteggio": 9.1,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-156441",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.1 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-156441#cvss",
-   "titolo": "CVE-2026-156441 - Quantum CatDV [CVSS 9.1]"
   },
   {
    "cve": "CVE-2026-156256",
@@ -20574,54 +20779,6 @@
    ],
    "guid": "CVE-2022-35918#poc",
    "titolo": "CVE-2022-35918 - streamlit streamlit [CVSS 6.5 | PoC]"
-  },
-  {
-   "cve": "CVE-2022-32793",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "aggiunta al KEV"
-    }
-   ],
-   "criteri": [
-    "kev"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2022-08-24T00:00:00.000Z",
-   "descrizione": "Multiple out-of-bounds write issues were addressed with improved bounds checking. This issue is fixed in macOS Monterey 12.5, watchOS 8.7, tvOS 15.6, iOS 15.6 and iPadOS 15.6. An app may be able to disclose kernel memory.",
-   "assigner": "apple",
-   "vendor": "Apple",
-   "prodotto": "macOS",
-   "cvss": {
-    "punteggio": 7.5,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-    "severity": "HIGH",
-    "fonte": "CISA-ADP"
-   },
-   "kev": {
-    "dateAdded": "2026-12-16",
-    "dueDate": "2026-12-19",
-    "vendorProject": "Apple",
-    "product": "Multiple Products",
-    "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-    "knownRansomwareCampaignUse": "Unknown",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "shortDescription": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory."
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2022-32793",
-    "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-   ],
-   "motivi": [
-    "Presente nel CISA KEV dal 2026-12-16"
-   ],
-   "guid": "CVE-2022-32793#kev",
-   "titolo": "CVE-2022-32793 - Apple macOS [CVSS 7.5 | KEV]"
   },
   {
    "cve": "CVE-2022-26771",
