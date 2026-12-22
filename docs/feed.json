@@ -1,12 +1,631 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-22T19:44:13Z",
+ "generato": "2026-12-22T20:37:26Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-158192",
+   "primo_inserimento": "2026-12-22T20:37:26Z",
+   "storico": [
+    {
+     "data": "2026-12-22T20:37:26Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T20:37:26Z",
+   "pubblicata": "2026-12-22T20:24:46.408Z",
+   "descrizione": "Source review identified potential unauthenticated cross-namespace access through Agent Sandbox's router. In the reviewed allow-all configuration, a caller able to reach the router can name another tenant's sandbox and proxy requests into it, including sandbox process-execution requests. This may bypass the sandbox network isolation that trusts the router as an authorized ingress source.",
+   "titolo_cna": "Agent-sandbox/agent-sandbox-rhel9-operator: kubernetes-sigs-agent-sandbox: potential privilege escalation due to olmv0 rbac role aggregation",
+   "cwe": [
+    "CWE-269"
+   ],
+   "assigner": "redhat",
+   "vendor": "Red Hat",
+   "prodotto": "Confidential Compute Attestation",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-158192",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-158192"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-158192#cvss",
+   "titolo": "CVE-2026-158192 - Red Hat Confidential Compute Attestation [CVSS 9.9]"
+  },
+  {
+   "cve": "CVE-2026-158189",
+   "primo_inserimento": "2026-12-22T20:37:26Z",
+   "storico": [
+    {
+     "data": "2026-12-22T20:37:26Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T20:37:26Z",
+   "pubblicata": "2026-12-22T19:47:12.999Z",
+   "descrizione": "Source review identified potential privilege escalation during Multicluster Global Hub initialization. A tenant-created MulticlusterGlobalHub or MulticlusterGlobalHubAgent can be selected as the singleton instance and cause ServiceAccounts in the tenant's namespace to receive broad cluster permissions. Additional resources can also disrupt reconciliation of an existing instance. The escalation path can expose Secrets or RBAC authority if the generated identities are usable by the tenant.",
+   "titolo_cna": "Multicluster-globalhub/multicluster-globalhub-rhel9-operator: multicluster-global-hub: potential privilege escalation due to olmv0 rbac role aggregation",
+   "cwe": [
+    "CWE-269"
+   ],
+   "assigner": "redhat",
+   "vendor": "Red Hat",
+   "prodotto": "Multicluster Global Hub",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-158189",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-158189"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-158189#cvss",
+   "titolo": "CVE-2026-158189 - Red Hat Multicluster Global Hub [CVSS 9.9]"
+  },
+  {
+   "cve": "CVE-2026-158040",
+   "primo_inserimento": "2026-12-22T20:37:26Z",
+   "storico": [
+    {
+     "data": "2026-12-22T20:37:26Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T20:37:26Z",
+   "pubblicata": "2026-12-22T20:02:49.319Z",
+   "descrizione": "Inclusion of functionality from an untrusted control sphere in the model loading component in Amazon Deep Java Library before 0.39.0 might allow a context-dependent actor to execute arbitrary code in the process that loads the model via a model package that bundles precompiled Java classes or JAR files. To remediate this issue, users should upgrade to version 0.39.0 or later. In 0.39.0 and later, classes bundled in a model package are loaded only when DJL_LOAD_BUNDLED_CLASSES or -Dai.djl.load_bundled_classes is set, which should be enabled only for models from trusted sources.",
+   "titolo_cna": "Code execution via loading of bundled precompiled classes in Amazon Deep Java Library",
+   "cwe": [
+    "CWE-470",
+    "CWE-829"
+   ],
+   "assigner": "AMZN",
+   "vendor": "Amazon",
+   "prodotto": "djl",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-158040",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-158040"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-158040#cvss",
+   "titolo": "CVE-2026-158040 - Amazon djl [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-157312",
+   "primo_inserimento": "2026-12-22T14:44:35Z",
+   "storico": [
+    {
+     "data": "2026-12-22T14:44:35Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    },
+    {
+     "data": "2026-12-22T20:37:26Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "aggiornamento",
+   "aggiornato": "2026-12-22T20:37:26Z",
+   "pubblicata": "2026-12-22T14:07:03.513Z",
+   "descrizione": "Proxmox VE spiceterm before 3.4.3 contains an integer overflow in init_spiceterm() that allows users with VM.Console permission to overflow the heap by sending unclamped terminal dimensions. Attackers can send a crafted VD_AGENT_MONITORS_CONFIG message over a SPICE console to wrap the cell buffer size and execute commands as root on the host.",
+   "titolo_cna": "Proxmox VE spiceterm before 3.4.3 Heap Overflow via VD_AGENT_MONITORS_CONFIG Resize",
+   "cwe": [
+    "CWE-190"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "Proxmox Server Solutions GmbH",
+   "prodotto": "spiceterm",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-157312",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-157312",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157312.json"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (2 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-157312#cvss+poc",
+   "titolo": "AGGIORNAMENTO: CVE-2026-157312 - Proxmox Server Solutions GmbH spiceterm [CVSS 9.9 | PoC]",
+   "poc": [
+    {
+     "url": "https://github.com/raikoit/proxmox-console-cve-2026-157312-check",
+     "descrizione": "Free read-only check for the Proxmox VE console flaws CVE-2026-157312/157311/157310/157313 (spiceterm, vncterm) and the no-updates enterprise-repo trap. By Raiko IT.",
+     "stelle": 0
+    },
+    {
+     "url": "https://github.com/googlesky/CVE-2026-157312",
+     "descrizione": "Proxmox VE spiceterm integer overflow (CVE-2026-157312, CRITICAL): heap overflow via VD_AGENT_MONITORS_CONFIG resize. Differential: vuln overflows, fixed clamps. Includes lab, PoC, exploit.",
+     "stelle": 0
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-157089",
+   "primo_inserimento": "2026-12-22T20:37:26Z",
+   "storico": [
+    {
+     "data": "2026-12-22T20:37:26Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T20:37:26Z",
+   "pubblicata": "2026-12-22T20:00:20.046Z",
+   "descrizione": "A vulnerability was identified in Four-Faith F-NR100 2.0. This issue affects some unknown processing. Such manipulation leads to hard-coded credentials. The attack can be executed remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+   "titolo_cna": "Four-Faith F-NR100 hard-coded credentials",
+   "cwe": [
+    "CWE-259",
+    "CWE-798"
+   ],
+   "assigner": "VulDB",
+   "vendor": "Four-Faith",
+   "prodotto": "F-NR100",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-157089",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-157089"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-157089#cvss",
+   "titolo": "CVE-2026-157089 - Four-Faith F-NR100 [CVSS 10.0]"
+  },
+  {
+   "cve": "CVE-2026-157088",
+   "primo_inserimento": "2026-12-22T20:37:26Z",
+   "storico": [
+    {
+     "data": "2026-12-22T20:37:26Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T20:37:26Z",
+   "pubblicata": "2026-12-22T19:45:16.019Z",
+   "descrizione": "A vulnerability was determined in Four-Faith F2A16 V4. This vulnerability affects unknown code of the component Serial AT Command Configuration Interface. This manipulation causes missing authentication. The attack needs to be launched locally. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
+   "titolo_cna": "Four-Faith F2A16 Serial AT Command Configuration missing authentication",
+   "cwe": [
+    "CWE-287",
+    "CWE-306"
+   ],
+   "assigner": "VulDB",
+   "vendor": "Four-Faith",
+   "prodotto": "F2A16",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-157088",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-157088"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.3 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-157088#cvss",
+   "titolo": "CVE-2026-157088 - Four-Faith F2A16 [CVSS 9.3]"
+  },
+  {
+   "cve": "CVE-2026-156671",
+   "primo_inserimento": "2026-12-22T20:37:26Z",
+   "storico": [
+    {
+     "data": "2026-12-22T20:37:26Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T20:37:26Z",
+   "pubblicata": "2026-12-21T16:05:53.202Z",
+   "descrizione": "Cursor renders Git commit metadata (author name, author email and commit message) into Markdown hovers for the blame, timeline and source-control graph views with the MarkdownString marked isTrusted=true. The author fields are appended without neutralizing Markdown link syntax, so a commit whose author name or email contains a command: URI (for example command:workbench.action.terminal.sendSequence) produces a clickable link that executes an editor command with no confirmation prompt when a victim opens a malicious repository and clicks it. Because editor commands can drive the integrated terminal, this yields arbitrary command execution (data exfiltration, persistence, file deletion). The exposure is amplified when an AI agent surfaces the commit content. Cursor is built on VS Code; the upstream fix constrains the hover to an explicit command allow-list (microsoft/vscode bc01289e90a7, PR #271530, in VS Code 1.106). NOTE: the fixed Cursor version is pending vendor confirmation; AISLE's advisory states the issue was remediated by the vendor.",
+   "titolo_cna": "Cursor through 3.35.11 executes command: URIs from attacker-controlled Git commit metadata rendered in trusted Markdown hovers (1-click RCE)",
+   "cwe": [
+    "CWE-94"
+   ],
+   "assigner": "AISLE",
+   "vendor": "Anysphere",
+   "prodotto": "Cursor",
+   "cvss": {
+    "punteggio": 8.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/trinathone/hovercheck",
+     "descrizione": "Audit git commit metadata for editor command links before anyone hovers: author, committer, message and tag fields, static and read-only. CVE-2026-156671.",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156671",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156671",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156671.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-156671#poc",
+   "titolo": "CVE-2026-156671 - Anysphere Cursor [CVSS 8.8 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-155139",
+   "primo_inserimento": "2026-12-22T20:37:26Z",
+   "storico": [
+    {
+     "data": "2026-12-22T20:37:26Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T20:37:26Z",
+   "pubblicata": "2026-12-17T17:57:10.025Z",
+   "descrizione": "Source review identified potential node compromise through Kernel Module Management's BootModuleConfig resources. A tenant-supplied MachineConfig, pool and worker image can cause the operator to change cluster-scoped boot configuration and run a selected image with elevated node privileges. Separate Module paths involve privileged workloads and unrestricted node selection. These actions may cross the tenant's namespace and node authorization boundaries.",
+   "titolo_cna": "Kmm/kernel-module-management-rhel9-operator: kernel-module-management: potential privilege escalation due to olmv0 rbac role aggregation",
+   "cwe": [
+    "CWE-269"
+   ],
+   "assigner": "redhat",
+   "vendor": "Red Hat",
+   "prodotto": "Kernel Module Management 2.5",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155139",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155139"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-155139#cvss",
+   "titolo": "CVE-2026-155139 - Red Hat Kernel Module Management 2.5 [CVSS 9.9]"
+  },
+  {
+   "cve": "CVE-2026-149110",
+   "primo_inserimento": "2026-12-22T20:37:26Z",
+   "storico": [
+    {
+     "data": "2026-12-22T20:37:26Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T20:37:26Z",
+   "pubblicata": "2026-12-22T19:59:29.025Z",
+   "descrizione": "Perforce Helix Authentication Service (HAS) 2021.2 through 2026.1 uses a sample private key that ships with the product and is publicly available as its default SAML identity provider signing key. This applies when SAML_CERT_FILE is not set and CERT_FILE still points to the bundled sample certificate. This allows an unauthenticated remote attacker to forge signed SAML assertions for any application which uses HAS as a SAML identity provider.",
+   "cwe": [
+    "CWE-1188",
+    "CWE-1394"
+   ],
+   "assigner": "Perforce",
+   "vendor": "Perforce",
+   "prodotto": "Helix Authentication Service",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-149110",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-149110"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.3 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-149110#cvss",
+   "titolo": "CVE-2026-149110 - Perforce Helix Authentication Service [CVSS 9.3]"
+  },
+  {
+   "cve": "CVE-2026-149109",
+   "primo_inserimento": "2026-12-22T11:38:02Z",
+   "storico": [
+    {
+     "data": "2026-12-22T11:38:02Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    },
+    {
+     "data": "2026-12-22T20:37:26Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "aggiornamento",
+   "aggiornato": "2026-12-22T20:37:26Z",
+   "pubblicata": "2026-12-22T11:11:20.911Z",
+   "descrizione": "BookStack 0.28.0 before 26.12.1 contains an improper certificate validation vulnerability that allows man-in-the-middle attackers to supply malicious SAML2 IdP metadata because Saml2Service::getToolkit() fetches metadata without verifying TLS peer certificates. Attackers can inject their own X.509 signing certificate into the metadata and forge signed SAML assertions to log in as any user, including administrators.",
+   "titolo_cna": "BookStack 0.28.0 before 26.12.1 Improper Certificate Validation in SAML2 Metadata Autoload",
+   "cwe": [
+    "CWE-295"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "BookStack",
+   "prodotto": "BookStack",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-149109",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-149109",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-149109.json"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.1 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-149109#cvss+poc",
+   "titolo": "AGGIORNAMENTO: CVE-2026-149109 - BookStack BookStack [CVSS 9.1 | PoC]",
+   "poc": [
+    {
+     "url": "https://github.com/googlesky/CVE-2026-149109",
+     "descrizione": "BookStack SAML2 auth bypass (CVE-2026-149109, CRITICAL): MitM injects own cert into metadata, forges assertions. Differential: vuln accepts, fixed rejects. Includes lab, PoC, exploit.",
+     "stelle": 1
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-146652",
+   "primo_inserimento": "2026-12-22T20:37:26Z",
+   "storico": [
+    {
+     "data": "2026-12-22T20:37:26Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T20:37:26Z",
+   "pubblicata": "2026-12-18T18:20:07.208Z",
+   "descrizione": "In ConnectWise RMM™ scripting plugin versions prior to 1247, the plugin on Windows applied directory permissions that could allow an authenticated local user to gain elevated privilege. ConnectWise has addressed this issue in scripting plugin version 1247 which restricts access to the directory and adds safeguards before scripts are executed. The update is deployed automatically, and no partner action is required. Linux and macOS are not affected.",
+   "cwe": [
+    "CWE-732"
+   ],
+   "assigner": "ConnectWise",
+   "vendor": "ConnectWise",
+   "prodotto": "RMM™",
+   "cvss": {
+    "punteggio": 7.0,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/Structured-Faultline/CVE-2026-146652",
+     "descrizione": "https://www.cve.org/CVERecord?id=CVE-2026-146652",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-146652",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146652",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146652.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-146652#poc",
+   "titolo": "CVE-2026-146652 - ConnectWise RMM™ [CVSS 7.0 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-133730",
+   "primo_inserimento": "2026-12-22T20:37:26Z",
+   "storico": [
+    {
+     "data": "2026-12-22T20:37:26Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T20:37:26Z",
+   "pubblicata": "2026-11-20T17:47:40.597Z",
+   "descrizione": "A flaw was found in dnsmasq, where a memory handling issue exists in its Dynamic Host Configuration Protocol for IPv6 (DHCPv6) relay processing. A remote attacker can exploit this vulnerability by sending a sequence of network packets to a system configured as a DHCPv6 relay. This causes the service to write data to previously freed memory and crash, resulting in a Denial of Service (DoS).",
+   "titolo_cna": "Dnsmasq: dhcpv6 relay remote crash via stale pointer in relay_upstream6()",
+   "cwe": [
+    "CWE-416"
+   ],
+   "assigner": "redhat",
+   "vendor": "Red Hat",
+   "prodotto": "Red Hat Enterprise Linux 10",
+   "cvss": {
+    "punteggio": 7.5,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/buakyi/CVE-2026-133730",
+     "descrizione": "dnsmasq 2.87–2.93 DHCPv6 Relay UAF: Unauthenticated Crash PoC",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-133730",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-133730",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133730.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-133730#poc",
+   "titolo": "CVE-2026-133730 - Red Hat Red Hat Enterprise Linux 10 [CVSS 7.5 | PoC]"
+  },
+  {
+   "cve": "CVE-2024-49133",
+   "primo_inserimento": "2026-12-22T20:37:26Z",
+   "storico": [
+    {
+     "data": "2026-12-22T20:37:26Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T20:37:26Z",
+   "poc": [
+    {
+     "url": "https://github.com/overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell",
+     "descrizione": "Reverse Shell for Roundcube",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2024-49133",
+    "https://nvd.nist.gov/vuln/detail/CVE-2024-49133",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-49133.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2024-49133#poc",
+   "titolo": "CVE-2024-49133 [PoC]"
+  },
+  {
+   "cve": "CVE-2024-41488",
+   "primo_inserimento": "2026-12-22T20:37:26Z",
+   "storico": [
+    {
+     "data": "2026-12-22T20:37:26Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T20:37:26Z",
+   "poc": [
+    {
+     "url": "https://github.com/kele2016/CVE-2024-41488",
+     "descrizione": "CVE-2024-41488: Unauthenticated JNAP information disclosure in Linksys EA7500/EA6400/EA7500v3 routers (CWE-306)",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2024-41488",
+    "https://nvd.nist.gov/vuln/detail/CVE-2024-41488",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-41488.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2024-41488#poc",
+   "titolo": "CVE-2024-41488 [PoC]"
+  },
   {
    "cve": "CVE-2026-77229",
    "primo_inserimento": "2026-12-22T19:44:13Z",
@@ -1833,47 +2452,6 @@
    "titolo": "CVE-2026-157866 - LibVNC LibVNCServer [CVSS 9.8]"
   },
   {
-   "cve": "CVE-2026-157312",
-   "primo_inserimento": "2026-12-22T14:44:35Z",
-   "storico": [
-    {
-     "data": "2026-12-22T14:44:35Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-22T14:44:35Z",
-   "pubblicata": "2026-12-22T14:07:03.513Z",
-   "descrizione": "Proxmox VE spiceterm before 3.4.3 contains an integer overflow in init_spiceterm() that allows users with VM.Console permission to overflow the heap by sending unclamped terminal dimensions. Attackers can send a crafted VD_AGENT_MONITORS_CONFIG message over a SPICE console to wrap the cell buffer size and execute commands as root on the host.",
-   "titolo_cna": "Proxmox VE spiceterm before 3.4.3 Heap Overflow via VD_AGENT_MONITORS_CONFIG Resize",
-   "cwe": [
-    "CWE-190"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "Proxmox Server Solutions GmbH",
-   "prodotto": "spiceterm",
-   "cvss": {
-    "punteggio": 9.9,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-157312",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-157312"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-157312#cvss",
-   "titolo": "CVE-2026-157312 - Proxmox Server Solutions GmbH spiceterm [CVSS 9.9]"
-  },
-  {
    "cve": "CVE-2026-157311",
    "primo_inserimento": "2026-12-22T14:44:35Z",
    "storico": [
@@ -3110,47 +3688,6 @@
    ],
    "guid": "CVE-2026-151466#cvss",
    "titolo": "CVE-2026-151466 - yii2-grid yii2-grid [CVSS 9.3]"
-  },
-  {
-   "cve": "CVE-2026-149109",
-   "primo_inserimento": "2026-12-22T11:38:02Z",
-   "storico": [
-    {
-     "data": "2026-12-22T11:38:02Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-22T11:38:02Z",
-   "pubblicata": "2026-12-22T11:11:20.911Z",
-   "descrizione": "BookStack 0.28.0 before 26.12.1 contains an improper certificate validation vulnerability that allows man-in-the-middle attackers to supply malicious SAML2 IdP metadata because Saml2Service::getToolkit() fetches metadata without verifying TLS peer certificates. Attackers can inject their own X.509 signing certificate into the metadata and forge signed SAML assertions to log in as any user, including administrators.",
-   "titolo_cna": "BookStack 0.28.0 before 26.12.1 Improper Certificate Validation in SAML2 Metadata Autoload",
-   "cwe": [
-    "CWE-295"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "BookStack",
-   "prodotto": "BookStack",
-   "cvss": {
-    "punteggio": 9.1,
-    "versione": "4.0",
-    "vettore": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-149109",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-149109"
-   ],
-   "motivi": [
-    "CVSS 4.0 9.1 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-149109#cvss",
-   "titolo": "CVE-2026-149109 - BookStack BookStack [CVSS 9.1]"
   },
   {
    "cve": "CVE-2026-134857",
@@ -21336,504 +21873,6 @@
    ],
    "guid": "CVE-2026-136456#cvss",
    "titolo": "CVE-2026-136456 - Apache Software Foundation Apache Pinot [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-135353",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-08T17:50:54.134Z",
-   "descrizione": "Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network.",
-   "titolo_cna": "Windows OLE Remote Code Execution Vulnerability",
-   "cwe": [
-    "CWE-787"
-   ],
-   "assigner": "microsoft",
-   "vendor": "Microsoft",
-   "prodotto": "Windows 10 Version 1607",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-135353",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-135353"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-135353#cvss",
-   "titolo": "CVE-2026-135353 - Microsoft Windows 10 Version 1607 [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-135352",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss",
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-08T17:50:53.712Z",
-   "descrizione": "Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.",
-   "titolo_cna": "Microsoft QUIC Remote Code Execution Vulnerability",
-   "cwe": [
-    "CWE-416"
-   ],
-   "assigner": "microsoft",
-   "vendor": "Microsoft",
-   "prodotto": ".NET 10.0 installed on Windows",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "poc": [
-    {
-     "url": "https://github.com/Fland0ru/CVE-2026-135352-Exploit",
-     "descrizione": "CVE-2026-135352 - Microsoft MsQuic / .NET QUIC path and CID use-after-free exploit (CVSS 9.8, CWE-416)",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-135352",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-135352",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-135352.json"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)",
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-135352#cvss+poc",
-   "titolo": "CVE-2026-135352 - Microsoft .NET 10.0 installed on Windows [CVSS 9.8 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-135332",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-08T17:59:30.505Z",
-   "descrizione": "Heap-based buffer overflow in Microsoft Defender allows an unauthorized attacker to execute code over a network.",
-   "titolo_cna": "Microsoft Defender Remote Code Execution Vulnerability",
-   "cwe": [
-    "CWE-122"
-   ],
-   "assigner": "microsoft",
-   "vendor": "Microsoft",
-   "prodotto": "Windows Defender",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-135332",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-135332"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-135332#cvss",
-   "titolo": "CVE-2026-135332 - Microsoft Windows Defender [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-134911",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-18T00:26:53.654Z",
-   "descrizione": "DPS Telecom NetGuardian 832A G5 associates web administrative authorization with the apparent source network address rather than a unique authenticated session. Another client whose requests appear to originate from an authorized address, such as through a shared network address or proxy, could obtain administrative access.",
-   "titolo_cna": "DPS Telecom NetGuardian832-G5 Authentication Bypass by Spoofing",
-   "cwe": [
-    "CWE-290"
-   ],
-   "assigner": "icscert",
-   "vendor": "DPS Telecom",
-   "prodotto": "NetGuardian832-G5",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-134911",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-134911"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-134911#cvss",
-   "titolo": "CVE-2026-134911 - DPS Telecom NetGuardian832-G5 [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-134905",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-17T23:38:11.216Z",
-   "descrizione": "Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT ships with hard-coded credentials for the administrative interface, including the super-user credential and the administrator credential. An attacker who knows or guesses these credentials can authenticate to the web management interface, or use the default super-user credential with an exposed Telnet service, to gain full administrative or root access to the device.",
-   "titolo_cna": "Tenda Technology HG15 Use of Hard-coded Credentials",
-   "cwe": [
-    "CWE-798"
-   ],
-   "assigner": "icscert",
-   "vendor": "Tenda Technology Co.",
-   "prodotto": "Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-134905",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-134905"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-134905#cvss",
-   "titolo": "CVE-2026-134905 - Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-133866",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova PoC"
-    }
-   ],
-   "criteri": [
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "poc": [
-    {
-     "url": "https://github.com/Leandro-Kogan/CVE-2026-133866",
-     "descrizione": "OS Command Injection in Netis MW5360",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-133866",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-133866",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133866.json"
-   ],
-   "motivi": [
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-133866#poc",
-   "titolo": "CVE-2026-133866 [PoC]"
-  },
-  {
-   "cve": "CVE-2026-133427",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-16T08:29:57.387Z",
-   "descrizione": "The WP Steam Auth plugin for WordPress is vulnerable to Authentication Bypass in all versions up to, and including, 0.6.4. This is due to the plugin's OpenID login callback trusting any OpenID provider named in the request's 'openid.claimed_id' parameter, and not stopping when the returned identity is not a Steam identity: the Steam ID is then empty, the user lookup drops its value filter, and the first user who has linked a Steam account is logged in. This makes it possible for unauthenticated attackers to log in as that user, which is an administrator when an administrator has linked their Steam account. The vulnerability can only be exploited if at least one user has linked a Steam account; the attacker cannot choose which account is taken over.",
-   "titolo_cna": "WP Steam Auth <= 0.6.4 - Unauthenticated Authentication Bypass",
-   "cwe": [
-    "CWE-287"
-   ],
-   "assigner": "Wordfence",
-   "vendor": "hwk-fr",
-   "prodotto": "WP Steam Auth",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-133427",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-133427"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-133427#cvss",
-   "titolo": "CVE-2026-133427 - hwk-fr WP Steam Auth [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-133300",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-03T23:20:53.920Z",
-   "descrizione": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
-   "titolo_cna": "Azure Center for SAP Solutions Remote Code Execution Vulnerability",
-   "cwe": [
-    "CWE-863"
-   ],
-   "assigner": "microsoft",
-   "vendor": "Microsoft",
-   "prodotto": "Azure Center for SAP Solutions",
-   "cvss": {
-    "punteggio": 10.0,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-133300",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-133300"
-   ],
-   "motivi": [
-    "CVSS 3.1 10.0 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-133300#cvss",
-   "titolo": "CVE-2026-133300 - Microsoft Azure Center for SAP Solutions [CVSS 10.0]"
-  },
-  {
-   "cve": "CVE-2026-132575",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-08T17:59:22.871Z",
-   "descrizione": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
-   "titolo_cna": "Microsoft Exchange Server Remote Code Execution Vulnerability",
-   "cwe": [
-    "CWE-416"
-   ],
-   "assigner": "microsoft",
-   "vendor": "Microsoft",
-   "prodotto": "Microsoft Exchange Server Subscription Edition CU1",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-132575",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-132575"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-132575#cvss",
-   "titolo": "CVE-2026-132575 - Microsoft Microsoft Exchange Server Subscription Edition CU1 [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-132573",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-08T17:59:22.421Z",
-   "descrizione": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
-   "titolo_cna": "Microsoft Exchange Server Spoofing Vulnerability",
-   "cwe": [
-    "CWE-79"
-   ],
-   "assigner": "microsoft",
-   "vendor": "Microsoft",
-   "prodotto": "Microsoft Exchange Server Subscription Edition CU1",
-   "cvss": {
-    "punteggio": 9.3,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N/E:U/RL:O/RC:C",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-132573",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-132573"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.3 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-132573#cvss",
-   "titolo": "CVE-2026-132573 - Microsoft Microsoft Exchange Server Subscription Edition CU1 [CVSS 9.3]"
-  },
-  {
-   "cve": "CVE-2026-132566",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-08T17:56:15.951Z",
-   "descrizione": "Out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code over a network.",
-   "titolo_cna": "Windows Kerberos Remote Code Execution Vulnerability",
-   "cwe": [
-    "CWE-787"
-   ],
-   "assigner": "microsoft",
-   "vendor": "Microsoft",
-   "prodotto": "Windows 10 Version 1607",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-132566",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-132566"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-132566#cvss",
-   "titolo": "CVE-2026-132566 - Microsoft Windows 10 Version 1607 [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-132409",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova PoC"
-    }
-   ],
-   "criteri": [
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-14T21:21:47.968Z",
-   "descrizione": "A use-after-free issue was addressed with improved memory management. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to gain root privileges.",
-   "assigner": "apple",
-   "vendor": "Apple",
-   "prodotto": "HomeView Software",
-   "cvss": {
-    "punteggio": 7.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "HIGH",
-    "fonte": "CISA-ADP"
-   },
-   "poc": [
-    {
-     "url": "https://github.com/VladekTw/tvos273-root",
-     "descrizione": "appleTvRoot - tvOS 27.3 beta 24K5286g root PoC (CVE-2026-132409 vnode link-lock UAF)",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-132409",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-132409",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-132409.json"
-   ],
-   "motivi": [
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-132409#poc",
-   "titolo": "CVE-2026-132409 - Apple HomeView Software [CVSS 7.8 | PoC]"
   }
  ]
 }
