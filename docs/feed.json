@@ -1,12 +1,176 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-22T11:38:02Z",
+ "generato": "2026-12-22T12:47:00Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-157253",
+   "primo_inserimento": "2026-12-22T12:47:00Z",
+   "storico": [
+    {
+     "data": "2026-12-22T12:47:00Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T12:47:00Z",
+   "pubblicata": "2026-12-22T11:55:59.086Z",
+   "descrizione": "Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in ampctl_parse() that allows remote unauthenticated attackers to overwrite stack memory via unbounded scanf reads. Attackers connected to the ampctld TCP port can send overlong whitespace-free arguments exceeding the 128-byte arg buffers to crash the daemon or potentially execute code.",
+   "titolo_cna": "Hamlib before 4.7.0 Stack-based Buffer Overflow via ampctl_parse in ampctld",
+   "cwe": [
+    "CWE-121"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "Hamlib",
+   "prodotto": "Hamlib",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-157253",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-157253"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-157253#cvss",
+   "titolo": "CVE-2026-157253 - Hamlib Hamlib [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-157252",
+   "primo_inserimento": "2026-12-22T12:47:00Z",
+   "storico": [
+    {
+     "data": "2026-12-22T12:47:00Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T12:47:00Z",
+   "pubblicata": "2026-12-22T11:56:00.193Z",
+   "descrizione": "Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in rotctl_parse() that allows remote unauthenticated attackers to overwrite the rotctld stack via unbounded scanf reads. Attackers can send an overlong whitespace-free command argument to the rotctld TCP port, overflowing 128-byte buffers to crash the daemon or potentially execute code.",
+   "titolo_cna": "Hamlib before 4.7.0 Stack-based Buffer Overflow via rotctld rotctl_parse",
+   "cwe": [
+    "CWE-121"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "Hamlib",
+   "prodotto": "Hamlib",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-157252",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-157252"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-157252#cvss",
+   "titolo": "CVE-2026-157252 - Hamlib Hamlib [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-157251",
+   "primo_inserimento": "2026-12-22T12:47:00Z",
+   "storico": [
+    {
+     "data": "2026-12-22T12:47:00Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T12:47:00Z",
+   "pubblicata": "2026-12-22T11:56:01.318Z",
+   "descrizione": "Hamlib before 4.7.0 contains a stack-based buffer overflow in rigctl_parse() that allows remote unauthenticated attackers to overwrite stack buffers via unbounded scanf reads. Attackers can send overlong whitespace-free command names or arguments to the rigctld TCP port before password checks to crash the daemon or execute code.",
+   "titolo_cna": "Hamlib before 4.7.0 Stack-based Buffer Overflow via rigctld rigctl_parse",
+   "cwe": [
+    "CWE-121"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "Hamlib",
+   "prodotto": "Hamlib",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-157251",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-157251"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-157251#cvss",
+   "titolo": "CVE-2026-157251 - Hamlib Hamlib [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-11599",
+   "primo_inserimento": "2026-12-22T12:47:00Z",
+   "storico": [
+    {
+     "data": "2026-12-22T12:47:00Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T12:47:00Z",
+   "pubblicata": "2026-12-22T11:44:51.022Z",
+   "descrizione": "A flaw was found in the Red Hat OpenShift AI (RHOAI) odh-model-controller. This controller processes a URL annotation from InferenceService resources without proper validation. A user with standard edit permissions can exploit this by setting the annotation to an attacker-controlled URL. This action causes the controller to send its Service Account (SA) bearer token to the attacker, enabling privilege escalation to cluster-admin with cluster-wide impact.",
+   "titolo_cna": "Odh-model-controller: odh-model-controller: cluster-admin escalation via improper url validation",
+   "cwe": [
+    "CWE-918"
+   ],
+   "assigner": "redhat",
+   "vendor": "Red Hat",
+   "prodotto": "Red Hat OpenShift AI (RHOAI)",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-11599",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-11599"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-11599#cvss",
+   "titolo": "CVE-2026-11599 - Red Hat Red Hat OpenShift AI (RHOAI) [CVSS 9.9]"
+  },
   {
    "cve": "CVE-2026-151466",
    "primo_inserimento": "2026-12-22T11:38:02Z",
@@ -4268,7 +4432,23 @@
     "PoC pubblica su GitHub (1 repository indicizzati)"
    ],
    "guid": "CVE-2026-125632#poc",
-   "titolo": "CVE-2026-125632 [PoC]"
+   "titolo": "CVE-2026-125632 - Red Hat Red Hat Enterprise Linux 10 [CVSS 7.5 | PoC]",
+   "pubblicata": "2026-12-22T12:06:16.725Z",
+   "descrizione": "A **heap-based buffer over-read** vulnerability has been found in the _svcctl_QueryServiceStatusEx function in srv_svcctl_nt.c of the svcctl service in the **Samba** package. The server stores the service status in a short internal buffer, and the reply sends the full length the client requested from that buffer. A network attacker or user can connect to the server without an account and request the status of a built-in service. When that request asks for more than 36 bytes, up to 8192 bytes, the reply includes the service status and a limited amount of other memory from the process that handled the request. This discloses that memory to the attacker which may include sensitive data.",
+   "titolo_cna": "Samba: unauthenticated heap disclosure in the svcctl rpc service",
+   "cwe": [
+    "CWE-126"
+   ],
+   "assigner": "redhat",
+   "vendor": "Red Hat",
+   "prodotto": "Red Hat Enterprise Linux 10",
+   "cvss": {
+    "punteggio": 7.5,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   }
   },
   {
    "cve": "CVE-2026-124096",
