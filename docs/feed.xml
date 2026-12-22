@@ -6,8 +6,32 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 22 Dec 2026 02:46:27 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 03:44:12 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-157032 - OpenSignLabs OpenSign [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157032</link>
+<guid isPermaLink="false">CVE-2026-157032#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 03:44:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>OpenSign before 3.3.1 contains an improper restriction of excessive authentication attempts vulnerability in the AuthLoginAsMail cloud function that allows unauthenticated attackers to obtain session tokens. Attackers who know a victim's email can request an OTP via SendOTPMailV1 and brute-force the 4-digit code to take over any account, including administrators.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157032">https://www.cve.org/CVERecord?id=CVE-2026-157032</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157032">https://nvd.nist.gov/vuln/detail/CVE-2026-157032</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157031 - joeferner redis-commander [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157031</link>
+<guid isPermaLink="false">CVE-2026-157031#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 03:44:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Redis-commander 0.7.0 before 1.0.2 contains a missing authentication vulnerability in createApp() that disables authentication when only SSO JWT sign-in is configured without static HTTP Basic credentials. Unauthenticated attackers can call API v3 and legacy routes directly or obtain session tokens via /api/v3/auth/sso or empty-credential signin to read, modify, delete keys and run Redis commands.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157031">https://www.cve.org/CVERecord?id=CVE-2026-157031</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157031">https://nvd.nist.gov/vuln/detail/CVE-2026-157031</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156603 - TOTOLINK X6000R [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156603</link>
+<guid isPermaLink="false">CVE-2026-156603#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 03:44:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Affected is an unknown function of the file /usr/sbin/cloudupdate_check. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156603">https://www.cve.org/CVERecord?id=CVE-2026-156603</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156603">https://nvd.nist.gov/vuln/detail/CVE-2026-156603</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-157039 - ZONE Wallet Zone Wallet App [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-157039</link>
@@ -795,30 +819,6 @@
 <pubDate>Mon, 21 Dec 2026 14:47:48 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. An attacker can use this intercepted credential to access sensitive cluster data and obtain full cluster administrator privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-130877">https://www.cve.org/CVERecord?id=CVE-2026-130877</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-130877">https://nvd.nist.gov/vuln/detail/CVE-2026-130877</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156532 - Openpanel-dev openpanel [CVSS 9.5]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156532</link>
-<guid isPermaLink="false">CVE-2026-156532#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 13:55:49 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.5 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.5 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OpenPanel before 3.16.2 decodes images fetched from caller-supplied URLs in its unauthenticated /misc/og and /misc/favicon endpoints with sharp (libvips), which selects its decoder by magic bytes despite a Content-Type check. Remote attackers can serve crafted images that trigger libvips memory corruption, executing code in the API container and accessing secrets and the database.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156532">https://www.cve.org/CVERecord?id=CVE-2026-156532</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156532">https://nvd.nist.gov/vuln/detail/CVE-2026-156532</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156530 - Openpanel-dev openpanel [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156530</link>
-<guid isPermaLink="false">CVE-2026-156530#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 13:55:49 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to execute host-realm code. Attackers can shadow globalThis and Reflect via callback parameters and rebind built-ins under allowlisted method names to reach the host Function, executing commands and reading worker database, ClickHouse and Redis credentials.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156530">https://www.cve.org/CVERecord?id=CVE-2026-156530</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156530">https://nvd.nist.gov/vuln/detail/CVE-2026-156530</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156447 - Yealink MeetingBar A40 [CVSS 9.6]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156447</link>
-<guid isPermaLink="false">CVE-2026-156447#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 11:41:00 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>The file transfer service of Yealink Devices does not enforce path scope restrictions. An actor with valid credentials may read sensitive device information or overwrite files accessible within the privilege scope of the service process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156447">https://www.cve.org/CVERecord?id=CVE-2026-156447</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156447">https://nvd.nist.gov/vuln/detail/CVE-2026-156447</a></p>]]></description>
 </item>
 </channel>
 </rss>
