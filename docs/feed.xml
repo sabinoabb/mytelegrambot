@@ -6,8 +6,72 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 22 Dec 2026 14:44:35 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 15:42:37 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-157933 - teamhanko hanko [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157933</link>
+<guid isPermaLink="false">CVE-2026-157933#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 15:42:37 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Hanko before 3.1.0 contains an improper authentication vulnerability in LinkAccount() that skips the email verification check for Flow API OAuth/OIDC logins. Unauthenticated attackers can sign in at a configured provider with an unverified victim email to link the identity and receive a login token for the victim's account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157933">https://www.cve.org/CVERecord?id=CVE-2026-157933</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157933">https://nvd.nist.gov/vuln/detail/CVE-2026-157933</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157914 - lucee Lucee [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157914</link>
+<guid isPermaLink="false">CVE-2026-157914#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 15:42:37 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 contains a missing authentication vulnerability in the Admin.cfc invoke() method that lets unauthenticated attackers reach the cfadmin schedule action before password checks. Attackers can call Admin.cfc invoke with any password to create a scheduled task that writes attacker-controlled .cfm files under the web root, then request them to execute code.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157914">https://www.cve.org/CVERecord?id=CVE-2026-157914</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157914">https://nvd.nist.gov/vuln/detail/CVE-2026-157914</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157907 - bpatrik pigallery2 [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157907</link>
+<guid isPermaLink="false">CVE-2026-157907#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 15:42:37 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>PiGallery2 3.5.2 before 4.0.0 contains an improper authentication vulnerability in OIDCAuthService that maps OIDC logins to local users by the email local-part. Attackers holding an account at the configured OpenID Connect provider with a matching email local-part can complete login at the oidc callback endpoint to impersonate local users, including administrators.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157907">https://www.cve.org/CVERecord?id=CVE-2026-157907</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157907">https://nvd.nist.gov/vuln/detail/CVE-2026-157907</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157894 - cypht-org cypht [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157894</link>
+<guid isPermaLink="false">CVE-2026-157894#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 15:42:37 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Cypht before 2.15.0 contains an improper certificate validation vulnerability because Hm_SMTP, Hm_IMAP and Hm_Discover_Services disable verify_peer and verify_peer_name for TLS connections. Attackers positioned between the Cypht server and a mail server can present any certificate to intercept TLS sessions and capture mail credentials and message content.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157894">https://www.cve.org/CVERecord?id=CVE-2026-157894</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157894">https://nvd.nist.gov/vuln/detail/CVE-2026-157894</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156911 - Edimax BR-6428nS [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156911</link>
+<guid isPermaLink="false">CVE-2026-156911#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 15:42:37 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was found in Edimax BR-6428nS 1.16. This impacts the function formUpload of the file /bin/webs of the component Web Server. The manipulation of the argument binary results in improper verification of cryptographic signature. The attack may be launched remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156911">https://www.cve.org/CVERecord?id=CVE-2026-156911</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156911">https://nvd.nist.gov/vuln/detail/CVE-2026-156911</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156910 - Edimax IC-5150W [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156910</link>
+<guid isPermaLink="false">CVE-2026-156910#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 15:42:37 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A vulnerability has been found in Edimax IC-5150W, IC-5160GC, IC-7113W and IC-3140W up to 3.10. This affects an unknown function of the file /camera-cgi/private/factory.cgi. The manipulation of the argument host leads to os command injection. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156910">https://www.cve.org/CVERecord?id=CVE-2026-156910</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156910">https://nvd.nist.gov/vuln/detail/CVE-2026-156910</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156903 - Qihoo 360 S5 Robot Vacuum [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156903</link>
+<guid isPermaLink="false">CVE-2026-156903#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 15:42:37 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was detected in Qihoo 360 S5 Robot Vacuum up to 1.8.9.2976. The affected element is an unknown function of the file /app/watchDoge of the component USB Update Routine. Performing a manipulation results in os command injection. The attack is only possible with local access. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156903">https://www.cve.org/CVERecord?id=CVE-2026-156903</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156903">https://nvd.nist.gov/vuln/detail/CVE-2026-156903</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-153640 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-153640</link>
+<guid isPermaLink="false">CVE-2026-153640#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 15:42:37 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>tecnick tcpdf &lt;6.9.3 is vulnerable to Deserialization of Untrusted Data.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153640">https://www.cve.org/CVERecord?id=CVE-2026-153640</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153640">https://nvd.nist.gov/vuln/detail/CVE-2026-153640</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-67467 - NVIDIA Dynamo [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-67467</link>
@@ -759,71 +823,6 @@
 <pubDate>Tue, 22 Dec 2026 01:40:19 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A vulnerability was determined in TOTOLINK A3700R 9.1.2u.6322_20220609. This affects the function setWiFiScheduleCfg of the file /www/cgi-bin/cstecgi.cgi. This manipulation causes stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156586">https://www.cve.org/CVERecord?id=CVE-2026-156586</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156586">https://nvd.nist.gov/vuln/detail/CVE-2026-156586</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-123004 - CyberPower Systems PowerPanel Business [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-123004</link>
-<guid isPermaLink="false">CVE-2026-123004#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 01:40:19 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>A path traversal vulnerability exists in the profile import functionality that could allow an authenticated administrator to achieve arbitrary code execution with elevated privileges on Windows systems. The vulnerability stems from insufficient validation of executable file paths contained within imported profile data. An attacker with administrative access can craft a malicious profile that specifies an executable path outside of the application's intended command directory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-123004">https://www.cve.org/CVERecord?id=CVE-2026-123004</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-123004">https://nvd.nist.gov/vuln/detail/CVE-2026-123004</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156584 - TOTOLINK A3700R [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156584</link>
-<guid isPermaLink="false">CVE-2026-156584#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 00:05:42 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A vulnerability has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. The affected element is the function mac_del_split of the file /www/cgi-bin/cstecgi.cgi. The manipulation leads to out-of-bounds write. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156584">https://www.cve.org/CVERecord?id=CVE-2026-156584</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156584">https://nvd.nist.gov/vuln/detail/CVE-2026-156584</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156583 - TOTOLINK A3700R [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156583</link>
-<guid isPermaLink="false">CVE-2026-156583#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 00:05:42 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Impacted is the function setStaticDhcpRules of the file /www/cgi-bin/cstecgi.cgi. Executing a manipulation of the argument mac can lead to os command injection. The attack may be launched remotely. The exploit has been published and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156583">https://www.cve.org/CVERecord?id=CVE-2026-156583</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156583">https://nvd.nist.gov/vuln/detail/CVE-2026-156583</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156935 - SModelS smodels [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156935</link>
-<guid isPermaLink="false">CVE-2026-156935#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 23:29:23 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>SModelS before 3.3.0 contains an eval injection vulnerability in DatabaseServer.lookUpResult() that allows unauthenticated attackers to execute code by sending crafted query packets. Attackers who can connect to the unauthenticated database server socket can place Python code in the last colon-separated query field to run code as the server user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156935">https://www.cve.org/CVERecord?id=CVE-2026-156935</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156935">https://nvd.nist.gov/vuln/detail/CVE-2026-156935</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156925 - ikaros-dev ikaros [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156925</link>
-<guid isPermaLink="false">CVE-2026-156925#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 23:29:23 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Ikaros 0.11.0 before 1.2.7 contains a missing authentication vulnerability that allows unauthenticated attackers to access Spring Boot Actuator endpoints because /actuator/** requests match no security filter chain. Attackers can read management data, change logger levels, and retrieve the plaintext super-master password from /actuator/logfile to log in to the /console administration interface.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156925">https://www.cve.org/CVERecord?id=CVE-2026-156925</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156925">https://nvd.nist.gov/vuln/detail/CVE-2026-156925</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156581 - TOTOLINK A3700R [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156581</link>
-<guid isPermaLink="false">CVE-2026-156581#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 23:29:23 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A vulnerability was detected in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function main of the file infostat.cgi. Performing a manipulation results in stack-based buffer overflow. The attack may be initiated remotely. The exploit is now public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156581">https://www.cve.org/CVERecord?id=CVE-2026-156581</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156581">https://nvd.nist.gov/vuln/detail/CVE-2026-156581</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-92292 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-92292</link>
-<guid isPermaLink="false">CVE-2026-92292#cvss</guid>
-<pubDate>Mon, 21 Dec 2026 22:33:55 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Net::SSLeay::Handle versions before 2.00 for Perl allow CRLF injection into the proxy CONNECT request via the host name in make_socket. When a proxy is configured with $Net::SSLeay::proxyhost, make_socket interpolates the host name into the CONNECT request line without rejecting carriage return or line feed characters. An attacker who controls the host name can make the proxy connect to arbitrary hosts and ports and send arbitrary data to them.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-92292">https://www.cve.org/CVERecord?id=CVE-2026-92292</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-92292">https://nvd.nist.gov/vuln/detail/CVE-2026-92292</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-154815 - Apache Software Foundation Apache IoTDB MCP Server [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154815</link>
-<guid isPermaLink="false">CVE-2026-154815#cvss+poc</guid>
-<pubDate>Mon, 21 Dec 2026 22:33:55 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Incorrect Authorization vulnerability in Apache IoTDB MCP Server. This issue affects Apache IoTDB MCP Server: from 0.3.0 before 0.4.0. Users are recommended to upgrade to version 0.4.0, which fixes the issue.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ManoelVictorD/somente-leitura-mcp">https://github.com/ManoelVictorD/somente-leitura-mcp</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154815">https://www.cve.org/CVERecord?id=CVE-2026-154815</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154815">https://nvd.nist.gov/vuln/detail/CVE-2026-154815</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154815.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154815.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
