@@ -6,8 +6,104 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 22 Dec 2026 17:38:42 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 18:41:47 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-155101 - MongoDB Ops Manager [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155101</link>
+<guid isPermaLink="false">CVE-2026-155101#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated party, on installations where self-registration is enabled (the default), set the password of another local user account, including the Global Owner. This may result in full administrative access to the Ops Manager installation, unauthorized reading and changing of data in every organization and project, and loss of access for the affected user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155101">https://www.cve.org/CVERecord?id=CVE-2026-155101</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155101">https://nvd.nist.gov/vuln/detail/CVE-2026-155101</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-154895 - Apache Software Foundation Apache Syncope [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-154895</link>
+<guid isPermaLink="false">CVE-2026-154895#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Authorization bypass through User-Controlled key vulnerability in Apache Syncope. A delegated administrator with adequate entitlement for a realm can submit an External Resource update request that references a Connector belonging to another realm. The update request could reassign an ExternalResource to a foreign-realm connector, bypassing Realm-based delegated administration restrictions. This issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0mod through 4.1.4. Users are recommended to upgrade to versions 4.1.5 / 4.2.0, which fix the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154895">https://www.cve.org/CVERecord?id=CVE-2026-154895</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154895">https://nvd.nist.gov/vuln/detail/CVE-2026-154895</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-125428 - Apache Software Foundation Apache NimBLE [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-125428</link>
+<guid isPermaLink="false">CVE-2026-125428#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>Improper Input Validation vulnerability in Apache NimBLE LE Audio broadcast sink and Broadcast Audio Scan Service (BASS). The broadcast sink used the number of subgroups received in the Broadcast Audio Source Endpoint (BASE) without checking it against the size of the subgroups array. BASS looked up the handler for an opcode written to the Control Point characteristic using the size of the handler table in bytes instead of the number of entries, and stored the full length of Add Source and Modify Source metadata that was truncated to the metadata buffer. A nearby unauthenticated device broadcasting a specially crafted BASE could make a synchronizing sink write past the subgroups array, and a connected peer could make the host read beyond the BASS handler table and call a function pointer from out-of-bounds memory, or make the Receive State characteristic disclose memory beyond the metadata buffer, leading to memory corruption, information disclosure or denial of service. This issue requires the LE Audio broadcast sink (BLE_AUDIO_BROADCAST_SINK) or BASS (BLE_SVC_AUDIO_BASS, with a paired peer, which is possible with Just Works pairing) to be enabled. This issue affects Apache NimBLE: through 1.10.0. Users are recommended to upgrade to version 1.11.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-125428">https://www.cve.org/CVERecord?id=CVE-2026-125428</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125428">https://nvd.nist.gov/vuln/detail/CVE-2026-125428</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-125427 - Apache Software Foundation Apache Mynewt [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-125427</link>
+<guid isPermaLink="false">CVE-2026-125427#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Stack-based Buffer Overflow vulnerability in Apache Mynewt JSON decoder (encoding/json). The decoder checked the length of decoded string values only for regular characters and not for escape sequences. A specially crafted JSON document containing a string with many escape sequences could write attacker controlled data past a buffer on the stack, leading to memory corruption, code execution or denial of service. This issue affects applications that use the JSON decoder to process untrusted input. This issue affects Apache Mynewt: through 1.15.0. Users are recommended to upgrade to version 1.16.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-125427">https://www.cve.org/CVERecord?id=CVE-2026-125427</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125427">https://nvd.nist.gov/vuln/detail/CVE-2026-125427</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-125422 - Apache Software Foundation Apache NimBLE [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-125422</link>
+<guid isPermaLink="false">CVE-2026-125422#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Use After Free vulnerability in Apache NimBLE host Enhanced ATT (EATT). The host freed the EATT bearer context while events referencing it were still queued, and when selecting an EATT bearer for sending ATT PDUs it did not check that the bearer was already connected, so a bearer whose L2CAP channel was still being established had no channel assigned. A connected peer disconnecting an EATT channel while such an event was pending, or not responding to the L2CAP Credit Based Connection Request, could cause a use after free and a double free of buffers, or a NULL pointer dereference when a GATT procedure or notification is sent, leading to memory corruption or a device crash (denial of service). This issue requires EATT (BLE_EATT_CHAN_NUM) to be enabled, which is disabled by default. This issue affects Apache NimBLE: through 1.10.0. Users are recommended to upgrade to version 1.11.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-125422">https://www.cve.org/CVERecord?id=CVE-2026-125422</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125422">https://nvd.nist.gov/vuln/detail/CVE-2026-125422</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-125417 - Apache Software Foundation Apache NimBLE [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-125417</link>
+<guid isPermaLink="false">CVE-2026-125417#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Improper Authentication vulnerability in Apache NimBLE host security manager. When initiating LE legacy pairing with passkey or OOB authentication, the host accepted a pairing confirm value from the peer before sending its own. During key distribution the host also accepted keys that were not negotiated and did not validate the identity address distributed by the peer. In addition, the host reported a received Pairing Failed PDU with the reserved reason 0 to the application as a successful encryption change. A malicious pairing peer could complete pairing without knowledge of the passkey or OOB data, resulting in a bond flagged as authenticated (MITM protected) with keys known to the attacker, or, even using Just Works pairing, overwrite the stored bond of another, trusted device or replace the keys of a Secure Connections bond while the bond kept its security properties. A peer could also make the application treat a link as encrypted while it was not. Legacy pairing is enabled by default; overwriting bonds requires bonding to be enabled. This issue affects Apache NimBLE: through 1.10.0. Users are recommended to upgrade to version 1.11.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-125417">https://www.cve.org/CVERecord?id=CVE-2026-125417</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125417">https://nvd.nist.gov/vuln/detail/CVE-2026-125417</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-121278 - Adobe Adobe Experience Manager 6.5 LTS [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-121278</link>
+<guid isPermaLink="false">CVE-2026-121278#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Adobe Experience Manager is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-121278">https://www.cve.org/CVERecord?id=CVE-2026-121278</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-121278">https://nvd.nist.gov/vuln/detail/CVE-2026-121278</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-119016 - Adobe Adobe Experience Manager Forms 6.5 (OSGi) [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-119016</link>
+<guid isPermaLink="false">CVE-2026-119016#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Adobe Experience Manager Forms is affected by a Deserialization of Untrusted Data vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-119016">https://www.cve.org/CVERecord?id=CVE-2026-119016</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-119016">https://nvd.nist.gov/vuln/detail/CVE-2026-119016</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-119015 - Adobe Adobe Experience Manager Forms 6.5 (OSGi) [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-119015</link>
+<guid isPermaLink="false">CVE-2026-119015#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Adobe Experience Manager Forms is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-119015">https://www.cve.org/CVERecord?id=CVE-2026-119015</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-119015">https://nvd.nist.gov/vuln/detail/CVE-2026-119015</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-107235 - Apache Software Foundation Apache Mynewt [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-107235</link>
+<guid isPermaLink="false">CVE-2026-107235#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Stack-based Buffer Overflow vulnerability in Apache Mynewt configuration subsystem. The configuration name parser did not limit the number of name components written to a fixed size stack array and did not reject names without components. A specially crafted configuration name in a mcumgr configuration read or write request, a shell command or stored configuration could overflow a stack buffer, leading to memory corruption or denial of service. This issue affects Apache Mynewt: through 1.15.0. Users are recommended to upgrade to version 1.16.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-107235">https://www.cve.org/CVERecord?id=CVE-2026-107235</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107235">https://nvd.nist.gov/vuln/detail/CVE-2026-107235</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-107233 - Apache Software Foundation Apache Mynewt [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-107233</link>
+<guid isPermaLink="false">CVE-2026-107233#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Improper Input Validation vulnerability in Apache Mynewt mcumgr device management subsystem. The CBOR attribute decoder (cborattr) used by mcumgr did not limit the nesting depth of skipped values, did not check that string arrays fit in the destination buffer, could leave decoded strings unterminated or uninitialized, and accepted negative values for unsigned attributes. In addition, the shell command execution handler used uninitialized arguments for requests without arguments, and the serial (UART) transport asserted on back-to-back request lines and could overflow a stack buffer when sending some responses. Specially crafted management requests could lead to memory corruption, stack exhaustion, disclosure of device memory through the echo, statistics, file system and image upload commands, or a device reset (denial of service). Some of these issues require shell command execution over the management protocol (SHELL_BRIDGE) or the serial transport (SMP_UART) to be enabled. This issue affects Apache Mynewt: through 1.15.0. Users are recommended to upgrade to version 1.16.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-107233">https://www.cve.org/CVERecord?id=CVE-2026-107233</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107233">https://nvd.nist.gov/vuln/detail/CVE-2026-107233</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-102659 - pheditor pheditor [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-102659</link>
+<guid isPermaLink="false">CVE-2026-102659#cvss</guid>
+<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>Pheditor is a single-file editor and file manager written in PHP. In versions 2.0.1 and earlier, Pheditor's forced password-change flow checks whether the stored administrator password is still the default but does not verify the current password supplied by the requester. On an instance still using the default, an unauthenticated attacker can replace the administrator password and obtain an authenticated session without knowing the existing password. Instances no longer using the default do not meet the stated prerequisite. Version 2.0.8 fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-102659">https://www.cve.org/CVERecord?id=CVE-2026-102659</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-102659">https://nvd.nist.gov/vuln/detail/CVE-2026-102659</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-157999 - fabric-testbed AMHandlers [CVSS 9.4]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-157999</link>
@@ -724,105 +820,6 @@
 <pubDate>Tue, 22 Dec 2026 02:46:27 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 4.8 MEDIUM<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:L/I:L/A:L/E:X/RL:X/RC:C</code></p><p>A security flaw has been discovered in rmalright TRCC 2.1.8.2. The impacted element is an unknown function of the component Web Background. Performing a manipulation results in os command injection. The attack requires a local approach. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Ard33/CVE-2026-156280">https://github.com/Ard33/CVE-2026-156280</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156280">https://www.cve.org/CVERecord?id=CVE-2026-156280</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156280">https://nvd.nist.gov/vuln/detail/CVE-2026-156280</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156280.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156280.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155816 - MladenSU cli-mcp-server [CVSS 8.2 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155816</link>
-<guid isPermaLink="false">CVE-2026-155816#poc</guid>
-<pubDate>Tue, 22 Dec 2026 02:46:27 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.2 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N</code></p><p>cli-mcp-server through 0.2.5 contains a path confinement bypass vulnerability in the _is_path_safe function, which checks that a resolved path is inside ALLOWED_DIR with a plain string prefix comparison and no path separator boundary. Attackers who can supply commands to the run_command tool, such as through a prompt-injected MCP client, can use the default allowlisted commands like cat and ls to read and list files in any sibling directory whose name begins with the ALLOWED_DIR path, for example /app2 or /app-backup when ALLOWED_DIR is /app.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Teycir/cli-mcp-server-jail-escape-cve-ready">https://github.com/Teycir/cli-mcp-server-jail-escape-cve-ready</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155816">https://www.cve.org/CVERecord?id=CVE-2026-155816</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155816">https://nvd.nist.gov/vuln/detail/CVE-2026-155816</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155816.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155816.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-155815 - yzfly mcp-python-interpreter [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155815</link>
-<guid isPermaLink="false">CVE-2026-155815#cvss+poc</guid>
-<pubDate>Tue, 22 Dec 2026 02:46:27 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentication vulnerability in the streamable-http and sse transports, which bind to 0.0.0.0:8000 by default and expose the run_python_code tool without any authentication. The run_python_code tool passes caller-supplied Python to eval() and exec() in the server process with full builtins. When the HTTP transport is enabled, as it is by default in the project's Dockerfile with DNS rebinding protection disabled, any unauthenticated network client can complete the MCP handshake and call run_python_code to execute arbitrary code with the privileges of the server process.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Teycir/mcp-python-interpreter-cve">https://github.com/Teycir/mcp-python-interpreter-cve</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155815">https://www.cve.org/CVERecord?id=CVE-2026-155815</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155815">https://nvd.nist.gov/vuln/detail/CVE-2026-155815</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155815.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155815.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155420 - stonith404 Pingvin Share [CVSS 6.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155420</link>
-<guid isPermaLink="false">CVE-2026-155420#poc</guid>
-<pubDate>Tue, 22 Dec 2026 02:46:27 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 6.3 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N</code></p><p>Pingvin Share v1.13.0 and prior contains a missing authorization vulnerability in FileSecurityGuard (backend/src/file/guard/fileSecurity.guard.ts) that allows unauthenticated attackers to download files from private reverse shares by requesting the file-serving endpoint without checking the reverseShare.publicAccess flag enforced elsewhere. Attackers holding only the share ID can send GET /api/shares/:shareId/files/:fileId to bypass the login-only private reverse-share setting and retrieve the exact file contents, defeating the intended access control. The Pingvin Share repository was archived at the time of this CVE's publication.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/begzaad/CVE-2026-155420-poc">https://github.com/begzaad/CVE-2026-155420-poc</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155420">https://www.cve.org/CVERecord?id=CVE-2026-155420</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155420">https://nvd.nist.gov/vuln/detail/CVE-2026-155420</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155420.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155420.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-152920 - stumpapp Stump [CVSS 5.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-152920</link>
-<guid isPermaLink="false">CVE-2026-152920#poc</guid>
-<pubDate>Tue, 22 Dec 2026 02:46:27 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 5.3 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N</code></p><p>Stump before 0.1.15 contains a missing authorization vulnerability in its GraphQL API that allows authenticated users to bypass per-user age restrictions and hidden-library filtering. Attackers with age-restricted accounts can send libraryById queries selecting series or queries selecting a series' oneshot book to retrieve restricted series and book metadata.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/begzaad/CVE-2026-152920-poc">https://github.com/begzaad/CVE-2026-152920-poc</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152920">https://www.cve.org/CVERecord?id=CVE-2026-152920</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152920">https://nvd.nist.gov/vuln/detail/CVE-2026-152920</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-152920.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-152920.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-151977 - readeck readeck [CVSS 5.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-151977</link>
-<guid isPermaLink="false">CVE-2026-151977#poc</guid>
-<pubDate>Tue, 22 Dec 2026 02:46:27 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 5.3 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N</code></p><p>Readeck through 0.23.6 contains a server-side request forgery vulnerability in the Wallabag importer that allows authenticated users to reach internal hosts by supplying a crafted url form field. Attackers can submit requests to the wallabag import endpoints so wallabag.go uses http.DefaultClient against loopback, RFC1918 and link-local addresses, mapping internal HTTP services via error messages.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/begzaad/CVE-2026-151977-poc">https://github.com/begzaad/CVE-2026-151977-poc</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151977">https://www.cve.org/CVERecord?id=CVE-2026-151977</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151977">https://nvd.nist.gov/vuln/detail/CVE-2026-151977</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151977.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151977.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-150222 - Kareadita Kavita [CVSS 5.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-150222</link>
-<guid isPermaLink="false">CVE-2026-150222#poc</guid>
-<pubDate>Tue, 22 Dec 2026 02:46:27 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 5.3 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N</code></p><p>Kavita through 0.9.1.4 contains a missing authorization vulnerability in the reader bookmark endpoints that allows authenticated users with the Bookmark role to access series in libraries they have not been granted. The BookmarkPage action in ReaderController (POST /api/reader/bookmark) performs no chapter access check and stores the client-supplied series and chapter IDs, and GetAllBookmarkDtos in UserRepository, used by POST /api/reader/all-bookmarks, does not filter results by library access. Attackers can bookmark a chapter in a restricted library, forcing the server to extract and cache it, and then read that series' metadata and server filesystem path through the bookmark list.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/begzaad/CVE-2026-150222-poc">https://github.com/begzaad/CVE-2026-150222-poc</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150222">https://www.cve.org/CVERecord?id=CVE-2026-150222</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150222">https://nvd.nist.gov/vuln/detail/CVE-2026-150222</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-150222.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-150222.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-147463 - TrueNAS TrueNAS [CVSS 5.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-147463</link>
-<guid isPermaLink="false">CVE-2026-147463#poc</guid>
-<pubDate>Tue, 22 Dec 2026 02:46:27 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 5.3 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N</code></p><p>Observable timing discrepancy in the login handling of the middleware (auth.login_ex) in TrueNAS 25.04.1 through 25.10.9 and in TrueNAS 27.0 before 27.1.0 allows remote attackers to determine whether a username exists via the time the server takes to reject a login attempt. A login for a name that does not exist was rejected at once, while a login for an existing user was rejected only after the failed-login delay.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/gabrielwonheld/CVE-2026-147463">https://github.com/gabrielwonheld/CVE-2026-147463</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-147463">https://www.cve.org/CVERecord?id=CVE-2026-147463</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-147463">https://nvd.nist.gov/vuln/detail/CVE-2026-147463</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-147463.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-147463.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-145360 - epiral bb-browser [CVSS 9.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-145360</link>
-<guid isPermaLink="false">CVE-2026-145360#cvss+poc</guid>
-<pubDate>Tue, 22 Dec 2026 02:46:27 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>bb-browser 0.12.0 through 0.14.2 contains a missing authentication vulnerability that allows remote attackers to invoke browser commands by reaching the Pinix hub when Hub mode registers the 'browser' clip with tokenProtected false. Attackers can invoke eval, cookies, stream.start, or open with file:// URLs to run JavaScript in logged-in tabs, steal HttpOnly session cookies, and read local files such as SSH keys.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Teycir/bb-browser-hub-rce-cve-ready">https://github.com/Teycir/bb-browser-hub-rce-cve-ready</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-145360">https://www.cve.org/CVERecord?id=CVE-2026-145360</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145360">https://nvd.nist.gov/vuln/detail/CVE-2026-145360</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145360.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145360.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-145359 - mcpjungle MCPJungle [CVSS 9.2 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-145359</link>
-<guid isPermaLink="false">CVE-2026-145359#cvss+poc</guid>
-<pubDate>Tue, 22 Dec 2026 02:46:27 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>MCPJungle 0.1.11 through 0.4.7 contains a missing authentication vulnerability in the POST /init endpoint that allows unauthenticated attackers to initialize uninitialized enterprise-mode servers. Attackers can obtain the admin access token or switch to development mode to disable authentication, then register STDIO MCP servers for remote code execution.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Teycir/mcpjungle-init-rce">https://github.com/Teycir/mcpjungle-init-rce</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-145359">https://www.cve.org/CVERecord?id=CVE-2026-145359</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145359">https://nvd.nist.gov/vuln/detail/CVE-2026-145359</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145359.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145359.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-145358 - zcaceres markdownify-mcp [CVSS 7.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-145358</link>
-<guid isPermaLink="false">CVE-2026-145358#poc</guid>
-<pubDate>Tue, 22 Dec 2026 02:46:27 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 7.1 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N</code></p><p>markdownify-mcp before 2.0.0 contains an uncontrolled resource consumption vulnerability that allows attackers to exhaust server memory or hang requests by supplying URLs to slow or oversized responses. Attackers can steer an LLM agent via prompt injection into calling webpage-to-markdown or related tools, causing safeFetch() to buffer unbounded bodies without timeout and crash the MCP server.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Teycir/markdownify-mcp-repo-ssrf">https://github.com/Teycir/markdownify-mcp-repo-ssrf</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-145358">https://www.cve.org/CVERecord?id=CVE-2026-145358</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145358">https://nvd.nist.gov/vuln/detail/CVE-2026-145358</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145358.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145358.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-145357 - Metorial metorial-platform [CVSS 3.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-145357</link>
-<guid isPermaLink="false">CVE-2026-145357#poc</guid>
-<pubDate>Tue, 22 Dec 2026 02:46:27 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 3.1 LOW<br/><code>CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N</code></p><p>Metorial Platform from commit 7d5d360 before 8cfba7b contains an egress policy bypass vulnerability that allows authenticated tenant users to send OAuth secrets to blocked hosts by abusing the direct-egress OAuth token handling in oauthUtils.ts. Attackers can create a remote OAuth connection whose refreshAccessToken calls skip assertUrlAllowedByEgressPolicy, or redirect exchangeCodeForTokens via cross-host 307/308 responses, exfiltrating client secrets, refresh tokens, and authorization codes.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Teycir/memorial-cve">https://github.com/Teycir/memorial-cve</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-145357">https://www.cve.org/CVERecord?id=CVE-2026-145357</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145357">https://nvd.nist.gov/vuln/detail/CVE-2026-145357</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145357.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145357.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-145356 - open-multi-agent open-multi-agent [CVSS 5.7 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-145356</link>
-<guid isPermaLink="false">CVE-2026-145356#poc</guid>
-<pubDate>Tue, 22 Dec 2026 02:46:27 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 5.7 MEDIUM<br/><code>CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N</code></p><p>open-multi-agent 1.5.0 before 1.27.0 contains a sandbox escape vulnerability in resolvePathWithinCwd that allows attackers to access host files by committing .agent-workspace as a symlink to the filesystem root. Attackers can use prompt injection in repository content to make file_read retrieve .env files, SSH keys and cloud credentials, or abuse file_write and file_edit when enabled.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Teycir/open-multi-agent-sandbox-escape">https://github.com/Teycir/open-multi-agent-sandbox-escape</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-145356">https://www.cve.org/CVERecord?id=CVE-2026-145356</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145356">https://nvd.nist.gov/vuln/detail/CVE-2026-145356</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145356.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145356.json</a></p>]]></description>
 </item>
 </channel>
 </rss>

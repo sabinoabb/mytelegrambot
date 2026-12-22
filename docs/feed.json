@@ -1,12 +1,515 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-22T17:38:42Z",
+ "generato": "2026-12-22T18:41:47Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-155101",
+   "primo_inserimento": "2026-12-22T18:41:47Z",
+   "storico": [
+    {
+     "data": "2026-12-22T18:41:47Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T18:41:47Z",
+   "pubblicata": "2026-12-22T17:50:29.757Z",
+   "descrizione": "A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated party, on installations where self-registration is enabled (the default), set the password of another local user account, including the Global Owner. This may result in full administrative access to the Ops Manager installation, unauthorized reading and changing of data in every organization and project, and loss of access for the affected user.",
+   "titolo_cna": "A case-fold twin's reset token sets the Global Owner's password",
+   "cwe": [
+    "CWE-178"
+   ],
+   "assigner": "mongodb",
+   "vendor": "MongoDB",
+   "prodotto": "Ops Manager",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155101",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155101"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-155101#cvss",
+   "titolo": "CVE-2026-155101 - MongoDB Ops Manager [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-154895",
+   "primo_inserimento": "2026-12-22T18:41:47Z",
+   "storico": [
+    {
+     "data": "2026-12-22T18:41:47Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T18:41:47Z",
+   "pubblicata": "2026-12-21T12:00:31.183Z",
+   "descrizione": "Authorization bypass through User-Controlled key vulnerability in Apache Syncope. A delegated administrator with adequate entitlement for a realm can submit an External Resource update request that references a Connector belonging to another realm. The update request could reassign an ExternalResource to a foreign-realm connector, bypassing Realm-based delegated administration restrictions. This issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0mod through 4.1.4. Users are recommended to upgrade to versions 4.1.5 / 4.2.0, which fix the issue.",
+   "titolo_cna": "Apache Syncope: Cross-realm resource reassignment via connector change by delegated administrator",
+   "cwe": [
+    "CWE-639"
+   ],
+   "assigner": "apache",
+   "vendor": "Apache Software Foundation",
+   "prodotto": "Apache Syncope",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-154895",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-154895"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.1 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-154895#cvss",
+   "titolo": "CVE-2026-154895 - Apache Software Foundation Apache Syncope [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-125428",
+   "primo_inserimento": "2026-12-22T18:41:47Z",
+   "storico": [
+    {
+     "data": "2026-12-22T18:41:47Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T18:41:47Z",
+   "pubblicata": "2026-12-22T11:40:58.178Z",
+   "descrizione": "Improper Input Validation vulnerability in Apache NimBLE LE Audio broadcast sink and Broadcast Audio Scan Service (BASS). The broadcast sink used the number of subgroups received in the Broadcast Audio Source Endpoint (BASE) without checking it against the size of the subgroups array. BASS looked up the handler for an opcode written to the Control Point characteristic using the size of the handler table in bytes instead of the number of entries, and stored the full length of Add Source and Modify Source metadata that was truncated to the metadata buffer. A nearby unauthenticated device broadcasting a specially crafted BASE could make a synchronizing sink write past the subgroups array, and a connected peer could make the host read beyond the BASS handler table and call a function pointer from out-of-bounds memory, or make the Receive State characteristic disclose memory beyond the metadata buffer, leading to memory corruption, information disclosure or denial of service. This issue requires the LE Audio broadcast sink (BLE_AUDIO_BROADCAST_SINK) or BASS (BLE_SVC_AUDIO_BASS, with a paired peer, which is possible with Just Works pairing) to be enabled. This issue affects Apache NimBLE: through 1.10.0. Users are recommended to upgrade to version 1.11.0, which fixes the issue.",
+   "titolo_cna": "Apache NimBLE: Out-of-bounds access in NimBLE LE Audio broadcast sink and BASS",
+   "cwe": [
+    "CWE-125",
+    "CWE-20",
+    "CWE-787"
+   ],
+   "assigner": "apache",
+   "vendor": "Apache Software Foundation",
+   "prodotto": "Apache NimBLE",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-125428",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-125428"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.1 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-125428#cvss",
+   "titolo": "CVE-2026-125428 - Apache Software Foundation Apache NimBLE [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-125427",
+   "primo_inserimento": "2026-12-22T18:41:47Z",
+   "storico": [
+    {
+     "data": "2026-12-22T18:41:47Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T18:41:47Z",
+   "pubblicata": "2026-12-22T11:33:59.552Z",
+   "descrizione": "Stack-based Buffer Overflow vulnerability in Apache Mynewt JSON decoder (encoding/json). The decoder checked the length of decoded string values only for regular characters and not for escape sequences. A specially crafted JSON document containing a string with many escape sequences could write attacker controlled data past a buffer on the stack, leading to memory corruption, code execution or denial of service. This issue affects applications that use the JSON decoder to process untrusted input. This issue affects Apache Mynewt: through 1.15.0. Users are recommended to upgrade to version 1.16.0, which fixes the issue.",
+   "titolo_cna": "Apache Mynewt: Stack buffer overflow in JSON string decoding",
+   "cwe": [
+    "CWE-121"
+   ],
+   "assigner": "apache",
+   "vendor": "Apache Software Foundation",
+   "prodotto": "Apache Mynewt",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-125427",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-125427"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-125427#cvss",
+   "titolo": "CVE-2026-125427 - Apache Software Foundation Apache Mynewt [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-125422",
+   "primo_inserimento": "2026-12-22T18:41:47Z",
+   "storico": [
+    {
+     "data": "2026-12-22T18:41:47Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T18:41:47Z",
+   "pubblicata": "2026-12-22T11:40:11.017Z",
+   "descrizione": "Use After Free vulnerability in Apache NimBLE host Enhanced ATT (EATT). The host freed the EATT bearer context while events referencing it were still queued, and when selecting an EATT bearer for sending ATT PDUs it did not check that the bearer was already connected, so a bearer whose L2CAP channel was still being established had no channel assigned. A connected peer disconnecting an EATT channel while such an event was pending, or not responding to the L2CAP Credit Based Connection Request, could cause a use after free and a double free of buffers, or a NULL pointer dereference when a GATT procedure or notification is sent, leading to memory corruption or a device crash (denial of service). This issue requires EATT (BLE_EATT_CHAN_NUM) to be enabled, which is disabled by default. This issue affects Apache NimBLE: through 1.10.0. Users are recommended to upgrade to version 1.11.0, which fixes the issue.",
+   "titolo_cna": "Apache NimBLE: Use after free and NULL pointer dereference in EATT in NimBLE host",
+   "cwe": [
+    "CWE-415",
+    "CWE-416",
+    "CWE-476"
+   ],
+   "assigner": "apache",
+   "vendor": "Apache Software Foundation",
+   "prodotto": "Apache NimBLE",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-125422",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-125422"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-125422#cvss",
+   "titolo": "CVE-2026-125422 - Apache Software Foundation Apache NimBLE [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-125417",
+   "primo_inserimento": "2026-12-22T18:41:47Z",
+   "storico": [
+    {
+     "data": "2026-12-22T18:41:47Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T18:41:47Z",
+   "pubblicata": "2026-12-22T11:35:00.591Z",
+   "descrizione": "Improper Authentication vulnerability in Apache NimBLE host security manager. When initiating LE legacy pairing with passkey or OOB authentication, the host accepted a pairing confirm value from the peer before sending its own. During key distribution the host also accepted keys that were not negotiated and did not validate the identity address distributed by the peer. In addition, the host reported a received Pairing Failed PDU with the reserved reason 0 to the application as a successful encryption change. A malicious pairing peer could complete pairing without knowledge of the passkey or OOB data, resulting in a bond flagged as authenticated (MITM protected) with keys known to the attacker, or, even using Just Works pairing, overwrite the stored bond of another, trusted device or replace the keys of a Secure Connections bond while the bond kept its security properties. A peer could also make the application treat a link as encrypted while it was not. Legacy pairing is enabled by default; overwriting bonds requires bonding to be enabled. This issue affects Apache NimBLE: through 1.10.0. Users are recommended to upgrade to version 1.11.0, which fixes the issue.",
+   "titolo_cna": "Apache NimBLE: Authentication bypass and bond overwrite in NimBLE host security manager",
+   "cwe": [
+    "CWE-287",
+    "CWE-303"
+   ],
+   "assigner": "apache",
+   "vendor": "Apache Software Foundation",
+   "prodotto": "Apache NimBLE",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-125417",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-125417"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-125417#cvss",
+   "titolo": "CVE-2026-125417 - Apache Software Foundation Apache NimBLE [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-121278",
+   "primo_inserimento": "2026-12-22T18:41:47Z",
+   "storico": [
+    {
+     "data": "2026-12-22T18:41:47Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T18:41:47Z",
+   "pubblicata": "2026-12-22T17:45:38.190Z",
+   "descrizione": "Adobe Experience Manager is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
+   "titolo_cna": "Adobe Experience Manager | Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') (CWE-22)",
+   "cwe": [
+    "CWE-22"
+   ],
+   "assigner": "adobe",
+   "vendor": "Adobe",
+   "prodotto": "Adobe Experience Manager 6.5 LTS",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-121278",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-121278"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-121278#cvss",
+   "titolo": "CVE-2026-121278 - Adobe Adobe Experience Manager 6.5 LTS [CVSS 9.9]"
+  },
+  {
+   "cve": "CVE-2026-119016",
+   "primo_inserimento": "2026-12-22T18:41:47Z",
+   "storico": [
+    {
+     "data": "2026-12-22T18:41:47Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T18:41:47Z",
+   "pubblicata": "2026-12-22T18:01:45.560Z",
+   "descrizione": "Adobe Experience Manager Forms is affected by a Deserialization of Untrusted Data vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
+   "titolo_cna": "Adobe Experience Manager Forms JEE | Deserialization of Untrusted Data (CWE-502)",
+   "cwe": [
+    "CWE-502"
+   ],
+   "assigner": "adobe",
+   "vendor": "Adobe",
+   "prodotto": "Adobe Experience Manager Forms 6.5 (OSGi)",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-119016",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-119016"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-119016#cvss",
+   "titolo": "CVE-2026-119016 - Adobe Adobe Experience Manager Forms 6.5 (OSGi) [CVSS 9.9]"
+  },
+  {
+   "cve": "CVE-2026-119015",
+   "primo_inserimento": "2026-12-22T18:41:47Z",
+   "storico": [
+    {
+     "data": "2026-12-22T18:41:47Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T18:41:47Z",
+   "pubblicata": "2026-12-22T18:01:41.336Z",
+   "descrizione": "Adobe Experience Manager Forms is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
+   "titolo_cna": "Adobe Experience Manager Forms JEE | Improper Control of Generation of Code ('Code Injection') (CWE-94)",
+   "cwe": [
+    "CWE-94"
+   ],
+   "assigner": "adobe",
+   "vendor": "Adobe",
+   "prodotto": "Adobe Experience Manager Forms 6.5 (OSGi)",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-119015",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-119015"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-119015#cvss",
+   "titolo": "CVE-2026-119015 - Adobe Adobe Experience Manager Forms 6.5 (OSGi) [CVSS 9.9]"
+  },
+  {
+   "cve": "CVE-2026-107235",
+   "primo_inserimento": "2026-12-22T18:41:47Z",
+   "storico": [
+    {
+     "data": "2026-12-22T18:41:47Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T18:41:47Z",
+   "pubblicata": "2026-12-22T11:32:56.126Z",
+   "descrizione": "Stack-based Buffer Overflow vulnerability in Apache Mynewt configuration subsystem. The configuration name parser did not limit the number of name components written to a fixed size stack array and did not reject names without components. A specially crafted configuration name in a mcumgr configuration read or write request, a shell command or stored configuration could overflow a stack buffer, leading to memory corruption or denial of service. This issue affects Apache Mynewt: through 1.15.0. Users are recommended to upgrade to version 1.16.0, which fixes the issue.",
+   "titolo_cna": "Apache Mynewt: Stack buffer overflow in configuration name parsing",
+   "cwe": [
+    "CWE-121"
+   ],
+   "assigner": "apache",
+   "vendor": "Apache Software Foundation",
+   "prodotto": "Apache Mynewt",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-107235",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-107235"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-107235#cvss",
+   "titolo": "CVE-2026-107235 - Apache Software Foundation Apache Mynewt [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-107233",
+   "primo_inserimento": "2026-12-22T18:41:47Z",
+   "storico": [
+    {
+     "data": "2026-12-22T18:41:47Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T18:41:47Z",
+   "pubblicata": "2026-12-22T11:31:46.018Z",
+   "descrizione": "Improper Input Validation vulnerability in Apache Mynewt mcumgr device management subsystem. The CBOR attribute decoder (cborattr) used by mcumgr did not limit the nesting depth of skipped values, did not check that string arrays fit in the destination buffer, could leave decoded strings unterminated or uninitialized, and accepted negative values for unsigned attributes. In addition, the shell command execution handler used uninitialized arguments for requests without arguments, and the serial (UART) transport asserted on back-to-back request lines and could overflow a stack buffer when sending some responses. Specially crafted management requests could lead to memory corruption, stack exhaustion, disclosure of device memory through the echo, statistics, file system and image upload commands, or a device reset (denial of service). Some of these issues require shell command execution over the management protocol (SHELL_BRIDGE) or the serial transport (SMP_UART) to be enabled. This issue affects Apache Mynewt: through 1.15.0. Users are recommended to upgrade to version 1.16.0, which fixes the issue.",
+   "titolo_cna": "Apache Mynewt: Improper input validation in mcumgr device management request handling",
+   "cwe": [
+    "CWE-121",
+    "CWE-125",
+    "CWE-20",
+    "CWE-457",
+    "CWE-617",
+    "CWE-674",
+    "CWE-787"
+   ],
+   "assigner": "apache",
+   "vendor": "Apache Software Foundation",
+   "prodotto": "Apache Mynewt",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-107233",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-107233"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-107233#cvss",
+   "titolo": "CVE-2026-107233 - Apache Software Foundation Apache Mynewt [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-102659",
+   "primo_inserimento": "2026-12-22T18:41:47Z",
+   "storico": [
+    {
+     "data": "2026-12-22T18:41:47Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-22T18:41:47Z",
+   "pubblicata": "2026-12-22T17:59:12.661Z",
+   "descrizione": "Pheditor is a single-file editor and file manager written in PHP. In versions 2.0.1 and earlier, Pheditor's forced password-change flow checks whether the stored administrator password is still the default but does not verify the current password supplied by the requester. On an instance still using the default, an unauthenticated attacker can replace the administrator password and obtain an authenticated session without knowing the existing password. Instances no longer using the default do not meet the stated prerequisite. Version 2.0.8 fixes the issue.",
+   "titolo_cna": "Pheditor: Authentication Bypass in Forced Password-Change Flow via Unverified Current Password",
+   "cwe": [
+    "CWE-1392"
+   ],
+   "assigner": "GitHub_M",
+   "vendor": "pheditor",
+   "prodotto": "pheditor",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-102659",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-102659"
+   ],
+   "motivi": [
+    "CVSS 3.1 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-102659#cvss",
+   "titolo": "CVE-2026-102659 - pheditor pheditor [CVSS 10.0]"
+  },
   {
    "cve": "CVE-2026-157999",
    "primo_inserimento": "2026-12-22T17:38:42Z",
@@ -21356,563 +21859,6 @@
    ],
    "guid": "CVE-2026-130095#cvss",
    "titolo": "CVE-2026-130095 - Microsoft Microsoft 365 Apps for Enterprise [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-129697",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-18T13:28:15.252Z",
-   "descrizione": "Missing authentication for critical function vulnerability in Myddleware allows unauthenticated attackers with network access to create users with role ROLE_SUPER_ADMIN, thereby take over the Myddleware instance. This issue affects Myddleware: from 4.2.0 through 4.3.1.",
-   "titolo_cna": "Myddleware Missing Authentication for Critical Function",
-   "cwe": [
-    "CWE-306"
-   ],
-   "assigner": "sba-research",
-   "vendor": "Myddleware",
-   "prodotto": "Myddleware",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CISA-ADP"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-129697",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-129697"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
-   ],
-   "guid": "CVE-2026-129697#cvss",
-   "titolo": "CVE-2026-129697 - Myddleware Myddleware [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-128971",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-18T12:14:24.348Z",
-   "descrizione": "The archive-file-system microservice of TrustLynx SignBox (DMSS) (Java package ee.digitalmind.dmssarchivefilesystem, artifact dmss-archive-file-system-services, default port 8096) exposes file upload (POST /api), download (GET /api/download), delete (DELETE /api) and lookup (GET /api/find) endpoints that do not require authentication. The service is an internal component intended to be reachable only by other SignBox services; in standard deployments it runs within the customer's internal network and is not exposed to untrusted networks. The service builds file paths by concatenating the storage base directory with client-supplied directory, path and filename values without rejecting '..' segments (including backslash and double URL-encoded forms) or verifying that the resolved path remains inside the storage directory. An unauthenticated remote attacker with network access to the service can read, write and delete any file accessible to the service account. Because the application files were writable by the service account, arbitrary file write can lead to code execution with the privileges of the service. This issue affects SignBox archive-file-system versions before 26.4.0.3.",
-   "titolo_cna": "TrustLynx SignBox archive-file-system: unauthenticated path traversal allowing file access and code execution as the service user",
-   "cwe": [
-    "CWE-22",
-    "CWE-306"
-   ],
-   "assigner": "ENISA",
-   "vendor": "TrustLynx",
-   "prodotto": "SignBox (DMSS) archive-file-system",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-128971",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-128971"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-128971#cvss",
-   "titolo": "CVE-2026-128971 - TrustLynx SignBox (DMSS) archive-file-system [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-128899",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-18T13:43:49.398Z",
-   "descrizione": "External control of file name or path vulnerability in Secomea GateManager allows File Manipulation. This issue affects GateManager: 11.9.626463021;0.",
-   "titolo_cna": "Appliance Response Overwrites an Attacker-Selected Path",
-   "cwe": [
-    "CWE-73"
-   ],
-   "assigner": "Secomea",
-   "vendor": "Secomea",
-   "prodotto": "GateManager",
-   "cvss": {
-    "punteggio": 10.0,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-128899",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-128899"
-   ],
-   "motivi": [
-    "CVSS 3.1 10.0 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-128899#cvss",
-   "titolo": "CVE-2026-128899 - Secomea GateManager [CVSS 10.0]"
-  },
-  {
-   "cve": "CVE-2026-128897",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-18T13:38:51.950Z",
-   "descrizione": "Server-Side request forgery (SSRF) vulnerability in Secomea GateManager allows Server Side Request Forgery. This issue affects GateManager: 11.9.626463021;0.",
-   "titolo_cna": "Native Peers Can Open Unrestricted GateManager-Side TCP Connections",
-   "cwe": [
-    "CWE-918"
-   ],
-   "assigner": "Secomea",
-   "vendor": "Secomea",
-   "prodotto": "GateManager",
-   "cvss": {
-    "punteggio": 10.0,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-128897",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-128897"
-   ],
-   "motivi": [
-    "CVSS 3.1 10.0 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-128897#cvss",
-   "titolo": "CVE-2026-128897 - Secomea GateManager [CVSS 10.0]"
-  },
-  {
-   "cve": "CVE-2026-128891",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-18T20:37:21.435Z",
-   "descrizione": "IBM Netezza Appliance CallHome 1.0.0.0 - 1.0.2.7, NPS 11.3.0.2-IF2 - 11.3.1.5, Cyclops 11.3.0.2-IF2 - 11.3.1.5, and Platform 1.0.0.0 - 1.0.2.0 SP04 could allow a remote attacker to execute arbitrary code due to use of a format string with an unbounded '%s' placeholder.",
-   "titolo_cna": "IBM Netezza Appliance Use of Externally-Controlled Format String",
-   "cwe": [
-    "CWE-134"
-   ],
-   "assigner": "ibm",
-   "vendor": "IBM",
-   "prodotto": "Netezza Appliance - CallHome",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-128891",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-128891"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-128891#cvss",
-   "titolo": "CVE-2026-128891 - IBM Netezza Appliance - CallHome [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-128173",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-08T17:49:59.180Z",
-   "descrizione": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
-   "titolo_cna": "Microsoft Exchange Online Remote Code Execution Vulnerability",
-   "cwe": [
-    "CWE-122"
-   ],
-   "assigner": "microsoft",
-   "vendor": "Microsoft",
-   "prodotto": "Microsoft Exchange Online",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-128173",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-128173"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-128173#cvss",
-   "titolo": "CVE-2026-128173 - Microsoft Microsoft Exchange Online [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-127465",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-18T22:54:09.448Z",
-   "descrizione": "Vulnerability in the OpenGrok product of Oracle Open Source Projects. The supported version that is affected is 1.15.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise OpenGrok. Successful attacks of this vulnerability can result in takeover of OpenGrok. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
-   "assigner": "oracle",
-   "vendor": "Oracle Corporation",
-   "prodotto": "OpenGrok",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-127465",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-127465"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-127465#cvss",
-   "titolo": "CVE-2026-127465 - Oracle Corporation OpenGrok [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-127227",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss",
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-15T16:01:31.652Z",
-   "descrizione": "A flaw was found in Keycloak. When completing an identity provider broker login flow, Keycloak records that the flow was finished in the authentication session without tracking which user completed it. A remote attacker with a valid brokered account can manipulate the active user in the session to bypass authentication, allowing them to log in as any local user—including realm administrators—without requiring the victim's password or multi-factor authentication (MFA).",
-   "titolo_cna": "Keycloak: account takeover via reusable post-broker login completion state in identity brokering",
-   "cwe": [
-    "CWE-841"
-   ],
-   "assigner": "redhat",
-   "vendor": "Red Hat",
-   "prodotto": "Red Hat build of Keycloak 26.4",
-   "cvss": {
-    "punteggio": 9.6,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "poc": [
-    {
-     "url": "https://github.com/dinosn/CVE-2026-127227",
-     "descrizione": "PoC for CVE-2026-127227: Keycloak identity-brokering account takeover via reusable post-broker login completion state (fixed in 26.8.3). For authorised testing only.",
-     "stelle": 9
-    },
-    {
-     "url": "https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide",
-     "descrizione": "A guide on how to manually exploit CVE-2026-127227.",
-     "stelle": 2
-    },
-    {
-     "url": "https://github.com/moldabekov/cve-2026-127227",
-     "descrizione": "Exploit, lab and analysis for CVE-2026-127227: Keycloak account takeover through reusable broker-login completion state",
-     "stelle": 0
-    },
-    {
-     "url": "https://github.com/techdevfun/brokerreach",
-     "descrizione": "Which Keycloak realms can a brokered login take over? Action + CLI mapping identity brokering, version and reachable realm admins for CVE-2026-127227.",
-     "stelle": 0
-    },
-    {
-     "url": "https://github.com/Dancan254/keycloak-cve-2026-127227",
-     "descrizione": "Local, repeatable Keycloak CVE-2026-127227 impact lab with Spring Boot, attack simulation, and patched comparison",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-127227",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-127227",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-127227.json"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.6 (>= 9.0, fonte CNA)",
-    "PoC pubblica su GitHub (5 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-127227#cvss+poc",
-   "titolo": "CVE-2026-127227 - Red Hat Red Hat build of Keycloak 26.4 [CVSS 9.6 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-127164",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-18T15:20:09.236Z",
-   "descrizione": "In LXD, a missing authorization vulnerability allows an authenticated attacker with edit permission on a profile in an unrestricted project to execute commands as root on the host of a multi-tenant LXD server. Profile updates propagate the merged configuration to every instance that uses the profile, including instances in restricted projects, without running the restriction checks that direct instance edits enforce, as only the profile's own project is checked. This allows an attacker to add security.privileged=true or a raw.lxc pre-start hook to a profile inherited by an instance inside a project whose restricted.containers.privilege setting forbids it, launch the resulting privileged container, and execute arbitrary commands as root on the host.",
-   "titolo_cna": "Host compromise in LXD via profile updates bypassing restricted project controls",
-   "cwe": [
-    "CWE-862"
-   ],
-   "assigner": "canonical",
-   "vendor": "Canonical",
-   "prodotto": "LXD",
-   "cvss": {
-    "punteggio": 9.9,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-127164",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-127164"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-127164#cvss",
-   "titolo": "CVE-2026-127164 - Canonical LXD [CVSS 9.9]"
-  },
-  {
-   "cve": "CVE-2026-125570",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-08T17:53:38.485Z",
-   "descrizione": "Stack-based buffer overflow in OpenSSH for Windows allows an unauthorized attacker to execute code over a network.",
-   "titolo_cna": "Microsoft OpenSSH for Windows Remote Code Execution Vulnerability",
-   "cwe": [
-    "CWE-121"
-   ],
-   "assigner": "microsoft",
-   "vendor": "Microsoft",
-   "prodotto": "Windows 10 Version 1809",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-125570",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-125570"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-125570#cvss",
-   "titolo": "CVE-2026-125570 - Microsoft Windows 10 Version 1809 [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-125148",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss",
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-17T22:32:44.857Z",
-   "descrizione": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.",
-   "titolo_cna": "Microsoft Purview Elevation of Privilege Vulnerability",
-   "cwe": [
-    "CWE-290"
-   ],
-   "assigner": "microsoft",
-   "vendor": "Microsoft",
-   "prodotto": "Microsoft Purview",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "poc": [
-    {
-     "url": "https://github.com/Fland0ru/CVE-2026-125148-Exploit",
-     "descrizione": "CVE-2026-125148 - Microsoft Purview spoofing authentication bypass full-chain research exploit (CVSS 9.8, CWE-290)",
-     "stelle": 2
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-125148",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-125148",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-125148.json"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)",
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-125148#cvss+poc",
-   "titolo": "CVE-2026-125148 - Microsoft Microsoft Purview [CVSS 9.8 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-123903",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "aggiunta al KEV"
-    }
-   ],
-   "criteri": [
-    "cvss",
-    "kev",
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-11-26T10:08:04.976Z",
-   "descrizione": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware vCenter Server 9.1.x.x: fixed in 9.1.2 VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300 VMware vCenter Server 8.0: fixed in 8.0 U3m VMware Cloud Foundation 5.x: fixed in 5.2.5 VMware Telco Cloud Platform 3.0: fixed in KB463501 VMware Telco Cloud Platform 4.x: fixed in KB463501 VMware Telco Cloud Platform 5.0.x: fixed in KB463501 VMware Telco Cloud Platform 5.1.x: fixed in KB463501 VMware Telco Cloud Platform 5.2: fixed in KB463501 VMware Telco Cloud Infrastructure 3.0: fixed in KB463501",
-   "titolo_cna": "vCenter authentication-bypass vulnerability",
-   "cwe": [
-    "CWE-287"
-   ],
-   "assigner": "vmware",
-   "vendor": "VMware",
-   "prodotto": "VMware vCenter Server",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "kev": {
-    "dateAdded": "2026-12-15",
-    "dueDate": "2026-12-18",
-    "vendorProject": "Broadcom",
-    "product": "VMware vCenter Server",
-    "vulnerabilityName": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-    "knownRansomwareCampaignUse": "Unknown",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "shortDescription": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information."
-   },
-   "poc": [
-    {
-     "url": "https://github.com/dinosn/CVE-2026-123903",
-     "descrizione": "CVE-2026-123903: VMware vCenter vmdir authentication bypass. A failed LDAP SASL bind (SRP, claimed admin UPN, invalid proof) plants that identity's access token on the connection, so later plain LDAP operations run as administrator - account creation plus Administrators membership without credentials. Affected 8.0 U3k and earlier; fixed 8.0 U3m.",
-     "stelle": 36
-    },
-    {
-     "url": "https://github.com/Hann1bl3L3ct3r/CVE-2026-123903",
-     "descrizione": "POC for vCenter Auth Bypass Vuln CVE-2026-123903",
-     "stelle": 3
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-123903",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-123903.json"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)",
-    "Presente nel CISA KEV dal 2026-12-15",
-    "PoC pubblica su GitHub (2 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-123903#cvss+kev+poc",
-   "titolo": "CVE-2026-123903 - VMware VMware vCenter Server [CVSS 9.8 | KEV | PoC]"
   }
  ]
 }
