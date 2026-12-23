@@ -6,8 +6,56 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 23 Dec 2026 16:42:24 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 17:40:08 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-158545 - TOTOLINK A950RG [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158545</link>
+<guid isPermaLink="false">CVE-2026-158545#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 17:40:08 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info of the file /bin/cloudupdate_check of the component Cloud Updater. The manipulation of the argument magicid/url leads to os command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158545">https://www.cve.org/CVERecord?id=CVE-2026-158545</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158545">https://nvd.nist.gov/vuln/detail/CVE-2026-158545</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-158544 - TOTOLINK A950RG [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158544</link>
+<guid isPermaLink="false">CVE-2026-158544#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 17:40:08 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was determined in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The impacted element is the function setWiFiWdsAddConfig of the file /lib/cste_modules/wireless.so. Executing a manipulation of the argument wdsList can lead to stack-based buffer overflow. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158544">https://www.cve.org/CVERecord?id=CVE-2026-158544</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158544">https://nvd.nist.gov/vuln/detail/CVE-2026-158544</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-154632 - Red Hat Red Hat 3scale API Management Platform 2 [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-154632</link>
+<guid isPermaLink="false">CVE-2026-154632#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 17:40:08 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>A flaw was found in the 3scale Operator. Several custom resources can cause the operator to read Secrets from namespaces named by the requester and use those credentials in ways the requester controls. For Tenant, the operator can read a master access token from spec.masterCredentialsRef in another namespace and send it to a tenant-specified spec.systemMasterUrl, including when TLS verification is disabled by annotation. Related paths exist for other resources, and APIManagerRestore can create a ServiceAccount in the requester’s namespace with Secret CRUD and pods/exec permissions.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154632">https://www.cve.org/CVERecord?id=CVE-2026-154632</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154632">https://nvd.nist.gov/vuln/detail/CVE-2026-154632</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-151682 - Red Hat Ansible Automation Orchestrator 2026 [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-151682</link>
+<guid isPermaLink="false">CVE-2026-151682#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 17:40:08 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:L</code></p><p>A flaw was found in the Automation Orchestrator Operator. When an AutomationOrchestrator custom resource is reconciled, a tenant-supplied ingress hostname is written into an OpenShift Route using the operator’s routes/custom-host privilege. The operator does not allowlist the hostname or check that the requester is authorized to claim it.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151682">https://www.cve.org/CVERecord?id=CVE-2026-151682</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151682">https://nvd.nist.gov/vuln/detail/CVE-2026-151682</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-150496 - Red Hat OpenShift Lightspeed [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-150496</link>
+<guid isPermaLink="false">CVE-2026-150496#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 17:40:08 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>A flaw was found in the OpenShift Lightspeed operator. An authenticated tenant user can exploit improper Role-Based Access Control (RBAC) handling within custom resources to perform unauthorized actions. By creating specifically crafted custom resources, an attacker can cause the operator to access sensitive cross-namespace secrets or grant elevated permissions. This flaw allows an attacker to achieve privilege escalation and access confidential cluster data.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150496">https://www.cve.org/CVERecord?id=CVE-2026-150496</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150496">https://nvd.nist.gov/vuln/detail/CVE-2026-150496</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-140326 [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-140326</link>
+<guid isPermaLink="false">CVE-2026-140326#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 17:40:08 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>CHI::Driver versions before 0.63 for Perl allow different keys to share a cache entry via inconsistent UTF-8 encoding in transform_key. CHI::Driver is the base class for all CHI cache drivers. A key is encoded as UTF-8 only when it contains a character above 0xFF, and any other string is used unchanged. A key with such a character therefore maps to the same entry as the Latin-1 string made of its UTF-8 bytes. For example, U+0121 and the two-character string U+00C4 U+00A1 are the same key. Where keys are built from user-chosen strings such as account names, an attacker who picks a colliding name can read or overwrite another user's cached data.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-140326">https://www.cve.org/CVERecord?id=CVE-2026-140326</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140326">https://nvd.nist.gov/vuln/detail/CVE-2026-140326</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-158947 - cocoindex-io cocoindex [CVSS 9.2]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-158947</link>
@@ -774,54 +822,6 @@
 <pubDate>Tue, 22 Dec 2026 19:44:13 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination or write kernel memory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-132325">https://www.cve.org/CVERecord?id=CVE-2026-132325</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132325">https://nvd.nist.gov/vuln/detail/CVE-2026-132325</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-107760 - Apache Software Foundation Apache NimBLE [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-107760</link>
-<guid isPermaLink="false">CVE-2026-107760#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 19:44:13 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>Out-of-bounds Read vulnerability in Apache NimBLE controller when processing received extended advertising PDUs. The controller did not check that the extended header length of a received extended advertising PDU covers all header fields indicated as present. A specially crafted PDU sent by a nearby unauthenticated device could cause the controller to read beyond the received data. When active scanning is used, some of those bytes could be transmitted over the air in a scan request. This issue requires extended advertising support to be enabled and the device to be scanning. This issue affects Apache NimBLE: through 1.10.0. Users are recommended to upgrade to version 1.11.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-107760">https://www.cve.org/CVERecord?id=CVE-2026-107760</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107760">https://nvd.nist.gov/vuln/detail/CVE-2026-107760</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155101 - MongoDB Ops Manager [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155101</link>
-<guid isPermaLink="false">CVE-2026-155101#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated party, on installations where self-registration is enabled (the default), set the password of another local user account, including the Global Owner. This may result in full administrative access to the Ops Manager installation, unauthorized reading and changing of data in every organization and project, and loss of access for the affected user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155101">https://www.cve.org/CVERecord?id=CVE-2026-155101</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155101">https://nvd.nist.gov/vuln/detail/CVE-2026-155101</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154895 - Apache Software Foundation Apache Syncope [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154895</link>
-<guid isPermaLink="false">CVE-2026-154895#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Authorization bypass through User-Controlled key vulnerability in Apache Syncope. A delegated administrator with adequate entitlement for a realm can submit an External Resource update request that references a Connector belonging to another realm. The update request could reassign an ExternalResource to a foreign-realm connector, bypassing Realm-based delegated administration restrictions. This issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0mod through 4.1.4. Users are recommended to upgrade to versions 4.1.5 / 4.2.0, which fix the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154895">https://www.cve.org/CVERecord?id=CVE-2026-154895</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154895">https://nvd.nist.gov/vuln/detail/CVE-2026-154895</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-125428 - Apache Software Foundation Apache NimBLE [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-125428</link>
-<guid isPermaLink="false">CVE-2026-125428#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>Improper Input Validation vulnerability in Apache NimBLE LE Audio broadcast sink and Broadcast Audio Scan Service (BASS). The broadcast sink used the number of subgroups received in the Broadcast Audio Source Endpoint (BASE) without checking it against the size of the subgroups array. BASS looked up the handler for an opcode written to the Control Point characteristic using the size of the handler table in bytes instead of the number of entries, and stored the full length of Add Source and Modify Source metadata that was truncated to the metadata buffer. A nearby unauthenticated device broadcasting a specially crafted BASE could make a synchronizing sink write past the subgroups array, and a connected peer could make the host read beyond the BASS handler table and call a function pointer from out-of-bounds memory, or make the Receive State characteristic disclose memory beyond the metadata buffer, leading to memory corruption, information disclosure or denial of service. This issue requires the LE Audio broadcast sink (BLE_AUDIO_BROADCAST_SINK) or BASS (BLE_SVC_AUDIO_BASS, with a paired peer, which is possible with Just Works pairing) to be enabled. This issue affects Apache NimBLE: through 1.10.0. Users are recommended to upgrade to version 1.11.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-125428">https://www.cve.org/CVERecord?id=CVE-2026-125428</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125428">https://nvd.nist.gov/vuln/detail/CVE-2026-125428</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-125427 - Apache Software Foundation Apache Mynewt [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-125427</link>
-<guid isPermaLink="false">CVE-2026-125427#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Stack-based Buffer Overflow vulnerability in Apache Mynewt JSON decoder (encoding/json). The decoder checked the length of decoded string values only for regular characters and not for escape sequences. A specially crafted JSON document containing a string with many escape sequences could write attacker controlled data past a buffer on the stack, leading to memory corruption, code execution or denial of service. This issue affects applications that use the JSON decoder to process untrusted input. This issue affects Apache Mynewt: through 1.15.0. Users are recommended to upgrade to version 1.16.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-125427">https://www.cve.org/CVERecord?id=CVE-2026-125427</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125427">https://nvd.nist.gov/vuln/detail/CVE-2026-125427</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-125422 - Apache Software Foundation Apache NimBLE [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-125422</link>
-<guid isPermaLink="false">CVE-2026-125422#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Use After Free vulnerability in Apache NimBLE host Enhanced ATT (EATT). The host freed the EATT bearer context while events referencing it were still queued, and when selecting an EATT bearer for sending ATT PDUs it did not check that the bearer was already connected, so a bearer whose L2CAP channel was still being established had no channel assigned. A connected peer disconnecting an EATT channel while such an event was pending, or not responding to the L2CAP Credit Based Connection Request, could cause a use after free and a double free of buffers, or a NULL pointer dereference when a GATT procedure or notification is sent, leading to memory corruption or a device crash (denial of service). This issue requires EATT (BLE_EATT_CHAN_NUM) to be enabled, which is disabled by default. This issue affects Apache NimBLE: through 1.10.0. Users are recommended to upgrade to version 1.11.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-125422">https://www.cve.org/CVERecord?id=CVE-2026-125422</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125422">https://nvd.nist.gov/vuln/detail/CVE-2026-125422</a></p>]]></description>
 </item>
 </channel>
 </rss>
