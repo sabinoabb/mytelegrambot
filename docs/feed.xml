@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 23 Dec 2026 04:46:28 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 05:43:39 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-146269 - Linux Linux [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-146269</link>
+<guid isPermaLink="false">CVE-2026-146269#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 05:43:39 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: smb: client: don't use server-&gt;smbd_conn without a reference or lock smbd_get_parameters(), smbd_register_mr() and smbd_debug_proc_show() used server-&gt;smbd_conn without any locking, while cifs_abort_connection() can destroy it via smbd_destroy() at any time, which frees the smbd_connection and releases the smbdirect socket. smbd_register_mr() now uses the new smbd_get_socket() and smbd_put_socket(), which take and drop a reference on the socket of server-&gt;smbd_conn under server-&gt;srv_lock via smbdirect_socket_get() and smbdirect_socket_put(). Once the connection is destroyed, the socket is no longer connected, so smbdirect_connection_register_mr_io() fails gracefully. A registered mr has its own reference counting. smbd_debug_proc_show() is called with cifs_tcp_ses_lock held, so it holds server-&gt;srv_lock instead, which prevents server-&gt;smbd_conn from being destroyed. smbd_get_parameters() returned a pointer into the socket, which can't be kept valid for the callers. Now it copies the parameters into a caller-provided struct under server-&gt;srv_lock, so each caller gets its own stable snapshot. If there's no connection (anymore), the snapshot is filled with zeros. This also fixes a possible NULL pointer dereference in smb2_negotiate_wsize() and smb2_negotiate_rsize(), which called smbd_get_parameters(server-&gt;smbd_conn) without checking server-&gt;smbd_conn, e.g. during a reconnect. The per-caller snapshot also avoids a torn read, where a concurrent connection drop could zero the parameters mid-use, e.g. underflowing a zero max_fragmented_send_size in those functions or reading max_frmr_depth as 0. smbd_send() is called under cifs_server_lock(), so it uses smbdirect_socket_get_current_parameters() directly.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146269">https://www.cve.org/CVERecord?id=CVE-2026-146269</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146269">https://nvd.nist.gov/vuln/detail/CVE-2026-146269</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-158145 - Panabit Smart Application Gateway [CVSS 9.9]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-158145</link>
@@ -813,14 +821,6 @@
 <pubDate>Tue, 22 Dec 2026 13:55:07 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>A flaw was found in the Quarkus HTTP security component, which is used to manage access controls for web applications. The issue occurs when the system incorrectly merges different security policies for the same web path, causing it to ignore required authentication rules in favor of public access rules. An unauthenticated attacker could exploit this to bypass security protections and access restricted parts of the application.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-121840">https://www.cve.org/CVERecord?id=CVE-2026-121840</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-121840">https://nvd.nist.gov/vuln/detail/CVE-2026-121840</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-157253 - Hamlib Hamlib [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157253</link>
-<guid isPermaLink="false">CVE-2026-157253#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 12:47:00 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in ampctl_parse() that allows remote unauthenticated attackers to overwrite stack memory via unbounded scanf reads. Attackers connected to the ampctld TCP port can send overlong whitespace-free arguments exceeding the 128-byte arg buffers to crash the daemon or potentially execute code.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157253">https://www.cve.org/CVERecord?id=CVE-2026-157253</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157253">https://nvd.nist.gov/vuln/detail/CVE-2026-157253</a></p>]]></description>
 </item>
 </channel>
 </rss>

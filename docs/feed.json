@@ -1,12 +1,50 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-23T04:46:28Z",
+ "generato": "2026-12-23T05:43:39Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-146269",
+   "primo_inserimento": "2026-12-23T05:43:39Z",
+   "storico": [
+    {
+     "data": "2026-12-23T05:43:39Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-23T05:43:39Z",
+   "pubblicata": "2026-12-22T13:44:48.961Z",
+   "descrizione": "In the Linux kernel, the following vulnerability has been resolved: smb: client: don't use server->smbd_conn without a reference or lock smbd_get_parameters(), smbd_register_mr() and smbd_debug_proc_show() used server->smbd_conn without any locking, while cifs_abort_connection() can destroy it via smbd_destroy() at any time, which frees the smbd_connection and releases the smbdirect socket. smbd_register_mr() now uses the new smbd_get_socket() and smbd_put_socket(), which take and drop a reference on the socket of server->smbd_conn under server->srv_lock via smbdirect_socket_get() and smbdirect_socket_put(). Once the connection is destroyed, the socket is no longer connected, so smbdirect_connection_register_mr_io() fails gracefully. A registered mr has its own reference counting. smbd_debug_proc_show() is called with cifs_tcp_ses_lock held, so it holds server->srv_lock instead, which prevents server->smbd_conn from being destroyed. smbd_get_parameters() returned a pointer into the socket, which can't be kept valid for the callers. Now it copies the parameters into a caller-provided struct under server->srv_lock, so each caller gets its own stable snapshot. If there's no connection (anymore), the snapshot is filled with zeros. This also fixes a possible NULL pointer dereference in smb2_negotiate_wsize() and smb2_negotiate_rsize(), which called smbd_get_parameters(server->smbd_conn) without checking server->smbd_conn, e.g. during a reconnect. The per-caller snapshot also avoids a torn read, where a concurrent connection drop could zero the parameters mid-use, e.g. underflowing a zero max_fragmented_send_size in those functions or reading max_frmr_depth as 0. smbd_send() is called under cifs_server_lock(), so it uses smbdirect_socket_get_current_parameters() directly.",
+   "titolo_cna": "smb: client: don't use server->smbd_conn without a reference or lock",
+   "assigner": "Linux",
+   "vendor": "Linux",
+   "prodotto": "Linux",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-146269",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146269"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-146269#cvss",
+   "titolo": "CVE-2026-146269 - Linux Linux [CVSS 9.8]"
+  },
   {
    "cve": "CVE-2026-158145",
    "primo_inserimento": "2026-12-23T04:46:28Z",
@@ -21784,47 +21822,6 @@
    ],
    "guid": "CVE-2026-144287#cvss",
    "titolo": "CVE-2026-144287 - FreeRTOS FreeRTOS-Plus-TCP [CVSS 9.2]"
-  },
-  {
-   "cve": "CVE-2026-144285",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-17T23:43:53.360Z",
-   "descrizione": "Netis Systems MW5360 Router contains a hidden, undocumented function in its web management interface, which could allow an unauthenticated remote attacker to gain full administrative control of the device, execute arbitrary commands, and disrupt network connectivity.",
-   "titolo_cna": "Netis Systems MW5360 Router Hidden Functionality",
-   "cwe": [
-    "CWE-912"
-   ],
-   "assigner": "icscert",
-   "vendor": "Netis Systems",
-   "prodotto": "MW5360 Router",
-   "cvss": {
-    "punteggio": 10.0,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-144285",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-144285"
-   ],
-   "motivi": [
-    "CVSS 3.1 10.0 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-144285#cvss",
-   "titolo": "CVE-2026-144285 - Netis Systems MW5360 Router [CVSS 10.0]"
   }
  ]
 }
