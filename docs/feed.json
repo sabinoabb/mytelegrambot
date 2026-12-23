@@ -1,12 +1,95 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-23T11:38:17Z",
+ "generato": "2026-12-23T12:48:10Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-158779",
+   "primo_inserimento": "2026-12-23T12:48:10Z",
+   "storico": [
+    {
+     "data": "2026-12-23T12:48:10Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-23T12:48:10Z",
+   "pubblicata": "2026-12-23T12:24:53.826Z",
+   "descrizione": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. Attackers can log in with the unchanged default admin:smartgateways credentials, which stay active after commissioning without enforced password changes, to take administrative control of the gateway.",
+   "titolo_cna": "Smart Gateways Smart Meter Gateway through 2026120201 Default Administrative Credentials",
+   "cwe": [
+    "CWE-1392"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "Smart Gateways B.V.",
+   "prodotto": "Smart Meter Gateway",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-158779",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-158779"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-158779#cvss",
+   "titolo": "CVE-2026-158779 - Smart Gateways B.V. Smart Meter Gateway [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-158533",
+   "primo_inserimento": "2026-12-23T12:48:10Z",
+   "storico": [
+    {
+     "data": "2026-12-23T12:48:10Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-23T12:48:10Z",
+   "pubblicata": "2026-12-23T12:30:26.081Z",
+   "descrizione": "A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buffer overflow. The attack may be performed from remote. The exploit is publicly available and might be used.",
+   "titolo_cna": "TOTOLINK N350RT cstecgi.cgi setPasswordCfg stack-based overflow",
+   "cwe": [
+    "CWE-119",
+    "CWE-121"
+   ],
+   "assigner": "VulDB",
+   "vendor": "TOTOLINK",
+   "prodotto": "N350RT",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-158533",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-158533"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-158533#cvss",
+   "titolo": "CVE-2026-158533 - TOTOLINK N350RT [CVSS 9.9]"
+  },
   {
    "cve": "CVE-2026-123821",
    "primo_inserimento": "2026-12-23T11:38:17Z",
@@ -21685,98 +21768,6 @@
    ],
    "guid": "CVE-2026-147386#cvss",
    "titolo": "CVE-2026-147386 - Red Hat Red Hat Connectivity Link 1 [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-147383",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-17T08:24:52.605Z",
-   "descrizione": "A flaw was found in Wasmtime's Cranelift code generator. A remote attacker can exploit this vulnerability by providing a WebAssembly (Wasm) module containing unusually large function frames, which causes offset calculations for stack spillslots (temporary memory storage locations) to wrap around. This integer wrapping leads to memory corruption, potentially allowing the attacker to execute arbitrary code or cause a denial of service.",
-   "titolo_cna": "Wasmtime: cranelift spillslot offsets wrap for very large function frames",
-   "cwe": [
-    "CWE-197"
-   ],
-   "assigner": "redhat",
-   "vendor": "Red Hat",
-   "prodotto": "Red Hat Connectivity Link 1",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-147383",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-147383"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-147383#cvss",
-   "titolo": "CVE-2026-147383 - Red Hat Red Hat Connectivity Link 1 [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-146879",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "kev"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-18T15:34:25.350Z",
-   "descrizione": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials. A successful exploit could allow an attacker to create and schedule conferences, which may result in unauthorized use of conferencing resources and access to conference metadata. It was exploited in the wild in December 2026.",
-   "cwe": [
-    "CWE-798"
-   ],
-   "assigner": "mitre",
-   "vendor": "Mitel",
-   "prodotto": "MiCollab",
-   "cvss": {
-    "punteggio": 6.5,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
-    "severity": "MEDIUM",
-    "fonte": "CNA"
-   },
-   "kev": {
-    "dateAdded": "2026-12-18",
-    "dueDate": "2026-12-21",
-    "vendorProject": "Mitel",
-    "product": "MiCollab",
-    "vulnerabilityName": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-    "knownRansomwareCampaignUse": "Unknown",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "shortDescription": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata."
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-146879",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
-    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-   ],
-   "motivi": [
-    "Presente nel CISA KEV dal 2026-12-18"
-   ],
-   "guid": "CVE-2026-146879#kev",
-   "titolo": "CVE-2026-146879 - Mitel MiCollab [CVSS 6.5 | KEV]"
   }
  ]
 }

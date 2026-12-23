@@ -6,8 +6,24 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 23 Dec 2026 11:38:17 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 12:48:10 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-158779 - Smart Gateways B.V. Smart Meter Gateway [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158779</link>
+<guid isPermaLink="false">CVE-2026-158779#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 12:48:10 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. Attackers can log in with the unchanged default admin:smartgateways credentials, which stay active after commissioning without enforced password changes, to take administrative control of the gateway.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158779">https://www.cve.org/CVERecord?id=CVE-2026-158779</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158779">https://nvd.nist.gov/vuln/detail/CVE-2026-158779</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-158533 - TOTOLINK N350RT [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158533</link>
+<guid isPermaLink="false">CVE-2026-158533#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 12:48:10 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buffer overflow. The attack may be performed from remote. The exploit is publicly available and might be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158533">https://www.cve.org/CVERecord?id=CVE-2026-158533</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158533">https://nvd.nist.gov/vuln/detail/CVE-2026-158533</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-123821 - DRIMO DRIMO CMS [CVSS 9.2]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-123821</link>
@@ -804,22 +820,6 @@
 <pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L</code></p><p>mcp-memory-service before 11.11.0 contains a missing authentication vulnerability in _handle_client_credentials_grant() that issues read-write tokens to any registered confidential client without the owner's API key. Unauthenticated attackers can register a client_credentials client via /oauth/register when MCP_DCR_REGISTRATION_KEY is unset, then obtain tokens to read, modify and delete stored memories.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157277">https://www.cve.org/CVERecord?id=CVE-2026-157277</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157277">https://nvd.nist.gov/vuln/detail/CVE-2026-157277</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-157276 - doobidoo mcp-memory-service [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157276</link>
-<guid isPermaLink="false">CVE-2026-157276#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L</code></p><p>mcp-memory-service before 11.11.0 contains a missing authentication vulnerability in the SSE transport started by run_sse() that serves /sse and /messages/ without API key or OAuth checks. When MCP_SSE_HOST binds to a non-loopback address, unauthenticated network attackers can call every MCP tool, including memory_harvest and memory_ingest, to read, store, delete memories and read host files.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157276">https://www.cve.org/CVERecord?id=CVE-2026-157276</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157276">https://nvd.nist.gov/vuln/detail/CVE-2026-157276</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-157275 - doobidoo mcp-memory-service [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157275</link>
-<guid isPermaLink="false">CVE-2026-157275#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L</code></p><p>mcp-memory-service 10.20.0 before 11.8.2 contains an incorrect authorization vulnerability in _handle_client_credentials_grant() that issues read write tokens without validating client grant types. Unauthenticated attackers can register a client via open Dynamic Client Registration, exchange its credentials for a bearer token, and read, modify, or delete stored memories.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157275">https://www.cve.org/CVERecord?id=CVE-2026-157275</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157275">https://nvd.nist.gov/vuln/detail/CVE-2026-157275</a></p>]]></description>
 </item>
 </channel>
 </rss>
