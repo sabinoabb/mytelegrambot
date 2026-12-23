@@ -6,8 +6,32 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 23 Dec 2026 20:32:49 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 21:31:06 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-155832 - NocoBase NocoBase [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155832</link>
+<guid isPermaLink="false">CVE-2026-155832#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 21:31:06 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege escalation vulnerability in the blockTemplates:link action, which any signed-in user may call because the plugin grants every blockTemplates action to the loggedIn role and passes the request values unfiltered to repository.create() on the blockTemplateLinks collection. Attackers with an account holding the default member role, which open sign-up grants by default, can send nested association values through uiSchemas to roles and users to create a role with permission on rolesUsers and assign their own account the built-in admin role.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155832">https://www.cve.org/CVERecord?id=CVE-2026-155832</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155832">https://nvd.nist.gov/vuln/detail/CVE-2026-155832</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155723 - IBM Cloud Pak for Data [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155723</link>
+<guid isPermaLink="false">CVE-2026-155723#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 21:31:06 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H</code></p><p>IBM Cloud Pak for Data 5.4.0 is vulnerable to code injection and enables an advisory with platform admin privilege to achieve complete compromise of the Cloud Pak for Data platform through multiple attack vectors.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155723">https://www.cve.org/CVERecord?id=CVE-2026-155723</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155723">https://nvd.nist.gov/vuln/detail/CVE-2026-155723</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2022-51036 - Shenzhen Landray Software Co., Ltd. Landray Office Automation (OA) [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2022-51036</link>
+<guid isPermaLink="false">CVE-2022-51036#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 21:31:06 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authentication. When s_bean is set to ruleFormulaValidate, the script parameter is evaluated as Java code by the formula validation engine. Unauthenticated remote attackers can submit a crafted POST request to execute arbitrary Java code and operating system commands with the privileges of the application server process. Exploitation evidence was first observed by the Shadowserver Foundation on 2026-06-26 (UTC).</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2022-51036">https://www.cve.org/CVERecord?id=CVE-2022-51036</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2022-51036">https://nvd.nist.gov/vuln/detail/CVE-2022-51036</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-99284 - Linux Linux [PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-99284</link>
@@ -801,31 +825,6 @@
 <pubDate>Tue, 22 Dec 2026 20:37:26 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Source review identified potential unauthenticated cross-namespace access through Agent Sandbox's router. In the reviewed allow-all configuration, a caller able to reach the router can name another tenant's sandbox and proxy requests into it, including sandbox process-execution requests. This may bypass the sandbox network isolation that trusts the router as an authorized ingress source.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158192">https://www.cve.org/CVERecord?id=CVE-2026-158192</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158192">https://nvd.nist.gov/vuln/detail/CVE-2026-158192</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158189 - Red Hat Multicluster Global Hub [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158189</link>
-<guid isPermaLink="false">CVE-2026-158189#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 20:37:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Source review identified potential privilege escalation during Multicluster Global Hub initialization. A tenant-created MulticlusterGlobalHub or MulticlusterGlobalHubAgent can be selected as the singleton instance and cause ServiceAccounts in the tenant's namespace to receive broad cluster permissions. Additional resources can also disrupt reconciliation of an existing instance. The escalation path can expose Secrets or RBAC authority if the generated identities are usable by the tenant.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158189">https://www.cve.org/CVERecord?id=CVE-2026-158189</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158189">https://nvd.nist.gov/vuln/detail/CVE-2026-158189</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158040 - Amazon djl [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158040</link>
-<guid isPermaLink="false">CVE-2026-158040#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 20:37:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Inclusion of functionality from an untrusted control sphere in the model loading component in Amazon Deep Java Library before 0.39.0 might allow a context-dependent actor to execute arbitrary code in the process that loads the model via a model package that bundles precompiled Java classes or JAR files. To remediate this issue, users should upgrade to version 0.39.0 or later. In 0.39.0 and later, classes bundled in a model package are loaded only when DJL_LOAD_BUNDLED_CLASSES or -Dai.djl.load_bundled_classes is set, which should be enabled only for models from trusted sources.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158040">https://www.cve.org/CVERecord?id=CVE-2026-158040</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158040">https://nvd.nist.gov/vuln/detail/CVE-2026-158040</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-157312 - Proxmox Server Solutions GmbH spiceterm [CVSS 9.9 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157312</link>
-<guid isPermaLink="false">CVE-2026-157312#cvss+poc</guid>
-<pubDate>Tue, 22 Dec 2026 20:37:26 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (2 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Proxmox VE spiceterm before 3.4.3 contains an integer overflow in init_spiceterm() that allows users with VM.Console permission to overflow the heap by sending unclamped terminal dimensions. Attackers can send a crafted VD_AGENT_MONITORS_CONFIG message over a SPICE console to wrap the cell buffer size and execute commands as root on the host.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/raikoit/proxmox-console-cve-2026-157312-check">https://github.com/raikoit/proxmox-console-cve-2026-157312-check</a><br/><a href="https://github.com/googlesky/CVE-2026-157312">https://github.com/googlesky/CVE-2026-157312</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157312">https://www.cve.org/CVERecord?id=CVE-2026-157312</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157312">https://nvd.nist.gov/vuln/detail/CVE-2026-157312</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157312.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157312.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
