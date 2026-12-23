@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 23 Dec 2026 07:59:04 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 08:53:12 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-133008 - Yordam Bilişim Teknoloji Dan. Eğit. ve Elekt. Sist. San. Tic. A.Ş. Yordam Medya Arşiv Yönetim Otomasyonu [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-133008</link>
+<guid isPermaLink="false">CVE-2026-133008#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 08:53:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Unrestricted upload of file with dangerous type vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Medya Arşiv Yönetim Otomasyonu allows Upload a Web Shell to a Web Server. This issue affects Yordam Medya Arşiv Yönetim Otomasyonu: before V.2.1.3.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-133008">https://www.cve.org/CVERecord?id=CVE-2026-133008</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133008">https://nvd.nist.gov/vuln/detail/CVE-2026-133008</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-97935 - Linux Linux [PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-97935</link>
@@ -812,15 +820,6 @@
 <pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.7 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X</code></p><p>A vulnerability has been found in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affects unknown code of the component dms Service. Such manipulation of the argument Password as part of JSON leads to null pointer dereference. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/xiaobai718-ab/CVE-2026-157075">https://github.com/xiaobai718-ab/CVE-2026-157075</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157075">https://www.cve.org/CVERecord?id=CVE-2026-157075</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157075">https://nvd.nist.gov/vuln/detail/CVE-2026-157075</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157075.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157075.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-157032 - OpenSignLabs OpenSign [CVSS 9.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157032</link>
-<guid isPermaLink="false">CVE-2026-157032#cvss+poc</guid>
-<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>OpenSign before 3.3.1 contains an improper restriction of excessive authentication attempts vulnerability in the AuthLoginAsMail cloud function that allows unauthenticated attackers to obtain session tokens. Attackers who know a victim's email can request an OTP via SendOTPMailV1 and brute-force the 4-digit code to take over any account, including administrators.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-157032">https://github.com/googlesky/CVE-2026-157032</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157032">https://www.cve.org/CVERecord?id=CVE-2026-157032</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157032">https://nvd.nist.gov/vuln/detail/CVE-2026-157032</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157032.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157032.json</a></p>]]></description>
 </item>
 </channel>
 </rss>

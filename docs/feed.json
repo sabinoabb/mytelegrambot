@@ -1,12 +1,53 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-23T07:59:04Z",
+ "generato": "2026-12-23T08:53:12Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-133008",
+   "primo_inserimento": "2026-12-23T08:53:12Z",
+   "storico": [
+    {
+     "data": "2026-12-23T08:53:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-23T08:53:12Z",
+   "pubblicata": "2026-12-23T08:15:59.251Z",
+   "descrizione": "Unrestricted upload of file with dangerous type vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Medya Arşiv Yönetim Otomasyonu allows Upload a Web Shell to a Web Server. This issue affects Yordam Medya Arşiv Yönetim Otomasyonu: before V.2.1.3.",
+   "titolo_cna": "Unauthenticated File Upload Leads to Remote Code Execution in Yordam Informatics's Yordam Media Archive Management Automation",
+   "cwe": [
+    "CWE-434"
+   ],
+   "assigner": "TR-CERT",
+   "vendor": "Yordam Bilişim Teknoloji Dan. Eğit. ve Elekt. Sist. San. Tic. A.Ş.",
+   "prodotto": "Yordam Medya Arşiv Yönetim Otomasyonu",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-133008",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-133008"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-133008#cvss",
+   "titolo": "CVE-2026-133008 - Yordam Bilişim Teknoloji Dan. Eğit. ve Elekt. Sist. San. Tic. A.Ş. Yordam Medya Arşiv Yönetim Otomasyonu [CVSS 9.8]"
+  },
   {
    "cve": "CVE-2026-97935",
    "primo_inserimento": "2026-12-23T07:59:04Z",
@@ -21745,57 +21786,6 @@
    ],
    "guid": "CVE-2026-146859#kev",
    "titolo": "CVE-2026-146859 - Mitel MiCollab [CVSS 7.2 | KEV]"
-  },
-  {
-   "cve": "CVE-2026-146857",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "kev"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-18T15:26:32.633Z",
-   "descrizione": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could let the attacker run arbitrary operating system commands with potential impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
-   "cwe": [
-    "CWE-89"
-   ],
-   "assigner": "mitre",
-   "vendor": "Mitel",
-   "prodotto": "MiCollab",
-   "cvss": {
-    "punteggio": 7.2,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "HIGH",
-    "fonte": "CNA"
-   },
-   "kev": {
-    "dateAdded": "2026-12-18",
-    "dueDate": "2026-12-21",
-    "vendorProject": "Mitel",
-    "product": "MiCollab",
-    "vulnerabilityName": "Mitel MiCollab SQL Injection Vulnerability",
-    "knownRansomwareCampaignUse": "Unknown",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "shortDescription": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system."
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-146857",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
-    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-   ],
-   "motivi": [
-    "Presente nel CISA KEV dal 2026-12-18"
-   ],
-   "guid": "CVE-2026-146857#kev",
-   "titolo": "CVE-2026-146857 - Mitel MiCollab [CVSS 7.2 | KEV]"
   }
  ]
 }
