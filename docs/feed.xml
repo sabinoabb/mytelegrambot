@@ -6,8 +6,32 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 23 Dec 2026 12:48:10 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 13:53:43 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-19235 - Mysoft Dijital Dönüşüm A.Ş. Kargo CRM [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-19235</link>
+<guid isPermaLink="false">CVE-2026-19235#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 13:53:43 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Mysoft Dijital Dönüşüm A.Ş. Kargo CRM allows SQL Injection. This issue affects Kargo CRM: from 03.045 before 04.0268.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-19235">https://www.cve.org/CVERecord?id=CVE-2026-19235</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-19235">https://nvd.nist.gov/vuln/detail/CVE-2026-19235</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-158534 - TOTOLINK N350RT [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158534</link>
+<guid isPermaLink="false">CVE-2026-158534#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 13:53:43 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A security flaw has been discovered in TOTOLINK N350RT 9.3.5u.6466_B20250825. This issue affects the function getNtpCfg of the file /cgi-bin/cstecgi.cgi of the component NTP Configuration. Performing a manipulation of the argument server results in out-of-bounds write. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158534">https://www.cve.org/CVERecord?id=CVE-2026-158534</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158534">https://nvd.nist.gov/vuln/detail/CVE-2026-158534</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-14593 - nltk nltk/nltk [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-14593</link>
+<guid isPermaLink="false">CVE-2026-14593#poc</guid>
+<pubDate>Wed, 23 Dec 2026 13:53:43 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>NLTK version 3.10.0-rc1 contains a vulnerability in its segmentation metrics, specifically in the window-difference and pk metrics. The implementation involves sliding a window across the segmentation and counting boundary symbols over the window slice, which is linear in the window size and runs once per position. With the window size proportional to half the segmentation length, the total computational complexity becomes quadratic in the segmentation length. Additionally, the per-position slice count is recomputed from scratch each time rather than being maintained incrementally, leading to inefficiency. This vulnerability can result in a denial of service, as processing large segmentations (e.g., about a megabyte) can consume significant CPU resources, potentially pinning a worker. The issue arises when these metrics are computed on segmentation output derived from untrusted text, without requiring authentication or user interaction.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/psauxwwf/CVE-2026-14593-DirtyWrap">https://github.com/psauxwwf/CVE-2026-14593-DirtyWrap</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-14593">https://www.cve.org/CVERecord?id=CVE-2026-14593</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-14593">https://nvd.nist.gov/vuln/detail/CVE-2026-14593</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-14593.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-14593.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-158779 - Smart Gateways B.V. Smart Meter Gateway [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-158779</link>
@@ -796,30 +820,6 @@
 <pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>mcp-memory-service 7.2.1 before 12.1.0 contains a stored cross-site scripting vulnerability in the web dashboard app.js because escapeHtml() does not encode quote characters. Attackers with memory store write access can save tags that break out of data-tag attributes and inject event handlers, stealing API keys or OAuth tokens from localStorage.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157280">https://www.cve.org/CVERecord?id=CVE-2026-157280</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157280">https://nvd.nist.gov/vuln/detail/CVE-2026-157280</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-157279 - doobidoo mcp-memory-service [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157279</link>
-<guid isPermaLink="false">CVE-2026-157279#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L</code></p><p>mcp-memory-service before 11.15.0 contains a missing authentication vulnerability in the mcp-memory-server streamable HTTP entry point that ignores configured API key or OAuth settings. When bound to a non-loopback address via MCP_HTTP_HOST, unauthenticated network attackers can call store_memory, retrieve_memory, list_memories and delete_memory to read, plant and delete memories.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157279">https://www.cve.org/CVERecord?id=CVE-2026-157279</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157279">https://nvd.nist.gov/vuln/detail/CVE-2026-157279</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-157278 - doobidoo mcp-memory-service [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157278</link>
-<guid isPermaLink="false">CVE-2026-157278#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L</code></p><p>mcp-memory-service 5.0.4 before 13.0.0 contains a use of default credentials vulnerability in tools/docker/docker-compose.http.yml that sets MCP_API_KEY to a documented placeholder value. Unauthenticated network attackers can present the documented key to the HTTP API exposed on port 8000 to read, modify, and delete stored memories.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157278">https://www.cve.org/CVERecord?id=CVE-2026-157278</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157278">https://nvd.nist.gov/vuln/detail/CVE-2026-157278</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-157277 - doobidoo mcp-memory-service [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157277</link>
-<guid isPermaLink="false">CVE-2026-157277#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L</code></p><p>mcp-memory-service before 11.11.0 contains a missing authentication vulnerability in _handle_client_credentials_grant() that issues read-write tokens to any registered confidential client without the owner's API key. Unauthenticated attackers can register a client_credentials client via /oauth/register when MCP_DCR_REGISTRATION_KEY is unset, then obtain tokens to read, modify and delete stored memories.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157277">https://www.cve.org/CVERecord?id=CVE-2026-157277</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157277">https://nvd.nist.gov/vuln/detail/CVE-2026-157277</a></p>]]></description>
 </item>
 </channel>
 </rss>

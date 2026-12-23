@@ -1,12 +1,137 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-23T12:48:10Z",
+ "generato": "2026-12-23T13:53:43Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-19235",
+   "primo_inserimento": "2026-12-23T13:53:43Z",
+   "storico": [
+    {
+     "data": "2026-12-23T13:53:43Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-23T13:53:43Z",
+   "pubblicata": "2026-12-23T13:46:02.549Z",
+   "descrizione": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Mysoft Dijital Dönüşüm A.Ş. Kargo CRM allows SQL Injection. This issue affects Kargo CRM: from 03.045 before 04.0268.",
+   "titolo_cna": "SQL Injection in Mysoft Digital's Mysoft CRM",
+   "cwe": [
+    "CWE-89"
+   ],
+   "assigner": "TR-CERT",
+   "vendor": "Mysoft Dijital Dönüşüm A.Ş.",
+   "prodotto": "Kargo CRM",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-19235",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-19235"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-19235#cvss",
+   "titolo": "CVE-2026-19235 - Mysoft Dijital Dönüşüm A.Ş. Kargo CRM [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-158534",
+   "primo_inserimento": "2026-12-23T13:53:43Z",
+   "storico": [
+    {
+     "data": "2026-12-23T13:53:43Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-23T13:53:43Z",
+   "pubblicata": "2026-12-23T13:45:18.116Z",
+   "descrizione": "A security flaw has been discovered in TOTOLINK N350RT 9.3.5u.6466_B20250825. This issue affects the function getNtpCfg of the file /cgi-bin/cstecgi.cgi of the component NTP Configuration. Performing a manipulation of the argument server results in out-of-bounds write. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks.",
+   "titolo_cna": "TOTOLINK N350RT NTP Configuration cstecgi.cgi getNtpCfg out-of-bounds write",
+   "cwe": [
+    "CWE-119",
+    "CWE-787"
+   ],
+   "assigner": "VulDB",
+   "vendor": "TOTOLINK",
+   "prodotto": "N350RT",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-158534",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-158534"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-158534#cvss",
+   "titolo": "CVE-2026-158534 - TOTOLINK N350RT [CVSS 9.9]"
+  },
+  {
+   "cve": "CVE-2026-14593",
+   "primo_inserimento": "2026-12-23T13:53:43Z",
+   "storico": [
+    {
+     "data": "2026-12-23T13:53:43Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-23T13:53:43Z",
+   "pubblicata": "2026-12-23T13:32:15.899Z",
+   "descrizione": "NLTK version 3.10.0-rc1 contains a vulnerability in its segmentation metrics, specifically in the window-difference and pk metrics. The implementation involves sliding a window across the segmentation and counting boundary symbols over the window slice, which is linear in the window size and runs once per position. With the window size proportional to half the segmentation length, the total computational complexity becomes quadratic in the segmentation length. Additionally, the per-position slice count is recomputed from scratch each time rather than being maintained incrementally, leading to inefficiency. This vulnerability can result in a denial of service, as processing large segmentations (e.g., about a megabyte) can consume significant CPU resources, potentially pinning a worker. The issue arises when these metrics are computed on segmentation output derived from untrusted text, without requiring authentication or user interaction.",
+   "titolo_cna": "Denial of Service via Quadratic Complexity in NLTK Segmentation Metrics in nltk/nltk",
+   "cwe": [
+    "CWE-770"
+   ],
+   "assigner": "@huntr_ai",
+   "vendor": "nltk",
+   "prodotto": "nltk/nltk",
+   "poc": [
+    {
+     "url": "https://github.com/psauxwwf/CVE-2026-14593-DirtyWrap",
+     "descrizione": "",
+     "stelle": 1
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-14593",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-14593",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-14593.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-14593#poc",
+   "titolo": "CVE-2026-14593 - nltk nltk/nltk [PoC]"
+  },
   {
    "cve": "CVE-2026-158779",
    "primo_inserimento": "2026-12-23T12:48:10Z",
@@ -21635,139 +21760,6 @@
    ],
    "guid": "CVE-2026-147761#cvss",
    "titolo": "CVE-2026-147761 - Tozed Kangwei ZLT X300 / X300A 5G CPE Router [CVSS 9.4]"
-  },
-  {
-   "cve": "CVE-2026-147701",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-17T21:27:15.803Z",
-   "descrizione": "The dsrcts_server service listens on TCP port 8887 and exposes critical file creation functionality without requiring authentication. It accepts a port number and data from network requests and uses them to create files under /var/run/. Since the service runs with root privileges and does not enforce authentication, a remote unauthenticated attacker can invoke these sensitive operations and potentially create or overwrite files with attacker-controlled content, resulting in unauthorized file operations with root privileges.",
-   "titolo_cna": "Lantronix EDS5000 Missing Authentication for Critical Function",
-   "cwe": [
-    "CWE-306"
-   ],
-   "assigner": "icscert",
-   "vendor": "Lantronix Inc.",
-   "prodotto": "EDS5000 Device Server Firmware",
-   "cvss": {
-    "punteggio": 9.1,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-147701",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-147701"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.1 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-147701#cvss",
-   "titolo": "CVE-2026-147701 - Lantronix Inc. EDS5000 Device Server Firmware [CVSS 9.1]"
-  },
-  {
-   "cve": "CVE-2026-147536",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss",
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-17T21:43:10.013Z",
-   "descrizione": "In all versions of Crebri ERP, an unauthenticated attacker can access the password reset token for any user allowing them to reset the password and takeover accounts.",
-   "titolo_cna": "Weak Password recovery Mechanism for Forgotten Password",
-   "cwe": [
-    "CWE-640"
-   ],
-   "assigner": "icscert",
-   "vendor": "Crebri Technologies",
-   "prodotto": "ERP",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "poc": [
-    {
-     "url": "https://github.com/mda1r/CVE-2026-147536",
-     "descrizione": "Crebri ERP (CWE-640): Password reset token returned in API  response allowing unauthenticated full account takeover of  any user including admins. No auth or user interaction required.",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-147536",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-147536",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-147536.json"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)",
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-147536#cvss+poc",
-   "titolo": "CVE-2026-147536 - Crebri Technologies ERP [CVSS 9.8 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-147386",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-17T08:24:57.993Z",
-   "descrizione": "A flaw was found in Wasmtime's Cranelift code generator component. An attacker could exploit an overflow vulnerability in jump offset calculations when processing code near extreme memory boundaries. This flaw allows an attacker to cause memory corruption, potentially leading to arbitrary code execution or a denial of service (DoS).",
-   "titolo_cna": "Wasmtime: cranelift: various jump offsets could overflow at extreme ends of ranges.",
-   "cwe": [
-    "CWE-190"
-   ],
-   "assigner": "redhat",
-   "vendor": "Red Hat",
-   "prodotto": "Red Hat Connectivity Link 1",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-147386",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-147386"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-147386#cvss",
-   "titolo": "CVE-2026-147386 - Red Hat Red Hat Connectivity Link 1 [CVSS 9.8]"
   }
  ]
 }
