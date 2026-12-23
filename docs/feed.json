@@ -1,12 +1,92 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-23T22:34:26Z",
+ "generato": "2026-12-23T23:30:29Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-141841",
+   "primo_inserimento": "2026-12-23T23:30:29Z",
+   "storico": [
+    {
+     "data": "2026-12-23T23:30:29Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-23T23:30:29Z",
+   "pubblicata": "2026-12-08T23:45:41.822Z",
+   "descrizione": "Out of bounds write in ANGLE in Google Chrome on Android prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+   "cwe": [
+    "CWE-787"
+   ],
+   "assigner": "Chrome",
+   "vendor": "Google",
+   "prodotto": "Chrome",
+   "cvss": {
+    "punteggio": 9.6,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-141841",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-141841"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.6 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-141841#cvss",
+   "titolo": "CVE-2026-141841 - Google Chrome [CVSS 9.6]"
+  },
+  {
+   "cve": "CVE-2026-141691",
+   "primo_inserimento": "2026-12-23T23:30:29Z",
+   "storico": [
+    {
+     "data": "2026-12-23T23:30:29Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-23T23:30:29Z",
+   "pubblicata": "2026-12-08T23:45:37.498Z",
+   "descrizione": "Use after free in ANGLE in Google Chrome on Android prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+   "cwe": [
+    "CWE-416"
+   ],
+   "assigner": "Chrome",
+   "vendor": "Google",
+   "prodotto": "Chrome",
+   "cvss": {
+    "punteggio": 9.6,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-141691",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-141691"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.6 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-141691#cvss",
+   "titolo": "CVE-2026-141691 - Google Chrome [CVSS 9.6]"
+  },
   {
    "cve": "CVE-2026-159120",
    "primo_inserimento": "2026-12-23T22:34:26Z",
@@ -21818,114 +21898,6 @@
    ],
    "guid": "CVE-2026-154329#cvss",
    "titolo": "CVE-2026-154329 - Red Hat Logging Subsystem for Red Hat OpenShift 6.0 [CVSS 9.9]"
-  },
-  {
-   "cve": "CVE-2026-154269",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "aggiunta al KEV"
-    }
-   ],
-   "criteri": [
-    "kev",
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-17T20:24:33.512Z",
-   "descrizione": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
-   "titolo_cna": "Drupal core - Critical - Information disclosure - SA-CORE-2026-020",
-   "cwe": [
-    "CWE-863"
-   ],
-   "assigner": "drupal",
-   "vendor": "Drupal",
-   "prodotto": "Drupal core",
-   "cvss": {
-    "punteggio": 5.3,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-    "severity": "MEDIUM",
-    "fonte": "CISA-ADP"
-   },
-   "kev": {
-    "dateAdded": "2026-12-17",
-    "dueDate": "2026-12-20",
-    "vendorProject": "Drupal",
-    "product": "Core",
-    "vulnerabilityName": "Drupal Core Missing Authorization Vulnerability",
-    "knownRansomwareCampaignUse": "Unknown",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "shortDescription": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted."
-   },
-   "poc": [
-    {
-     "url": "https://github.com/dinosn/CVE-2026-154269",
-     "descrizione": "CVE-2026-154269: Drupal core JSON:API access-control bypass PoC (SA-CORE-2026-020)",
-     "stelle": 8
-    },
-    {
-     "url": "https://github.com/tkocon95/CVE-2026-154269",
-     "descrizione": "CVE-2026-154269 reproduction",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-154269",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
-    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154269.json"
-   ],
-   "motivi": [
-    "Presente nel CISA KEV dal 2026-12-17",
-    "PoC pubblica su GitHub (2 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-154269#kev+poc",
-   "titolo": "CVE-2026-154269 - Drupal Drupal core [CVSS 5.3 | KEV | PoC]"
-  },
-  {
-   "cve": "CVE-2026-154162",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-16T14:03:49.970Z",
-   "descrizione": "aprsc 2.0.20 before 3.0.2 contains a heap-based out-of-bounds write in filter_parse_one_callsignset() that allows unauthenticated attackers to corrupt memory via extended callsign-set filters. Attackers can send one login line to port 14580 with a long callsign-set filter followed by short same-type filters, crashing the server and corrupting filter list pointers.",
-   "titolo_cna": "aprsc 2.0.20 before 3.0.2 Heap Out-of-Bounds Write via Login Callsign-Set Filters",
-   "cwe": [
-    "CWE-787"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "hessu",
-   "prodotto": "aprsc",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-154162",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-154162"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-154162#cvss",
-   "titolo": "CVE-2026-154162 - hessu aprsc [CVSS 9.8]"
   }
  ]
 }

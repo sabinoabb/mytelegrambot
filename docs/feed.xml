@@ -6,8 +6,24 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 23 Dec 2026 22:34:26 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 23:30:29 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-141841 - Google Chrome [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-141841</link>
+<guid isPermaLink="false">CVE-2026-141841#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 23:30:29 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H</code></p><p>Out of bounds write in ANGLE in Google Chrome on Android prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-141841">https://www.cve.org/CVERecord?id=CVE-2026-141841</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-141841">https://nvd.nist.gov/vuln/detail/CVE-2026-141841</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-141691 - Google Chrome [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-141691</link>
+<guid isPermaLink="false">CVE-2026-141691#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 23:30:29 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H</code></p><p>Use after free in ANGLE in Google Chrome on Android prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-141691">https://www.cve.org/CVERecord?id=CVE-2026-141691</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-141691">https://nvd.nist.gov/vuln/detail/CVE-2026-141691</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-159120 - MongoDB Ops Manager [CVSS 9.4]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-159120</link>
@@ -808,23 +824,6 @@
 <pubDate>Tue, 22 Dec 2026 21:29:11 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewer role, or an anonymous visitor where anonymous access with the Viewer role is enabled, could submit a crafted SQL expression using a recursive common table expression in a grouped query, which could crash the Grafana server and could be used to execute arbitrary code as the Grafana process. SQL expressions are enabled by default from Grafana 13.1.0. Earlier affected versions are vulnerable only when the sqlExpressions feature toggle is enabled. Disabling the sqlExpressions feature toggle prevents the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-142621">https://www.cve.org/CVERecord?id=CVE-2026-142621</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-142621">https://nvd.nist.gov/vuln/detail/CVE-2026-142621</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-115422 - Red Hat Red Hat Directory Server 11.5 E4S for RHEL 8 [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-115422</link>
-<guid isPermaLink="false">CVE-2026-115422#cvss+poc</guid>
-<pubDate>Tue, 22 Dec 2026 21:29:11 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list construction evaluates LDAP search filters without enforcing attribute access controls, then publishes the resulting candidate count in the VLV response control. A client permitted to issue VLV requests can submit chosen ordering assertions against protected attributes and observe changes in contentCount, disclosing protected attribute values without read or search permission on those attributes.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/sweetpotatohack/CVE-2026-115422">https://github.com/sweetpotatohack/CVE-2026-115422</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-115422">https://www.cve.org/CVERecord?id=CVE-2026-115422</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115422">https://nvd.nist.gov/vuln/detail/CVE-2026-115422</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-115422.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-115422.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-102738 - ZoeyVid NPMplus [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-102738</link>
-<guid isPermaLink="false">CVE-2026-102738#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 21:29:11 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N</code></p><p>NPMplus is a fork of Nginx Proxy Manager with expanded features. In versions 2025-12-29-b1 up to but not including 2026-07-23-r1, inconsistent trailing slashes in the nginx alias for the local avatar cache allow an unauthenticated remote attacker to read files outside the cache but within its parent directory tree. These files can include JWT signing keys, the user database, and DNS provider credentials, if present. Version 2026-07-23-r1 fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-102738">https://www.cve.org/CVERecord?id=CVE-2026-102738</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-102738">https://nvd.nist.gov/vuln/detail/CVE-2026-102738</a></p>]]></description>
 </item>
 </channel>
 </rss>
