@@ -6,8 +6,52 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 23 Dec 2026 01:39:51 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 02:44:19 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-93603 - patriksimek vm2 [CVSS 10.0 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-93603</link>
+<guid isPermaLink="false">CVE-2026-93603#cvss+poc</guid>
+<pubDate>Wed, 23 Dec 2026 02:44:19 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>vm2 through 3.12.0 (fixed in 3.12.1) does not correctly handle a nullish `this` receiver in the apply trap of its bridge (lib/bridge.js): when sandboxed code calls a host-provided non-strict (sloppy-mode) function without a receiver — e.g. `fn()`, a detached method, `fn.call()`, `fn.apply(undefined)`, `Reflect.apply(fn, undefined, [])`, or `fn.bind()()` — the undefined receiver is passed straight through to the host call, and V8 substitutes the host realm's global object for `this`. vm2 then wraps and returns that object to the sandbox, giving sandboxed script a live proxy of the host global. This allows a complete sandbox escape: untrusted script can reach `process` and execute arbitrary code/commands on the host (for example via `process.getBuiltinModule('child_process').execSync`). Exploitation requires that the embedding application expose at least one non-strict host function to the sandbox; strict-mode and ES module host functions are not affected.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-93603">https://github.com/googlesky/CVE-2026-93603</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-93603">https://www.cve.org/CVERecord?id=CVE-2026-93603</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-93603">https://nvd.nist.gov/vuln/detail/CVE-2026-93603</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-93603.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-93603.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-77229 - Camunda Camunda 8 [CVSS 9.2 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-77229</link>
+<guid isPermaLink="false">CVE-2026-77229#cvss+poc</guid>
+<pubDate>Wed, 23 Dec 2026 02:44:19 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Camunda 8.9.0 before 8.9.18 and 8.10.0-alpha4 through 8.10.0-alpha5 contain an insecure deserialization vulnerability in the Zeebe cluster transport, where Namespaces.BASIC registers Kryo's JavaSerializer for the map entry type returned by Guava's Maps.immutableEntry. JavaSerializer delegates to java.io.ObjectInputStream, which ignores Kryo's registration allowlist, so any object graph nested in a map entry key or value is reconstructed despite setRegistrationRequired(true) on the SWIM gossip, cluster event, unicast and Raft paths. Attackers able to reach the unauthenticated cluster ports can send a crafted message that deserializes arbitrary classes and, combined with a gadget chain such as the bundled Commons Collections 3.1-RC1 library, can lead to code execution as the broker service account.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-77229">https://github.com/googlesky/CVE-2026-77229</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-77229">https://www.cve.org/CVERecord?id=CVE-2026-77229</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-77229">https://nvd.nist.gov/vuln/detail/CVE-2026-77229</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-77229.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-77229.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-157272 - cms-sw cmssw [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157272</link>
+<guid isPermaLink="false">CVE-2026-157272#cvss+poc</guid>
+<pubDate>Wed, 23 Dec 2026 02:44:19 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>CMSSW through CMSSW_20_0_0_patch2 contains an OS command injection vulnerability in the ECAL CondDB web application's plot.php via the run parameter. Unauthenticated attackers can inject shell metacharacters that reach popen() through get_rootplot_handle() unquoted, executing commands with web server privileges.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/YonLiud/CVE-2026-157272">https://github.com/YonLiud/CVE-2026-157272</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157272">https://www.cve.org/CVERecord?id=CVE-2026-157272</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157272">https://nvd.nist.gov/vuln/detail/CVE-2026-157272</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157272.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157272.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156799 - Anchor CMS [CVSS 6.3 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156799</link>
+<guid isPermaLink="false">CVE-2026-156799#poc</guid>
+<pubDate>Wed, 23 Dec 2026 02:44:19 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 6.3 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L/E:P/RL:X/RC:R</code></p><p>A security flaw has been discovered in Anchor CMS up to 0.12.7. This vulnerability affects the function __construct of the file anchor/libraries/template.php of the component Admin Extend Metadata. Performing a manipulation of the argument theme results in path traversal. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks. This vulnerability only affects products that are no longer supported by the maintainer.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/t3rm1nal666/CVE-2026-156799">https://github.com/t3rm1nal666/CVE-2026-156799</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156799">https://www.cve.org/CVERecord?id=CVE-2026-156799</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156799">https://nvd.nist.gov/vuln/detail/CVE-2026-156799</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156799.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156799.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-152979 - sooperset mcp-atlassian [CVSS 10.0 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-152979</link>
+<guid isPermaLink="false">CVE-2026-152979#cvss+poc</guid>
+<pubDate>Wed, 23 Dec 2026 02:44:19 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>mcp-atlassian from 0.22.0 before 0.23.1 contains an authentication bypass vulnerability that allows unauthenticated attackers to execute tools because UserTokenMiddleware never matches the /sse and /messages paths under SSE transport. With ALLOW_GLOBAL_CRED_FALLBACK enabled, attackers can call tools like jira_search over SSE sessions to read, create, and delete Jira and Confluence content using the operator's credentials.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/neerazz/mcp-login-check">https://github.com/neerazz/mcp-login-check</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152979">https://www.cve.org/CVERecord?id=CVE-2026-152979</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152979">https://nvd.nist.gov/vuln/detail/CVE-2026-152979</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-152979.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-152979.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-158339 - nasa fprime [CVSS 9.1]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-158339</link>
@@ -242,14 +286,6 @@
 <pubDate>Tue, 22 Dec 2026 20:37:26 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/kele2016/CVE-2024-41488">https://github.com/kele2016/CVE-2024-41488</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2024-41488">https://www.cve.org/CVERecord?id=CVE-2024-41488</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-41488">https://nvd.nist.gov/vuln/detail/CVE-2024-41488</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-41488.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-41488.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-77229 - Camunda Camunda 8 [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-77229</link>
-<guid isPermaLink="false">CVE-2026-77229#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 19:44:13 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Camunda 8.9.0 before 8.9.18 and 8.10.0-alpha4 through 8.10.0-alpha5 contain an insecure deserialization vulnerability in the Zeebe cluster transport, where Namespaces.BASIC registers Kryo's JavaSerializer for the map entry type returned by Guava's Maps.immutableEntry. JavaSerializer delegates to java.io.ObjectInputStream, which ignores Kryo's registration allowlist, so any object graph nested in a map entry key or value is reconstructed despite setRegistrationRequired(true) on the SWIM gossip, cluster event, unicast and Raft paths. Attackers able to reach the unauthenticated cluster ports can send a crafted message that deserializes arbitrary classes and, combined with a gadget chain such as the bundled Commons Collections 3.1-RC1 library, can lead to code execution as the broker service account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-77229">https://www.cve.org/CVERecord?id=CVE-2026-77229</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-77229">https://nvd.nist.gov/vuln/detail/CVE-2026-77229</a></p>]]></description>
 </item>
 <item>
 <title>CVE-2026-145459 - Apple iOS and iPadOS [CVSS 7.0 | KEV]</title>
@@ -678,14 +714,6 @@
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L</code></p><p>mcp-memory-service 10.20.0 before 11.8.2 contains an incorrect authorization vulnerability in _handle_client_credentials_grant() that issues read write tokens without validating client grant types. Unauthenticated attackers can register a client via open Dynamic Client Registration, exchange its credentials for a bearer token, and read, modify, or delete stored memories.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157275">https://www.cve.org/CVERecord?id=CVE-2026-157275</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157275">https://nvd.nist.gov/vuln/detail/CVE-2026-157275</a></p>]]></description>
 </item>
 <item>
-<title>CVE-2026-157272 - cms-sw cmssw [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157272</link>
-<guid isPermaLink="false">CVE-2026-157272#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>CMSSW through CMSSW_20_0_0_patch2 contains an OS command injection vulnerability in the ECAL CondDB web application's plot.php via the run parameter. Unauthenticated attackers can inject shell metacharacters that reach popen() through get_rootplot_handle() unquoted, executing commands with web server privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157272">https://www.cve.org/CVERecord?id=CVE-2026-157272</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157272">https://nvd.nist.gov/vuln/detail/CVE-2026-157272</a></p>]]></description>
-</item>
-<item>
 <title>CVE-2026-157075 - Mercury MAX1500G [CVSS 8.7 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-157075</link>
 <guid isPermaLink="false">CVE-2026-157075#poc</guid>
@@ -793,30 +821,6 @@
 <pubDate>Tue, 22 Dec 2026 12:47:00 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in rotctl_parse() that allows remote unauthenticated attackers to overwrite the rotctld stack via unbounded scanf reads. Attackers can send an overlong whitespace-free command argument to the rotctld TCP port, overflowing 128-byte buffers to crash the daemon or potentially execute code.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157252">https://www.cve.org/CVERecord?id=CVE-2026-157252</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157252">https://nvd.nist.gov/vuln/detail/CVE-2026-157252</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-157251 - Hamlib Hamlib [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157251</link>
-<guid isPermaLink="false">CVE-2026-157251#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 12:47:00 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Hamlib before 4.7.0 contains a stack-based buffer overflow in rigctl_parse() that allows remote unauthenticated attackers to overwrite stack buffers via unbounded scanf reads. Attackers can send overlong whitespace-free command names or arguments to the rigctld TCP port before password checks to crash the daemon or execute code.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157251">https://www.cve.org/CVERecord?id=CVE-2026-157251</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157251">https://nvd.nist.gov/vuln/detail/CVE-2026-157251</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-11599 - Red Hat Red Hat OpenShift AI (RHOAI) [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-11599</link>
-<guid isPermaLink="false">CVE-2026-11599#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 12:47:00 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>A flaw was found in the Red Hat OpenShift AI (RHOAI) odh-model-controller. This controller processes a URL annotation from InferenceService resources without proper validation. A user with standard edit permissions can exploit this by setting the annotation to an attacker-controlled URL. This action causes the controller to send its Service Account (SA) bearer token to the attacker, enabling privilege escalation to cluster-admin with cluster-wide impact.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-11599">https://www.cve.org/CVERecord?id=CVE-2026-11599</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-11599">https://nvd.nist.gov/vuln/detail/CVE-2026-11599</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-151466 - yii2-grid yii2-grid [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-151466</link>
-<guid isPermaLink="false">CVE-2026-151466#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L</code></p><p>yii2-grid is vulnerable to an unrestricted file upload in its export download endpoint. The endpoint has no access control, and its only integrity check is an HMAC signature that can be easily obtained: key defaults to a hard-coded value in the library, the request itself controls whether the export settings are covered by the signature, and a failed signature check returns an error message containing the correct signature. An unauthenticated remote attacker can submit a crafted export request that causes the PDF renderer to write a file to a chosen path. Writing a PHP file into the web root can lead to remote code execution. Maintainers of this project were notified early about this vulnerability, but did not respond with the details of the vulnerability or vulnerable version range. Only versions 3.1.8, 3.3.5 and 3.5.3 were tested and confirmed as vulnerable, other versions were not tested but might also be vulnerable.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151466">https://www.cve.org/CVERecord?id=CVE-2026-151466</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151466">https://nvd.nist.gov/vuln/detail/CVE-2026-151466</a></p>]]></description>
 </item>
 </channel>
 </rss>
