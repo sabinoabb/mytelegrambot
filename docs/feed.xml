@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 23 Dec 2026 21:31:06 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 22:34:26 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-159120 - MongoDB Ops Manager [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159120</link>
+<guid isPermaLink="false">CVE-2026-159120#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 22:34:26 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L</code></p><p>A flaw in password reset handling in the Ops Manager login service can expose a valid password reset credential to an unauthenticated party. This affects user accounts that have no local password stored, which can happen after an instance moves from external authentication (LDAP, SAML or OIDC) to local authentication. An unauthenticated party could then set a new password on such an account and gain access with all of that user's privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159120">https://www.cve.org/CVERecord?id=CVE-2026-159120</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159120">https://nvd.nist.gov/vuln/detail/CVE-2026-159120</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-155832 - NocoBase NocoBase [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-155832</link>
@@ -817,14 +825,6 @@
 <pubDate>Tue, 22 Dec 2026 21:29:11 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N</code></p><p>NPMplus is a fork of Nginx Proxy Manager with expanded features. In versions 2025-12-29-b1 up to but not including 2026-07-23-r1, inconsistent trailing slashes in the nginx alias for the local avatar cache allow an unauthenticated remote attacker to read files outside the cache but within its parent directory tree. These files can include JWT signing keys, the user database, and DNS provider credentials, if present. Version 2026-07-23-r1 fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-102738">https://www.cve.org/CVERecord?id=CVE-2026-102738</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-102738">https://nvd.nist.gov/vuln/detail/CVE-2026-102738</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158192 - Red Hat Confidential Compute Attestation [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158192</link>
-<guid isPermaLink="false">CVE-2026-158192#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 20:37:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Source review identified potential unauthenticated cross-namespace access through Agent Sandbox's router. In the reviewed allow-all configuration, a caller able to reach the router can name another tenant's sandbox and proxy requests into it, including sandbox process-execution requests. This may bypass the sandbox network isolation that trusts the router as an authorized ingress source.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158192">https://www.cve.org/CVERecord?id=CVE-2026-158192</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158192">https://nvd.nist.gov/vuln/detail/CVE-2026-158192</a></p>]]></description>
 </item>
 </channel>
 </rss>
