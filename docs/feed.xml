@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 23 Dec 2026 03:43:59 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 04:46:28 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-158145 - Panabit Smart Application Gateway [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158145</link>
+<guid isPermaLink="false">CVE-2026-158145#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 04:46:28 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C</code></p><p>A vulnerability was identified in Panabit Smart Application Gateway TANGr7p10. Affected by this vulnerability is an unknown functionality of the file admin/cgi-bin/system/ajax_terminal. The manipulation of the argument cmd leads to os command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158145">https://www.cve.org/CVERecord?id=CVE-2026-158145</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158145">https://nvd.nist.gov/vuln/detail/CVE-2026-158145</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-93603 - patriksimek vm2 [CVSS 10.0 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-93603</link>
@@ -813,14 +821,6 @@
 <pubDate>Tue, 22 Dec 2026 12:47:00 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in ampctl_parse() that allows remote unauthenticated attackers to overwrite stack memory via unbounded scanf reads. Attackers connected to the ampctld TCP port can send overlong whitespace-free arguments exceeding the 128-byte arg buffers to crash the daemon or potentially execute code.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157253">https://www.cve.org/CVERecord?id=CVE-2026-157253</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157253">https://nvd.nist.gov/vuln/detail/CVE-2026-157253</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-157252 - Hamlib Hamlib [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157252</link>
-<guid isPermaLink="false">CVE-2026-157252#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 12:47:00 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in rotctl_parse() that allows remote unauthenticated attackers to overwrite the rotctld stack via unbounded scanf reads. Attackers can send an overlong whitespace-free command argument to the rotctld TCP port, overflowing 128-byte buffers to crash the daemon or potentially execute code.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157252">https://www.cve.org/CVERecord?id=CVE-2026-157252</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157252">https://nvd.nist.gov/vuln/detail/CVE-2026-157252</a></p>]]></description>
 </item>
 </channel>
 </rss>

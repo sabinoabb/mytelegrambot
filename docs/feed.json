@@ -1,12 +1,54 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-23T03:43:59Z",
+ "generato": "2026-12-23T04:46:28Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-158145",
+   "primo_inserimento": "2026-12-23T04:46:28Z",
+   "storico": [
+    {
+     "data": "2026-12-23T04:46:28Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-23T04:46:28Z",
+   "pubblicata": "2026-12-23T04:30:09.526Z",
+   "descrizione": "A vulnerability was identified in Panabit Smart Application Gateway TANGr7p10. Affected by this vulnerability is an unknown functionality of the file admin/cgi-bin/system/ajax_terminal. The manipulation of the argument cmd leads to os command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+   "titolo_cna": "Panabit Smart Application Gateway ajax_terminal os command injection",
+   "cwe": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "assigner": "VulDB",
+   "vendor": "Panabit",
+   "prodotto": "Smart Application Gateway",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-158145",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-158145"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-158145#cvss",
+   "titolo": "CVE-2026-158145 - Panabit Smart Application Gateway [CVSS 9.9]"
+  },
   {
    "cve": "CVE-2026-93603",
    "primo_inserimento": "2026-12-23T02:44:19Z",
@@ -21783,47 +21825,6 @@
    ],
    "guid": "CVE-2026-144285#cvss",
    "titolo": "CVE-2026-144285 - Netis Systems MW5360 Router [CVSS 10.0]"
-  },
-  {
-   "cve": "CVE-2026-144039",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-18T12:09:22.223Z",
-   "descrizione": "Incorrect Privilege Assignment vulnerability in Marco van Wieren WPO365 wpo365-login allows Privilege Escalation.This issue affects WPO365: from n/a through 45.5.",
-   "titolo_cna": "WordPress WPO365 plugin <= 45.5 - Privilege Escalation vulnerability",
-   "cwe": [
-    "CWE-266"
-   ],
-   "assigner": "Patchstack",
-   "vendor": "Marco van Wieren",
-   "prodotto": "WPO365",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-144039",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-144039"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-144039#cvss",
-   "titolo": "CVE-2026-144039 - Marco van Wieren WPO365 [CVSS 9.8]"
   }
  ]
 }
