@@ -6,8 +6,56 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 23 Dec 2026 15:41:48 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 16:42:24 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-158947 - cocoindex-io cocoindex [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158947</link>
+<guid isPermaLink="false">CVE-2026-158947#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 16:42:24 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>CocoIndex 1.0.0-alpha.7 before 1.0.4 contains an sql injection vulnerability in its Postgres and SQLite target connectors, which quote table, schema and column identifiers without escaping embedded double quotes. Attackers controlling table_name, pg_schema_name or column names passed to table_target(), declare_table_target() or mount_table_target() can close the identifier and run SQL with the connector's privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158947">https://www.cve.org/CVERecord?id=CVE-2026-158947</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158947">https://nvd.nist.gov/vuln/detail/CVE-2026-158947</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-158933 - Gravitee Gravitee API Management [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158933</link>
+<guid isPermaLink="false">CVE-2026-158933#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 16:42:24 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>Gravitee API Management 4.4.0 before 4.10.44, 4.11.0 before 4.11.41, 4.12.0 before 4.12.35, 4.13.0 before 4.13.13, and 4.14.0 before 4.14.3 contains a stored cross-site scripting vulnerability in the Next Developer Portal that lets API owners inject scripts via AsciiDoc and Markdown pages passed to bypassSecurityTrustHtml(). Attackers with OWNER rights on a single API can publish a page containing a raw HTML passthrough block with an onerror handler to hijack an administrator's Management API session and grant themselves the ORGANIZATION ADMIN role.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158933">https://www.cve.org/CVERecord?id=CVE-2026-158933</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158933">https://nvd.nist.gov/vuln/detail/CVE-2026-158933</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-158540 - Tenda AC8 [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158540</link>
+<guid isPermaLink="false">CVE-2026-158540#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 16:42:24 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made public and could be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158540">https://www.cve.org/CVERecord?id=CVE-2026-158540</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158540">https://nvd.nist.gov/vuln/detail/CVE-2026-158540</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-158539 - D-Link DIR-823X [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158539</link>
+<guid isPermaLink="false">CVE-2026-158539#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 16:42:24 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158539">https://www.cve.org/CVERecord?id=CVE-2026-158539</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158539">https://nvd.nist.gov/vuln/detail/CVE-2026-158539</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-158537 - Tenda FH1201 [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158537</link>
+<guid isPermaLink="false">CVE-2026-158537#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 16:42:24 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in improper authentication. The attack can be launched remotely. The exploit is now public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158537">https://www.cve.org/CVERecord?id=CVE-2026-158537</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158537">https://nvd.nist.gov/vuln/detail/CVE-2026-158537</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-154967 - yootheme.com YOOtheme Pro extension for Joomla [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-154967</link>
+<guid isPermaLink="false">CVE-2026-154967#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 16:42:24 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Joomla Extension - yootheme.com - Unauthenticated remote code execution via GraphQL directives in YOOtheme Pro 4.5.0-4.5.36, 5.0.0-5.0.59 - Insufficient validation of directives in GraphQL queries of the page builder allowed an internal directive to be used in layout queries. In combination with the customizer preview handling, an unauthenticated attacker can execute arbitrary PHP functions. The issue is fixed in versions 4.5.37 and 5.0.60.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154967">https://www.cve.org/CVERecord?id=CVE-2026-154967</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154967">https://nvd.nist.gov/vuln/detail/CVE-2026-154967</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-19495 - IBM Security Verify Access [CVSS 9.1]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-19495</link>
@@ -774,54 +822,6 @@
 <pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Use After Free vulnerability in Apache NimBLE host Enhanced ATT (EATT). The host freed the EATT bearer context while events referencing it were still queued, and when selecting an EATT bearer for sending ATT PDUs it did not check that the bearer was already connected, so a bearer whose L2CAP channel was still being established had no channel assigned. A connected peer disconnecting an EATT channel while such an event was pending, or not responding to the L2CAP Credit Based Connection Request, could cause a use after free and a double free of buffers, or a NULL pointer dereference when a GATT procedure or notification is sent, leading to memory corruption or a device crash (denial of service). This issue requires EATT (BLE_EATT_CHAN_NUM) to be enabled, which is disabled by default. This issue affects Apache NimBLE: through 1.10.0. Users are recommended to upgrade to version 1.11.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-125422">https://www.cve.org/CVERecord?id=CVE-2026-125422</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125422">https://nvd.nist.gov/vuln/detail/CVE-2026-125422</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-125417 - Apache Software Foundation Apache NimBLE [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-125417</link>
-<guid isPermaLink="false">CVE-2026-125417#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Improper Authentication vulnerability in Apache NimBLE host security manager. When initiating LE legacy pairing with passkey or OOB authentication, the host accepted a pairing confirm value from the peer before sending its own. During key distribution the host also accepted keys that were not negotiated and did not validate the identity address distributed by the peer. In addition, the host reported a received Pairing Failed PDU with the reserved reason 0 to the application as a successful encryption change. A malicious pairing peer could complete pairing without knowledge of the passkey or OOB data, resulting in a bond flagged as authenticated (MITM protected) with keys known to the attacker, or, even using Just Works pairing, overwrite the stored bond of another, trusted device or replace the keys of a Secure Connections bond while the bond kept its security properties. A peer could also make the application treat a link as encrypted while it was not. Legacy pairing is enabled by default; overwriting bonds requires bonding to be enabled. This issue affects Apache NimBLE: through 1.10.0. Users are recommended to upgrade to version 1.11.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-125417">https://www.cve.org/CVERecord?id=CVE-2026-125417</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125417">https://nvd.nist.gov/vuln/detail/CVE-2026-125417</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-121278 - Adobe Adobe Experience Manager 6.5 LTS [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-121278</link>
-<guid isPermaLink="false">CVE-2026-121278#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Adobe Experience Manager is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-121278">https://www.cve.org/CVERecord?id=CVE-2026-121278</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-121278">https://nvd.nist.gov/vuln/detail/CVE-2026-121278</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-119016 - Adobe Adobe Experience Manager Forms 6.5 (OSGi) [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-119016</link>
-<guid isPermaLink="false">CVE-2026-119016#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Adobe Experience Manager Forms is affected by a Deserialization of Untrusted Data vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-119016">https://www.cve.org/CVERecord?id=CVE-2026-119016</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-119016">https://nvd.nist.gov/vuln/detail/CVE-2026-119016</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-119015 - Adobe Adobe Experience Manager Forms 6.5 (OSGi) [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-119015</link>
-<guid isPermaLink="false">CVE-2026-119015#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Adobe Experience Manager Forms is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-119015">https://www.cve.org/CVERecord?id=CVE-2026-119015</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-119015">https://nvd.nist.gov/vuln/detail/CVE-2026-119015</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-107235 - Apache Software Foundation Apache Mynewt [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-107235</link>
-<guid isPermaLink="false">CVE-2026-107235#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Stack-based Buffer Overflow vulnerability in Apache Mynewt configuration subsystem. The configuration name parser did not limit the number of name components written to a fixed size stack array and did not reject names without components. A specially crafted configuration name in a mcumgr configuration read or write request, a shell command or stored configuration could overflow a stack buffer, leading to memory corruption or denial of service. This issue affects Apache Mynewt: through 1.15.0. Users are recommended to upgrade to version 1.16.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-107235">https://www.cve.org/CVERecord?id=CVE-2026-107235</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107235">https://nvd.nist.gov/vuln/detail/CVE-2026-107235</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-107233 - Apache Software Foundation Apache Mynewt [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-107233</link>
-<guid isPermaLink="false">CVE-2026-107233#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 18:41:47 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Improper Input Validation vulnerability in Apache Mynewt mcumgr device management subsystem. The CBOR attribute decoder (cborattr) used by mcumgr did not limit the nesting depth of skipped values, did not check that string arrays fit in the destination buffer, could leave decoded strings unterminated or uninitialized, and accepted negative values for unsigned attributes. In addition, the shell command execution handler used uninitialized arguments for requests without arguments, and the serial (UART) transport asserted on back-to-back request lines and could overflow a stack buffer when sending some responses. Specially crafted management requests could lead to memory corruption, stack exhaustion, disclosure of device memory through the echo, statistics, file system and image upload commands, or a device reset (denial of service). Some of these issues require shell command execution over the management protocol (SHELL_BRIDGE) or the serial transport (SMP_UART) to be enabled. This issue affects Apache Mynewt: through 1.15.0. Users are recommended to upgrade to version 1.16.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-107233">https://www.cve.org/CVERecord?id=CVE-2026-107233</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107233">https://nvd.nist.gov/vuln/detail/CVE-2026-107233</a></p>]]></description>
 </item>
 </channel>
 </rss>
