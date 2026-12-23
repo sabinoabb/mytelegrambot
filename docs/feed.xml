@@ -6,8 +6,40 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 23 Dec 2026 17:40:08 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 18:42:01 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-158987 - goshs-labs goshs [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158987</link>
+<guid isPermaLink="false">CVE-2026-158987#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 18:42:01 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticated attackers to reach command execution and catcher modes when basic auth credentials are empty. Attackers can target servers configured with a -b value of ':' or empty config credentials, sending command messages over the /?ws websocket to execute commands as the goshs user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158987">https://www.cve.org/CVERecord?id=CVE-2026-158987</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158987">https://nvd.nist.gov/vuln/detail/CVE-2026-158987</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-158986 - goshs-labs goshs [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158986</link>
+<guid isPermaLink="false">CVE-2026-158986#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 18:42:01 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>goshs 2.0.0 before 2.1.9 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in by supplying the stored bcrypt hash as the password. Attackers who obtain the hash from startup logs, process command lines, or config files can authenticate over FTP, SFTP or SMB to read and write files in the served directory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158986">https://www.cve.org/CVERecord?id=CVE-2026-158986</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158986">https://nvd.nist.gov/vuln/detail/CVE-2026-158986</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-158191 - Red Hat Confidential Compute Attestation [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158191</link>
+<guid isPermaLink="false">CVE-2026-158191#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 18:42:01 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>A tenant with only namespace-scoped edit can create, edit, or delete PeerPod resources custom resources in their own namespace. Peerpods This gives tenants the ability to delete custom PeerPods that name an arbitrary cloud instance ID and cause the operator to terminate that VM using the cluster's cloud credentials, regardless of VM ownership</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158191">https://www.cve.org/CVERecord?id=CVE-2026-158191</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158191">https://nvd.nist.gov/vuln/detail/CVE-2026-158191</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155818 - Zbtlink WG3526 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155818</link>
+<guid isPermaLink="false">CVE-2026-155818#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 18:42:01 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command injection in the set_wifi_client operation of the /cgi-bin/webapi CGI interface. The handler inserts the request's macaddr parameter into an awk program without sanitization while handling a request that fails access token validation, so a crafted macaddr value that injects an awk system() call is executed before the access token error is returned. A remote unauthenticated attacker can send a single crafted request to execute arbitrary commands as root, with no credentials, session, or token. Sekoia has observed exploitation attempts against this endpoint since late November.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155818">https://www.cve.org/CVERecord?id=CVE-2026-155818</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155818">https://nvd.nist.gov/vuln/detail/CVE-2026-155818</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-158545 - TOTOLINK A950RG [CVSS 9.6]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-158545</link>
@@ -789,39 +821,6 @@
 <pubDate>Tue, 22 Dec 2026 20:37:26 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/kele2016/CVE-2024-41488">https://github.com/kele2016/CVE-2024-41488</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2024-41488">https://www.cve.org/CVERecord?id=CVE-2024-41488</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-41488">https://nvd.nist.gov/vuln/detail/CVE-2024-41488</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-41488.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-41488.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-138442 - ServiceNow ServiceNow AI Platform [CVSS 9.3 | KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-138442</link>
-<guid isPermaLink="false">CVE-2026-138442#cvss+kev</guid>
-<pubDate>Tue, 22 Dec 2026 19:44:13 +0000</pubDate>
-<category>CVSS</category>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-22</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-138442">https://www.cve.org/CVERecord?id=CVE-2026-138442</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138442">https://nvd.nist.gov/vuln/detail/CVE-2026-138442</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-132364 - Apple macOS [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-132364</link>
-<guid isPermaLink="false">CVE-2026-132364#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 19:44:13 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3. Mounting a malicious disk image may cause unexpected system termination.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-132364">https://www.cve.org/CVERecord?id=CVE-2026-132364</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132364">https://nvd.nist.gov/vuln/detail/CVE-2026-132364</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-132337 - Apple macOS [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-132337</link>
-<guid isPermaLink="false">CVE-2026-132337#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 19:44:13 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>An issue existed within the path validation logic for symlinks. This issue was addressed with improved path sanitization. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to break out of its sandbox.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-132337">https://www.cve.org/CVERecord?id=CVE-2026-132337</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132337">https://nvd.nist.gov/vuln/detail/CVE-2026-132337</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-132325 - Apple macOS [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-132325</link>
-<guid isPermaLink="false">CVE-2026-132325#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 19:44:13 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination or write kernel memory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-132325">https://www.cve.org/CVERecord?id=CVE-2026-132325</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132325">https://nvd.nist.gov/vuln/detail/CVE-2026-132325</a></p>]]></description>
 </item>
 </channel>
 </rss>
