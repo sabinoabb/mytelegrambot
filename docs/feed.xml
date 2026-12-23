@@ -6,8 +6,26 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 23 Dec 2026 18:42:01 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 19:42:29 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-125615 - Six Apart Ltd. Movable Type [CVSS 9.3 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-125615</link>
+<guid isPermaLink="false">CVE-2026-125615#cvss+poc</guid>
+<pubDate>Wed, 23 Dec 2026 19:42:29 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (2 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/foxcornlab/movabletype-scanner">https://github.com/foxcornlab/movabletype-scanner</a><br/><a href="https://github.com/Augmaster/POC-CVE-2026-125615">https://github.com/Augmaster/POC-CVE-2026-125615</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-125615">https://www.cve.org/CVERecord?id=CVE-2026-125615</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125615">https://nvd.nist.gov/vuln/detail/CVE-2026-125615</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-125615.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-125615.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-118285 - Microsoft Azure Machine Learning [CVSS 9.6 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-118285</link>
+<guid isPermaLink="false">CVE-2026-118285#cvss+poc</guid>
+<pubDate>Wed, 23 Dec 2026 19:42:29 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N/E:P/RL:O/RC:C</code></p><p>Server-side request forgery in Azure Machine Learning allows an authorized attacker to elevate privileges over a network.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/cveForge/CVE-2026-118285">https://github.com/cveForge/CVE-2026-118285</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-118285">https://www.cve.org/CVERecord?id=CVE-2026-118285</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-118285">https://nvd.nist.gov/vuln/detail/CVE-2026-118285</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-118285.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-118285.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-158987 - goshs-labs goshs [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-158987</link>
@@ -805,22 +823,6 @@
 <pubDate>Tue, 22 Dec 2026 20:37:26 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.5 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H</code></p><p>A flaw was found in dnsmasq, where a memory handling issue exists in its Dynamic Host Configuration Protocol for IPv6 (DHCPv6) relay processing. A remote attacker can exploit this vulnerability by sending a sequence of network packets to a system configured as a DHCPv6 relay. This causes the service to write data to previously freed memory and crash, resulting in a Denial of Service (DoS).</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/buakyi/CVE-2026-133730">https://github.com/buakyi/CVE-2026-133730</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-133730">https://www.cve.org/CVERecord?id=CVE-2026-133730</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133730">https://nvd.nist.gov/vuln/detail/CVE-2026-133730</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133730.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133730.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2024-49133 [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2024-49133</link>
-<guid isPermaLink="false">CVE-2024-49133#poc</guid>
-<pubDate>Tue, 22 Dec 2026 20:37:26 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell">https://github.com/overgrowncarrot1/CVE-2024-49133_RoundCube_ReverseShell</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2024-49133">https://www.cve.org/CVERecord?id=CVE-2024-49133</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-49133">https://nvd.nist.gov/vuln/detail/CVE-2024-49133</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-49133.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-49133.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2024-41488 [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2024-41488</link>
-<guid isPermaLink="false">CVE-2024-41488#poc</guid>
-<pubDate>Tue, 22 Dec 2026 20:37:26 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/kele2016/CVE-2024-41488">https://github.com/kele2016/CVE-2024-41488</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2024-41488">https://www.cve.org/CVERecord?id=CVE-2024-41488</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-41488">https://nvd.nist.gov/vuln/detail/CVE-2024-41488</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-41488.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-41488.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
