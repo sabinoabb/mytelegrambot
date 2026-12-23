@@ -6,8 +6,32 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 23 Dec 2026 00:00:30 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 01:39:51 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-158339 - nasa fprime [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158339</link>
+<guid isPermaLink="false">CVE-2026-158339#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 01:39:51 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the Svc::Ccsds::CfdpManager receive path that allows attackers to write files outside intended directories by supplying crafted destination filenames. Attackers able to send CFDP PDUs on the uplink can include '../' sequences or absolute paths in Metadata PDU destination filenames to create or overwrite arbitrary files writable by the flight software process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158339">https://www.cve.org/CVERecord?id=CVE-2026-158339</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158339">https://nvd.nist.gov/vuln/detail/CVE-2026-158339</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-158336 - twentyhq twenty [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158336</link>
+<guid isPermaLink="false">CVE-2026-158336#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 01:39:51 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Twenty before 2.74.0 contains an improper authentication vulnerability in workspace invitation handling that allows unauthenticated attackers to claim pending invitations by registering the invitee's email when email verification is not required. Attackers can obtain the personalInviteToken from signUp, signIn or currentUser responses and redeem it via signUpInWorkspace or password sign-in to join the workspace with the invitation's role.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158336">https://www.cve.org/CVERecord?id=CVE-2026-158336</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158336">https://nvd.nist.gov/vuln/detail/CVE-2026-158336</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-137584 - twentyhq twenty [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-137584</link>
+<guid isPermaLink="false">CVE-2026-137584#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 01:39:51 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Twenty before 2.50.0 in multi-workspace mode contains an authentication bypass vulnerability in the signUp GraphQL mutation that leaks plaintext personalInviteToken values for pending invitations. Unauthenticated attackers can register a known invitee's email, take the leaked token, and submit it to signUpInWorkspace to join workspaces with the invited role, including Admin.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-137584">https://www.cve.org/CVERecord?id=CVE-2026-137584</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-137584">https://nvd.nist.gov/vuln/detail/CVE-2026-137584</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-158298 - OpenVoiceOS ovos-tts-plugin-cotovia [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-158298</link>
@@ -793,30 +817,6 @@
 <pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L</code></p><p>yii2-grid is vulnerable to an unrestricted file upload in its export download endpoint. The endpoint has no access control, and its only integrity check is an HMAC signature that can be easily obtained: key defaults to a hard-coded value in the library, the request itself controls whether the export settings are covered by the signature, and a failed signature check returns an error message containing the correct signature. An unauthenticated remote attacker can submit a crafted export request that causes the PDF renderer to write a file to a chosen path. Writing a PHP file into the web root can lead to remote code execution. Maintainers of this project were notified early about this vulnerability, but did not respond with the details of the vulnerability or vulnerable version range. Only versions 3.1.8, 3.3.5 and 3.5.3 were tested and confirmed as vulnerable, other versions were not tested but might also be vulnerable.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151466">https://www.cve.org/CVERecord?id=CVE-2026-151466</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151466">https://nvd.nist.gov/vuln/detail/CVE-2026-151466</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-134857 - Red Hat Red Hat OpenShift AI (RHOAI) [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-134857</link>
-<guid isPermaLink="false">CVE-2026-134857#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>A flaw was found in trustyai-service-operator. Overly permissive role-based access control (RBAC) permissions and missing pod specification validation allow an authenticated user to achieve privilege escalation up to full cluster administrator access. By creating an evaluation job in any cluster namespace with arbitrary volume mounts and custom containers, an attacker can access sensitive data, including cluster secrets and cryptographic signing keys.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-134857">https://www.cve.org/CVERecord?id=CVE-2026-134857</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-134857">https://nvd.nist.gov/vuln/detail/CVE-2026-134857</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2021-48010 - yibn2008 find-process [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2021-48010</link>
-<guid isPermaLink="false">CVE-2021-48010#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>find-process 1.0.1 before 1.4.5 contains an OS command injection vulnerability in lib/find_process.js that allows attackers to execute shell commands through an unvalidated pid value. Attackers controlling the pid passed to find('pid', value) can inject shell metacharacters like semicolons, backticks or $() into the ps command to run commands with Node.js process privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2021-48010">https://www.cve.org/CVERecord?id=CVE-2021-48010</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2021-48010">https://nvd.nist.gov/vuln/detail/CVE-2021-48010</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2020-37293 - keymetrics vizion [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2020-37293</link>
-<guid isPermaLink="false">CVE-2020-37293#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 11:38:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Keymetrics vizion before 2.1.0 contains an OS command injection vulnerability in git.revert() that concatenates the revertTo() revision value into a git reset command. Attackers controlling the revision argument can inject shell metacharacters like semicolons, backticks, or $() to execute operating system commands with Node.js process privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2020-37293">https://www.cve.org/CVERecord?id=CVE-2020-37293</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2020-37293">https://nvd.nist.gov/vuln/detail/CVE-2020-37293</a></p>]]></description>
 </item>
 </channel>
 </rss>
