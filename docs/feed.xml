@@ -6,8 +6,24 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 23 Dec 2026 05:43:39 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 06:52:41 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-144413 - Barn2 WooCommerce Multiple Email Recipients [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-144413</link>
+<guid isPermaLink="false">CVE-2026-144413#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 06:52:41 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 1.2.16 This is due to the `add_multiple_email_recipients()` function falling back to reading the `_wmep_email_2` parameter directly from `$_REQUEST` — without any capability check or ownership verification — when the target user has no stored `_wmep_email_*` user meta, allowing the attacker-controlled address to be appended to the `$to` recipient string passed to `wp_mail()`. The only protective gate is a WooCommerce lost-password nonce printed on the public unauthenticated form, which is not bound to any specific user and can therefore be scraped and replayed in a single request without any victim interaction. This makes it possible for unauthenticated attackers to inject their own email address into the `customer_reset_password` email flow — which has additional recipients enabled by default — receive the password-reset message containing the reset key, user ID, and login for any targeted account including administrators, and use it to reset that account's password and achieve full account takeover. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-144413">https://www.cve.org/CVERecord?id=CVE-2026-144413</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144413">https://nvd.nist.gov/vuln/detail/CVE-2026-144413</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-139968 - Six Apart Ltd. Movable Type [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-139968</link>
+<guid isPermaLink="false">CVE-2026-139968#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 06:52:41 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-139968">https://www.cve.org/CVERecord?id=CVE-2026-139968</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139968">https://nvd.nist.gov/vuln/detail/CVE-2026-139968</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-146269 - Linux Linux [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-146269</link>
@@ -805,22 +821,6 @@
 <pubDate>Tue, 22 Dec 2026 13:55:07 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A</code></p><p>A vulnerability was identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200, GL-X3000, GL-XE3000, GL-AXT1800, GL-X2000, GL-MT2500, GL-MT2500A, GL-A1300, GL-X300B, GL-AR750, GL-AR300M, GL-AR300M16, GL-E750, GL-E750V2, GL-MT300N-V2, GL-XE300, GL-AR750S-EXT, GL-B1300, GL-MT1300, GL-X750, GL-AP1300, RM1, RM1V2, RM10, RM10RC, RM1PE, RM4PE and RMQ1. This affects an unknown part of the component EMQX MQTT Message Handler. The manipulation leads to incorrect authorization. The attack is possible to be carried out remotely. The attack is considered to have high complexity. It is indicated that the exploitability is difficult. Upgrading to version 3.19.14 is able to mitigate this issue. It is advisable to upgrade the affected component.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156898">https://www.cve.org/CVERecord?id=CVE-2026-156898</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156898">https://nvd.nist.gov/vuln/detail/CVE-2026-156898</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-121844 - Red Hat Red Hat Build of Apache Camel 3.40.1.SP1 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-121844</link>
-<guid isPermaLink="false">CVE-2026-121844#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 13:55:07 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>A flaw was found in the Quarkus HTTP security component, which is used to protect web applications and services. The issue occurs because the security layer and the web router handle special characters in web addresses differently. An attacker can use specially crafted addresses with encoded slashes and matrix parameters to trick the security system into allowing access to protected parts of the application without authentication.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-121844">https://www.cve.org/CVERecord?id=CVE-2026-121844</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-121844">https://nvd.nist.gov/vuln/detail/CVE-2026-121844</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-121840 - Red Hat Red Hat Build of Apache Camel 3.40.1.SP1 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-121840</link>
-<guid isPermaLink="false">CVE-2026-121840#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 13:55:07 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>A flaw was found in the Quarkus HTTP security component, which is used to manage access controls for web applications. The issue occurs when the system incorrectly merges different security policies for the same web path, causing it to ignore required authentication rules in favor of public access rules. An unauthenticated attacker could exploit this to bypass security protections and access restricted parts of the application.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-121840">https://www.cve.org/CVERecord?id=CVE-2026-121840</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-121840">https://nvd.nist.gov/vuln/detail/CVE-2026-121840</a></p>]]></description>
 </item>
 </channel>
 </rss>
