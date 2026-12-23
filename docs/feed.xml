@@ -6,8 +6,92 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 23 Dec 2026 06:52:41 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 07:59:04 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-97935 - Linux Linux [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-97935</link>
+<guid isPermaLink="false">CVE-2026-97935#poc</guid>
+<pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>In the Linux kernel, the following vulnerability has been resolved: tracing: Set the trace clock before registering the histogram trigger hist_register_trigger() puts the trigger on the global named_triggers list in cmd_ops-&gt;init(), and only then sets the trace clock: if (data-&gt;cmd_ops-&gt;init) { ret = data-&gt;cmd_ops-&gt;init(data); if (ret &lt; 0) goto out; } if (hist_data-&gt;enable_timestamps) { ret = tracing_set_clock(file-&gt;tr, hist_data-&gt;attrs-&gt;clock); if (ret) { hist_err(tr, HIST_ERR_SET_CLOCK_FAIL, errpos(clock)); goto out; } The clock string is not checked anywhere before that call, so a named trigger using common_timestamp with an unknown clock fails after it has already become findable. event_hist_trigger_parse() then frees it without taking it off the list, and the next lookup by name reads the freed object: ~# cd /sys/kernel/tracing/events/sched/sched_switch ~# echo 'hist:name=foo:keys=common_pid:ts=common_timestamp:clock=bogus' &gt; trigger bash: echo: write error: Invalid argument ~# echo 'hist:name=foo:keys=common_pid' &gt; trigger BUG: KASAN: slab-use-after-free in find_named_trigger+0xac/0xc0 Read of size 8 at addr ffff88800915d760 by task init/1 find_named_trigger+0xac/0xc0 hist_register_trigger+0xc1/0x900 event_hist_trigger_parse+0x3146/0x6af0 event_trigger_write+0xce/0x160 Freed by task 63: kfree+0x154/0x420 trigger_kthread_fn+0xfd/0x160 Set the clock before the trigger is registered, so that nothing which can fail runs after it is published, the way commit 6f86bdeab633 ("tracing: Fix bad hist from corrupting named_triggers list") moved the registration below the rest of the setup. tracing_set_filter_buffering() is reference counted, so the init failure path has to drop the reference that the clock block now takes first.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/AwesomeHyper/CVE-2026-97935">https://github.com/AwesomeHyper/CVE-2026-97935</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-97935">https://www.cve.org/CVERecord?id=CVE-2026-97935</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-97935">https://nvd.nist.gov/vuln/detail/CVE-2026-97935</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-97935.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-97935.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-90329 - Linux Linux [CVSS 8.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-90329</link>
+<guid isPermaLink="false">CVE-2026-90329#poc</guid>
+<pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: HID: synchronize input before cleaning up a failed probe hid_device_io_start() allows reports to run concurrently with probe. If the probe subsequently fails, __hid_device_probe() releases driver resources and clears hdev-&gt;driver without first excluding those report callbacks. For example, a report may enter hidraw_report_event() while the failure path frees the associated hidraw object, leading to a use-after-free when the report takes the object's list lock. Stop input before performing failed-probe cleanup. This reacquires driver_input_lock and waits for any report callback already in progress.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/AwesomeHyper/CVE-2026-90329">https://github.com/AwesomeHyper/CVE-2026-90329</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-90329">https://www.cve.org/CVERecord?id=CVE-2026-90329</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-90329">https://nvd.nist.gov/vuln/detail/CVE-2026-90329</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-90329.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-90329.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-80770 - Linux Linux [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-80770</link>
+<guid isPermaLink="false">CVE-2026-80770#poc</guid>
+<pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>In the Linux kernel, the following vulnerability has been resolved: HID: nintendo: stop device IO before hid_hw_stop on probe failure nintendo_hid_probe() calls hid_device_io_start() before joycon_init() and joycon_leds_create(). If either fails, the error path jumps to err_close which calls hid_hw_close()/hid_hw_stop() without first calling hid_device_io_stop(). hid_hw_stop() does not stop device IO, so hid_input_report() may still run and access driver data that is being torn down, resulting in a use-after-free. Add an err_io_stop label that calls hid_device_io_stop() before hid_hw_close(), and point the two post-io_start error paths at it.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/AwesomeHyper/CVE-2026-80770">https://github.com/AwesomeHyper/CVE-2026-80770</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-80770">https://www.cve.org/CVERecord?id=CVE-2026-80770</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-80770">https://nvd.nist.gov/vuln/detail/CVE-2026-80770</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-80770.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-80770.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-64366 - Linux Linux [CVSS 8.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-64366</link>
+<guid isPermaLink="false">CVE-2026-64366#poc</guid>
+<pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: HID: wacom: fix slab-out-of-bounds write in wacom_wac_queue_insert wacom_wac_queue_insert() calls kfifo_skip() in a loop when the kfifo doesn't have enough space for the incoming report. If the kfifo is empty, kfifo_skip() reads stale data left in the kmalloc'd buffer via __kfifo_peek_n() and interprets it as a record length, advancing fifo-&gt;out by that garbage value. This corrupts the internal kfifo state, causing kfifo_unused() to return a value much larger than the actual buffer size, which bypasses __kfifo_in_r()'s guard: if (len + recsize &gt; kfifo_unused(fifo)) return 0; kfifo_copy_in() then performs an out-of-bounds memcpy, writing up to 3842 bytes past the 256-byte buffer. Add a !kfifo_is_empty() condition to the while loop so kfifo_skip() is never called on an empty fifo, and check the return value of kfifo_in() to reject reports that are too large for the fifo.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/AwesomeHyper/CVE-2026-64366">https://github.com/AwesomeHyper/CVE-2026-64366</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-64366">https://www.cve.org/CVERecord?id=CVE-2026-64366</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-64366">https://nvd.nist.gov/vuln/detail/CVE-2026-64366</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-64366.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-64366.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-158336 - twentyhq twenty [CVSS 9.1 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158336</link>
+<guid isPermaLink="false">CVE-2026-158336#cvss+poc</guid>
+<pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Twenty before 2.74.0 contains an improper authentication vulnerability in workspace invitation handling that allows unauthenticated attackers to claim pending invitations by registering the invitee's email when email verification is not required. Attackers can obtain the personalInviteToken from signUp, signIn or currentUser responses and redeem it via signUpInWorkspace or password sign-in to join the workspace with the invitation's role.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-158336">https://github.com/googlesky/CVE-2026-158336</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158336">https://www.cve.org/CVERecord?id=CVE-2026-158336</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158336">https://nvd.nist.gov/vuln/detail/CVE-2026-158336</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158336.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158336.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-158251 - Proxmox Server Solutions GmbH libpve-network-api-perl [CVSS 9.4 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158251</link>
+<guid isPermaLink="false">CVE-2026-158251#cvss+poc</guid>
+<pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing inconsistent subnet identifier parsing. Attackers holding the PVESDNAdmin role can create a subnet with shell metacharacters interpolated into ifupdown2 route or SNAT lines, executing commands as root on every cluster node.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-158251">https://github.com/googlesky/CVE-2026-158251</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158251">https://www.cve.org/CVERecord?id=CVE-2026-158251</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158251">https://nvd.nist.gov/vuln/detail/CVE-2026-158251</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158251.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158251.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157122 - Thinking Software Technology EFence [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157122</link>
+<guid isPermaLink="false">CVE-2026-157122#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowing unauthenticated remote attackers to inject arbitrary SQL commands to read, modify, and delete database contents.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157122">https://www.cve.org/CVERecord?id=CVE-2026-157122</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157122">https://nvd.nist.gov/vuln/detail/CVE-2026-157122</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157121 - Thinking Software Technology EFence [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157121</link>
+<guid isPermaLink="false">CVE-2026-157121#cvss</guid>
+<pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowing unauthenticated remote attackers to inject arbitrary SQL commands to read, modify, and delete database contents.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157121">https://www.cve.org/CVERecord?id=CVE-2026-157121</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157121">https://nvd.nist.gov/vuln/detail/CVE-2026-157121</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-151084 [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-151084</link>
+<guid isPermaLink="false">CVE-2026-151084#cvss+poc</guid>
+<pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags. Image::ExifTool reads and writes meta information. GetValue treats a hash value of any tag with a ValueConv as the tags a Composite tag requires, and calls itself on each entry. An entry that is itself a hash is taken as tag information, and its ValueConv string is passed to eval. With the Struct option set, the JSON reader stores a JSON object as such a hash, and the AdjustmentsSettingsStatisticsLightMap tag has a ValueConv. A JPEG can carry the JSON in EXIF tag 0x9999 (XiaomiSettings). SetNewValuesFromFile, which serves exiftool -tagsFromFile and tag redirections, enables Struct by default. An attacker who supplies an image or JSON file can run arbitrary Perl code as the user who copies its tags or reads it with the Struct option.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/al4n4n/achilles-heel">https://github.com/al4n4n/achilles-heel</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151084">https://www.cve.org/CVERecord?id=CVE-2026-151084</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151084">https://nvd.nist.gov/vuln/detail/CVE-2026-151084</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151084.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151084.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-145459 - Apple iOS and iPadOS [CVSS 7.0 | KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-145459</link>
+<guid isPermaLink="false">CVE-2026-145459#kev+poc</guid>
+<pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-22; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.0 HIGH<br/><code>CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H</code></p><p>The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/iCrazeiOS/MobileBackupFix">https://github.com/iCrazeiOS/MobileBackupFix</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-145459">https://www.cve.org/CVERecord?id=CVE-2026-145459</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145459">https://nvd.nist.gov/vuln/detail/CVE-2026-145459</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145459.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145459.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-144413 - Barn2 WooCommerce Multiple Email Recipients [CVSS 9.1]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-144413</link>
@@ -93,14 +177,6 @@
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the Svc::Ccsds::CfdpManager receive path that allows attackers to write files outside intended directories by supplying crafted destination filenames. Attackers able to send CFDP PDUs on the uplink can include '../' sequences or absolute paths in Metadata PDU destination filenames to create or overwrite arbitrary files writable by the flight software process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158339">https://www.cve.org/CVERecord?id=CVE-2026-158339</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158339">https://nvd.nist.gov/vuln/detail/CVE-2026-158339</a></p>]]></description>
 </item>
 <item>
-<title>CVE-2026-158336 - twentyhq twenty [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158336</link>
-<guid isPermaLink="false">CVE-2026-158336#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 01:39:51 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Twenty before 2.74.0 contains an improper authentication vulnerability in workspace invitation handling that allows unauthenticated attackers to claim pending invitations by registering the invitee's email when email verification is not required. Attackers can obtain the personalInviteToken from signUp, signIn or currentUser responses and redeem it via signUpInWorkspace or password sign-in to join the workspace with the invitation's role.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158336">https://www.cve.org/CVERecord?id=CVE-2026-158336</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158336">https://nvd.nist.gov/vuln/detail/CVE-2026-158336</a></p>]]></description>
-</item>
-<item>
 <title>CVE-2026-137584 - twentyhq twenty [CVSS 9.1]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-137584</link>
 <guid isPermaLink="false">CVE-2026-137584#cvss</guid>
@@ -139,14 +215,6 @@
 <pubDate>Tue, 22 Dec 2026 23:03:15 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>rConfig Core 8.0.0 before 8.3.9 contains an improper certificate validation vulnerability in SocialiteController::redirect() that disables TLS verification when downloading SAML2 identity provider metadata. Network-positioned attackers can serve metadata containing a signing certificate they control to forge SAML sign-ins as any SSO-linked account, including administrators.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158270">https://www.cve.org/CVERecord?id=CVE-2026-158270</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158270">https://nvd.nist.gov/vuln/detail/CVE-2026-158270</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158251 - Proxmox Server Solutions GmbH libpve-network-api-perl [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158251</link>
-<guid isPermaLink="false">CVE-2026-158251#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 23:03:15 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing inconsistent subnet identifier parsing. Attackers holding the PVESDNAdmin role can create a subnet with shell metacharacters interpolated into ifupdown2 route or SNAT lines, executing commands as root on every cluster node.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158251">https://www.cve.org/CVERecord?id=CVE-2026-158251</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158251">https://nvd.nist.gov/vuln/detail/CVE-2026-158251</a></p>]]></description>
 </item>
 <item>
 <title>CVE-2026-158243 - kalcaddle kodbox [CVSS 9.8]</title>
@@ -318,14 +386,6 @@
 <pubDate>Tue, 22 Dec 2026 20:37:26 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/kele2016/CVE-2024-41488">https://github.com/kele2016/CVE-2024-41488</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2024-41488">https://www.cve.org/CVERecord?id=CVE-2024-41488</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-41488">https://nvd.nist.gov/vuln/detail/CVE-2024-41488</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-41488.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2024/CVE-2024-41488.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-145459 - Apple iOS and iPadOS [CVSS 7.0 | KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-145459</link>
-<guid isPermaLink="false">CVE-2026-145459#kev</guid>
-<pubDate>Tue, 22 Dec 2026 19:44:13 +0000</pubDate>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-22</p><p><b>CVSS 3.1:</b> 7.0 HIGH<br/><code>CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H</code></p><p>The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-145459">https://www.cve.org/CVERecord?id=CVE-2026-145459</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145459">https://nvd.nist.gov/vuln/detail/CVE-2026-145459</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
 </item>
 <item>
 <title>AGGIORNAMENTO: CVE-2026-138442 - ServiceNow ServiceNow AI Platform [CVSS 9.3 | KEV]</title>
@@ -761,66 +821,6 @@
 <category>CVSS</category>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>OpenSign before 3.3.1 contains an improper restriction of excessive authentication attempts vulnerability in the AuthLoginAsMail cloud function that allows unauthenticated attackers to obtain session tokens. Attackers who know a victim's email can request an OTP via SendOTPMailV1 and brute-force the 4-digit code to take over any account, including administrators.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-157032">https://github.com/googlesky/CVE-2026-157032</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157032">https://www.cve.org/CVERecord?id=CVE-2026-157032</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157032">https://nvd.nist.gov/vuln/detail/CVE-2026-157032</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157032.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157032.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156901 - GL.iNet GL-MT3000 [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156901</link>
-<guid isPermaLink="false">CVE-2026-156901#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200, GL-X3000, GL-XE3000, GL-AXT1800, GL-X2000, GL-MT2500, GL-MT2500A, GL-A1300, GL-X300B, GL-AR750, GL-AR300M, GL-AR300M16, GL-E750, GL-E750V2, GL-MT300N-V2, GL-XE300, GL-AR750S-EXT, GL-B1300, GL-MT1300, GL-X750, GL-AP1300, RM1, RM1V2, RM10, RM10RC, RM1PE, RM4PE and RMQ1. This issue affects the function commands.astrowarp.virtual_ip_info of the file cloud/astrowarp.lua of the component AstroWarp. This manipulation causes os command injection. It is possible to initiate the attack remotely. The exploit has been made available to the public and could be used for attacks. The affected component should be upgraded. The vendor was contacted early about this disclosure.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156901">https://www.cve.org/CVERecord?id=CVE-2026-156901</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156901">https://nvd.nist.gov/vuln/detail/CVE-2026-156901</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-152556 - Ahmad Majestic Support [CVSS 4.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-152556</link>
-<guid isPermaLink="false">CVE-2026-152556#poc</guid>
-<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 4.3 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N</code></p><p>Missing Authorization vulnerability in Ahmad Majestic Support majestic-support allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Majestic Support: from n/a before 1.2.8.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/0xZep0/CVE-2026-152556">https://github.com/0xZep0/CVE-2026-152556</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152556">https://www.cve.org/CVERecord?id=CVE-2026-152556</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152556">https://nvd.nist.gov/vuln/detail/CVE-2026-152556</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-152556.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-152556.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-138046 - Apache Software Foundation Apache Tomcat [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-138046</link>
-<guid isPermaLink="false">CVE-2026-138046#cvss+poc</guid>
-<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Authentication bypass using an alternate path or channel vulnerability in Apache Tomcat processing requests with a trailing slash on WebDAV PUT/DELETE/PROPPATCH bypasses exact-path and extension constraints. This issue affects Apache Tomcat: from 11.0.1 through 11.0.29, from 10.1.32 through 10.1.62, from 9.0.97 through 9.0.124. Users are recommended to upgrade to version 11.0.30, 10.1.63, 9.0.125, which fix the issue.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Xeyalm/CVE-2026-138046">https://github.com/Xeyalm/CVE-2026-138046</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-138046">https://www.cve.org/CVERecord?id=CVE-2026-138046</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138046">https://nvd.nist.gov/vuln/detail/CVE-2026-138046</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138046.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138046.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-136453 - browser-use browser-use [CVSS 7.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-136453</link>
-<guid isPermaLink="false">CVE-2026-136453#poc</guid>
-<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 7.1 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N</code></p><p>browser-use before 1.0.0 contains an allowlist bypass vulnerability in the SecurityWatchdog's _is_url_match function that allows attackers to bypass domain restrictions by exploiting a raw-string startswith() comparison instead of parsed hostname validation. Attackers can craft URLs using userinfo injection or domain prefix confusion (e.g. example.com@attacker.com or example.com.attacker.com) to redirect an LLM-controlled navigation to an arbitrary host, exfiltrating sensitive data such as secrets embedded in the URL to an attacker-controlled endpoint.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/pr0metheusunbound/url-allowlist-check">https://github.com/pr0metheusunbound/url-allowlist-check</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-136453">https://www.cve.org/CVERecord?id=CVE-2026-136453</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136453">https://nvd.nist.gov/vuln/detail/CVE-2026-136453</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-136453.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-136453.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2025-65015 - authlib joserfc [CVSS 9.2 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2025-65015</link>
-<guid isPermaLink="false">CVE-2025-65015#cvss+poc</guid>
-<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H</code></p><p>joserfc is a Python library that provides an implementation of several JSON Object Signing and Encryption (JOSE) standards. In versions from 1.3.3 to before 1.3.5 and from 1.4.0 to before 1.4.2, the ExceededSizeError exception messages are embedded with non-decoded JWT token parts and may cause Python logging to record an arbitrarily large, forged JWT payload. In situations where a misconfigured — or entirely absent — production-grade web server sits in front of a Python web application, an attacker may be able to send arbitrarily large bearer tokens in the HTTP request headers. When this occurs, Python logging or diagnostic tools (e.g., Sentry) may end up processing extremely large log messages containing the full JWT header during the joserfc.jwt.decode() operation. The same behavior also appears when validating claims and signature payload sizes, as the library raises joserfc.errors.ExceededSizeError() with the full payload embedded in the exception message. Since the payload is already fully loaded into memory at this stage, the library cannot prevent or reject it. This issue has been patched in versions 1.3.5 and 1.4.2.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/mahdirakizadeh/CVE-2025-65015">https://github.com/mahdirakizadeh/CVE-2025-65015</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-65015">https://www.cve.org/CVERecord?id=CVE-2025-65015</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-65015">https://nvd.nist.gov/vuln/detail/CVE-2025-65015</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-65015.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-65015.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2025-46337 - ADOdb ADOdb [CVSS 10.0 | KEV | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2025-46337</link>
-<guid isPermaLink="false">CVE-2025-46337#cvss+kev+poc</guid>
-<pubDate>Tue, 22 Dec 2026 14:44:35 +0000</pubDate>
-<category>CVSS</category>
-<category>KEV</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-16; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:L</code></p><p>ADOdb is a PHP database class library that provides abstractions for performing queries and managing databases. Prior to version 5.22.9, improper escaping of a query parameter may allow an attacker to execute arbitrary SQL statements when the code using ADOdb connects to a PostgreSQL database and calls pg_insert_id() with user-supplied data. This issue has been patched in version 5.22.9.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/mahdirakizadeh/CVE-2025-46337">https://github.com/mahdirakizadeh/CVE-2025-46337</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-46337">https://www.cve.org/CVERecord?id=CVE-2025-46337</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-46337">https://nvd.nist.gov/vuln/detail/CVE-2025-46337</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-46337.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-46337.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156898 - GL.iNet GL-MT3000 [CVSS 9.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156898</link>
-<guid isPermaLink="false">CVE-2026-156898#cvss</guid>
-<pubDate>Tue, 22 Dec 2026 13:55:07 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A</code></p><p>A vulnerability was identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200, GL-X3000, GL-XE3000, GL-AXT1800, GL-X2000, GL-MT2500, GL-MT2500A, GL-A1300, GL-X300B, GL-AR750, GL-AR300M, GL-AR300M16, GL-E750, GL-E750V2, GL-MT300N-V2, GL-XE300, GL-AR750S-EXT, GL-B1300, GL-MT1300, GL-X750, GL-AP1300, RM1, RM1V2, RM10, RM10RC, RM1PE, RM4PE and RMQ1. This affects an unknown part of the component EMQX MQTT Message Handler. The manipulation leads to incorrect authorization. The attack is possible to be carried out remotely. The attack is considered to have high complexity. It is indicated that the exploitability is difficult. Upgrading to version 3.19.14 is able to mitigate this issue. It is advisable to upgrade the affected component.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156898">https://www.cve.org/CVERecord?id=CVE-2026-156898</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156898">https://nvd.nist.gov/vuln/detail/CVE-2026-156898</a></p>]]></description>
 </item>
 </channel>
 </rss>
