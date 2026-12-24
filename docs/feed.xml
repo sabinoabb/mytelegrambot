@@ -6,8 +6,40 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Thu, 24 Dec 2026 20:33:31 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 21:30:00 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-159580 - argoproj argo-cd [CVSS 9.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159580</link>
+<guid isPermaLink="false">CVE-2026-159580#cvss</guid>
+<pubDate>Thu, 24 Dec 2026 21:30:00 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Argo CD from 2.8.0 before 2.10.0 fails to enforce the --allowed-scm-providers allowlist for Bitbucket Cloud and Azure DevOps pull request generators. Non-admin users who can manage ApplicationSets can point generators at attacker-controlled hosts with a tokenRef to leak secrets like argocd-secret and mint admin tokens.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159580">https://www.cve.org/CVERecord?id=CVE-2026-159580</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159580">https://nvd.nist.gov/vuln/detail/CVE-2026-159580</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159568 - argoproj argo-cd [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159568</link>
+<guid isPermaLink="false">CVE-2026-159568#cvss</guid>
+<pubDate>Thu, 24 Dec 2026 21:30:00 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>Argo CD from 1.2.0 before 3.4.19, 3.5.x before 3.5.13, and 3.6.x before 3.6.7 contains a stored cross-site scripting vulnerability in the unauthenticated /api/badge endpoint, which inserts Application health status, sync status, and revision fields into the badge SVG without escaping. A user permitted to create Applications can plant script markup in these fields that executes on the Argo CD origin with the session of any logged-in user who opens the badge URL.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159568">https://www.cve.org/CVERecord?id=CVE-2026-159568</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159568">https://nvd.nist.gov/vuln/detail/CVE-2026-159568</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159564 - argoproj argo-cd [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159564</link>
+<guid isPermaLink="false">CVE-2026-159564#cvss</guid>
+<pubDate>Thu, 24 Dec 2026 21:30:00 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Argo CD from 2.1.0 before 3.4.19, 3.5.13, and 3.6.7 contains an argument injection vulnerability that allows authenticated users with applications,get permission to execute commands in repo-server via a Kustomize helmCharts releaseName. Attackers can upload a Kustomization through GetManifestsWithFiles setting releaseName to --post-renderer=/bin/sh, piping attacker-controlled rendered YAML to the shell to expose repository contents and credentials.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159564">https://www.cve.org/CVERecord?id=CVE-2026-159564</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159564">https://nvd.nist.gov/vuln/detail/CVE-2026-159564</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159562 - argoproj argo-cd [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159562</link>
+<guid isPermaLink="false">CVE-2026-159562#cvss</guid>
+<pubDate>Thu, 24 Dec 2026 21:30:00 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrator is enabled, follow committed symbolic links into their clone's .git directory because the symlink check does not reject links into .git. An attacker who can push to a tracked repository can symlink kustomization.yaml, the Helm dependency marker, or hydrated output files into .git to overwrite HEAD, so a committed Git configuration runs arbitrary commands as the server user on the next fetch.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159562">https://www.cve.org/CVERecord?id=CVE-2026-159562</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159562">https://nvd.nist.gov/vuln/detail/CVE-2026-159562</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-89791 - Linux Linux [CVSS 7.8 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-89791</link>
@@ -792,38 +824,6 @@
 <pubDate>Wed, 23 Dec 2026 15:41:48 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Joomla Extension - storejextensions.org - Unauthenticated SQL injection in heatmap view in JRealtime Analytics extension 1.0.0-3.16.5 - The search filter of the frontend heatmap view was used in an SQL query without escaping. The view performs no login or permission check and is reachable without a menu item. The issue is fixed in version 3.17.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154989">https://www.cve.org/CVERecord?id=CVE-2026-154989</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154989">https://nvd.nist.gov/vuln/detail/CVE-2026-154989</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154738 - saifyxpro HeadlessX [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154738</link>
-<guid isPermaLink="false">CVE-2026-154738#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 15:41:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>HeadlessX before 2.2.0 contains a missing authentication vulnerability in the dashboard catch-all API proxy route that injects DASHBOARD_INTERNAL_API_KEY without checking for a session. Unauthenticated attackers can send requests through the proxy to call backend API routes with internal privileges, creating API keys, changing configuration, managing proxies and running scrape jobs.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154738">https://www.cve.org/CVERecord?id=CVE-2026-154738</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154738">https://nvd.nist.gov/vuln/detail/CVE-2026-154738</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-13261 - IBM Security Verify Access [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-13261</link>
-<guid isPermaLink="false">CVE-2026-13261#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 15:41:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 in certain configurations may provide weaker than expected cryptographic validation of user supplied data.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-13261">https://www.cve.org/CVERecord?id=CVE-2026-13261</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-13261">https://nvd.nist.gov/vuln/detail/CVE-2026-13261</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-125351 - IBM Verify Identity Access Docker [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-125351</link>
-<guid isPermaLink="false">CVE-2026-125351#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 15:41:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>IBM Verify Identity Access Docker 11.0 through 11.0.3.2 Interim Fix 001 and IBM Security Verify Access Docker 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access could allow a remote unauthenticated attacker to execute arbitrary systems commands due to an improper neutralization of special elements used in a template engine.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-125351">https://www.cve.org/CVERecord?id=CVE-2026-125351</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125351">https://nvd.nist.gov/vuln/detail/CVE-2026-125351</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-71965 - usmannasir cyberpanel [CVSS 8.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-71965</link>
-<guid isPermaLink="false">CVE-2026-71965#poc</guid>
-<pubDate>Wed, 23 Dec 2026 14:45:24 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>CyberPanel 2.4.3, fixed in commit eca0c3c, contains an authenticated remote code execution vulnerability in the remote backup feature that allows authenticated attackers to gain root-level SSH access by supplying a malicious remote server address. Attackers can exploit the unverified SSH public key retrieval process to write an attacker-controlled public key directly to /root/.ssh/authorized_keys, granting persistent root access to the host system.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/duypt02/CVE-2026-71965-PoC">https://github.com/duypt02/CVE-2026-71965-PoC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-71965">https://www.cve.org/CVERecord?id=CVE-2026-71965</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-71965">https://nvd.nist.gov/vuln/detail/CVE-2026-71965</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-71965.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-71965.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
