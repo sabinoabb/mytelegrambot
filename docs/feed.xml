@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Thu, 24 Dec 2026 15:41:38 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 16:41:14 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-157897 - Seafile SeaDoc Server [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157897</link>
+<guid isPermaLink="false">CVE-2026-157897#cvss</guid>
+<pubDate>Thu, 24 Dec 2026 16:41:14 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>SeaDoc sdoc-server through 3.0.11 contains a prototype pollution vulnerability in applyOperations() that allows authenticated users or edit-enabled share link holders to write Object.prototype keys via crafted slate operations. Attackers can send set_node and insert_node operations with __proto__ paths to bypass auth checks, inject SQL through the MySQL connection, and execute OS commands via Seahub pickle deserialization.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157897">https://www.cve.org/CVERecord?id=CVE-2026-157897</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157897">https://nvd.nist.gov/vuln/detail/CVE-2026-157897</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-82104 - Teltonika Networks RUT [CVSS 9.4 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-82104</link>
@@ -815,15 +823,6 @@
 <pubDate>Wed, 23 Dec 2026 14:45:24 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead to missing authentication. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158535">https://www.cve.org/CVERecord?id=CVE-2026-158535</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158535">https://nvd.nist.gov/vuln/detail/CVE-2026-158535</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-158243 - kalcaddle kodbox [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158243</link>
-<guid isPermaLink="false">CVE-2026-158243#cvss+poc</guid>
-<pubDate>Wed, 23 Dec 2026 14:45:24 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Kodbox before 1.71.04 contains an authentication bypass vulnerability in KodSSO::checkToken() that allows unauthenticated attackers to forge identities by spoofing the Host header. Attackers can point the Host, X-Forwarded-Host, or X-Forwarded-Server header at a controlled server returning forged administrator JSON to reach the bundled Adminer database manager.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-158243">https://github.com/googlesky/CVE-2026-158243</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158243">https://www.cve.org/CVERecord?id=CVE-2026-158243</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158243">https://nvd.nist.gov/vuln/detail/CVE-2026-158243</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158243.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158243.json</a></p>]]></description>
 </item>
 </channel>
 </rss>

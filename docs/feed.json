@@ -1,12 +1,53 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-24T15:41:38Z",
+ "generato": "2026-12-24T16:41:14Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-157897",
+   "primo_inserimento": "2026-12-24T16:41:14Z",
+   "storico": [
+    {
+     "data": "2026-12-24T16:41:14Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-24T16:41:14Z",
+   "pubblicata": "2026-12-22T15:33:40.073Z",
+   "descrizione": "SeaDoc sdoc-server through 3.0.11 contains a prototype pollution vulnerability in applyOperations() that allows authenticated users or edit-enabled share link holders to write Object.prototype keys via crafted slate operations. Attackers can send set_node and insert_node operations with __proto__ paths to bypass auth checks, inject SQL through the MySQL connection, and execute OS commands via Seahub pickle deserialization.",
+   "titolo_cna": "SeaDoc sdoc-server through 3.0.11 Prototype Pollution via update-document Operation Paths",
+   "cwe": [
+    "CWE-1321"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "Seafile",
+   "prodotto": "SeaDoc Server",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-157897",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-157897"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-157897#cvss",
+   "titolo": "CVE-2026-157897 - Seafile SeaDoc Server [CVSS 9.9]"
+  },
   {
    "cve": "CVE-2026-82104",
    "primo_inserimento": "2026-12-24T14:44:05Z",
@@ -21946,55 +21987,6 @@
    ],
    "guid": "CVE-2026-41225#cvss+kev",
    "titolo": "CVE-2026-41225 - F5 BIG-IP [CVSS 9.1 | KEV]"
-  },
-  {
-   "cve": "CVE-2026-3012",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova PoC"
-    }
-   ],
-   "criteri": [
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-05-27T10:02:21.767Z",
-   "descrizione": "A flaw was found in Samba’s certificate auto-enrollment Group Policy handling. When certificate auto-enrollment is enabled, Samba may retrieve a CA certificate over an unencrypted HTTP connection and install it into the local trust store without proper verification. An attacker with the ability to intercept or redirect network traffic could exploit this behavior to supply a malicious certificate authority certificate, potentially allowing interception or spoofing of trusted communications.",
-   "titolo_cna": "Samba: group policy certificate enrollment uses http:// without validation",
-   "cwe": [
-    "CWE-345"
-   ],
-   "assigner": "redhat",
-   "vendor": "Red Hat",
-   "prodotto": "Red Hat Enterprise Linux 10",
-   "cvss": {
-    "punteggio": 8.0,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N",
-    "severity": "HIGH",
-    "fonte": "CNA"
-   },
-   "poc": [
-    {
-     "url": "https://github.com/sweetpotatohack/CVE-2026-3012",
-     "descrizione": "CVE-2026-3012 — Samba certificate auto-enrollment GPO fetches a CA certificate over HTTP without verification. Docker lab (Samba 4.24.2) and verified PoC.",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-3012",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-3012",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-3012.json"
-   ],
-   "motivi": [
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-3012#poc",
-   "titolo": "CVE-2026-3012 - Red Hat Red Hat Enterprise Linux 10 [CVSS 8.0 | PoC]"
   }
  ]
 }
