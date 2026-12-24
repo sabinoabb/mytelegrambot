@@ -1,12 +1,53 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-24T22:11:51Z",
+ "generato": "2026-12-24T23:11:43Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-159612",
+   "primo_inserimento": "2026-12-24T23:11:43Z",
+   "storico": [
+    {
+     "data": "2026-12-24T23:11:43Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-24T23:11:43Z",
+   "pubblicata": "2026-12-24T22:15:35.026Z",
+   "descrizione": "An information exposure weakness in the Ops Manager public administrative backup API may cause backing-store connection credentials to be returned in API responses. This affects users who hold a global read-only role. In those responses, stored database usernames and passwords may be returned in cleartext rather than masked, which may result in unintended disclosure of backup database credentials.",
+   "titolo_cna": "Ops Manager Backup API Returns Backing-Store Credentials in Cleartext to Global Read-Only Users",
+   "cwe": [
+    "CWE-200"
+   ],
+   "assigner": "mongodb",
+   "vendor": "MongoDB",
+   "prodotto": "Ops Manager",
+   "cvss": {
+    "punteggio": 9.6,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-159612",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-159612"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.6 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-159612#cvss",
+   "titolo": "CVE-2026-159612 - MongoDB Ops Manager [CVSS 9.6]"
+  },
   {
    "cve": "CVE-2026-159580",
    "primo_inserimento": "2026-12-24T21:30:00Z",
@@ -21987,39 +22028,6 @@
    ],
    "guid": "CVE-2026-59493#poc",
    "titolo": "CVE-2026-59493 [PoC]"
-  },
-  {
-   "cve": "CVE-2026-59483",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova PoC"
-    }
-   ],
-   "criteri": [
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "poc": [
-    {
-     "url": "https://github.com/daehyuh/CVE-2026-59483",
-     "descrizione": "",
-     "stelle": 1
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-59483",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-59483",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59483.json"
-   ],
-   "motivi": [
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-59483#poc",
-   "titolo": "CVE-2026-59483 [PoC]"
   }
  ]
 }

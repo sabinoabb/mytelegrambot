@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Thu, 24 Dec 2026 22:11:51 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 23:11:43 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-159612 - MongoDB Ops Manager [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159612</link>
+<guid isPermaLink="false">CVE-2026-159612#cvss</guid>
+<pubDate>Thu, 24 Dec 2026 23:11:43 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N</code></p><p>An information exposure weakness in the Ops Manager public administrative backup API may cause backing-store connection credentials to be returned in API responses. This affects users who hold a global read-only role. In those responses, stored database usernames and passwords may be returned in cleartext rather than masked, which may result in unintended disclosure of backup database credentials.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159612">https://www.cve.org/CVERecord?id=CVE-2026-159612</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159612">https://nvd.nist.gov/vuln/detail/CVE-2026-159612</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-159580 - argoproj argo-cd [CVSS 9.0]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-159580</link>
@@ -816,14 +824,6 @@
 <pubDate>Wed, 23 Dec 2026 15:41:48 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>InsForge through 2.3.5 contains an authentication bypass vulnerability in findOrCreateThirdPartyUser() that links OAuth identities to existing accounts by unverified provider email. Unauthenticated attackers can register a victim's email on Discord or GitHub without verification, sign in, and obtain a persistent session for the victim's account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158879">https://www.cve.org/CVERecord?id=CVE-2026-158879</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158879">https://nvd.nist.gov/vuln/detail/CVE-2026-158879</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154989 - storejextensions.org JRealtime Analytics extension for Joomla [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154989</link>
-<guid isPermaLink="false">CVE-2026-154989#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 15:41:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Joomla Extension - storejextensions.org - Unauthenticated SQL injection in heatmap view in JRealtime Analytics extension 1.0.0-3.16.5 - The search filter of the frontend heatmap view was used in an SQL query without escaping. The view performs no login or permission check and is reachable without a menu item. The issue is fixed in version 3.17.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154989">https://www.cve.org/CVERecord?id=CVE-2026-154989</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154989">https://nvd.nist.gov/vuln/detail/CVE-2026-154989</a></p>]]></description>
 </item>
 </channel>
 </rss>
