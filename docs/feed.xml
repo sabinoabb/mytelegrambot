@@ -6,8 +6,100 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Thu, 24 Dec 2026 01:55:21 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 02:45:40 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-67467 - NVIDIA Dynamo [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-67467</link>
+<guid isPermaLink="false">CVE-2026-67467#cvss+poc</guid>
+<pubDate>Thu, 24 Dec 2026 02:45:40 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>NVIDIA Dynamo for Linux contains a vulnerability where an unauthenticated network attacker could cause deserialization of untrusted data. A successful exploit of this vulnerability might lead to code execution, data tampering, denial of service, and information disclosure.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Dannners/CVE-2026-67467_POC">https://github.com/Dannners/CVE-2026-67467_POC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-67467">https://www.cve.org/CVERecord?id=CVE-2026-67467</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-67467">https://nvd.nist.gov/vuln/detail/CVE-2026-67467</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-67467.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-67467.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-18389 - Red Hat Red Hat OpenShift Dev Spaces 3.31 [CVSS 8.6 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-18389</link>
+<guid isPermaLink="false">CVE-2026-18389#poc</guid>
+<pubDate>Thu, 24 Dec 2026 02:45:40 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.6 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H</code></p><p>A flaw was found in the Red Hat Dependency Analytics VS Code extension. The extension processes tool executable paths from project-specific settings without proper validation. A remote attacker could exploit this by creating a malicious project with specially crafted settings. When a developer opens such a project and views a dependency manifest file, the extension can execute arbitrary code with the developer's full user privileges. This could lead to significant security breaches, including the theft of credentials, exfiltration of sensitive data, or compromise of the developer's system.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/aastikgakhar/CVE-2026-18389">https://github.com/aastikgakhar/CVE-2026-18389</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-18389">https://www.cve.org/CVERecord?id=CVE-2026-18389</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-18389">https://nvd.nist.gov/vuln/detail/CVE-2026-18389</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-18389.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-18389.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-155832 - NocoBase NocoBase [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155832</link>
+<guid isPermaLink="false">CVE-2026-155832#cvss+poc</guid>
+<pubDate>Thu, 24 Dec 2026 02:45:40 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege escalation vulnerability in the blockTemplates:link action, which any signed-in user may call because the plugin grants every blockTemplates action to the loggedIn role and passes the request values unfiltered to repository.create() on the blockTemplateLinks collection. Attackers with an account holding the default member role, which open sign-up grants by default, can send nested association values through uiSchemas to roles and users to create a role with permission on rolesUsers and assign their own account the built-in admin role.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-155832">https://github.com/googlesky/CVE-2026-155832</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155832">https://www.cve.org/CVERecord?id=CVE-2026-155832</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155832">https://nvd.nist.gov/vuln/detail/CVE-2026-155832</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155832.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155832.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-155101 - MongoDB Ops Manager [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155101</link>
+<guid isPermaLink="false">CVE-2026-155101#cvss+poc</guid>
+<pubDate>Thu, 24 Dec 2026 02:45:40 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated party, on installations where self-registration is enabled (the default), set the password of another local user account, including the Global Owner. This may result in full administrative access to the Ops Manager installation, unauthorized reading and changing of data in every organization and project, and loss of access for the affected user.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Dannners/CVE-2026-155101_POC">https://github.com/Dannners/CVE-2026-155101_POC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155101">https://www.cve.org/CVERecord?id=CVE-2026-155101</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155101">https://nvd.nist.gov/vuln/detail/CVE-2026-155101</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155101.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155101.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-14284 - keras-team keras-team/keras [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-14284</link>
+<guid isPermaLink="false">CVE-2026-14284#poc</guid>
+<pubDate>Thu, 24 Dec 2026 02:45:40 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>A vulnerability in keras-team/keras versions prior to 3.12.3 and 3.15.0 allows for arbitrary code execution when deserializing attacker-controlled configurations using keras.Model.from_config() or keras.Sequential.from_config(). Specifically, a Lambda layer configuration that omits the 'module' key is routed to a legacy deserializer, which fails to enforce safe-mode protections. This results in the execution of marshalled Python bytecode during model graph construction. The issue arises because the safe_mode parameter defaults to None, which is treated as falsy, allowing the deserialization to proceed without safeguards. Other deserialization methods, such as keras.saving.load_model() and keras.models.model_from_json(), are not affected as they establish a SafeModeScope(True).</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-14284">https://github.com/googlesky/CVE-2026-14284</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-14284">https://www.cve.org/CVERecord?id=CVE-2026-14284</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-14284">https://nvd.nist.gov/vuln/detail/CVE-2026-14284</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-14284.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-14284.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-138269 - WebPros WHMCS [CVSS 7.1 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-138269</link>
+<guid isPermaLink="false">CVE-2026-138269#poc</guid>
+<pubDate>Thu, 24 Dec 2026 02:45:40 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 7.1 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Improper validation of specified quantity in input in WHMCS 8.13.x before 8.13.9, 9.0.x before 9.0.11, and 9.1.x before 9.1.1 allows remote authenticated users to obtain services and account credit without payment.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/DesignMaster-Solutions/whmcs-audit-queries">https://github.com/DesignMaster-Solutions/whmcs-audit-queries</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-138269">https://www.cve.org/CVERecord?id=CVE-2026-138269</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138269">https://nvd.nist.gov/vuln/detail/CVE-2026-138269</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138269.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138269.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128899 - Secomea GateManager [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128899</link>
+<guid isPermaLink="false">CVE-2026-128899#cvss</guid>
+<pubDate>Thu, 24 Dec 2026 02:45:40 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H</code></p><p>External control of file name or path vulnerability in Secomea GateManager allows File Manipulation. This issue affects GateManager: 11.9.626463021;0.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128899">https://www.cve.org/CVERecord?id=CVE-2026-128899</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128899">https://nvd.nist.gov/vuln/detail/CVE-2026-128899</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128897 - Secomea GateManager [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128897</link>
+<guid isPermaLink="false">CVE-2026-128897#cvss</guid>
+<pubDate>Thu, 24 Dec 2026 02:45:40 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>Server-Side request forgery (SSRF) vulnerability in Secomea GateManager allows Server Side Request Forgery. This issue affects GateManager: 11.9.626463021;0.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128897">https://www.cve.org/CVERecord?id=CVE-2026-128897</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128897">https://nvd.nist.gov/vuln/detail/CVE-2026-128897</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2025-48815 - Microsoft Windows 10 Version 1507 [CVSS 7.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2025-48815</link>
+<guid isPermaLink="false">CVE-2025-48815#poc</guid>
+<pubDate>Thu, 24 Dec 2026 02:45:40 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Access of resource using incompatible type ('type confusion') in Windows SSDP Service allows an authorized attacker to elevate privileges locally.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/SpiralBL0CK/CVE-2025-48815">https://github.com/SpiralBL0CK/CVE-2025-48815</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-48815">https://www.cve.org/CVERecord?id=CVE-2025-48815</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-48815">https://nvd.nist.gov/vuln/detail/CVE-2025-48815</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-48815.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-48815.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2025-46279 - Apple iOS and iPadOS [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2025-46279</link>
+<guid isPermaLink="false">CVE-2025-46279#cvss+poc</guid>
+<pubDate>Thu, 24 Dec 2026 02:45:40 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A permissions issue was addressed with additional restrictions. This issue is fixed in iOS 18.7.3 and iPadOS 18.7.3, iOS 26.2 and iPadOS 26.2, macOS Tahoe 26.2, tvOS 26.2, visionOS 26.2, watchOS 26.2. An app may be able to identify what other apps a user has installed.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/SpiralBL0CK/CVE-2025-46279">https://github.com/SpiralBL0CK/CVE-2025-46279</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-46279">https://www.cve.org/CVERecord?id=CVE-2025-46279</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-46279">https://nvd.nist.gov/vuln/detail/CVE-2025-46279</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-46279.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-46279.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2025-27209 - nodejs node [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2025-27209</link>
+<guid isPermaLink="false">CVE-2025-27209#poc</guid>
+<pubDate>Thu, 24 Dec 2026 02:45:40 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>The V8 release used in Node.js v24.0.0 has changed how string hashes are computed using rapidhash. This implementation re-introduces the HashDoS vulnerability as an attacker who can control the strings to be hashed can generate many hash collisions - an attacker can generate collisions even without knowing the hash-seed. * This vulnerability affects Node.js v24.x users.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/SpiralBL0CK/CVE-2025-27209">https://github.com/SpiralBL0CK/CVE-2025-27209</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-27209">https://www.cve.org/CVERecord?id=CVE-2025-27209</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-27209">https://nvd.nist.gov/vuln/detail/CVE-2025-27209</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-27209.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-27209.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-155099 - MongoDB Ops Manager [CVSS 9.5]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-155099</link>
@@ -111,14 +203,6 @@
 <pubDate>Wed, 23 Dec 2026 22:34:26 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L</code></p><p>A flaw in password reset handling in the Ops Manager login service can expose a valid password reset credential to an unauthenticated party. This affects user accounts that have no local password stored, which can happen after an instance moves from external authentication (LDAP, SAML or OIDC) to local authentication. An unauthenticated party could then set a new password on such an account and gain access with all of that user's privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159120">https://www.cve.org/CVERecord?id=CVE-2026-159120</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159120">https://nvd.nist.gov/vuln/detail/CVE-2026-159120</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155832 - NocoBase NocoBase [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155832</link>
-<guid isPermaLink="false">CVE-2026-155832#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 21:31:06 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege escalation vulnerability in the blockTemplates:link action, which any signed-in user may call because the plugin grants every blockTemplates action to the loggedIn role and passes the request values unfiltered to repository.create() on the blockTemplateLinks collection. Attackers with an account holding the default member role, which open sign-up grants by default, can send nested association values through uiSchemas to roles and users to create a role with permission on rolesUsers and assign their own account the built-in admin role.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155832">https://www.cve.org/CVERecord?id=CVE-2026-155832</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155832">https://nvd.nist.gov/vuln/detail/CVE-2026-155832</a></p>]]></description>
 </item>
 <item>
 <title>CVE-2026-155723 - IBM Cloud Pak for Data [CVSS 9.1]</title>
@@ -739,91 +823,6 @@
 <category>CVSS</category>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags. Image::ExifTool reads and writes meta information. GetValue treats a hash value of any tag with a ValueConv as the tags a Composite tag requires, and calls itself on each entry. An entry that is itself a hash is taken as tag information, and its ValueConv string is passed to eval. With the Struct option set, the JSON reader stores a JSON object as such a hash, and the AdjustmentsSettingsStatisticsLightMap tag has a ValueConv. A JPEG can carry the JSON in EXIF tag 0x9999 (XiaomiSettings). SetNewValuesFromFile, which serves exiftool -tagsFromFile and tag redirections, enables Struct by default. An attacker who supplies an image or JSON file can run arbitrary Perl code as the user who copies its tags or reads it with the Struct option.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/al4n4n/achilles-heel">https://github.com/al4n4n/achilles-heel</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151084">https://www.cve.org/CVERecord?id=CVE-2026-151084</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151084">https://nvd.nist.gov/vuln/detail/CVE-2026-151084</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151084.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151084.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-145459 - Apple iOS and iPadOS [CVSS 7.0 | KEV | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-145459</link>
-<guid isPermaLink="false">CVE-2026-145459#kev+poc</guid>
-<pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
-<category>KEV</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-22; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.0 HIGH<br/><code>CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H</code></p><p>The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/iCrazeiOS/MobileBackupFix">https://github.com/iCrazeiOS/MobileBackupFix</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-145459">https://www.cve.org/CVERecord?id=CVE-2026-145459</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145459">https://nvd.nist.gov/vuln/detail/CVE-2026-145459</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145459.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145459.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-144413 - Barn2 WooCommerce Multiple Email Recipients [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-144413</link>
-<guid isPermaLink="false">CVE-2026-144413#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 06:52:41 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 1.2.16 This is due to the `add_multiple_email_recipients()` function falling back to reading the `_wmep_email_2` parameter directly from `$_REQUEST` — without any capability check or ownership verification — when the target user has no stored `_wmep_email_*` user meta, allowing the attacker-controlled address to be appended to the `$to` recipient string passed to `wp_mail()`. The only protective gate is a WooCommerce lost-password nonce printed on the public unauthenticated form, which is not bound to any specific user and can therefore be scraped and replayed in a single request without any victim interaction. This makes it possible for unauthenticated attackers to inject their own email address into the `customer_reset_password` email flow — which has additional recipients enabled by default — receive the password-reset message containing the reset key, user ID, and login for any targeted account including administrators, and use it to reset that account's password and achieve full account takeover. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-144413">https://www.cve.org/CVERecord?id=CVE-2026-144413</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144413">https://nvd.nist.gov/vuln/detail/CVE-2026-144413</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-139968 - Six Apart Ltd. Movable Type [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-139968</link>
-<guid isPermaLink="false">CVE-2026-139968#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 06:52:41 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-139968">https://www.cve.org/CVERecord?id=CVE-2026-139968</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139968">https://nvd.nist.gov/vuln/detail/CVE-2026-139968</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-146269 - Linux Linux [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-146269</link>
-<guid isPermaLink="false">CVE-2026-146269#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 05:43:39 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: smb: client: don't use server-&gt;smbd_conn without a reference or lock smbd_get_parameters(), smbd_register_mr() and smbd_debug_proc_show() used server-&gt;smbd_conn without any locking, while cifs_abort_connection() can destroy it via smbd_destroy() at any time, which frees the smbd_connection and releases the smbdirect socket. smbd_register_mr() now uses the new smbd_get_socket() and smbd_put_socket(), which take and drop a reference on the socket of server-&gt;smbd_conn under server-&gt;srv_lock via smbdirect_socket_get() and smbdirect_socket_put(). Once the connection is destroyed, the socket is no longer connected, so smbdirect_connection_register_mr_io() fails gracefully. A registered mr has its own reference counting. smbd_debug_proc_show() is called with cifs_tcp_ses_lock held, so it holds server-&gt;srv_lock instead, which prevents server-&gt;smbd_conn from being destroyed. smbd_get_parameters() returned a pointer into the socket, which can't be kept valid for the callers. Now it copies the parameters into a caller-provided struct under server-&gt;srv_lock, so each caller gets its own stable snapshot. If there's no connection (anymore), the snapshot is filled with zeros. This also fixes a possible NULL pointer dereference in smb2_negotiate_wsize() and smb2_negotiate_rsize(), which called smbd_get_parameters(server-&gt;smbd_conn) without checking server-&gt;smbd_conn, e.g. during a reconnect. The per-caller snapshot also avoids a torn read, where a concurrent connection drop could zero the parameters mid-use, e.g. underflowing a zero max_fragmented_send_size in those functions or reading max_frmr_depth as 0. smbd_send() is called under cifs_server_lock(), so it uses smbdirect_socket_get_current_parameters() directly.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146269">https://www.cve.org/CVERecord?id=CVE-2026-146269</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146269">https://nvd.nist.gov/vuln/detail/CVE-2026-146269</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158145 - Panabit Smart Application Gateway [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158145</link>
-<guid isPermaLink="false">CVE-2026-158145#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 04:46:28 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C</code></p><p>A vulnerability was identified in Panabit Smart Application Gateway TANGr7p10. Affected by this vulnerability is an unknown functionality of the file admin/cgi-bin/system/ajax_terminal. The manipulation of the argument cmd leads to os command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158145">https://www.cve.org/CVERecord?id=CVE-2026-158145</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158145">https://nvd.nist.gov/vuln/detail/CVE-2026-158145</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-93603 - patriksimek vm2 [CVSS 10.0 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-93603</link>
-<guid isPermaLink="false">CVE-2026-93603#cvss+poc</guid>
-<pubDate>Wed, 23 Dec 2026 02:44:19 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>vm2 through 3.12.0 (fixed in 3.12.1) does not correctly handle a nullish `this` receiver in the apply trap of its bridge (lib/bridge.js): when sandboxed code calls a host-provided non-strict (sloppy-mode) function without a receiver — e.g. `fn()`, a detached method, `fn.call()`, `fn.apply(undefined)`, `Reflect.apply(fn, undefined, [])`, or `fn.bind()()` — the undefined receiver is passed straight through to the host call, and V8 substitutes the host realm's global object for `this`. vm2 then wraps and returns that object to the sandbox, giving sandboxed script a live proxy of the host global. This allows a complete sandbox escape: untrusted script can reach `process` and execute arbitrary code/commands on the host (for example via `process.getBuiltinModule('child_process').execSync`). Exploitation requires that the embedding application expose at least one non-strict host function to the sandbox; strict-mode and ES module host functions are not affected.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-93603">https://github.com/googlesky/CVE-2026-93603</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-93603">https://www.cve.org/CVERecord?id=CVE-2026-93603</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-93603">https://nvd.nist.gov/vuln/detail/CVE-2026-93603</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-93603.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-93603.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-77229 - Camunda Camunda 8 [CVSS 9.2 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-77229</link>
-<guid isPermaLink="false">CVE-2026-77229#cvss+poc</guid>
-<pubDate>Wed, 23 Dec 2026 02:44:19 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Camunda 8.9.0 before 8.9.18 and 8.10.0-alpha4 through 8.10.0-alpha5 contain an insecure deserialization vulnerability in the Zeebe cluster transport, where Namespaces.BASIC registers Kryo's JavaSerializer for the map entry type returned by Guava's Maps.immutableEntry. JavaSerializer delegates to java.io.ObjectInputStream, which ignores Kryo's registration allowlist, so any object graph nested in a map entry key or value is reconstructed despite setRegistrationRequired(true) on the SWIM gossip, cluster event, unicast and Raft paths. Attackers able to reach the unauthenticated cluster ports can send a crafted message that deserializes arbitrary classes and, combined with a gadget chain such as the bundled Commons Collections 3.1-RC1 library, can lead to code execution as the broker service account.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-77229">https://github.com/googlesky/CVE-2026-77229</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-77229">https://www.cve.org/CVERecord?id=CVE-2026-77229</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-77229">https://nvd.nist.gov/vuln/detail/CVE-2026-77229</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-77229.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-77229.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-157272 - cms-sw cmssw [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157272</link>
-<guid isPermaLink="false">CVE-2026-157272#cvss+poc</guid>
-<pubDate>Wed, 23 Dec 2026 02:44:19 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>CMSSW through CMSSW_20_0_0_patch2 contains an OS command injection vulnerability in the ECAL CondDB web application's plot.php via the run parameter. Unauthenticated attackers can inject shell metacharacters that reach popen() through get_rootplot_handle() unquoted, executing commands with web server privileges.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/YonLiud/CVE-2026-157272">https://github.com/YonLiud/CVE-2026-157272</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157272">https://www.cve.org/CVERecord?id=CVE-2026-157272</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157272">https://nvd.nist.gov/vuln/detail/CVE-2026-157272</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157272.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157272.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156799 - Anchor CMS [CVSS 6.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156799</link>
-<guid isPermaLink="false">CVE-2026-156799#poc</guid>
-<pubDate>Wed, 23 Dec 2026 02:44:19 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 6.3 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L/E:P/RL:X/RC:R</code></p><p>A security flaw has been discovered in Anchor CMS up to 0.12.7. This vulnerability affects the function __construct of the file anchor/libraries/template.php of the component Admin Extend Metadata. Performing a manipulation of the argument theme results in path traversal. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks. This vulnerability only affects products that are no longer supported by the maintainer.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/t3rm1nal666/CVE-2026-156799">https://github.com/t3rm1nal666/CVE-2026-156799</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156799">https://www.cve.org/CVERecord?id=CVE-2026-156799</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156799">https://nvd.nist.gov/vuln/detail/CVE-2026-156799</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156799.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156799.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-152979 - sooperset mcp-atlassian [CVSS 10.0 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-152979</link>
-<guid isPermaLink="false">CVE-2026-152979#cvss+poc</guid>
-<pubDate>Wed, 23 Dec 2026 02:44:19 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>mcp-atlassian from 0.22.0 before 0.23.1 contains an authentication bypass vulnerability that allows unauthenticated attackers to execute tools because UserTokenMiddleware never matches the /sse and /messages paths under SSE transport. With ALLOW_GLOBAL_CRED_FALLBACK enabled, attackers can call tools like jira_search over SSE sessions to read, create, and delete Jira and Confluence content using the operator's credentials.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/neerazz/mcp-login-check">https://github.com/neerazz/mcp-login-check</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152979">https://www.cve.org/CVERecord?id=CVE-2026-152979</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152979">https://nvd.nist.gov/vuln/detail/CVE-2026-152979</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-152979.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-152979.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
