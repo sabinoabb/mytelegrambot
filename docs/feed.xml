@@ -6,8 +6,84 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Thu, 24 Dec 2026 06:53:13 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 07:59:22 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-35628 - OpenClaw OpenClaw [CVSS 6.3 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-35628</link>
+<guid isPermaLink="false">CVE-2026-35628#poc</guid>
+<pubDate>Thu, 24 Dec 2026 07:59:22 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 6.3 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N</code></p><p>OpenClaw before 2026.3.25 contains a missing rate limiting vulnerability in Telegram webhook authentication that allows attackers to brute-force weak webhook secrets. The vulnerability enables repeated authentication guesses without throttling, permitting attackers to systematically guess webhook secrets through brute-force attacks.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Halimovku/CVE-2026-35628-Demon-Atack">https://github.com/Halimovku/CVE-2026-35628-Demon-Atack</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-35628">https://www.cve.org/CVERecord?id=CVE-2026-35628</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-35628">https://nvd.nist.gov/vuln/detail/CVE-2026-35628</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-35628.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-35628.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159263 - ail-project LacusCore [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159263</link>
+<guid isPermaLink="false">CVE-2026-159263#cvss</guid>
+<pubDate>Thu, 24 Dec 2026 07:59:22 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N</code></p><p>LacusCore, the capture engine used by Lacus and Lookyloo, includes an 'only_global_lookups' setting (enabled by default) that is intended to prevent server-side captures of private or loopback IP addresses. In affected versions the guard that enforces this setting is conditioned on the absence of a user-supplied proxy: the private-IP check is skipped entirely whenever a proxy object is present in the capture request. An unauthenticated remote attacker who can submit a capture job (e.g. via the /submit endpoint) can therefore supply a proxy whose server address resolves to a loopback or private-range host, or supply a proxy object with a 'bypass' entry naming an internal host so that the headless browser connects to it directly. The capture engine then fetches the internal resource on the attacker's behalf and returns the resulting page content, HAR archive, and screenshot through the normal export endpoints. This constitutes a Server-Side Request Forgery that allows anonymous disclosure of services reachable only from the Lookyloo server or its internal network, such as unauthenticated admin interfaces or cloud instance-metadata endpoints. No authentication, special configuration changes, or user interaction are required; the default configuration is sufficient. The vulnerability affects LacusCore prior to 1.28.10 and the dependent Lacus and Lookyloo applications that bundle it.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159263">https://www.cve.org/CVERecord?id=CVE-2026-159263</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159263">https://nvd.nist.gov/vuln/detail/CVE-2026-159263</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-159159 - pb33f libopenapi-validator [CVSS 9.3 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159159</link>
+<guid isPermaLink="false">CVE-2026-159159#cvss+poc</guid>
+<pubDate>Thu, 24 Dec 2026 07:59:22 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability in ValidateHttpRequest path matching because the radix tree lookupRecursive() compares escaped path segments without percent-decoding. Unauthenticated attackers can send percent-encoded paths that validate against public parameterized operations while Go routers dispatch them to handlers requiring authentication.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-159159">https://github.com/googlesky/CVE-2026-159159</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159159">https://www.cve.org/CVERecord?id=CVE-2026-159159</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159159">https://nvd.nist.gov/vuln/detail/CVE-2026-159159</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159159.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159159.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-158826 - flextype flextype [CVSS 5.4 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158826</link>
+<guid isPermaLink="false">CVE-2026-158826#poc</guid>
+<pubDate>Thu, 24 Dec 2026 07:59:22 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 5.4 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N</code></p><p>Flextype CMS through 1.0.0-alpha.3 contains an incorrect authorization vulnerability in the Entries REST API that allows API token holders to access the tokens collection. Attackers can fetch tokens entries to read hashed access tokens, or PATCH another token's hashed_access_token to authenticate as that token, bypassing the Tokens API.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/jennofrie/cve-2026-158826">https://github.com/jennofrie/cve-2026-158826</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158826">https://www.cve.org/CVERecord?id=CVE-2026-158826</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158826">https://nvd.nist.gov/vuln/detail/CVE-2026-158826</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158826.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158826.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-153512 [CVSS 6.1 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-153512</link>
+<guid isPermaLink="false">CVE-2026-153512#poc</guid>
+<pubDate>Thu, 24 Dec 2026 07:59:22 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 6.1 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N</code></p><p>A Cross-Site Scripting (XSS) vulnerability has been discovered in Redactror JS 4 and prior versions in the WYSIWYG editor library. The library fails to sanitize tags, attributes, and event handlers, which allows JavaScript execution within the editor.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/7Ragnarok7/CVE-2026-153512">https://github.com/7Ragnarok7/CVE-2026-153512</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153512">https://www.cve.org/CVERecord?id=CVE-2026-153512</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153512">https://nvd.nist.gov/vuln/detail/CVE-2026-153512</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-153512.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-153512.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-139968 - Six Apart Ltd. Movable Type [CVSS 9.3 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-139968</link>
+<guid isPermaLink="false">CVE-2026-139968#cvss+poc</guid>
+<pubDate>Thu, 24 Dec 2026 07:59:22 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/foxcornlab/movabletype-scanner">https://github.com/foxcornlab/movabletype-scanner</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-139968">https://www.cve.org/CVERecord?id=CVE-2026-139968</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139968">https://nvd.nist.gov/vuln/detail/CVE-2026-139968</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-139968.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-139968.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-107846 - bitcoinjs bitcoinjs-lib [CVSS 9.3 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-107846</link>
+<guid isPermaLink="false">CVE-2026-107846#cvss+poc</guid>
+<pubDate>Thu, 24 Dec 2026 07:59:22 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:L/SC:N/SI:H/SA:H</code></p><p>bitcoinjs-lib is a JavaScript Bitcoin library for Node.js and browsers. From 2.3.0 until 5.2.1, 6.1.8, and 7.0.2, fastMerkleRoot pads odd Merkle-tree levels by hashing the final node with itself but does not report adjacent duplicate hashes. The affected block-root verifier was introduced as Block.checkMerkleRoot() alongside Block.calculateMerkleRoot(), while later versions expose validation through checkTxRoots() and __checkMerkleRoot; these validation paths can accept a recomputed root without checking for mutation. A peer can append duplicate transactions so a different transaction list retains the original Merkle root, block header, proof of work, and block identifier. Consumers that rely on block-root validation, including explorers, exchange indexers, or SPV clients, can process a duplicated transaction twice or blacklist the shared block hash and reject the honest block. This issue is fixed in versions 5.2.1, 6.1.8, and 7.0.2.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/mashdivteam/bitcoinjs-merkle-poc">https://github.com/mashdivteam/bitcoinjs-merkle-poc</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-107846">https://www.cve.org/CVERecord?id=CVE-2026-107846</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107846">https://nvd.nist.gov/vuln/detail/CVE-2026-107846</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-107846.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-107846.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2025-10890 - Google Chrome [CVSS 9.1 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2025-10890</link>
+<guid isPermaLink="false">CVE-2025-10890#cvss+poc</guid>
+<pubDate>Thu, 24 Dec 2026 07:59:22 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Side-channel information leakage in V8 in Google Chrome prior to 140.0.7339.207 allowed a remote attacker to leak cross-origin data via a crafted HTML page. (Chromium security severity: High)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/SpiralBL0CK/CVE-2025-10890-lab">https://github.com/SpiralBL0CK/CVE-2025-10890-lab</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-10890">https://www.cve.org/CVERecord?id=CVE-2025-10890</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-10890">https://nvd.nist.gov/vuln/detail/CVE-2025-10890</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-10890.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-10890.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2017-10951 - Zero Day Initiative Foxit Reader [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2017-10951</link>
+<guid isPermaLink="false">CVE-2017-10951#poc</guid>
+<pubDate>Thu, 24 Dec 2026 07:59:22 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of Foxit Reader 8.3.0.14878. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within app.launchURL method. The issue results from the lack of proper validation of a user-supplied string before using it to execute a system call. An attacker can leverage this vulnerability to execute code under the context of the current process. Was ZDI-CAN-4724.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/SpiralBL0CK/CVE-2017-10951">https://github.com/SpiralBL0CK/CVE-2017-10951</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2017-10951">https://www.cve.org/CVERecord?id=CVE-2017-10951</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2017-10951">https://nvd.nist.gov/vuln/detail/CVE-2017-10951</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2017/CVE-2017-10951.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2017/CVE-2017-10951.json</a></p>]]></description>
+</item>
 <item>
 <title>AGGIORNAMENTO: CVE-2026-67467 - NVIDIA Dynamo [CVSS 9.8 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-67467</link>
@@ -139,14 +215,6 @@
 <pubDate>Thu, 24 Dec 2026 00:45:31 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to evade security requirements by exploiting segment-unaware server base path prefix stripping. Attackers can send requests like /apistatus that compatibilityCandidates() and stripBaseFromPath() validate as a public operation, while the root router dispatches them to authenticated handlers.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159160">https://www.cve.org/CVERecord?id=CVE-2026-159160</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159160">https://nvd.nist.gov/vuln/detail/CVE-2026-159160</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159159 - pb33f libopenapi-validator [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159159</link>
-<guid isPermaLink="false">CVE-2026-159159#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 00:45:31 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability in ValidateHttpRequest path matching because the radix tree lookupRecursive() compares escaped path segments without percent-decoding. Unauthenticated attackers can send percent-encoded paths that validate against public parameterized operations while Go routers dispatch them to handlers requiring authentication.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159159">https://www.cve.org/CVERecord?id=CVE-2026-159159</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159159">https://nvd.nist.gov/vuln/detail/CVE-2026-159159</a></p>]]></description>
 </item>
 <item>
 <title>CVE-2026-159153 - blacklight platypush [CVSS 9.8]</title>
@@ -756,73 +824,6 @@
 <pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>In the Linux kernel, the following vulnerability has been resolved: tracing: Set the trace clock before registering the histogram trigger hist_register_trigger() puts the trigger on the global named_triggers list in cmd_ops-&gt;init(), and only then sets the trace clock: if (data-&gt;cmd_ops-&gt;init) { ret = data-&gt;cmd_ops-&gt;init(data); if (ret &lt; 0) goto out; } if (hist_data-&gt;enable_timestamps) { ret = tracing_set_clock(file-&gt;tr, hist_data-&gt;attrs-&gt;clock); if (ret) { hist_err(tr, HIST_ERR_SET_CLOCK_FAIL, errpos(clock)); goto out; } The clock string is not checked anywhere before that call, so a named trigger using common_timestamp with an unknown clock fails after it has already become findable. event_hist_trigger_parse() then frees it without taking it off the list, and the next lookup by name reads the freed object: ~# cd /sys/kernel/tracing/events/sched/sched_switch ~# echo 'hist:name=foo:keys=common_pid:ts=common_timestamp:clock=bogus' &gt; trigger bash: echo: write error: Invalid argument ~# echo 'hist:name=foo:keys=common_pid' &gt; trigger BUG: KASAN: slab-use-after-free in find_named_trigger+0xac/0xc0 Read of size 8 at addr ffff88800915d760 by task init/1 find_named_trigger+0xac/0xc0 hist_register_trigger+0xc1/0x900 event_hist_trigger_parse+0x3146/0x6af0 event_trigger_write+0xce/0x160 Freed by task 63: kfree+0x154/0x420 trigger_kthread_fn+0xfd/0x160 Set the clock before the trigger is registered, so that nothing which can fail runs after it is published, the way commit 6f86bdeab633 ("tracing: Fix bad hist from corrupting named_triggers list") moved the registration below the rest of the setup. tracing_set_filter_buffering() is reference counted, so the init failure path has to drop the reference that the clock block now takes first.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/AwesomeHyper/CVE-2026-97935">https://github.com/AwesomeHyper/CVE-2026-97935</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-97935">https://www.cve.org/CVERecord?id=CVE-2026-97935</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-97935">https://nvd.nist.gov/vuln/detail/CVE-2026-97935</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-97935.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-97935.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-90329 - Linux Linux [CVSS 8.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-90329</link>
-<guid isPermaLink="false">CVE-2026-90329#poc</guid>
-<pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: HID: synchronize input before cleaning up a failed probe hid_device_io_start() allows reports to run concurrently with probe. If the probe subsequently fails, __hid_device_probe() releases driver resources and clears hdev-&gt;driver without first excluding those report callbacks. For example, a report may enter hidraw_report_event() while the failure path frees the associated hidraw object, leading to a use-after-free when the report takes the object's list lock. Stop input before performing failed-probe cleanup. This reacquires driver_input_lock and waits for any report callback already in progress.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/AwesomeHyper/CVE-2026-90329">https://github.com/AwesomeHyper/CVE-2026-90329</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-90329">https://www.cve.org/CVERecord?id=CVE-2026-90329</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-90329">https://nvd.nist.gov/vuln/detail/CVE-2026-90329</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-90329.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-90329.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-80770 - Linux Linux [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-80770</link>
-<guid isPermaLink="false">CVE-2026-80770#poc</guid>
-<pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>In the Linux kernel, the following vulnerability has been resolved: HID: nintendo: stop device IO before hid_hw_stop on probe failure nintendo_hid_probe() calls hid_device_io_start() before joycon_init() and joycon_leds_create(). If either fails, the error path jumps to err_close which calls hid_hw_close()/hid_hw_stop() without first calling hid_device_io_stop(). hid_hw_stop() does not stop device IO, so hid_input_report() may still run and access driver data that is being torn down, resulting in a use-after-free. Add an err_io_stop label that calls hid_device_io_stop() before hid_hw_close(), and point the two post-io_start error paths at it.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/AwesomeHyper/CVE-2026-80770">https://github.com/AwesomeHyper/CVE-2026-80770</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-80770">https://www.cve.org/CVERecord?id=CVE-2026-80770</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-80770">https://nvd.nist.gov/vuln/detail/CVE-2026-80770</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-80770.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-80770.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-64366 - Linux Linux [CVSS 8.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-64366</link>
-<guid isPermaLink="false">CVE-2026-64366#poc</guid>
-<pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: HID: wacom: fix slab-out-of-bounds write in wacom_wac_queue_insert wacom_wac_queue_insert() calls kfifo_skip() in a loop when the kfifo doesn't have enough space for the incoming report. If the kfifo is empty, kfifo_skip() reads stale data left in the kmalloc'd buffer via __kfifo_peek_n() and interprets it as a record length, advancing fifo-&gt;out by that garbage value. This corrupts the internal kfifo state, causing kfifo_unused() to return a value much larger than the actual buffer size, which bypasses __kfifo_in_r()'s guard: if (len + recsize &gt; kfifo_unused(fifo)) return 0; kfifo_copy_in() then performs an out-of-bounds memcpy, writing up to 3842 bytes past the 256-byte buffer. Add a !kfifo_is_empty() condition to the while loop so kfifo_skip() is never called on an empty fifo, and check the return value of kfifo_in() to reject reports that are too large for the fifo.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/AwesomeHyper/CVE-2026-64366">https://github.com/AwesomeHyper/CVE-2026-64366</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-64366">https://www.cve.org/CVERecord?id=CVE-2026-64366</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-64366">https://nvd.nist.gov/vuln/detail/CVE-2026-64366</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-64366.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-64366.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-158336 - twentyhq twenty [CVSS 9.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158336</link>
-<guid isPermaLink="false">CVE-2026-158336#cvss+poc</guid>
-<pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Twenty before 2.74.0 contains an improper authentication vulnerability in workspace invitation handling that allows unauthenticated attackers to claim pending invitations by registering the invitee's email when email verification is not required. Attackers can obtain the personalInviteToken from signUp, signIn or currentUser responses and redeem it via signUpInWorkspace or password sign-in to join the workspace with the invitation's role.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-158336">https://github.com/googlesky/CVE-2026-158336</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158336">https://www.cve.org/CVERecord?id=CVE-2026-158336</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158336">https://nvd.nist.gov/vuln/detail/CVE-2026-158336</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158336.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158336.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-158251 - Proxmox Server Solutions GmbH libpve-network-api-perl [CVSS 9.4 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158251</link>
-<guid isPermaLink="false">CVE-2026-158251#cvss+poc</guid>
-<pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing inconsistent subnet identifier parsing. Attackers holding the PVESDNAdmin role can create a subnet with shell metacharacters interpolated into ifupdown2 route or SNAT lines, executing commands as root on every cluster node.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-158251">https://github.com/googlesky/CVE-2026-158251</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158251">https://www.cve.org/CVERecord?id=CVE-2026-158251</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158251">https://nvd.nist.gov/vuln/detail/CVE-2026-158251</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158251.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158251.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-157122 - Thinking Software Technology EFence [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157122</link>
-<guid isPermaLink="false">CVE-2026-157122#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowing unauthenticated remote attackers to inject arbitrary SQL commands to read, modify, and delete database contents.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157122">https://www.cve.org/CVERecord?id=CVE-2026-157122</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157122">https://nvd.nist.gov/vuln/detail/CVE-2026-157122</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-157121 - Thinking Software Technology EFence [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157121</link>
-<guid isPermaLink="false">CVE-2026-157121#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowing unauthenticated remote attackers to inject arbitrary SQL commands to read, modify, and delete database contents.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157121">https://www.cve.org/CVERecord?id=CVE-2026-157121</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157121">https://nvd.nist.gov/vuln/detail/CVE-2026-157121</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-151084 [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-151084</link>
-<guid isPermaLink="false">CVE-2026-151084#cvss+poc</guid>
-<pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags. Image::ExifTool reads and writes meta information. GetValue treats a hash value of any tag with a ValueConv as the tags a Composite tag requires, and calls itself on each entry. An entry that is itself a hash is taken as tag information, and its ValueConv string is passed to eval. With the Struct option set, the JSON reader stores a JSON object as such a hash, and the AdjustmentsSettingsStatisticsLightMap tag has a ValueConv. A JPEG can carry the JSON in EXIF tag 0x9999 (XiaomiSettings). SetNewValuesFromFile, which serves exiftool -tagsFromFile and tag redirections, enables Struct by default. An attacker who supplies an image or JSON file can run arbitrary Perl code as the user who copies its tags or reads it with the Struct option.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/al4n4n/achilles-heel">https://github.com/al4n4n/achilles-heel</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-151084">https://www.cve.org/CVERecord?id=CVE-2026-151084</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151084">https://nvd.nist.gov/vuln/detail/CVE-2026-151084</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151084.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-151084.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
