@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Thu, 24 Dec 2026 07:59:22 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 08:55:26 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-159278 - Lookyloo PlaywrightCapture [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159278</link>
+<guid isPermaLink="false">CVE-2026-159278#cvss</guid>
+<pubDate>Thu, 24 Dec 2026 08:55:26 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N</code></p><p>PlaywrightCapture, a browser-based capture library used by Lookyloo, contains an improper access control vulnerability in its route interception logic. The library uses Playwright route handlers to block access to local files (file:// URLs) and local network resources during page capture. However, these route handlers were registered on individual pages via page.route() rather than on the browser context via page.context.route(). When a submitted HTML document opens a new window (e.g., via window.open()), the new window is a separate page that does not inherit the page-level route interception, allowing it to access local files such as /etc/passwd or configuration files containing credentials (e.g., config/generic.json with admin passwords in plain text). The captured content, including the file contents, is recorded in the HAR archive and made available for download by the submitting user via the export endpoint. This affects Lookyloo deployments that accept anonymous document submissions, as the vulnerability requires no authentication to exploit. The same bypass also allows new windows to reach web services on the internal network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159278">https://www.cve.org/CVERecord?id=CVE-2026-159278</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159278">https://nvd.nist.gov/vuln/detail/CVE-2026-159278</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-35628 - OpenClaw OpenClaw [CVSS 6.3 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-35628</link>
@@ -816,14 +824,6 @@
 <pubDate>Wed, 23 Dec 2026 11:38:17 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>DRIMO CMS provides an alternative method of gaining access to the system. The functionality is executed every time a login attempt fails. It takes the form of a hard-coded login and password that always grant access to the system. A remote unauthenticated attacker who obtains or guesses these credentials can log in, take full control of the system and access all data stored on it. Product is in End Of Life phase and will not receive any updates.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-123821">https://www.cve.org/CVERecord?id=CVE-2026-123821</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-123821">https://nvd.nist.gov/vuln/detail/CVE-2026-123821</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-97935 - Linux Linux [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-97935</link>
-<guid isPermaLink="false">CVE-2026-97935#poc</guid>
-<pubDate>Wed, 23 Dec 2026 07:59:04 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>In the Linux kernel, the following vulnerability has been resolved: tracing: Set the trace clock before registering the histogram trigger hist_register_trigger() puts the trigger on the global named_triggers list in cmd_ops-&gt;init(), and only then sets the trace clock: if (data-&gt;cmd_ops-&gt;init) { ret = data-&gt;cmd_ops-&gt;init(data); if (ret &lt; 0) goto out; } if (hist_data-&gt;enable_timestamps) { ret = tracing_set_clock(file-&gt;tr, hist_data-&gt;attrs-&gt;clock); if (ret) { hist_err(tr, HIST_ERR_SET_CLOCK_FAIL, errpos(clock)); goto out; } The clock string is not checked anywhere before that call, so a named trigger using common_timestamp with an unknown clock fails after it has already become findable. event_hist_trigger_parse() then frees it without taking it off the list, and the next lookup by name reads the freed object: ~# cd /sys/kernel/tracing/events/sched/sched_switch ~# echo 'hist:name=foo:keys=common_pid:ts=common_timestamp:clock=bogus' &gt; trigger bash: echo: write error: Invalid argument ~# echo 'hist:name=foo:keys=common_pid' &gt; trigger BUG: KASAN: slab-use-after-free in find_named_trigger+0xac/0xc0 Read of size 8 at addr ffff88800915d760 by task init/1 find_named_trigger+0xac/0xc0 hist_register_trigger+0xc1/0x900 event_hist_trigger_parse+0x3146/0x6af0 event_trigger_write+0xce/0x160 Freed by task 63: kfree+0x154/0x420 trigger_kthread_fn+0xfd/0x160 Set the clock before the trigger is registered, so that nothing which can fail runs after it is published, the way commit 6f86bdeab633 ("tracing: Fix bad hist from corrupting named_triggers list") moved the registration below the rest of the setup. tracing_set_filter_buffering() is reference counted, so the init failure path has to drop the reference that the clock block now takes first.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/AwesomeHyper/CVE-2026-97935">https://github.com/AwesomeHyper/CVE-2026-97935</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-97935">https://www.cve.org/CVERecord?id=CVE-2026-97935</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-97935">https://nvd.nist.gov/vuln/detail/CVE-2026-97935</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-97935.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-97935.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
