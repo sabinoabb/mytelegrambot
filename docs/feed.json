@@ -1,12 +1,630 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-24T13:54:00Z",
+ "generato": "2026-12-24T14:44:05Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-82104",
+   "primo_inserimento": "2026-12-24T14:44:05Z",
+   "storico": [
+    {
+     "data": "2026-12-24T14:44:05Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-24T14:44:05Z",
+   "pubblicata": "2026-10-30T08:01:55.034Z",
+   "descrizione": "In Teltonika Networks RUTOS devices running versions from 7.22 through 7.24.2 and TSWOS devices running versions 1.9 through 1.10, a vulnerability exists whereby an unauthenticated user can directly call LUA functions, bypassing validations that might be called under normal API requests. Due to those requests not following proper flows, this could lead to OS command execution. This issue affects RUT: from 7.22 through 7.24.2; RUTX: from 7.22 through 7.24.2; RUTM: from 7.22 through 7.24.2; RUTC: from 7.22 through 7.24.2; ATRM: from 7.22 through 7.24.2; TAP: from 7.22 through 7.24.2; CAP: from 7.22 through 7.24.2; OXA: from 7.22 through 7.24.2; DAP: from 7.22 through 7.24.2; TRB: from 7.22 through 7.24.2; OTD: from 7.22 through 7.24.2; EBG: from 7.22 through 7.24.2; SWM: from 1.9 through 1.10; TSW: from 1.9 through 1.10.",
+   "titolo_cna": "API permission bypass via logic bug",
+   "assigner": "tlt_net",
+   "vendor": "Teltonika Networks",
+   "prodotto": "RUT",
+   "cvss": {
+    "punteggio": 9.4,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/Christbowel/CVE-2026-82104-POC",
+     "descrizione": "PoC for CVE-2026-82104: Teltonika RUTOS /api/bulk pre-auth command execution",
+     "stelle": 1
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-82104",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-82104",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-82104.json"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.4 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-82104#cvss+poc",
+   "titolo": "CVE-2026-82104 - Teltonika Networks RUT [CVSS 9.4 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-159443",
+   "primo_inserimento": "2026-12-24T14:44:05Z",
+   "storico": [
+    {
+     "data": "2026-12-24T14:44:05Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-24T14:44:05Z",
+   "pubblicata": "2026-12-24T14:11:10.377Z",
+   "descrizione": "facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. Attackers can use the default account key with addserial and update_from_client to read password hashes and SSH private keys via buildconf.php and activate unapproved servers.",
+   "titolo_cna": "facileManager before 6.0.11 Unauthenticated SQL Injection via admin-servers.php",
+   "cwe": [
+    "CWE-89"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "facileManager",
+   "prodotto": "facileManager",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-159443",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-159443"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-159443#cvss",
+   "titolo": "CVE-2026-159443 - facileManager facileManager [CVSS 10.0]"
+  },
+  {
+   "cve": "CVE-2026-159426",
+   "primo_inserimento": "2026-12-24T14:44:05Z",
+   "storico": [
+    {
+     "data": "2026-12-24T14:44:05Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-24T14:44:05Z",
+   "pubblicata": "2026-12-24T14:11:30.059Z",
+   "descrizione": "Certimate through 0.4.42 contains a key exchange without entity authentication vulnerability that allows network attackers to impersonate SSH targets because the internal/tools/ssh client uses ssh.InsecureIgnoreHostKey() and defaults host key checking to none. Man-in-the-middle attackers between Certimate and a deployment target can capture configured SSH passwords, receive deployed certificate private keys, and run or alter deployment commands.",
+   "titolo_cna": "Certimate through 0.4.42 Missing SSH Host Key Verification in SSH Deployer",
+   "cwe": [
+    "CWE-322"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "certimate-go",
+   "prodotto": "certimate",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-159426",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-159426"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.1 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-159426#cvss",
+   "titolo": "CVE-2026-159426 - certimate-go certimate [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-159425",
+   "primo_inserimento": "2026-12-24T14:44:05Z",
+   "storico": [
+    {
+     "data": "2026-12-24T14:44:05Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-24T14:44:05Z",
+   "pubblicata": "2026-12-24T14:11:31.226Z",
+   "descrizione": "Certimate before 0.4.41 contains an improper certificate validation vulnerability in bizUploadNodeExecutor.Execute() that disables TLS verification when Upload workflow nodes download certificates and private keys from URLs. Man-in-the-middle attackers can present any certificate to read downloaded private keys or substitute attacker-chosen certificates and keys that Certimate stores and deploys.",
+   "titolo_cna": "Certimate before 0.4.41 Improper Certificate Validation in Upload Node URL Download",
+   "cwe": [
+    "CWE-295"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "certimate-go",
+   "prodotto": "certimate",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-159425",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-159425"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.1 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-159425#cvss",
+   "titolo": "CVE-2026-159425 - certimate-go certimate [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-159421",
+   "primo_inserimento": "2026-12-24T14:44:05Z",
+   "storico": [
+    {
+     "data": "2026-12-24T14:44:05Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-24T14:44:05Z",
+   "pubblicata": "2026-12-24T14:11:35.749Z",
+   "descrizione": "Convex Auth 0.0.25 before 0.0.98 contains an improper restriction of excessive authentication attempts in verifyCodeAndSignInImpl() and verifyCodeOnly() that allows unauthenticated attackers to bypass sign-in rate limits. Attackers can submit sign-in requests carrying only a code param to brute-force short OTP, email verification, or password reset codes and sign in as the matched user.",
+   "titolo_cna": "Convex Auth 0.0.25 before 0.0.98 Account Takeover via Verification Code Brute Force",
+   "cwe": [
+    "CWE-307"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "convex",
+   "prodotto": "convex-auth",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-159421",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-159421"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.1 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-159421#cvss",
+   "titolo": "CVE-2026-159421 - convex convex-auth [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-159420",
+   "primo_inserimento": "2026-12-24T14:44:05Z",
+   "storico": [
+    {
+     "data": "2026-12-24T14:44:05Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-24T14:44:05Z",
+   "pubblicata": "2026-12-24T14:11:36.930Z",
+   "descrizione": "Convex Auth before 0.0.100 contains an improper restriction of excessive authentication attempts in verifyCodeAndSignInImpl() that keys failed-attempt limits on the client-supplied email param. Unauthenticated attackers can submit trimmed or case-varied email variants, each with separate counters, to brute-force emailed verify or reset codes and sign in as the user.",
+   "titolo_cna": "Convex Auth before 0.0.100 Sign-in Rate Limit Bypass via Password Email Codes",
+   "cwe": [
+    "CWE-307"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "convex",
+   "prodotto": "convex-auth",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-159420",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-159420"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.1 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-159420#cvss",
+   "titolo": "CVE-2026-159420 - convex convex-auth [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-159417",
+   "primo_inserimento": "2026-12-24T14:44:05Z",
+   "storico": [
+    {
+     "data": "2026-12-24T14:44:05Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-24T14:44:05Z",
+   "pubblicata": "2026-12-24T14:11:40.467Z",
+   "descrizione": "Convex Auth before 0.0.99 contains an improper authentication vulnerability in createVerificationCodeImpl() that lets unauthenticated attackers take over accounts by supplying an email parameter to phone providers. Attackers can submit a victim's email alongside their own phone number to sign in as the victim, or mark arbitrary phone numbers as verified on their own account.",
+   "titolo_cna": "Convex Auth before 0.0.99 Account Takeover via Phone Sign-in Provider",
+   "cwe": [
+    "CWE-287"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "convex",
+   "prodotto": "convex-auth",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-159417",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-159417"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.3 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-159417#cvss",
+   "titolo": "CVE-2026-159417 - convex convex-auth [CVSS 9.3]"
+  },
+  {
+   "cve": "CVE-2026-155421",
+   "primo_inserimento": "2026-12-24T14:44:05Z",
+   "storico": [
+    {
+     "data": "2026-12-24T14:44:05Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-24T14:44:05Z",
+   "pubblicata": "2026-12-21T10:10:27.700Z",
+   "descrizione": "The AXWIO64.sys developed by Axiomtek has an Exposed IOCTL with Insufficient Access Control vulnerability. Authenticated local attackers can read and write arbitrary physical memory and I/O ports through the driver to read or modify kernel memory, escalate privileges, or cause a system crash.",
+   "titolo_cna": "Axiomtek｜AXWIO64.sys - Exposed IOCTL with Insufficient Access Control",
+   "cwe": [
+    "CWE-782"
+   ],
+   "assigner": "twcert",
+   "vendor": "Axiomtek",
+   "prodotto": "AXWIO64.sys",
+   "cvss": {
+    "punteggio": 8.5,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/TheMalwareGuardian/CVE-2026-155421",
+     "descrizione": "CVE-2026-155421 - Axiomtek AXWIO64.sys. Unvalidated IOCTLs hand any local user arbitrary physical memory + port I/O, i.e. kernel R/W. Reverse Engineer write-up + BYOVD PoC: DSE bypass and SYSTEM token theft.",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155421",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155421",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155421.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-155421#poc",
+   "titolo": "CVE-2026-155421 - Axiomtek AXWIO64.sys [CVSS 8.5 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-154740",
+   "primo_inserimento": "2026-12-24T14:44:05Z",
+   "storico": [
+    {
+     "data": "2026-12-24T14:44:05Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-24T14:44:05Z",
+   "pubblicata": "2026-12-17T01:25:06.213Z",
+   "descrizione": "SQLite through 3.55.0 built with FTS5 contains a heap buffer overflow vulnerability in fts5MergePrefixLists() that allows attackers to write past buffer bounds by supplying crafted FTS5 indexes. Attackers can provide a malicious database file or execute SQL building a malformed index, then trigger a prefix MATCH query to achieve code execution in the host process.",
+   "titolo_cna": "SQLite through 3.55.0 Heap Buffer Overflow via FTS5 fts5MergePrefixLists()",
+   "cwe": [
+    "CWE-122"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "SQLite",
+   "prodotto": "SQLite",
+   "cvss": {
+    "punteggio": 8.5,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/3j27/sqlite2shell",
+     "descrizione": "Independent reproduction of CVE-2026-154740 SQLite FTS5 prefix-merge heap overflow, demonstrating shell command execution (<=3.55.0; ASLR/PIE disabled)",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-154740",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-154740",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154740.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-154740#poc",
+   "titolo": "CVE-2026-154740 - SQLite SQLite [CVSS 8.5 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-142621",
+   "primo_inserimento": "2026-12-22T21:29:11Z",
+   "storico": [
+    {
+     "data": "2026-12-22T21:29:11Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    },
+    {
+     "data": "2026-12-24T14:44:05Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "aggiornamento",
+   "aggiornato": "2026-12-24T14:44:05Z",
+   "pubblicata": "2026-12-22T20:33:01.325Z",
+   "descrizione": "A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewer role, or an anonymous visitor where anonymous access with the Viewer role is enabled, could submit a crafted SQL expression using a recursive common table expression in a grouped query, which could crash the Grafana server and could be used to execute arbitrary code as the Grafana process. SQL expressions are enabled by default from Grafana 13.1.0. Earlier affected versions are vulnerable only when the sqlExpressions feature toggle is enabled. Disabling the sqlExpressions feature toggle prevents the issue.",
+   "titolo_cna": "RCE in SQL Expressions via Memory Corruption",
+   "cwe": [
+    "CWE-362"
+   ],
+   "assigner": "GRAFANA",
+   "vendor": "Grafana",
+   "prodotto": "Grafana OSS",
+   "cvss": {
+    "punteggio": 9.2,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-142621",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-142621",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-142621.json"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.2 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-142621#cvss+poc",
+   "titolo": "AGGIORNAMENTO: CVE-2026-142621 - Grafana Grafana OSS [CVSS 9.2 | PoC]",
+   "poc": [
+    {
+     "url": "https://github.com/Christbowel/CVE-2026-142621-POC",
+     "descrizione": "CVE-2026-142621: critical Grafana SQL expressions memory corruption PoC (CVSS 9.2, Viewer reachable)",
+     "stelle": 1
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-128955",
+   "primo_inserimento": "2026-12-24T14:44:05Z",
+   "storico": [
+    {
+     "data": "2026-12-24T14:44:05Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-24T14:44:05Z",
+   "pubblicata": "2026-12-24T14:03:39.752Z",
+   "descrizione": "Dell System Update, versions prior to 2.3.0.2, contains a Stack-based Buffer Overflow vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability to execute arbitrary code.",
+   "cwe": [
+    "CWE-121"
+   ],
+   "assigner": "dell",
+   "vendor": "Dell",
+   "prodotto": "System Update",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-128955",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128955"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-128955#cvss",
+   "titolo": "CVE-2026-128955 - Dell System Update [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-128953",
+   "primo_inserimento": "2026-12-24T14:44:05Z",
+   "storico": [
+    {
+     "data": "2026-12-24T14:44:05Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-24T14:44:05Z",
+   "pubblicata": "2026-12-24T14:07:26.023Z",
+   "descrizione": "Dell System Update, versions prior to 2.3.0.2, contains an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability to read, modify and delete arbitrary files.",
+   "cwe": [
+    "CWE-22"
+   ],
+   "assigner": "dell",
+   "vendor": "Dell",
+   "prodotto": "System Update",
+   "cvss": {
+    "punteggio": 9.0,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-128953",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128953"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-128953#cvss",
+   "titolo": "CVE-2026-128953 - Dell System Update [CVSS 9.0]"
+  },
+  {
+   "cve": "CVE-2026-126983",
+   "primo_inserimento": "2026-12-24T14:44:05Z",
+   "storico": [
+    {
+     "data": "2026-12-24T14:44:05Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-24T14:44:05Z",
+   "pubblicata": "2026-12-11T11:55:08.892Z",
+   "descrizione": "A **nonce reuse** flaw has been found in the smb2_signing_calc_signature() function in libcli/smb/smb2_signing.c of SMB3 signing in the **Samba** package. AES-128-GMAC builds its signature nonce from the SMB message id. Those ids are unique on one connection and start again when the session is bound to another connection, while the binding exchange stays on the existing session's signing key. The server also signs the error reply to a session-setup request that carries an invalid signature, using the signing key of the session named in the request and the message id from that request. A network attacker or user who can intercept the traffic can collect two signatures under the same key and nonce, then forge signed requests and responses for that session. The attacker can read the files available to that user, which discloses those files, and can change them.",
+   "titolo_cna": "Samba: smb3_11 aes-128-gmac signing reuses nonces on session binds (multichannel), revealing the ghash key and allowing forged signatures on all channels of the session",
+   "cwe": [
+    "CWE-323"
+   ],
+   "assigner": "redhat",
+   "vendor": "Samba",
+   "prodotto": "Samba",
+   "cvss": {
+    "punteggio": 7.4,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/hasan-Adibara/CVE-2026-126983-SAMBA",
+     "descrizione": "Technical analysis of CVE-2026-126983 — AES-128-GMAC SMB3 signing nonce reuse in Samba (signature forgery via session binds and signed SESSION_SETUP error responses)",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-126983",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-126983",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-126983.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-126983#poc",
+   "titolo": "CVE-2026-126983 - Samba Samba [CVSS 7.4 | PoC]"
+  },
+  {
+   "cve": "CVE-2020-37295",
+   "primo_inserimento": "2026-12-24T14:44:05Z",
+   "storico": [
+    {
+     "data": "2026-12-24T14:44:05Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-24T14:44:05Z",
+   "pubblicata": "2026-12-24T14:11:43.684Z",
+   "descrizione": "node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function in git.js that concatenates the files argument into a git add command. Attackers who control the value passed to add() can inject shell metacharacters such as semicolons to execute operating system commands with Node.js process privileges.",
+   "titolo_cna": "node-git-lib through 1.6.0 OS Command Injection via add() files Argument",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "joeyism",
+   "prodotto": "node-git-lib",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2020-37295",
+    "https://nvd.nist.gov/vuln/detail/CVE-2020-37295"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2020-37295#cvss",
+   "titolo": "CVE-2020-37295 - joeyism node-git-lib [CVSS 9.8]"
+  },
   {
    "cve": "CVE-2026-155576",
    "primo_inserimento": "2026-12-24T13:54:00Z",
@@ -5756,47 +6374,6 @@
    ],
    "guid": "CVE-2026-146670#cvss",
    "titolo": "CVE-2026-146670 - Evidian Web Access Manager [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-142621",
-   "primo_inserimento": "2026-12-22T21:29:11Z",
-   "storico": [
-    {
-     "data": "2026-12-22T21:29:11Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-22T21:29:11Z",
-   "pubblicata": "2026-12-22T20:33:01.325Z",
-   "descrizione": "A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewer role, or an anonymous visitor where anonymous access with the Viewer role is enabled, could submit a crafted SQL expression using a recursive common table expression in a grouped query, which could crash the Grafana server and could be used to execute arbitrary code as the Grafana process. SQL expressions are enabled by default from Grafana 13.1.0. Earlier affected versions are vulnerable only when the sqlExpressions feature toggle is enabled. Disabling the sqlExpressions feature toggle prevents the issue.",
-   "titolo_cna": "RCE in SQL Expressions via Memory Corruption",
-   "cwe": [
-    "CWE-362"
-   ],
-   "assigner": "GRAFANA",
-   "vendor": "Grafana",
-   "prodotto": "Grafana OSS",
-   "cvss": {
-    "punteggio": 9.2,
-    "versione": "4.0",
-    "vettore": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-142621",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-142621"
-   ],
-   "motivi": [
-    "CVSS 4.0 9.2 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-142621#cvss",
-   "titolo": "CVE-2026-142621 - Grafana Grafana OSS [CVSS 9.2]"
   },
   {
    "cve": "CVE-2026-115422",
@@ -21418,581 +21995,6 @@
    ],
    "guid": "CVE-2026-3012#poc",
    "titolo": "CVE-2026-3012 - Red Hat Red Hat Enterprise Linux 10 [CVSS 8.0 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-2340",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova PoC"
-    }
-   ],
-   "criteri": [
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-05-27T12:09:32.601Z",
-   "descrizione": "A flaw was found in Samba’s vfs_worm module. The module is intended to provide write-once, read-many (WORM) protections by preventing modification of files after a configurable grace period. Due to insufficient validation during rename operations, an authenticated user with write access to a share could overwrite a protected file by renaming a newly created file over the existing WORM-protected file.",
-   "titolo_cna": "Samba: vfs_worm does not block directory modification",
-   "cwe": [
-    "CWE-280"
-   ],
-   "assigner": "redhat",
-   "vendor": "Red Hat",
-   "prodotto": "Red Hat Enterprise Linux 10",
-   "cvss": {
-    "punteggio": 6.5,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
-    "severity": "MEDIUM",
-    "fonte": "CNA"
-   },
-   "poc": [
-    {
-     "url": "https://github.com/sweetpotatohack/CVE-2026-2340",
-     "descrizione": "CVE-2026-2340 — Samba vfs_worm: overwrite WORM-protected file via rename. Docker lab (Samba 4.24.2) and verified PoC.",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-2340",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-2340",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-2340.json"
-   ],
-   "motivi": [
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-2340#poc",
-   "titolo": "CVE-2026-2340 - Red Hat Red Hat Enterprise Linux 10 [CVSS 6.5 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-1933",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova PoC"
-    }
-   ],
-   "criteri": [
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-05-27T12:28:44.600Z",
-   "descrizione": "A flaw was found in Samba’s handling of NTFS-style reparse points on shares configured with read only = yes. Due to missing SMB-layer access checks, authenticated users with underlying filesystem write permissions may create or delete reparse point metadata through SMB operations even on read-only exports. This could allow modification of SMB-visible file behavior, including converting files into symbolic links or other reparse point types.",
-   "titolo_cna": "Samba: missing access check on reparse point operations",
-   "cwe": [
-    "CWE-284"
-   ],
-   "assigner": "redhat",
-   "vendor": "Red Hat",
-   "prodotto": "Red Hat Enterprise Linux 10",
-   "cvss": {
-    "punteggio": 7.1,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:H",
-    "severity": "HIGH",
-    "fonte": "CNA"
-   },
-   "poc": [
-    {
-     "url": "https://github.com/sweetpotatohack/CVE-2026-1933",
-     "descrizione": "CVE-2026-1933 — Samba: set/delete reparse points on read-only shares via SMB2 FSCTL. Docker lab (Samba 4.24.2) and verified PoC.",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-1933",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-1933",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-1933.json"
-   ],
-   "motivi": [
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-1933#poc",
-   "titolo": "CVE-2026-1933 - Red Hat Red Hat Enterprise Linux 10 [CVSS 7.1 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-19230",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova PoC"
-    }
-   ],
-   "criteri": [
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-08-07T18:15:09.140Z",
-   "descrizione": "A vulnerability was identified in SourceCodester Photo Share Website 1.0. This affects an unknown part of the file /social/ajax.php?action=save_upload of the component Comment Input Box. The manipulation of the argument content leads to cross site scripting. The attack may be initiated remotely. The exploit is publicly available and might be used.",
-   "titolo_cna": "SourceCodester Photo Share Website Comment Input Box ajax.php save_upload cross site scripting",
-   "cwe": [
-    "CWE-79",
-    "CWE-94"
-   ],
-   "assigner": "VulDB",
-   "vendor": "SourceCodester",
-   "prodotto": "Photo Share Website",
-   "cvss": {
-    "punteggio": 5.1,
-    "versione": "4.0",
-    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P",
-    "severity": "MEDIUM",
-    "fonte": "CNA"
-   },
-   "poc": [
-    {
-     "url": "https://github.com/Andyov0/cve",
-     "descrizione": "Published vulnerability reports: CVE-2026-19230 (stored XSS), CVE-2026-19231 (SQLi), CVE-2026-90856 (auth bypass)",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-19230",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-19230",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-19230.json"
-   ],
-   "motivi": [
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-19230#poc",
-   "titolo": "CVE-2026-19230 - SourceCodester Photo Share Website [CVSS 5.1 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-18147",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova PoC"
-    }
-   ],
-   "criteri": [
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-09-09T16:39:18.993Z",
-   "descrizione": "A flaw was found in FreeIPA. An unauthenticated remote attacker could exploit a DOM Cross-Site Scripting (XSS) vulnerability in the FreeIPA/IdM Web UI password reset page. By enticing a victim to click a specially crafted link and complete a password reset, the attacker could inject and execute arbitrary JavaScript code. This allows the attacker to perform actions within the victim's authenticated session, potentially leading to full administrative control if an IdM administrator is targeted.",
-   "titolo_cna": "Freeipa: ipa: freeipa/idm: cross-site scripting vulnerability allows arbitrary code execution via crafted url",
-   "cwe": [
-    "CWE-79"
-   ],
-   "assigner": "redhat",
-   "vendor": "Red Hat",
-   "prodotto": "Red Hat Enterprise Linux 10",
-   "cvss": {
-    "punteggio": 8.1,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
-    "severity": "HIGH",
-    "fonte": "CNA"
-   },
-   "poc": [
-    {
-     "url": "https://github.com/sweetpotatohack/CVE-2026-18147",
-     "descrizione": "CVE-2026-18147 — FreeIPA Web UI DOM XSS on the password reset page (unescaped url parameter in redirect). Docker lab (FreeIPA 4.13.1) and browser-verified PoC.",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-18147",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-18147",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-18147.json"
-   ],
-   "motivi": [
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-18147#poc",
-   "titolo": "CVE-2026-18147 - Red Hat Red Hat Enterprise Linux 10 [CVSS 8.1 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-18088",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-18T23:49:43.417Z",
-   "descrizione": "IBM Financial Transaction Manager (FTM) 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 - 4.0.11.2 could allow a remote attacker to obtain sensitive information and perform unauthorized actions due to cross-site scripting.",
-   "titolo_cna": "IBM Financial Transaction Manager (FTM) Cross-Site Scripting",
-   "cwe": [
-    "CWE-79"
-   ],
-   "assigner": "ibm",
-   "vendor": "IBM",
-   "prodotto": "Financial Transaction Manager",
-   "cvss": {
-    "punteggio": 9.3,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-18088",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-18088"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.3 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-18088#cvss",
-   "titolo": "CVE-2026-18088 - IBM Financial Transaction Manager [CVSS 9.3]"
-  },
-  {
-   "cve": "CVE-2026-155920",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-18T21:02:20.490Z",
-   "descrizione": "llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Attackers can send a GRAPH_COMPUTE request to ggml-rpc-server with a Q8_0 tensor whose nb[0] is 0 feeding a GGML_OP_DUP node to read and write server process memory.",
-   "titolo_cna": "llama.cpp b12658 through b13467 Out-of-Bounds Read/Write via ggml-rpc Zero-Stride Tensor",
-   "cwe": [
-    "CWE-1284"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "ggml-org",
-   "prodotto": "llama.cpp",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-155920",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-155920"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-155920#cvss",
-   "titolo": "CVE-2026-155920 - ggml-org llama.cpp [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-155919",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-18T21:02:21.682Z",
-   "descrizione": "Lightpanda Browser 1.0.2 before 1.0.10 contains an integer overflow vulnerability in the WebCodecs AudioData constructor that allows attackers to bypass buffer length checks via wrapped size calculations. Attackers can serve a crafted page passing numberOfFrames and numberOfChannels of 2^31, then call AudioData.copyTo() with a large planeIndex to trigger an out-of-bounds read that crashes the shared browser process in CDP mode.",
-   "titolo_cna": "Lightpanda Browser 1.0.2 before 1.0.10 Integer Overflow DoS via WebCodecs AudioData",
-   "cwe": [
-    "CWE-190"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "lightpanda-io",
-   "prodotto": "browser",
-   "cvss": {
-    "punteggio": 7.1,
-    "versione": "4.0",
-    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
-    "severity": "HIGH",
-    "fonte": "CNA"
-   },
-   "poc": [
-    {
-     "url": "https://github.com/Teycir/lightpanda-cve",
-     "descrizione": "LP-AUDIO-01: WebCodecs AudioData integer overflow -> OOB read -> remote DoS in Lightpanda (CVE-2026-155919). Repro, deterministic fault model, patch, regression test. Coordinated disclosure via VulnCheck CNA. Fix upstream PR #5149, verified on 1.0.10-rc1.",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-155919",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-155919",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155919.json"
-   ],
-   "motivi": [
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-155919#poc",
-   "titolo": "CVE-2026-155919 - lightpanda-io browser [CVSS 7.1 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-155912",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-18T21:02:29.869Z",
-   "descrizione": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell metacharacters into the name JSON parameter of the update action, which is passed unescaped to a wget exec call, to execute commands as root.",
-   "titolo_cna": "LinkPi ENC1 builds 20260731 through 20260930 Unauthenticated OS Command Injection via upgrade.php",
-   "cwe": [
-    "CWE-78"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "LinkPi",
-   "prodotto": "ENC1",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-155912",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-155912"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-155912#cvss",
-   "titolo": "CVE-2026-155912 - LinkPi ENC1 [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-155911",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-18T21:02:31.010Z",
-   "descrizione": "LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arbitrary Link\\Ctx class methods via the JSON url parameter. Attackers can call Root::delResFile with a crafted data parameter that is concatenated into an exec() call to execute shell commands as root.",
-   "titolo_cna": "LinkPi ENC1 builds 20231130 through 20260930 Unauthenticated RCE via /link/relay.php",
-   "cwe": [
-    "CWE-306"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "LinkPi",
-   "prodotto": "ENC1",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-155911",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-155911"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-155911#cvss",
-   "titolo": "CVE-2026-155911 - LinkPi ENC1 [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-155908",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss",
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-18T21:02:34.337Z",
-   "descrizione": "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator access when AGENTA_AUTH_KEY is unset or left as 'replace-me'. Attackers can send 'Authorization: Access replace-me' to /api/admin/ routes to reset passwords, create accounts and API keys, transfer organization ownership, and forge Secret tokens for any user.",
-   "titolo_cna": "Agenta before 0.133.2 Default Credentials via AGENTA_AUTH_KEY replace-me Fallback",
-   "cwe": [
-    "CWE-1392"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "Agenta-AI",
-   "prodotto": "agenta",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "poc": [
-    {
-     "url": "https://github.com/googlesky/CVE-2026-155908",
-     "descrizione": "Agenta default credentials (CVE-2026-155908, CRITICAL): 'replace-me' placeholder grants admin access. Differential: vuln grants, fixed rejects. Includes lab, PoC, exploit.",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-155908",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-155908",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155908.json"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)",
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-155908#cvss+poc",
-   "titolo": "CVE-2026-155908 - Agenta-AI agenta [CVSS 9.8 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-155756",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-19T01:44:30.774Z",
-   "descrizione": "A condition in the R1Soft Server Backup and Continuity Backup Manager agent authentication process involving predictable pseudorandom values may allow an unauthenticated remote party to authenticate as a trusted Backup Manager. Successful authentication may allow commands to be executed with the privileges of the affected agent. Partners with publicly exposed clients can mitigate exposure by restricting inbound access to TCP port 1167 to trusted management networks only. This issue is addressed in R1Soft Server Backup version 6.18.8.275 and Continuity Backup Agent versions 6.18.8.275 (Linux) and 6.18.8.274 (Windows).",
-   "cwe": [
-    "CWE-337"
-   ],
-   "assigner": "ConnectWise",
-   "vendor": "ConnectWise",
-   "prodotto": "R1Soft Server Backup Manager; Continuity Backup",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-155756",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-155756"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-155756#cvss",
-   "titolo": "CVE-2026-155756 - ConnectWise R1Soft Server Backup Manager; Continuity Backup [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-155716",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-18T21:28:03.322Z",
-   "descrizione": "A vulnerability in HPE Integrated Lights-Out 7 (iLO 7) Firmware Update Manager (FUM) may allow an authenticated privileged user to cause memory corruption, potentially leading to arbitrary code execution or denial of service through a specially crafted firmware package.",
-   "assigner": "hpe",
-   "vendor": "Hewlett Packard Enterprise (HPE)",
-   "prodotto": "HPE Integrated Lights-Out 7 (iLO 7)",
-   "cvss": {
-    "punteggio": 9.1,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-155716",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-155716"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.1 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-155716#cvss",
-   "titolo": "CVE-2026-155716 - Hewlett Packard Enterprise (HPE) HPE Integrated Lights-Out 7 (iLO 7) [CVSS 9.1]"
-  },
-  {
-   "cve": "CVE-2026-155706",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T10:56:34Z",
-   "pubblicata": "2026-12-18T20:25:25.536Z",
-   "descrizione": "A security vulnerability in HPE Integrated Lights-Out 7, Lights-Out 6, and Lights-Out 5, IPMI-over-LAN under certain conditions may provide unauthenticated access to authentication-related information.",
-   "assigner": "hpe",
-   "vendor": "Hewlett Packard Enterprise (HPE)",
-   "prodotto": "HPE Integrated Lights-Out",
-   "cvss": {
-    "punteggio": 9.2,
-    "versione": "4.0",
-    "vettore": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-155706",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-155706"
-   ],
-   "motivi": [
-    "CVSS 4.0 9.2 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-155706#cvss",
-   "titolo": "CVE-2026-155706 - Hewlett Packard Enterprise (HPE) HPE Integrated Lights-Out [CVSS 9.2]"
   }
  ]
 }

@@ -6,8 +6,122 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Thu, 24 Dec 2026 13:54:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 14:44:05 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-82104 - Teltonika Networks RUT [CVSS 9.4 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-82104</link>
+<guid isPermaLink="false">CVE-2026-82104#cvss+poc</guid>
+<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>In Teltonika Networks RUTOS devices running versions from 7.22 through 7.24.2 and TSWOS devices running versions 1.9 through 1.10, a vulnerability exists whereby an unauthenticated user can directly call LUA functions, bypassing validations that might be called under normal API requests. Due to those requests not following proper flows, this could lead to OS command execution. This issue affects RUT: from 7.22 through 7.24.2; RUTX: from 7.22 through 7.24.2; RUTM: from 7.22 through 7.24.2; RUTC: from 7.22 through 7.24.2; ATRM: from 7.22 through 7.24.2; TAP: from 7.22 through 7.24.2; CAP: from 7.22 through 7.24.2; OXA: from 7.22 through 7.24.2; DAP: from 7.22 through 7.24.2; TRB: from 7.22 through 7.24.2; OTD: from 7.22 through 7.24.2; EBG: from 7.22 through 7.24.2; SWM: from 1.9 through 1.10; TSW: from 1.9 through 1.10.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Christbowel/CVE-2026-82104-POC">https://github.com/Christbowel/CVE-2026-82104-POC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-82104">https://www.cve.org/CVERecord?id=CVE-2026-82104</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-82104">https://nvd.nist.gov/vuln/detail/CVE-2026-82104</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-82104.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-82104.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159443 - facileManager facileManager [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159443</link>
+<guid isPermaLink="false">CVE-2026-159443#cvss</guid>
+<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. Attackers can use the default account key with addserial and update_from_client to read password hashes and SSH private keys via buildconf.php and activate unapproved servers.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159443">https://www.cve.org/CVERecord?id=CVE-2026-159443</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159443">https://nvd.nist.gov/vuln/detail/CVE-2026-159443</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159426 - certimate-go certimate [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159426</link>
+<guid isPermaLink="false">CVE-2026-159426#cvss</guid>
+<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Certimate through 0.4.42 contains a key exchange without entity authentication vulnerability that allows network attackers to impersonate SSH targets because the internal/tools/ssh client uses ssh.InsecureIgnoreHostKey() and defaults host key checking to none. Man-in-the-middle attackers between Certimate and a deployment target can capture configured SSH passwords, receive deployed certificate private keys, and run or alter deployment commands.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159426">https://www.cve.org/CVERecord?id=CVE-2026-159426</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159426">https://nvd.nist.gov/vuln/detail/CVE-2026-159426</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159425 - certimate-go certimate [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159425</link>
+<guid isPermaLink="false">CVE-2026-159425#cvss</guid>
+<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Certimate before 0.4.41 contains an improper certificate validation vulnerability in bizUploadNodeExecutor.Execute() that disables TLS verification when Upload workflow nodes download certificates and private keys from URLs. Man-in-the-middle attackers can present any certificate to read downloaded private keys or substitute attacker-chosen certificates and keys that Certimate stores and deploys.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159425">https://www.cve.org/CVERecord?id=CVE-2026-159425</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159425">https://nvd.nist.gov/vuln/detail/CVE-2026-159425</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159421 - convex convex-auth [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159421</link>
+<guid isPermaLink="false">CVE-2026-159421#cvss</guid>
+<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Convex Auth 0.0.25 before 0.0.98 contains an improper restriction of excessive authentication attempts in verifyCodeAndSignInImpl() and verifyCodeOnly() that allows unauthenticated attackers to bypass sign-in rate limits. Attackers can submit sign-in requests carrying only a code param to brute-force short OTP, email verification, or password reset codes and sign in as the matched user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159421">https://www.cve.org/CVERecord?id=CVE-2026-159421</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159421">https://nvd.nist.gov/vuln/detail/CVE-2026-159421</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159420 - convex convex-auth [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159420</link>
+<guid isPermaLink="false">CVE-2026-159420#cvss</guid>
+<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Convex Auth before 0.0.100 contains an improper restriction of excessive authentication attempts in verifyCodeAndSignInImpl() that keys failed-attempt limits on the client-supplied email param. Unauthenticated attackers can submit trimmed or case-varied email variants, each with separate counters, to brute-force emailed verify or reset codes and sign in as the user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159420">https://www.cve.org/CVERecord?id=CVE-2026-159420</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159420">https://nvd.nist.gov/vuln/detail/CVE-2026-159420</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159417 - convex convex-auth [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159417</link>
+<guid isPermaLink="false">CVE-2026-159417#cvss</guid>
+<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Convex Auth before 0.0.99 contains an improper authentication vulnerability in createVerificationCodeImpl() that lets unauthenticated attackers take over accounts by supplying an email parameter to phone providers. Attackers can submit a victim's email alongside their own phone number to sign in as the victim, or mark arbitrary phone numbers as verified on their own account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159417">https://www.cve.org/CVERecord?id=CVE-2026-159417</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159417">https://nvd.nist.gov/vuln/detail/CVE-2026-159417</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155421 - Axiomtek AXWIO64.sys [CVSS 8.5 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155421</link>
+<guid isPermaLink="false">CVE-2026-155421#poc</guid>
+<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.5 HIGH<br/><code>CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>The AXWIO64.sys developed by Axiomtek has an Exposed IOCTL with Insufficient Access Control vulnerability. Authenticated local attackers can read and write arbitrary physical memory and I/O ports through the driver to read or modify kernel memory, escalate privileges, or cause a system crash.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/TheMalwareGuardian/CVE-2026-155421">https://github.com/TheMalwareGuardian/CVE-2026-155421</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155421">https://www.cve.org/CVERecord?id=CVE-2026-155421</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155421">https://nvd.nist.gov/vuln/detail/CVE-2026-155421</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155421.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155421.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-154740 - SQLite SQLite [CVSS 8.5 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-154740</link>
+<guid isPermaLink="false">CVE-2026-154740#poc</guid>
+<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.5 HIGH<br/><code>CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>SQLite through 3.55.0 built with FTS5 contains a heap buffer overflow vulnerability in fts5MergePrefixLists() that allows attackers to write past buffer bounds by supplying crafted FTS5 indexes. Attackers can provide a malicious database file or execute SQL building a malformed index, then trigger a prefix MATCH query to achieve code execution in the host process.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/3j27/sqlite2shell">https://github.com/3j27/sqlite2shell</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154740">https://www.cve.org/CVERecord?id=CVE-2026-154740</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154740">https://nvd.nist.gov/vuln/detail/CVE-2026-154740</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154740.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154740.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-142621 - Grafana Grafana OSS [CVSS 9.2 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-142621</link>
+<guid isPermaLink="false">CVE-2026-142621#cvss+poc</guid>
+<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewer role, or an anonymous visitor where anonymous access with the Viewer role is enabled, could submit a crafted SQL expression using a recursive common table expression in a grouped query, which could crash the Grafana server and could be used to execute arbitrary code as the Grafana process. SQL expressions are enabled by default from Grafana 13.1.0. Earlier affected versions are vulnerable only when the sqlExpressions feature toggle is enabled. Disabling the sqlExpressions feature toggle prevents the issue.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Christbowel/CVE-2026-142621-POC">https://github.com/Christbowel/CVE-2026-142621-POC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-142621">https://www.cve.org/CVERecord?id=CVE-2026-142621</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-142621">https://nvd.nist.gov/vuln/detail/CVE-2026-142621</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-142621.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-142621.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128955 - Dell System Update [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128955</link>
+<guid isPermaLink="false">CVE-2026-128955#cvss</guid>
+<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Dell System Update, versions prior to 2.3.0.2, contains a Stack-based Buffer Overflow vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability to execute arbitrary code.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128955">https://www.cve.org/CVERecord?id=CVE-2026-128955</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128955">https://nvd.nist.gov/vuln/detail/CVE-2026-128955</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128953 - Dell System Update [CVSS 9.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128953</link>
+<guid isPermaLink="false">CVE-2026-128953#cvss</guid>
+<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>Dell System Update, versions prior to 2.3.0.2, contains an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability to read, modify and delete arbitrary files.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128953">https://www.cve.org/CVERecord?id=CVE-2026-128953</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128953">https://nvd.nist.gov/vuln/detail/CVE-2026-128953</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-126983 - Samba Samba [CVSS 7.4 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-126983</link>
+<guid isPermaLink="false">CVE-2026-126983#poc</guid>
+<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.4 HIGH<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>A **nonce reuse** flaw has been found in the smb2_signing_calc_signature() function in libcli/smb/smb2_signing.c of SMB3 signing in the **Samba** package. AES-128-GMAC builds its signature nonce from the SMB message id. Those ids are unique on one connection and start again when the session is bound to another connection, while the binding exchange stays on the existing session's signing key. The server also signs the error reply to a session-setup request that carries an invalid signature, using the signing key of the session named in the request and the message id from that request. A network attacker or user who can intercept the traffic can collect two signatures under the same key and nonce, then forge signed requests and responses for that session. The attacker can read the files available to that user, which discloses those files, and can change them.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/hasan-Adibara/CVE-2026-126983-SAMBA">https://github.com/hasan-Adibara/CVE-2026-126983-SAMBA</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-126983">https://www.cve.org/CVERecord?id=CVE-2026-126983</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-126983">https://nvd.nist.gov/vuln/detail/CVE-2026-126983</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-126983.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-126983.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2020-37295 - joeyism node-git-lib [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2020-37295</link>
+<guid isPermaLink="false">CVE-2020-37295#cvss</guid>
+<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function in git.js that concatenates the files argument into a git add command. Attackers who control the value passed to add() can inject shell metacharacters such as semicolons to execute operating system commands with Node.js process privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2020-37295">https://www.cve.org/CVERecord?id=CVE-2020-37295</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2020-37295">https://nvd.nist.gov/vuln/detail/CVE-2020-37295</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-155576 - joomcoder.com JoomCCK extension for Joomla [CVSS 9.2]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-155576</link>
@@ -710,120 +824,6 @@
 <category>CVSS</category>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Kodbox before 1.71.04 contains an authentication bypass vulnerability in KodSSO::checkToken() that allows unauthenticated attackers to forge identities by spoofing the Host header. Attackers can point the Host, X-Forwarded-Host, or X-Forwarded-Server header at a controlled server returning forged administrator JSON to reach the bundled Adminer database manager.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-158243">https://github.com/googlesky/CVE-2026-158243</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158243">https://www.cve.org/CVERecord?id=CVE-2026-158243</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158243">https://nvd.nist.gov/vuln/detail/CVE-2026-158243</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158243.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158243.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-157914 - lucee Lucee [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157914</link>
-<guid isPermaLink="false">CVE-2026-157914#cvss+poc</guid>
-<pubDate>Wed, 23 Dec 2026 14:45:24 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 contains a missing authentication vulnerability in the Admin.cfc invoke() method that lets unauthenticated attackers reach the cfadmin schedule action before password checks. Attackers can call Admin.cfc invoke with any password to create a scheduled task that writes attacker-controlled .cfm files under the web root, then request them to execute code.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/dinosn/CVE-2026-157914">https://github.com/dinosn/CVE-2026-157914</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157914">https://www.cve.org/CVERecord?id=CVE-2026-157914</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157914">https://nvd.nist.gov/vuln/detail/CVE-2026-157914</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157914.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157914.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-143665 - Linux Linux [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-143665</link>
-<guid isPermaLink="false">CVE-2026-143665#poc</guid>
-<pubDate>Wed, 23 Dec 2026 14:45:24 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>In the Linux kernel, the following vulnerability has been resolved: block: fix BLKSECDISCARD zero-length range causing page cache invalidation Commit 697ba0b6ec4a ("block: fix integer overflow in BLKSECDISCARD") fixed the start+len overflow via check_add_overflow() but did not handle the start=0, len=0 case. There, start + len = 0, so end = 0 passes all checks, and truncate_bdev_range()-&gt;truncate_inode_pages_range() is then called with lend=UINT64_MAX, whitch is the "truncate to the end of file" sentinel, so the entire page cache is invalidated. Fix this by replacing the validation with blk_validate_byte_range(), which already rejects a zero-length range and is what BLKDISCARD uses. This also switches the alignment check from a hardcoded 512 to bdev_logical_block_size().</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/devansh0703/CVE-2026-143665-poc">https://github.com/devansh0703/CVE-2026-143665-poc</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-143665">https://www.cve.org/CVERecord?id=CVE-2026-143665</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143665">https://nvd.nist.gov/vuln/detail/CVE-2026-143665</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-143665.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-143665.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-138431 - kalcaddle kodbox [CVSS 6.9 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-138431</link>
-<guid isPermaLink="false">CVE-2026-138431#poc</guid>
-<pubDate>Wed, 23 Dec 2026 14:45:24 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 6.9 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P</code></p><p>A vulnerability was detected in kalcaddle kodbox up to 1.68.10. The impacted element is the function fileGet of the file app/controller/explorer/share.class.php of the component Explorer. The manipulation of the argument path results in server-side request forgery. The attack may be launched remotely. The exploit is now public and may be used.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/QiLiLab/kodbox-unauthenticated-ssrf">https://github.com/QiLiLab/kodbox-unauthenticated-ssrf</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-138431">https://www.cve.org/CVERecord?id=CVE-2026-138431</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138431">https://nvd.nist.gov/vuln/detail/CVE-2026-138431</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138431.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138431.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-138429 - sosedoff pgweb [CVSS 7.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-138429</link>
-<guid isPermaLink="false">CVE-2026-138429#poc</guid>
-<pubDate>Wed, 23 Dec 2026 14:45:24 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.3 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L/E:P/RL:X/RC:C</code></p><p>A weakness has been identified in sosedoff pgweb up to 0.17.0. Impacted is the function RunQuery of the file pkg/api/routes.go of the component API. Executing a manipulation of the argument Query can lead to missing authentication. The attack can be launched remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/QiLiLab/pgweb-unauthenticated-sql-rce">https://github.com/QiLiLab/pgweb-unauthenticated-sql-rce</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-138429">https://www.cve.org/CVERecord?id=CVE-2026-138429</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138429">https://nvd.nist.gov/vuln/detail/CVE-2026-138429</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138429.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138429.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-137824 - Yordam Bilişim Teknoloji Dan. Eğit. ve Elekt. Sist. San. Tic. A.Ş. Yordam Kütüphane Otomasyonu [CVSS 5.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-137824</link>
-<guid isPermaLink="false">CVE-2026-137824#poc</guid>
-<pubDate>Wed, 23 Dec 2026 14:45:24 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 5.3 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N</code></p><p>Server-Side request forgery (SSRF) vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Kütüphane Otomasyonu allows Server Side Request Forgery. This issue affects Yordam Kütüphane Otomasyonu: from 22.1 before 22.5.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/st4inl3s5/CVE-2026-137824-Yordam-OPAC-SSRF">https://github.com/st4inl3s5/CVE-2026-137824-Yordam-OPAC-SSRF</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-137824">https://www.cve.org/CVERecord?id=CVE-2026-137824</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-137824">https://nvd.nist.gov/vuln/detail/CVE-2026-137824</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-137824.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-137824.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-137819 - Yordam Bilişim Teknoloji Dan. Eğit. ve Elekt. Sist. San. Tic. A.Ş. Yordam Kütüphane Otomasyonu [CVSS 7.5 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-137819</link>
-<guid isPermaLink="false">CVE-2026-137819#poc</guid>
-<pubDate>Wed, 23 Dec 2026 14:45:24 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.5 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N</code></p><p>Missing authentication for critical function vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Kütüphane Otomasyonu allows Accessing Functionality Not Properly Constrained by ACLs. This issue affects Yordam Kütüphane Otomasyonu: from 22.1 before 22.5.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/st4inl3s5/CVE-2026-137819-Yordam-OPAC-REST-System-Record">https://github.com/st4inl3s5/CVE-2026-137819-Yordam-OPAC-REST-System-Record</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-137819">https://www.cve.org/CVERecord?id=CVE-2026-137819</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-137819">https://nvd.nist.gov/vuln/detail/CVE-2026-137819</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-137819.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-137819.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-133614 - Yordam Bilişim Teknoloji Dan. Eğit. ve Elekt. Sist. San. Tic. A.Ş. Yordam Medya Arşiv Yönetim Otomasyonu [CVSS 8.2 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-133614</link>
-<guid isPermaLink="false">CVE-2026-133614#poc</guid>
-<pubDate>Wed, 23 Dec 2026 14:45:24 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.2 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N</code></p><p>Missing authentication for critical function vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Medya Arşiv Yönetim Otomasyonu allows Using Unpublished Interfaces or Functionality. This issue affects Yordam Medya Arşiv Yönetim Otomasyonu: before V.2.1.3.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/st4inl3s5/CVE-2026-133614-Yordam-Medas-CWP-Bridge">https://github.com/st4inl3s5/CVE-2026-133614-Yordam-Medas-CWP-Bridge</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-133614">https://www.cve.org/CVERecord?id=CVE-2026-133614</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133614">https://nvd.nist.gov/vuln/detail/CVE-2026-133614</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133614.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133614.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-133008 - Yordam Bilişim Teknoloji Dan. Eğit. ve Elekt. Sist. San. Tic. A.Ş. Yordam Medya Arşiv Yönetim Otomasyonu [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-133008</link>
-<guid isPermaLink="false">CVE-2026-133008#cvss+poc</guid>
-<pubDate>Wed, 23 Dec 2026 14:45:24 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Unrestricted upload of file with dangerous type vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Medya Arşiv Yönetim Otomasyonu allows Upload a Web Shell to a Web Server. This issue affects Yordam Medya Arşiv Yönetim Otomasyonu: before V.2.1.3.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/st4inl3s5/CVE-2026-133008-Yordam-Medas-File-Upload-RCE">https://github.com/st4inl3s5/CVE-2026-133008-Yordam-Medas-File-Upload-RCE</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-133008">https://www.cve.org/CVERecord?id=CVE-2026-133008</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133008">https://nvd.nist.gov/vuln/detail/CVE-2026-133008</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133008.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-133008.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-132852 - Yordam Bilişim Teknoloji Dan. Eğit. ve Elekt. Sist. San. Tic. A.Ş. Yordam Medya Arşiv Yönetim Otomasyonu [CVSS 7.5 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-132852</link>
-<guid isPermaLink="false">CVE-2026-132852#poc</guid>
-<pubDate>Wed, 23 Dec 2026 14:45:24 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.5 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N</code></p><p>Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Medya Arşiv Yönetim Otomasyonu allows Path Traversal. This issue affects Yordam Medya Arşiv Yönetim Otomasyonu: before V.2.1.3.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/st4inl3s5/CVE-2026-132852-Yordam-Medas-Path-Traversal">https://github.com/st4inl3s5/CVE-2026-132852-Yordam-Medas-Path-Traversal</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-132852">https://www.cve.org/CVERecord?id=CVE-2026-132852</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132852">https://nvd.nist.gov/vuln/detail/CVE-2026-132852</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-132852.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-132852.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-19235 - Mysoft Dijital Dönüşüm A.Ş. Kargo CRM [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-19235</link>
-<guid isPermaLink="false">CVE-2026-19235#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 13:53:43 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Mysoft Dijital Dönüşüm A.Ş. Kargo CRM allows SQL Injection. This issue affects Kargo CRM: from 03.045 before 04.0268.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-19235">https://www.cve.org/CVERecord?id=CVE-2026-19235</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-19235">https://nvd.nist.gov/vuln/detail/CVE-2026-19235</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158534 - TOTOLINK N350RT [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158534</link>
-<guid isPermaLink="false">CVE-2026-158534#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 13:53:43 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A security flaw has been discovered in TOTOLINK N350RT 9.3.5u.6466_B20250825. This issue affects the function getNtpCfg of the file /cgi-bin/cstecgi.cgi of the component NTP Configuration. Performing a manipulation of the argument server results in out-of-bounds write. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158534">https://www.cve.org/CVERecord?id=CVE-2026-158534</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158534">https://nvd.nist.gov/vuln/detail/CVE-2026-158534</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-14593 - nltk nltk/nltk [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-14593</link>
-<guid isPermaLink="false">CVE-2026-14593#poc</guid>
-<pubDate>Wed, 23 Dec 2026 13:53:43 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>NLTK version 3.10.0-rc1 contains a vulnerability in its segmentation metrics, specifically in the window-difference and pk metrics. The implementation involves sliding a window across the segmentation and counting boundary symbols over the window slice, which is linear in the window size and runs once per position. With the window size proportional to half the segmentation length, the total computational complexity becomes quadratic in the segmentation length. Additionally, the per-position slice count is recomputed from scratch each time rather than being maintained incrementally, leading to inefficiency. This vulnerability can result in a denial of service, as processing large segmentations (e.g., about a megabyte) can consume significant CPU resources, potentially pinning a worker. The issue arises when these metrics are computed on segmentation output derived from untrusted text, without requiring authentication or user interaction.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/psauxwwf/CVE-2026-14593-DirtyWrap">https://github.com/psauxwwf/CVE-2026-14593-DirtyWrap</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-14593">https://www.cve.org/CVERecord?id=CVE-2026-14593</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-14593">https://nvd.nist.gov/vuln/detail/CVE-2026-14593</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-14593.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-14593.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158779 - Smart Gateways B.V. Smart Meter Gateway [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158779</link>
-<guid isPermaLink="false">CVE-2026-158779#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 12:48:10 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. Attackers can log in with the unchanged default admin:smartgateways credentials, which stay active after commissioning without enforced password changes, to take administrative control of the gateway.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158779">https://www.cve.org/CVERecord?id=CVE-2026-158779</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158779">https://nvd.nist.gov/vuln/detail/CVE-2026-158779</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158533 - TOTOLINK N350RT [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158533</link>
-<guid isPermaLink="false">CVE-2026-158533#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 12:48:10 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buffer overflow. The attack may be performed from remote. The exploit is publicly available and might be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158533">https://www.cve.org/CVERecord?id=CVE-2026-158533</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158533">https://nvd.nist.gov/vuln/detail/CVE-2026-158533</a></p>]]></description>
 </item>
 </channel>
 </rss>
