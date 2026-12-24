@@ -6,8 +6,65 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Thu, 24 Dec 2026 19:38:53 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 20:33:31 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-89791 - Linux Linux [CVSS 7.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-89791</link>
+<guid isPermaLink="false">CVE-2026-89791#poc</guid>
+<pubDate>Thu, 24 Dec 2026 20:33:31 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: perf: Fix use-after-free when perf mmap() revival races with the last munmap() perf_mmap_close() drops rb-&gt;mmap_count *without* holding event-&gt;mmap_mutex (the refcount_dec_and_test() right before the refcount_dec_and_mutex_lock() of event-&gt;mmap_count). A concurrent perf_mmap_rb() can slot its entire "revival" path into that window (perf_mmap holds event-&gt;mmap_mutex for its whole duration, including rb_alloc): munmap side (perf_mmap_close) mmap side (perf_mmap_rb) ----------------------------------- -------------------------------- rb-&gt;mmap_count 1 -&gt; 0 (no lock) (holds event-&gt;mmap_mutex) inc_not_zero(rb-&gt;mmap_count) fails ring_buffer_attach(event, NULL) rb_alloc() + attach new rb refcount_set(&amp;event-&gt;mmap_count, 1) lock; event-&gt;mmap_count 1 -&gt; 0 ring_buffer_attach(event, NULL) ring_buffer_put() -&gt; frees the *new* rb The revival's refcount_set(&amp;event-&gt;mmap_count, 1) is an invisible 1 -&gt; 1 write: the close frees the just-revived buffer although the other process still has it mapped -- a page-level use-after-free allowing local privilege escalation to root by any unprivileged user (default kernel.perf_event_paranoid=2). Swap the order of the two counter updates: event-&gt;mmap_count is dropped first via refcount_dec_and_mutex_lock(), so its 1 -&gt; 0 transition and the ring_buffer_attach() stay serialized with perf_mmap(). rb-&gt;mmap_count == 0 then implies every event using the buffer is detached already, so the result of the rb-&gt;mmap_count drop can gate the remaining teardown directly and detach_rest is no longer needed. An earlier fix for this race from Kyle Zeng and David Lee takes event-&gt;mmap_mutex around both counter updates [0]; here the not-last close stays lockless.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/FuckYourAndroid/CVE-2026-89791">https://github.com/FuckYourAndroid/CVE-2026-89791</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-89791">https://www.cve.org/CVERecord?id=CVE-2026-89791</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-89791">https://nvd.nist.gov/vuln/detail/CVE-2026-89791</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-89791.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-89791.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-27946 - zitadel zitadel [CVSS 8.2 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-27946</link>
+<guid isPermaLink="false">CVE-2026-27946#poc</guid>
+<pubDate>Thu, 24 Dec 2026 20:33:31 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.2 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:H/VA:N/SC:N/SI:H/SA:N</code></p><p>ZITADEL is an open source identity management platform. Prior to versions 4.11.1 and 3.4.7, a vulnerability in Zitadel's self-management capability allowed users to mark their email and phone as verified without going through an actual verification process. The patch in versions 4.11.1 and 3.4.7 resolves the issue by requiring the correct permission in case the verification flag is provided and only allows self-management of the email address and/or phone number itself. If an upgrade is not possible, an action (v2) could be used to prevent setting the verification flag on the own user.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/MhdAsfan/cve-hall-of-fame">https://github.com/MhdAsfan/cve-hall-of-fame</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-27946">https://www.cve.org/CVERecord?id=CVE-2026-27946</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-27946">https://nvd.nist.gov/vuln/detail/CVE-2026-27946</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-27946.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-27946.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-159417 - convex convex-auth [CVSS 9.3 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159417</link>
+<guid isPermaLink="false">CVE-2026-159417#cvss+poc</guid>
+<pubDate>Thu, 24 Dec 2026 20:33:31 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Convex Auth before 0.0.99 contains an improper authentication vulnerability in createVerificationCodeImpl() that lets unauthenticated attackers take over accounts by supplying an email parameter to phone providers. Attackers can submit a victim's email alongside their own phone number to sign in as the victim, or mark arbitrary phone numbers as verified on their own account.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-159417">https://github.com/googlesky/CVE-2026-159417</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159417">https://www.cve.org/CVERecord?id=CVE-2026-159417</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159417">https://nvd.nist.gov/vuln/detail/CVE-2026-159417</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159417.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159417.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157425 - Linux Linux [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157425</link>
+<guid isPermaLink="false">CVE-2026-157425#poc</guid>
+<pubDate>Thu, 24 Dec 2026 20:33:31 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>In the Linux kernel, the following vulnerability has been resolved: scsi: target: iscsi: Queue login_work under sk_callback_lock iscsi_target_sk_state_change() drops sk_callback_lock before queueing conn-&gt;login_work: write_unlock_bh(&amp;sk-&gt;sk_callback_lock); orig_state_change(sk); if (!state) schedule_delayed_work(&amp;conn-&gt;login_work, 0); Racing this, iscsi_target_do_login_rx() can take its err: path, which restores the socket callbacks, calls cancel_delayed_work() and then frees conn. The cancel does not help: the callback read conn from sk-&gt;sk_user_data before the unlock, so clearing it changes nothing, and cancel_delayed_work() cannot cancel a queueing that has not happened yet. Nor can the err: path wait for it, being itself login_work. The callback can therefore queue login_work after the cancel has run, and conn is freed with that work still linked on a worker pool's list. The core then unlinks it, reading the list pointers out of the freed object and writing through them: BUG: KASAN: slab-use-after-free in __list_del_entry_valid_or_report Read of size 8 at addr ffff88800d94c440 by task kworker/1:2/32 Call Trace: move_linked_works+0xa7/0x2a0 assign_work+0x168/0x3c0 worker_thread+0x3f2/0xd10 Freed by task 32: kfree+0x179/0x530 iscsi_target_do_login_rx+0x3b7/0x7e0 Last potentially related work creation: queue_delayed_work_on+0x80/0x90 tcp_fin+0x238/0x470 CONFIG_DEBUG_LIST catches it there; without it the unlink proceeds. The window is a couple of microseconds against an idle target, but it widens to milliseconds while many logins are in flight. An unauthenticated initiator looping logins against 64 portals faulted an unmodified 6.12.117 once in 19577 attempts, on a stock config with no sanitizers, that time inside iscsi_target_do_login_rx() itself: conn-&gt;tpg read back as NULL from the freed conn, and tpg_state_lock is at offset 0x1c. An unprivileged local user reaching the portal on loopback hits it far more often, about once per 258 attempts. Either path oopses in a kworker. With panic_on_oops set the machine goes down with it. No credentials are needed: the race is in login negotiation, so any host able to reach the portal can trigger it. iscsi_target_sk_data_ready() already queues login_work while holding sk_callback_lock. Doing the same here makes the read of conn and the queueing atomic against iscsi_target_restore_sock_callbacks(), which clears sk-&gt;sk_user_data under the same lock. Either the work is queued first and the following cancel_delayed_work() finds it, or the clear happens first and the callback returns at the !conn check without queueing. orig_state_change() is still called after the unlock. With the patch applied that local reproducer makes 11212 attempts without a fault.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Quaerendir/cve-2026-157425-iscsi-target-audit">https://github.com/Quaerendir/cve-2026-157425-iscsi-target-audit</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157425">https://www.cve.org/CVERecord?id=CVE-2026-157425</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157425">https://nvd.nist.gov/vuln/detail/CVE-2026-157425</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157425.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157425.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155801 - Red Hat Red Hat Enterprise Linux 10 [CVSS 7.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155801</link>
+<guid isPermaLink="false">CVE-2026-155801#poc</guid>
+<pubDate>Thu, 24 Dec 2026 20:33:31 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H</code></p><p>A flaw was found in Emacs. When opening a spreadsheet in Simple Emacs Spreadsheet (SES) mode, non-standard cell names are processed without proper input validation. An attacker could trick a user into opening a specially crafted spreadsheet file, resulting in arbitrary code execution with the privileges of the victim user.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/banshpalharsh/emacs-ses-etags-rce-poc">https://github.com/banshpalharsh/emacs-ses-etags-rce-poc</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155801">https://www.cve.org/CVERecord?id=CVE-2026-155801</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155801">https://nvd.nist.gov/vuln/detail/CVE-2026-155801</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155801.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155801.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-146388 - Linux Linux [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-146388</link>
+<guid isPermaLink="false">CVE-2026-146388#poc</guid>
+<pubDate>Thu, 24 Dec 2026 20:33:31 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>In the Linux kernel, the following vulnerability has been resolved: tun: clear the socket file pointer on release to fix a struct file UAF tun_chr_open() stores the file in the socket embedded in the tun_file, and nothing clears it when the file is released. A packet written to the fd is charged to that socket and keeps it alive, so the socket can outlive the file. For a packet that is still in the stack after close(), sk-&gt;sk_socket-&gt;file points to a freed struct file. xt_owner, nft_meta, nfnetlink_log, nfnetlink_queue, nf_log_syslog and cls_flow follow that pointer to read file-&gt;f_cred, a use-after-free: BUG: KASAN: slab-use-after-free in __nfqnl_enqueue_packet+0x33d0/0x38c0 Read of size 8 at addr ff11000010d09930 by task tun_nfqueue_uaf/270 An unprivileged user can trigger this from a user and network namespace, by queueing the frames of a bridged tun device (IFF_TAP) to nfnetlink_queue with NFQA_CFG_F_UID_GID, closing the fd and requeueing a frame with NF_REPEAT. nfnetlink_queue reports the fsuid and fsgid it finds through f_cred, so once the freed memory has been reused for data the user controls, f_cred is an address of the user's choosing and the eight bytes stored there are returned: an arbitrary kernel memory read. __tun_detach() used to clear the pointer. Commit 66d1b9263a37 ("tun: don't zeroize sock-&gt;file on detach") removed that in favour of sock_release(), which already skipped the tun socket by then and which tun no longer calls. Fix this by clearing the pointer in tun_chr_close(), as __sock_release() does for other sockets. vhost-net also uses the pointer, but only while it holds a reference to the file. Trees before v7.1 need the clear to be done under sk_callback_lock, which the netfilter readers still take there.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Quaerendir/cve-2026-146388-146391-tuntap-audit">https://github.com/Quaerendir/cve-2026-146388-146391-tuntap-audit</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146388">https://www.cve.org/CVERecord?id=CVE-2026-146388</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146388">https://nvd.nist.gov/vuln/detail/CVE-2026-146388</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146388.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146388.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2023-5139 - zephyrproject-rtos Zephyr [CVSS 4.4 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2023-5139</link>
+<guid isPermaLink="false">CVE-2023-5139#poc</guid>
+<pubDate>Thu, 24 Dec 2026 20:33:31 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 4.4 MEDIUM<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:L</code></p><p>Potential buffer overflow vulnerability at the following location in the Zephyr STM32 Crypto driver</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/SpiralBL0CK/CVE-2023-5139">https://github.com/SpiralBL0CK/CVE-2023-5139</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2023-5139">https://www.cve.org/CVERecord?id=CVE-2023-5139</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2023-5139">https://nvd.nist.gov/vuln/detail/CVE-2023-5139</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2023/CVE-2023-5139.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2023/CVE-2023-5139.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-157897 - Seafile SeaDoc Server [CVSS 9.9]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-157897</link>
@@ -64,14 +121,6 @@
 <pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Convex Auth before 0.0.100 contains an improper restriction of excessive authentication attempts in verifyCodeAndSignInImpl() that keys failed-attempt limits on the client-supplied email param. Unauthenticated attackers can submit trimmed or case-varied email variants, each with separate counters, to brute-force emailed verify or reset codes and sign in as the user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159420">https://www.cve.org/CVERecord?id=CVE-2026-159420</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159420">https://nvd.nist.gov/vuln/detail/CVE-2026-159420</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159417 - convex convex-auth [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159417</link>
-<guid isPermaLink="false">CVE-2026-159417#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Convex Auth before 0.0.99 contains an improper authentication vulnerability in createVerificationCodeImpl() that lets unauthenticated attackers take over accounts by supplying an email parameter to phone providers. Attackers can submit a victim's email alongside their own phone number to sign in as the victim, or mark arbitrary phone numbers as verified on their own account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159417">https://www.cve.org/CVERecord?id=CVE-2026-159417</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159417">https://nvd.nist.gov/vuln/detail/CVE-2026-159417</a></p>]]></description>
 </item>
 <item>
 <title>CVE-2026-155421 - Axiomtek AXWIO64.sys [CVSS 8.5 | PoC]</title>
@@ -775,54 +824,6 @@
 <pubDate>Wed, 23 Dec 2026 14:45:24 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>CyberPanel 2.4.3, fixed in commit eca0c3c, contains an authenticated remote code execution vulnerability in the remote backup feature that allows authenticated attackers to gain root-level SSH access by supplying a malicious remote server address. Attackers can exploit the unverified SSH public key retrieval process to write an attacker-controlled public key directly to /root/.ssh/authorized_keys, granting persistent root access to the host system.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/duypt02/CVE-2026-71965-PoC">https://github.com/duypt02/CVE-2026-71965-PoC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-71965">https://www.cve.org/CVERecord?id=CVE-2026-71965</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-71965">https://nvd.nist.gov/vuln/detail/CVE-2026-71965</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-71965.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-71965.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-59890 - pypa setuptools [CVSS 6.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-59890</link>
-<guid isPermaLink="false">CVE-2026-59890#poc</guid>
-<pubDate>Wed, 23 Dec 2026 14:45:24 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 6.1 MEDIUM<br/><code>CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:N</code></p><p>setuptools is a package that allows users to download, build, install, upgrade, and uninstall Python packages. Prior to 83.0.0, FileList applied MANIFEST.in exclude, global-exclude, recursive-exclude, and prune directives by matching compiled glob patterns against on-disk file names without Unicode normalization, so on macOS APFS or HFS+ an NFD file name could bypass an NFC exclusion rule and be packed into a source distribution. This issue is fixed in version 83.0.0.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Quaerendir/cve-2026-59890-setuptools-audit">https://github.com/Quaerendir/cve-2026-59890-setuptools-audit</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-59890">https://www.cve.org/CVERecord?id=CVE-2026-59890</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-59890">https://nvd.nist.gov/vuln/detail/CVE-2026-59890</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59890.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-59890.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-33704 - chamilo chamilo-lms [CVSS 7.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-33704</link>
-<guid isPermaLink="false">CVE-2026-33704#poc</guid>
-<pubDate>Wed, 23 Dec 2026 14:45:24 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.1 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:L</code></p><p>Chamilo LMS is a learning management system. Prior to 1.11.38, any authenticated user (including students) can write arbitrary content to files on the server via the BigUpload endpoint. The key parameter controls the filename and the raw POST body becomes the file content. While .php extensions are filtered to .phps, the .pht extension passes through unmodified. On Apache configurations where .pht is handled as PHP, this leads to Remote Code Execution. This vulnerability is fixed in 1.11.38.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/duypt02/CVE-2026-33704-PoC">https://github.com/duypt02/CVE-2026-33704-PoC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-33704">https://www.cve.org/CVERecord?id=CVE-2026-33704</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-33704">https://nvd.nist.gov/vuln/detail/CVE-2026-33704</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-33704.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-33704.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-19180 - XONA CSG [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-19180</link>
-<guid isPermaLink="false">CVE-2026-19180#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 14:45:24 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/S:N/R:U/V:D</code></p><p>Missing authentication for critical function vulnerability in XONA CSG. This issue affects CSG: 5.3.0.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-19180">https://www.cve.org/CVERecord?id=CVE-2026-19180</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-19180">https://nvd.nist.gov/vuln/detail/CVE-2026-19180</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158827 - moghtech Komodo [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158827</link>
-<guid isPermaLink="false">CVE-2026-158827#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 14:45:24 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Komodo 2.0.0 before 2.4.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to act as an API key owner by supplying any X-API-SECRET value. Attackers knowing a key value can call UpdatePassword or CreateApiKey on /auth/manage because the secret, expiry, and enabled state are not verified, enabling account takeover.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158827">https://www.cve.org/CVERecord?id=CVE-2026-158827</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158827">https://nvd.nist.gov/vuln/detail/CVE-2026-158827</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158536 - TOTOLINK N300RT [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158536</link>
-<guid isPermaLink="false">CVE-2026-158536#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 14:45:24 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A security vulnerability has been detected in TOTOLINK N300RT V3.4.0-B20201026.2033/V3.4.0-B20250430.1049. The affected element is the function formSiteSurveyProfile of the component Boa Web Server. The manipulation of the argument ssid0 leads to os command injection. The attack can be initiated remotely. The exploit has been disclosed publicly and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158536">https://www.cve.org/CVERecord?id=CVE-2026-158536</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158536">https://nvd.nist.gov/vuln/detail/CVE-2026-158536</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158535 - TOTOLINK N350RT [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158535</link>
-<guid isPermaLink="false">CVE-2026-158535#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 14:45:24 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead to missing authentication. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158535">https://www.cve.org/CVERecord?id=CVE-2026-158535</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158535">https://nvd.nist.gov/vuln/detail/CVE-2026-158535</a></p>]]></description>
 </item>
 </channel>
 </rss>
