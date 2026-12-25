@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Fri, 25 Dec 2026 22:03:28 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 23:01:59 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-108172 - Docusnap Docusnap [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-108172</link>
+<guid isPermaLink="false">CVE-2026-108172#cvss</guid>
+<pubDate>Fri, 25 Dec 2026 23:01:59 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N</code></p><p>Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting for processing snapshots supplied by discovery clients, and derives the passwords of the discovery clients using a static salt. Consequently, unauthenticated attackers with network access to the Docusnap HTTPS API could send malicious snapshots to run arbitrary system commands.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-108172">https://www.cve.org/CVERecord?id=CVE-2026-108172</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-108172">https://nvd.nist.gov/vuln/detail/CVE-2026-108172</a></p>]]></description>
+</item>
 <item>
 <title>AGGIORNAMENTO: CVE-2026-147724 - Bricksforge Bricksforge [CVSS 9.8 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-147724</link>
@@ -825,14 +833,6 @@
 <pubDate>Wed, 23 Dec 2026 18:42:01 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>goshs 2.0.0 before 2.1.9 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in by supplying the stored bcrypt hash as the password. Attackers who obtain the hash from startup logs, process command lines, or config files can authenticate over FTP, SFTP or SMB to read and write files in the served directory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158986">https://www.cve.org/CVERecord?id=CVE-2026-158986</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158986">https://nvd.nist.gov/vuln/detail/CVE-2026-158986</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158191 - Red Hat Confidential Compute Attestation [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158191</link>
-<guid isPermaLink="false">CVE-2026-158191#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 18:42:01 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>A tenant with only namespace-scoped edit can create, edit, or delete PeerPod resources custom resources in their own namespace. Peerpods This gives tenants the ability to delete custom PeerPods that name an arbitrary cloud instance ID and cause the operator to terminate that VM using the cluster's cloud credentials, regardless of VM ownership</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158191">https://www.cve.org/CVERecord?id=CVE-2026-158191</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158191">https://nvd.nist.gov/vuln/detail/CVE-2026-158191</a></p>]]></description>
 </item>
 </channel>
 </rss>
