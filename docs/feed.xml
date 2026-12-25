@@ -6,8 +6,40 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Fri, 25 Dec 2026 23:01:59 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 23:58:45 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-150062 - Haivision Streamhub [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-150062</link>
+<guid isPermaLink="false">CVE-2026-150062#cvss</guid>
+<pubDate>Fri, 25 Dec 2026 23:58:45 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass . A hardcoded value can be used to forge a JWT, allowing for administrative access to Websocket resources on the Streamhub, exposing configuration data and the ability to affect the system.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150062">https://www.cve.org/CVERecord?id=CVE-2026-150062</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150062">https://nvd.nist.gov/vuln/detail/CVE-2026-150062</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-150061 - Haivision Streamhub [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-150061</link>
+<guid isPermaLink="false">CVE-2026-150061#cvss</guid>
+<pubDate>Fri, 25 Dec 2026 23:58:45 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H</code></p><p>Haivision (Aviwest) Streamhub before 4.4.9 allows remote command execution. Poor neutralization/sanitization of an input value allows an authenticated user to remotely execute a Linux command under specific circumstances when updating the Samba/FTP password. This allows for the remote execution of any command on the system with administrator privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150061">https://www.cve.org/CVERecord?id=CVE-2026-150061</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150061">https://nvd.nist.gov/vuln/detail/CVE-2026-150061</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-112890 - InfoScale License Management Service [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-112890</link>
+<guid isPermaLink="false">CVE-2026-112890#cvss</guid>
+<pubDate>Fri, 25 Dec 2026 23:58:45 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L</code></p><p>InfoScale License Management Service (LMS) 9 before 9.2.0 allows OS command injection.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-112890">https://www.cve.org/CVERecord?id=CVE-2026-112890</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-112890">https://nvd.nist.gov/vuln/detail/CVE-2026-112890</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-110355 - pirobase-imperia imperia CMS [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-110355</link>
+<guid isPermaLink="false">CVE-2026-110355#cvss</guid>
+<pubDate>Fri, 25 Dec 2026 23:58:45 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>In imperia CMS before 11.8.0, the unauthenticated cgi-bin/site_active.pl endpoint passes request parameters directly into Imperia::SiteActive-&gt;process, where the TEMPLATE parameter can be used as an Imperia view template name. A crafted {SITE_ACTIVE} template value escapes the generated include wrapper, injects attacker-controlled template output, and then reaches the post-conversion pipeline. This allows unauthenticated server-side template injection and can trigger the PHPExec converter for command execution when a PHP binary is available.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-110355">https://www.cve.org/CVERecord?id=CVE-2026-110355</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-110355">https://nvd.nist.gov/vuln/detail/CVE-2026-110355</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-108172 - Docusnap Docusnap [CVSS 9.6]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-108172</link>
@@ -800,39 +832,6 @@
 <pubDate>Wed, 23 Dec 2026 20:32:49 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L contains an unrestricted file upload vulnerability in the /pmc-bin/upload_fcgi endpoint that allows unauthenticated attackers to write arbitrary files outside the intended upload directory. Attackers can send a multipart POST request with path traversal sequences in the uploadDir parameter and an arbitrary uploadName, such as a .php file with an image Content-Type, to place a web shell in the web root and execute arbitrary code on the server. Exploitation evidence was first observed by the Shadowserver Foundation on 2025-01-20.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2023-54425">https://www.cve.org/CVERecord?id=CVE-2023-54425</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2023-54425">https://nvd.nist.gov/vuln/detail/CVE-2023-54425</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2008-4309 [CVSS 7.5 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2008-4309</link>
-<guid isPermaLink="false">CVE-2008-4309#poc</guid>
-<pubDate>Wed, 23 Dec 2026 20:32:49 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.5 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H</code></p><p>Integer overflow in the netsnmp_create_subtree_cache function in agent/snmp_agent.c in net-snmp 5.4 before 5.4.2.1, 5.3 before 5.3.2.3, and 5.2 before 5.2.5.1 allows remote attackers to cause a denial of service (crash) via a crafted SNMP GETBULK request, which triggers a heap-based buffer overflow, related to the number of responses or repeats.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/VictorAzariah/SNMP-GETBULK-Reflection-DDoS">https://github.com/VictorAzariah/SNMP-GETBULK-Reflection-DDoS</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2008-4309">https://www.cve.org/CVERecord?id=CVE-2008-4309</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2008-4309">https://nvd.nist.gov/vuln/detail/CVE-2008-4309</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2008/CVE-2008-4309.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2008/CVE-2008-4309.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-118285 - Microsoft Azure Machine Learning [CVSS 9.6 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-118285</link>
-<guid isPermaLink="false">CVE-2026-118285#cvss+poc</guid>
-<pubDate>Wed, 23 Dec 2026 19:42:29 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N/E:P/RL:O/RC:C</code></p><p>Server-side request forgery in Azure Machine Learning allows an authorized attacker to elevate privileges over a network.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/cveForge/CVE-2026-118285">https://github.com/cveForge/CVE-2026-118285</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-118285">https://www.cve.org/CVERecord?id=CVE-2026-118285</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-118285">https://nvd.nist.gov/vuln/detail/CVE-2026-118285</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-118285.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-118285.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158987 - goshs-labs goshs [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158987</link>
-<guid isPermaLink="false">CVE-2026-158987#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 18:42:01 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticated attackers to reach command execution and catcher modes when basic auth credentials are empty. Attackers can target servers configured with a -b value of ':' or empty config credentials, sending command messages over the /?ws websocket to execute commands as the goshs user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158987">https://www.cve.org/CVERecord?id=CVE-2026-158987</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158987">https://nvd.nist.gov/vuln/detail/CVE-2026-158987</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158986 - goshs-labs goshs [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158986</link>
-<guid isPermaLink="false">CVE-2026-158986#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 18:42:01 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>goshs 2.0.0 before 2.1.9 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in by supplying the stored bcrypt hash as the password. Attackers who obtain the hash from startup logs, process command lines, or config files can authenticate over FTP, SFTP or SMB to read and write files in the served directory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158986">https://www.cve.org/CVERecord?id=CVE-2026-158986</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158986">https://nvd.nist.gov/vuln/detail/CVE-2026-158986</a></p>]]></description>
 </item>
 </channel>
 </rss>
