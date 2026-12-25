@@ -6,8 +6,81 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Fri, 25 Dec 2026 02:44:10 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 03:45:20 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-93417 - kata-containers kata-containers [CVSS 9.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-93417</link>
+<guid isPermaLink="false">CVE-2026-93417#cvss</guid>
+<pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Kata Containers is an open source implementation of lightweight Virtual Machines (VMs) that perform like containers. In versions on the 3.x branch, Kata Containers' Dragonball virtio-blk emulation does not check that guest-supplied buffer lengths stay within mapped guest memory. An attacker who controls the guest kernel can cause out-of-bounds reads and writes in the root-privileged host shim, enabling guest-to-host escape and code execution as root on the node. Version 4.0.0 is listed as patched.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-93417">https://www.cve.org/CVERecord?id=CVE-2026-93417</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-93417">https://nvd.nist.gov/vuln/detail/CVE-2026-93417</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159640 - Dokploy dokploy [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159640</link>
+<guid isPermaLink="false">CVE-2026-159640#cvss</guid>
+<pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. Attackers with service create permission can store a patch via patch.create or patch.saveFileAsPatch containing command substitution or ../ sequences to execute commands or modify files outside the code directory during deployment.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159640">https://www.cve.org/CVERecord?id=CVE-2026-159640</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159640">https://nvd.nist.gov/vuln/detail/CVE-2026-159640</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159629 - dariol83 ccsds [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159629</link>
+<guid isPermaLink="false">CVE-2026-159629#cvss</guid>
+<pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>The ccsds CFDP module 0.4.0 through 1.0.8 contains a path traversal vulnerability in FilesystemBasedFilestore.constructTarget() that allows unauthenticated remote CFDP entities to escape the filestore root. Attackers can send Metadata PDUs or filestore requests with '../' or '..\' file names to create, overwrite, rename, or delete files outside the configured root directory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159629">https://www.cve.org/CVERecord?id=CVE-2026-159629</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159629">https://nvd.nist.gov/vuln/detail/CVE-2026-159629</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155181 - DrayTek Vigor2960 [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155181</link>
+<guid isPermaLink="false">CVE-2026-155181#cvss</guid>
+<pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C</code></p><p>A vulnerability was identified in DrayTek Vigor2960 1.5.1.6. Impacted is the function doAPMUpload of the file mainfunction.cgi of the component apmupload Handler. The manipulation leads to command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. Upgrading to version 1.5.1.7 is recommended to address this issue. It is advisable to upgrade the affected component. The vendor explains: "1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues."</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155181">https://www.cve.org/CVERecord?id=CVE-2026-155181</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155181">https://nvd.nist.gov/vuln/detail/CVE-2026-155181</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-154860 - BiJetSoft BIOS Report [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-154860</link>
+<guid isPermaLink="false">CVE-2026-154860#cvss</guid>
+<pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authentication Remember-Me Cookie Handler. The manipulation results in use of hard-coded cryptographic key . The attack may be performed from remote. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154860">https://www.cve.org/CVERecord?id=CVE-2026-154860</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154860">https://nvd.nist.gov/vuln/detail/CVE-2026-154860</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-154827 - monoscope-tech monoscope [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-154827</link>
+<guid isPermaLink="false">CVE-2026-154827#cvss</guid>
+<pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Monoscope before 0.6.32 contains an SQL injection vulnerability in the unauthenticated GET /chart_data_shot endpoint that allows remote attackers to run arbitrary SQL via the query_sql parameter. Attackers can supply crafted SQL that executes unparameterized without project_id scoping to read logs, spans, metrics, and other data of every tenant.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154827">https://www.cve.org/CVERecord?id=CVE-2026-154827</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154827">https://nvd.nist.gov/vuln/detail/CVE-2026-154827</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-154822 - minthcm minthcm [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-154822</link>
+<guid isPermaLink="false">CVE-2026-154822#cvss</guid>
+<pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>MintHCM before 4.3.6 contains a weak password recovery vulnerability in AuthController::resetForgetPassword() that allows unauthenticated attackers to reset any account password by supplying an unrelated valid token. Attackers can request a reset token for their own account, then submit it to /api/reset_forget_password with username=admin to take over administrator accounts.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154822">https://www.cve.org/CVERecord?id=CVE-2026-154822</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154822">https://nvd.nist.gov/vuln/detail/CVE-2026-154822</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-154719 - remix-run @remix-run/data-table [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-154719</link>
+<guid isPermaLink="false">CVE-2026-154719#cvss+poc</guid>
+<pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>@remix-run/data-table before 1.1.0 contains a sql injection vulnerability in the sql tagged-template helper that treats any object with text and values properties as a trusted SQL fragment. Unauthenticated attackers can send a crafted JSON request body that is interpolated into sql or passed to db.exec() to inject SQL and read, modify or delete database data.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-154719">https://github.com/googlesky/CVE-2026-154719</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154719">https://www.cve.org/CVERecord?id=CVE-2026-154719</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154719">https://nvd.nist.gov/vuln/detail/CVE-2026-154719</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154719.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154719.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-127225 - Govee Govee Home [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-127225</link>
+<guid isPermaLink="false">CVE-2026-127225#cvss</guid>
+<pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>The Govee Home Android application (com.govee.home) through 7.6.21 embeds the HS256 secret used to sign session tokens accepted by the app2.govee.com cloud API, allowing unauthenticated remote attackers to forge valid sessions for any account. An attacker who extracts the secret from the published app package can sign a token for an arbitrary accountId, and because account IDs are small sequential integers, the forged tokens can be used to take over accounts and enumerate account email addresses, device inventories including WiFi SSIDs, and home GPS coordinates stored in automations across the user base. A forged token could also be exchanged at the token refresh endpoint for a genuine 60-day session and used to share a victim's devices. Govee deployed a server-side fix on November 5, 2026, after which forged tokens are rejected.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-127225">https://www.cve.org/CVERecord?id=CVE-2026-127225</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-127225">https://nvd.nist.gov/vuln/detail/CVE-2026-127225</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-159651 - itzur Anacron [CVSS 7.0 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-159651</link>
@@ -753,78 +826,6 @@
 <pubDate>Wed, 23 Dec 2026 16:42:24 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Joomla Extension - yootheme.com - Unauthenticated remote code execution via GraphQL directives in YOOtheme Pro 4.5.0-4.5.36, 5.0.0-5.0.59 - Insufficient validation of directives in GraphQL queries of the page builder allowed an internal directive to be used in layout queries. In combination with the customizer preview handling, an unauthenticated attacker can execute arbitrary PHP functions. The issue is fixed in versions 4.5.37 and 5.0.60.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154967">https://www.cve.org/CVERecord?id=CVE-2026-154967</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154967">https://nvd.nist.gov/vuln/detail/CVE-2026-154967</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-19495 - IBM Security Verify Access [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-19495</link>
-<guid isPermaLink="false">CVE-2026-19495#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 15:41:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to forge security tokens due to improper authentication.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-19495">https://www.cve.org/CVERecord?id=CVE-2026-19495</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-19495">https://nvd.nist.gov/vuln/detail/CVE-2026-19495</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-17205 - IBM Security Verify Access [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-17205</link>
-<guid isPermaLink="false">CVE-2026-17205#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 15:41:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to bypass authentication due to improper authentication and certificate validation.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-17205">https://www.cve.org/CVERecord?id=CVE-2026-17205</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-17205">https://nvd.nist.gov/vuln/detail/CVE-2026-17205</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-16995 - IBM Security Verify Access [CVSS 9.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-16995</link>
-<guid isPermaLink="false">CVE-2026-16995#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 15:41:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to execute arbitrary code due to unsafe deserialization of Java objects.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-16995">https://www.cve.org/CVERecord?id=CVE-2026-16995</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-16995">https://nvd.nist.gov/vuln/detail/CVE-2026-16995</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-16820 - IBM Security Verify Access [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-16820</link>
-<guid isPermaLink="false">CVE-2026-16820#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 15:41:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to bypass authentication and impersonate other users due to improper validation of user-controlled attributes.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-16820">https://www.cve.org/CVERecord?id=CVE-2026-16820</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-16820">https://nvd.nist.gov/vuln/detail/CVE-2026-16820</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158924 - Mitel MiCollab [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158924</link>
-<guid isPermaLink="false">CVE-2026-158924#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 15:41:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A command injection vulnerability, MTLVULN-1694, has been identified in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit of this vulnerability could allow an attacker to execute arbitrary commands and potentially gain control of the system.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158924">https://www.cve.org/CVERecord?id=CVE-2026-158924</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158924">https://nvd.nist.gov/vuln/detail/CVE-2026-158924</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158923 - Mitel MiCollab [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158923</link>
-<guid isPermaLink="false">CVE-2026-158923#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 15:41:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>A command injection vulnerability, MTLVULN-1667, has been identified in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to improper certificate validation. A successful exploit of this vulnerability could allow an attacker to execute arbitrary commands within the context of the system.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158923">https://www.cve.org/CVERecord?id=CVE-2026-158923</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158923">https://nvd.nist.gov/vuln/detail/CVE-2026-158923</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158921 - Mitel MiCollab [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158921</link>
-<guid isPermaLink="false">CVE-2026-158921#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 15:41:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>A command injection vulnerability, MTLVULN-1666, has been identified in the Feedback Module of the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit of this vulnerability could allow an attacker to execute arbitrary commands within the context of the system.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158921">https://www.cve.org/CVERecord?id=CVE-2026-158921</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158921">https://nvd.nist.gov/vuln/detail/CVE-2026-158921</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158912 - Mitel MiCollab [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158912</link>
-<guid isPermaLink="false">CVE-2026-158912#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 15:41:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>A command injection vulnerability, MTLVULN-1631, has been identified in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit of this vulnerability could allow an attacker to execute arbitrary commands within the context of the system.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158912">https://www.cve.org/CVERecord?id=CVE-2026-158912</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158912">https://nvd.nist.gov/vuln/detail/CVE-2026-158912</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158897 - shy3130 tick-stock-panel [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158897</link>
-<guid isPermaLink="false">CVE-2026-158897#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 15:41:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>tick-stock-panel before 0.1.86 contains a code injection vulnerability that allows unauthenticated attackers to bypass strategy code safety checks by sending a client-controlled strict flag set to false. Attackers can save Python strategies through POST /api/strategies/code/save, or use dunder attribute chains to evade the AST denylist, and the code runs via exec_module on the host.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158897">https://www.cve.org/CVERecord?id=CVE-2026-158897</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158897">https://nvd.nist.gov/vuln/detail/CVE-2026-158897</a></p>]]></description>
 </item>
 </channel>
 </rss>
