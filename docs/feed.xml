@@ -6,8 +6,69 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Fri, 25 Dec 2026 06:55:20 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 08:00:38 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-34182 - OpenSSL OpenSSL [CVSS 9.1 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-34182</link>
+<guid isPermaLink="false">CVE-2026-34182#cvss+poc</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:38 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Issue Summary: Cryptographic Message Services (CMS) processing fails to perform sufficient input validation on the cipher and tag length fields of AuthEnvelopedData containers, leading to various potential compromises. Impact Summary: Attackers making use of these vulnerabilities may achieve key-equivalent functionality for a given CMS recipient and/or bypass integrity validation for a given message. In one use case, an attacker may send a CMS message containing AuthEnvelopedData with the cipher specified as a non-AEAD cipher. OpenSSL erroneously allows this selection, and attempts to decrypt and validate the message. An on-path attacker who captures one legitimate AES-GCM AuthEnvelopedData addressed to the victim can re-emit it with the recipientInfos set left byte-for-byte intact, so the victim's private key still unwraps the genuine CEK (the content-encryption key), but with the inner OID rewritten to AES-256-OFB (Output Feedback Mode, an unauthenticated keystream mode) and with an attacker-chosen IV and ciphertext. The victim initializes AES-256-OFB under the real CEK, never consults the MAC field, and CMS_decrypt() returns success. If the application under attack responds to the attacker with any indicator showing success or failure of the decryption effort, it is possible for the attacker to use this as an oracle to obtain key equivalent functionality for the CEK used for the chosen recipient of the message. In another use case, an attacker can reduce the tag length of the chosen AEAD cipher for a given AuthEnvelopedData container to be a single byte long, allowing an attacker to brute force CMS decryption, producing an integrity bypass for applications that trust CMS_decrypt() to reject modified content. The FIPS modules are not affected by this issue.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/kutumin/CVE-2026-34182-cms-authenvelopeddata-poc">https://github.com/kutumin/CVE-2026-34182-cms-authenvelopeddata-poc</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-34182">https://www.cve.org/CVERecord?id=CVE-2026-34182</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-34182">https://nvd.nist.gov/vuln/detail/CVE-2026-34182</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-34182.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-34182.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-159640 - Dokploy dokploy [CVSS 9.9 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159640</link>
+<guid isPermaLink="false">CVE-2026-159640#cvss+poc</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:38 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. Attackers with service create permission can store a patch via patch.create or patch.saveFileAsPatch containing command substitution or ../ sequences to execute commands or modify files outside the code directory during deployment.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-159640">https://github.com/googlesky/CVE-2026-159640</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159640">https://www.cve.org/CVERecord?id=CVE-2026-159640</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159640">https://nvd.nist.gov/vuln/detail/CVE-2026-159640</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159640.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159640.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-159580 - argoproj argo-cd [CVSS 9.0 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159580</link>
+<guid isPermaLink="false">CVE-2026-159580#cvss+poc</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:38 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Argo CD from 2.8.0 before 2.10.0 fails to enforce the --allowed-scm-providers allowlist for Bitbucket Cloud and Azure DevOps pull request generators. Non-admin users who can manage ApplicationSets can point generators at attacker-controlled hosts with a tokenRef to leak secrets like argocd-secret and mint admin tokens.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-159580">https://github.com/googlesky/CVE-2026-159580</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159580">https://www.cve.org/CVERecord?id=CVE-2026-159580</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159580">https://nvd.nist.gov/vuln/detail/CVE-2026-159580</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159580.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159580.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159430 - erikdubbelboer phpRedisAdmin [CVSS 8.6 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159430</link>
+<guid isPermaLink="false">CVE-2026-159430#poc</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:38 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.6 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>phpRedisAdmin through 1.29.0 contains a command injection vulnerability in export_redis() in export.php that escapes exported keys and values only with addslashes(), leaving newline characters intact. Attackers who can store keys or values in Redis can embed newlines followed by Redis commands that execute when an administrator replays the export with redis-cli.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/yora1928/CVE-2026-159430-phpRedisAdmin-Export-Injection">https://github.com/yora1928/CVE-2026-159430-phpRedisAdmin-Export-Injection</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159430">https://www.cve.org/CVERecord?id=CVE-2026-159430</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159430">https://nvd.nist.gov/vuln/detail/CVE-2026-159430</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159430.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159430.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-143802 - Vestel Smart Life API [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-143802</link>
+<guid isPermaLink="false">CVE-2026-143802#cvss</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:38 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life API, part of the vendor-hosted Vestel Smart Life cloud backend, allows an authenticated attacker to take control of another customer's home by modifying the client-writable custom:record_id AWS Cognito attribute. A successful attack lets the attacker view the victim's rooms, home members and devices, control those devices, create home invitations, and obtain authorization codes for third-party integrations. This issue affects Vestel Smart Life accounts in Turkey that were created before 2024-04-15.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-143802">https://www.cve.org/CVERecord?id=CVE-2026-143802</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143802">https://nvd.nist.gov/vuln/detail/CVE-2026-143802</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-138442 - ServiceNow ServiceNow AI Platform [CVSS 9.3 | KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-138442</link>
+<guid isPermaLink="false">CVE-2026-138442#cvss+kev+poc</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:38 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-22; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/foxcornlab/servicenow-scanner">https://github.com/foxcornlab/servicenow-scanner</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-138442">https://www.cve.org/CVERecord?id=CVE-2026-138442</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138442">https://nvd.nist.gov/vuln/detail/CVE-2026-138442</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138442.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138442.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2025-29891 - Apache Software Foundation Apache Camel [CVSS 4.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2025-29891</link>
+<guid isPermaLink="false">CVE-2025-29891#poc</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:38 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 4.8 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L</code></p><p>Bypass/Injection vulnerability in Apache Camel. This issue affects Apache Camel: from 4.10.0 before 4.10.2, from 4.8.0 before 4.8.5, from 3.10.0 before 3.22.4. Users are recommended to upgrade to version 4.10.2 for 4.10.x LTS, 4.8.5 for 4.8.x LTS and 3.22.4 for 3.x releases. This vulnerability is present in Camel's default incoming header filter, that allows an attacker to include Camel specific headers that for some Camel components can alter the behaviours such as the camel-bean component, or the camel-exec component. If you have Camel applications that are directly connected to the internet via HTTP, then an attacker could include parameters in the HTTP requests that are sent to the Camel application that get translated into headers. The headers could be both provided as request parameters for an HTTP methods invocation or as part of the payload of the HTTP methods invocation. All the known Camel HTTP component such as camel-servlet, camel-jetty, camel-undertow, camel-platform-http, and camel-netty-http would be vulnerable out of the box. This CVE is related to the CVE-2025-27636: while they have the same root cause and are fixed with the same fix, CVE-2025-27636 was assumed to only be exploitable if an attacker could add malicious HTTP headers, while we have now determined that it is also exploitable via HTTP parameters. Like in CVE-2025-27636, exploitation is only possible if the Camel route uses particular vulnerable components.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/DilshanAberathna/offsec-CVE-2025-29891">https://github.com/DilshanAberathna/offsec-CVE-2025-29891</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-29891">https://www.cve.org/CVERecord?id=CVE-2025-29891</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-29891">https://nvd.nist.gov/vuln/detail/CVE-2025-29891</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-29891.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-29891.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-113346 - NEC Platforms, Ltd UC Suite Contact Center, UC Suite InControl [CVSS 9.3]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-113346</link>
@@ -23,14 +84,6 @@
 <pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Kata Containers is an open source implementation of lightweight Virtual Machines (VMs) that perform like containers. In versions on the 3.x branch, Kata Containers' Dragonball virtio-blk emulation does not check that guest-supplied buffer lengths stay within mapped guest memory. An attacker who controls the guest kernel can cause out-of-bounds reads and writes in the root-privileged host shim, enabling guest-to-host escape and code execution as root on the node. Version 4.0.0 is listed as patched.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-93417">https://www.cve.org/CVERecord?id=CVE-2026-93417</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-93417">https://nvd.nist.gov/vuln/detail/CVE-2026-93417</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159640 - Dokploy dokploy [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159640</link>
-<guid isPermaLink="false">CVE-2026-159640#cvss</guid>
-<pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. Attackers with service create permission can store a patch via patch.create or patch.saveFileAsPatch containing command substitution or ../ sequences to execute commands or modify files outside the code directory during deployment.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159640">https://www.cve.org/CVERecord?id=CVE-2026-159640</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159640">https://nvd.nist.gov/vuln/detail/CVE-2026-159640</a></p>]]></description>
 </item>
 <item>
 <title>CVE-2026-159629 - dariol83 ccsds [CVSS 9.1]</title>
@@ -121,14 +174,6 @@
 <pubDate>Thu, 24 Dec 2026 23:11:43 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N</code></p><p>An information exposure weakness in the Ops Manager public administrative backup API may cause backing-store connection credentials to be returned in API responses. This affects users who hold a global read-only role. In those responses, stored database usernames and passwords may be returned in cleartext rather than masked, which may result in unintended disclosure of backup database credentials.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159612">https://www.cve.org/CVERecord?id=CVE-2026-159612</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159612">https://nvd.nist.gov/vuln/detail/CVE-2026-159612</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159580 - argoproj argo-cd [CVSS 9.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159580</link>
-<guid isPermaLink="false">CVE-2026-159580#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 21:30:00 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Argo CD from 2.8.0 before 2.10.0 fails to enforce the --allowed-scm-providers allowlist for Bitbucket Cloud and Azure DevOps pull request generators. Non-admin users who can manage ApplicationSets can point generators at attacker-controlled hosts with a tokenRef to leak secrets like argocd-secret and mint admin tokens.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159580">https://www.cve.org/CVERecord?id=CVE-2026-159580</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159580">https://nvd.nist.gov/vuln/detail/CVE-2026-159580</a></p>]]></description>
 </item>
 <item>
 <title>CVE-2026-159568 - argoproj argo-cd [CVSS 9.3]</title>
@@ -786,46 +831,6 @@
 <pubDate>Wed, 23 Dec 2026 17:40:08 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>CHI::Driver versions before 0.63 for Perl allow different keys to share a cache entry via inconsistent UTF-8 encoding in transform_key. CHI::Driver is the base class for all CHI cache drivers. A key is encoded as UTF-8 only when it contains a character above 0xFF, and any other string is used unchanged. A key with such a character therefore maps to the same entry as the Latin-1 string made of its UTF-8 bytes. For example, U+0121 and the two-character string U+00C4 U+00A1 are the same key. Where keys are built from user-chosen strings such as account names, an attacker who picks a colliding name can read or overwrite another user's cached data.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-140326">https://www.cve.org/CVERecord?id=CVE-2026-140326</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140326">https://nvd.nist.gov/vuln/detail/CVE-2026-140326</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158947 - cocoindex-io cocoindex [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158947</link>
-<guid isPermaLink="false">CVE-2026-158947#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 16:42:24 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>CocoIndex 1.0.0-alpha.7 before 1.0.4 contains an sql injection vulnerability in its Postgres and SQLite target connectors, which quote table, schema and column identifiers without escaping embedded double quotes. Attackers controlling table_name, pg_schema_name or column names passed to table_target(), declare_table_target() or mount_table_target() can close the identifier and run SQL with the connector's privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158947">https://www.cve.org/CVERecord?id=CVE-2026-158947</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158947">https://nvd.nist.gov/vuln/detail/CVE-2026-158947</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158933 - Gravitee Gravitee API Management [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158933</link>
-<guid isPermaLink="false">CVE-2026-158933#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 16:42:24 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>Gravitee API Management 4.4.0 before 4.10.44, 4.11.0 before 4.11.41, 4.12.0 before 4.12.35, 4.13.0 before 4.13.13, and 4.14.0 before 4.14.3 contains a stored cross-site scripting vulnerability in the Next Developer Portal that lets API owners inject scripts via AsciiDoc and Markdown pages passed to bypassSecurityTrustHtml(). Attackers with OWNER rights on a single API can publish a page containing a raw HTML passthrough block with an onerror handler to hijack an administrator's Management API session and grant themselves the ORGANIZATION ADMIN role.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158933">https://www.cve.org/CVERecord?id=CVE-2026-158933</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158933">https://nvd.nist.gov/vuln/detail/CVE-2026-158933</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158540 - Tenda AC8 [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158540</link>
-<guid isPermaLink="false">CVE-2026-158540#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 16:42:24 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made public and could be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158540">https://www.cve.org/CVERecord?id=CVE-2026-158540</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158540">https://nvd.nist.gov/vuln/detail/CVE-2026-158540</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158539 - D-Link DIR-823X [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158539</link>
-<guid isPermaLink="false">CVE-2026-158539#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 16:42:24 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158539">https://www.cve.org/CVERecord?id=CVE-2026-158539</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158539">https://nvd.nist.gov/vuln/detail/CVE-2026-158539</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158537 - Tenda FH1201 [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158537</link>
-<guid isPermaLink="false">CVE-2026-158537#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 16:42:24 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in improper authentication. The attack can be launched remotely. The exploit is now public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158537">https://www.cve.org/CVERecord?id=CVE-2026-158537</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158537">https://nvd.nist.gov/vuln/detail/CVE-2026-158537</a></p>]]></description>
 </item>
 </channel>
 </rss>
