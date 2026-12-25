@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Fri, 25 Dec 2026 04:49:51 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 05:47:58 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-113346 - NEC Platforms, Ltd UC Suite Contact Center, UC Suite InControl [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-113346</link>
+<guid isPermaLink="false">CVE-2026-113346#cvss</guid>
+<pubDate>Fri, 25 Dec 2026 05:47:58 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Missing Critical Step in Authentication in NEC Platforms,Ltd UNIVERGE SV9100 UC Suite V7.7.3 and earlier allows an unauthenticated third party to gain unauthorized access to information on the server and execute arbitrary programs.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-113346">https://www.cve.org/CVERecord?id=CVE-2026-113346</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-113346">https://nvd.nist.gov/vuln/detail/CVE-2026-113346</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-93417 - kata-containers kata-containers [CVSS 9.0]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-93417</link>
@@ -818,14 +826,6 @@
 <pubDate>Wed, 23 Dec 2026 16:42:24 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in improper authentication. The attack can be launched remotely. The exploit is now public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158537">https://www.cve.org/CVERecord?id=CVE-2026-158537</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158537">https://nvd.nist.gov/vuln/detail/CVE-2026-158537</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154967 - yootheme.com YOOtheme Pro extension for Joomla [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154967</link>
-<guid isPermaLink="false">CVE-2026-154967#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 16:42:24 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Joomla Extension - yootheme.com - Unauthenticated remote code execution via GraphQL directives in YOOtheme Pro 4.5.0-4.5.36, 5.0.0-5.0.59 - Insufficient validation of directives in GraphQL queries of the page builder allowed an internal directive to be used in layout queries. In combination with the customizer preview handling, an unauthenticated attacker can execute arbitrary PHP functions. The issue is fixed in versions 4.5.37 and 5.0.60.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154967">https://www.cve.org/CVERecord?id=CVE-2026-154967</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154967">https://nvd.nist.gov/vuln/detail/CVE-2026-154967</a></p>]]></description>
 </item>
 </channel>
 </rss>
