@@ -6,8 +6,34 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Fri, 25 Dec 2026 19:16:06 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 20:02:18 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-147724 - Bricksforge Bricksforge [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-147724</link>
+<guid isPermaLink="false">CVE-2026-147724#cvss+poc</guid>
+<pubDate>Fri, 25 Dec 2026 20:02:18 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The Bricksforge plugin for WordPress is vulnerable to Unauthenticated Arbitrary File Upload leading to Remote Code Execution in all versions up to, and including, 4.1.0. Bricksforge's 3D Model element registers an 'add_attachment' hook that, for any newly created attachment ending in .zip, extracts the archive server-side with ZipArchive::extractTo() into the web-served directory wp-content/uploads/bricksforge/models/{attachment_id}/ (which has no .htaccess or index.php guard). The plugin only CHECKS that one archive entry name contains '.glb'/'.gltf'; it then extracts ALL entries - arbitrary .php files included - without validating entry names or extensions. Separately, the Pro Forms upload routes /wp-json/bricksforge/v1/form_file_upload and /form_submit are gated only by a wp_rest nonce, which is exposed to unauthenticated visitors. Chaining both, an unauthenticated attacker submits a crafted ZIP (a dummy .glb plus a PHP webshell) through a public Pro Form whose file field accepts the 'zip' type; the file is added to the Media Library, add_attachment fires, unzip_model() extracts the webshell to a publicly reachable path, and requesting it yields remote code execution in the web-server context.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/im0xfay/CVE-2026-147724">https://github.com/im0xfay/CVE-2026-147724</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-147724">https://www.cve.org/CVERecord?id=CVE-2026-147724</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-147724">https://nvd.nist.gov/vuln/detail/CVE-2026-147724</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-147724.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-147724.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-118633 - Sophos SG UTM [CVSS 9.2 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-118633</link>
+<guid isPermaLink="false">CVE-2026-118633#cvss+poc</guid>
+<pubDate>Fri, 25 Dec 2026 20:02:18 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>A path traversal vulnerability allows a remote unauthenticated attacker to execute arbitrary code as root in Sophos UTM (all versions) after winning a race condition by sustaining repeated attacks for a few minutes when the email proxy is used with scanning enabled. Sophos UTM is end-of-life and the patch must be installed manually.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/jjjeanmax/cve-2026-118633">https://github.com/jjjeanmax/cve-2026-118633</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-118633">https://www.cve.org/CVERecord?id=CVE-2026-118633</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-118633">https://nvd.nist.gov/vuln/detail/CVE-2026-118633</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-118633.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-118633.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2021-36050 - Adobe XMP Toolkit [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2021-36050</link>
+<guid isPermaLink="false">CVE-2021-36050#poc</guid>
+<pubDate>Fri, 25 Dec 2026 20:02:18 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>XMP Toolkit SDK version 2020.1 (and earlier) is affected by a buffer overflow vulnerability potentially resulting in arbitrary code execution in the context of the current user. Exploitation requires user interaction in that a victim must open a crafted file.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/phishdestroy/taylor-wessing-data-breach-toolkit">https://github.com/phishdestroy/taylor-wessing-data-breach-toolkit</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2021-36050">https://www.cve.org/CVERecord?id=CVE-2021-36050</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2021-36050">https://nvd.nist.gov/vuln/detail/CVE-2021-36050</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2021/CVE-2021-36050.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2021/CVE-2021-36050.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-88464 [PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-88464</link>
@@ -807,30 +833,6 @@
 <pubDate>Wed, 23 Dec 2026 18:42:01 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>A tenant with only namespace-scoped edit can create, edit, or delete PeerPod resources custom resources in their own namespace. Peerpods This gives tenants the ability to delete custom PeerPods that name an arbitrary cloud instance ID and cause the operator to terminate that VM using the cluster's cloud credentials, regardless of VM ownership</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158191">https://www.cve.org/CVERecord?id=CVE-2026-158191</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158191">https://nvd.nist.gov/vuln/detail/CVE-2026-158191</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155818 - Zbtlink WG3526 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155818</link>
-<guid isPermaLink="false">CVE-2026-155818#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 18:42:01 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command injection in the set_wifi_client operation of the /cgi-bin/webapi CGI interface. The handler inserts the request's macaddr parameter into an awk program without sanitization while handling a request that fails access token validation, so a crafted macaddr value that injects an awk system() call is executed before the access token error is returned. A remote unauthenticated attacker can send a single crafted request to execute arbitrary commands as root, with no credentials, session, or token. Sekoia has observed exploitation attempts against this endpoint since late November.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155818">https://www.cve.org/CVERecord?id=CVE-2026-155818</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155818">https://nvd.nist.gov/vuln/detail/CVE-2026-155818</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158545 - TOTOLINK A950RG [CVSS 9.6]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158545</link>
-<guid isPermaLink="false">CVE-2026-158545#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 17:40:08 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info of the file /bin/cloudupdate_check of the component Cloud Updater. The manipulation of the argument magicid/url leads to os command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158545">https://www.cve.org/CVERecord?id=CVE-2026-158545</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158545">https://nvd.nist.gov/vuln/detail/CVE-2026-158545</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158544 - TOTOLINK A950RG [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158544</link>
-<guid isPermaLink="false">CVE-2026-158544#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 17:40:08 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was determined in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The impacted element is the function setWiFiWdsAddConfig of the file /lib/cste_modules/wireless.so. Executing a manipulation of the argument wdsList can lead to stack-based buffer overflow. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158544">https://www.cve.org/CVERecord?id=CVE-2026-158544</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158544">https://nvd.nist.gov/vuln/detail/CVE-2026-158544</a></p>]]></description>
 </item>
 </channel>
 </rss>
