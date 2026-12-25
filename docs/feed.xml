@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Fri, 25 Dec 2026 11:10:30 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 12:04:57 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-159700 - tastyigniter core [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159700</link>
+<guid isPermaLink="false">CVE-2026-159700#cvss</guid>
+<pubDate>Fri, 25 Dec 2026 12:04:57 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>TastyIgniter core 4.0.0 before 4.6.5 contains a stored cross-site scripting vulnerability in the admin Table widget that renders unescaped cell values as HTML. Authenticated customers can set their name to a script payload that executes when administrators view tables like coupon redemption history, allowing creation of super user accounts.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159700">https://www.cve.org/CVERecord?id=CVE-2026-159700</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159700">https://nvd.nist.gov/vuln/detail/CVE-2026-159700</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-34182 - OpenSSL OpenSSL [CVSS 9.1 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-34182</link>
@@ -823,14 +831,6 @@
 <pubDate>Wed, 23 Dec 2026 17:40:08 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>A flaw was found in the OpenShift Lightspeed operator. An authenticated tenant user can exploit improper Role-Based Access Control (RBAC) handling within custom resources to perform unauthorized actions. By creating specifically crafted custom resources, an attacker can cause the operator to access sensitive cross-namespace secrets or grant elevated permissions. This flaw allows an attacker to achieve privilege escalation and access confidential cluster data.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150496">https://www.cve.org/CVERecord?id=CVE-2026-150496</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150496">https://nvd.nist.gov/vuln/detail/CVE-2026-150496</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-140326 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-140326</link>
-<guid isPermaLink="false">CVE-2026-140326#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 17:40:08 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>CHI::Driver versions before 0.63 for Perl allow different keys to share a cache entry via inconsistent UTF-8 encoding in transform_key. CHI::Driver is the base class for all CHI cache drivers. A key is encoded as UTF-8 only when it contains a character above 0xFF, and any other string is used unchanged. A key with such a character therefore maps to the same entry as the Latin-1 string made of its UTF-8 bytes. For example, U+0121 and the two-character string U+00C4 U+00A1 are the same key. Where keys are built from user-chosen strings such as account names, an attacker who picks a colliding name can read or overwrite another user's cached data.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-140326">https://www.cve.org/CVERecord?id=CVE-2026-140326</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140326">https://nvd.nist.gov/vuln/detail/CVE-2026-140326</a></p>]]></description>
 </item>
 </channel>
 </rss>
