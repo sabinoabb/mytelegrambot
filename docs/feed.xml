@@ -6,8 +6,33 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Fri, 25 Dec 2026 01:39:08 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 02:44:10 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-159651 - itzur Anacron [CVSS 7.0 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159651</link>
+<guid isPermaLink="false">CVE-2026-159651#poc</guid>
+<pubDate>Fri, 25 Dec 2026 02:44:10 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.0 HIGH<br/><code>CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executes by default, as root, in a current production non-LTS Linux desktop distribution. A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author. 2.3-53.1 is a fixed version.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ul0gic/anacron-check">https://github.com/ul0gic/anacron-check</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159651">https://www.cve.org/CVERecord?id=CVE-2026-159651</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159651">https://nvd.nist.gov/vuln/detail/CVE-2026-159651</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159651.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159651.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-159278 - Lookyloo PlaywrightCapture [CVSS 9.2 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159278</link>
+<guid isPermaLink="false">CVE-2026-159278#cvss+poc</guid>
+<pubDate>Fri, 25 Dec 2026 02:44:10 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N</code></p><p>PlaywrightCapture, a browser-based capture library used by Lookyloo, contains an improper access control vulnerability in its route interception logic. The library uses Playwright route handlers to block access to local files (file:// URLs) and local network resources during page capture. However, these route handlers were registered on individual pages via page.route() rather than on the browser context via page.context.route(). When a submitted HTML document opens a new window (e.g., via window.open()), the new window is a separate page that does not inherit the page-level route interception, allowing it to access local files such as /etc/passwd or configuration files containing credentials (e.g., config/generic.json with admin passwords in plain text). The captured content, including the file contents, is recorded in the HAR archive and made available for download by the submitting user via the export endpoint. This affects Lookyloo deployments that accept anonymous document submissions, as the vulnerability requires no authentication to exploit. The same bypass also allows new windows to reach web services on the internal network.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-159278">https://github.com/googlesky/CVE-2026-159278</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159278">https://www.cve.org/CVERecord?id=CVE-2026-159278</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159278">https://nvd.nist.gov/vuln/detail/CVE-2026-159278</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159278.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159278.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2016-4323 - Pidgin Pidgin [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2016-4323</link>
+<guid isPermaLink="false">CVE-2016-4323#poc</guid>
+<pubDate>Fri, 25 Dec 2026 02:44:10 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>A directory traversal exists in the handling of the MXIT protocol in Pidgin. Specially crafted MXIT data sent from the server could potentially result in an overwrite of files. A malicious server or someone with access to the network traffic can provide an invalid filename for a splash image triggering the vulnerability.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/SpiralBL0CK/CVE-2016-4323">https://github.com/SpiralBL0CK/CVE-2016-4323</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2016-4323">https://www.cve.org/CVERecord?id=CVE-2016-4323</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2016-4323">https://nvd.nist.gov/vuln/detail/CVE-2016-4323</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2016/CVE-2016-4323.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2016/CVE-2016-4323.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-159612 - MongoDB Ops Manager [CVSS 9.6]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-159612</link>
@@ -226,14 +251,6 @@
 <pubDate>Thu, 24 Dec 2026 13:54:00 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Joomla Extension - joomcoder.com - Unauthenticated remote code execution through file fields in JoomCCK extension 1.0-6.4.8 - The record copy task processed submitted file names of upload fields before the field access check and copied files without validating the source path or the target file extension. In combination with an Image field in upload mode, unauthenticated users can place an uploaded file with a PHP extension in the upload folder. The issue is fixed in version 6.4.9.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155576">https://www.cve.org/CVERecord?id=CVE-2026-155576</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155576">https://nvd.nist.gov/vuln/detail/CVE-2026-155576</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159278 - Lookyloo PlaywrightCapture [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159278</link>
-<guid isPermaLink="false">CVE-2026-159278#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 08:55:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N</code></p><p>PlaywrightCapture, a browser-based capture library used by Lookyloo, contains an improper access control vulnerability in its route interception logic. The library uses Playwright route handlers to block access to local files (file:// URLs) and local network resources during page capture. However, these route handlers were registered on individual pages via page.route() rather than on the browser context via page.context.route(). When a submitted HTML document opens a new window (e.g., via window.open()), the new window is a separate page that does not inherit the page-level route interception, allowing it to access local files such as /etc/passwd or configuration files containing credentials (e.g., config/generic.json with admin passwords in plain text). The captured content, including the file contents, is recorded in the HAR archive and made available for download by the submitting user via the export endpoint. This affects Lookyloo deployments that accept anonymous document submissions, as the vulnerability requires no authentication to exploit. The same bypass also allows new windows to reach web services on the internal network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159278">https://www.cve.org/CVERecord?id=CVE-2026-159278</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159278">https://nvd.nist.gov/vuln/detail/CVE-2026-159278</a></p>]]></description>
 </item>
 <item>
 <title>CVE-2026-35628 - OpenClaw OpenClaw [CVSS 6.3 | PoC]</title>
@@ -808,22 +825,6 @@
 <pubDate>Wed, 23 Dec 2026 15:41:48 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>tick-stock-panel before 0.1.86 contains a code injection vulnerability that allows unauthenticated attackers to bypass strategy code safety checks by sending a client-controlled strict flag set to false. Attackers can save Python strategies through POST /api/strategies/code/save, or use dunder attribute chains to evade the AST denylist, and the code runs via exec_module on the host.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158897">https://www.cve.org/CVERecord?id=CVE-2026-158897</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158897">https://nvd.nist.gov/vuln/detail/CVE-2026-158897</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158883 - Gravitee Gravitee API Management [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158883</link>
-<guid isPermaLink="false">CVE-2026-158883#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 15:41:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>Gravitee API Management through 4.9.42, 4.10.x before 4.10.48, 4.11.x before 4.11.45, 4.12.x before 4.12.39, 4.13.x before 4.13.18, and 4.14.x before 4.14.7 contains a stored cross-site scripting vulnerability in application and V2 API descriptions rendered by the legacy Developer Portal. Authenticated users can bypass HtmlSanitizer.sanitize(), whose unSanitizeAllowedChars() restores encoded angle brackets, to run script in administrators' browsers and change their email, create Management API tokens, or grant organization ADMIN.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158883">https://www.cve.org/CVERecord?id=CVE-2026-158883</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158883">https://nvd.nist.gov/vuln/detail/CVE-2026-158883</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158879 - InsForge InsForge [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158879</link>
-<guid isPermaLink="false">CVE-2026-158879#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 15:41:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>InsForge through 2.3.5 contains an authentication bypass vulnerability in findOrCreateThirdPartyUser() that links OAuth identities to existing accounts by unverified provider email. Unauthenticated attackers can register a victim's email on Discord or GitHub without verification, sign in, and obtain a persistent session for the victim's account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158879">https://www.cve.org/CVERecord?id=CVE-2026-158879</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158879">https://nvd.nist.gov/vuln/detail/CVE-2026-158879</a></p>]]></description>
 </item>
 </channel>
 </rss>
