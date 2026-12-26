@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sat, 26 Dec 2026 16:36:55 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 17:27:12 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156692 - stackideas.com EasyDiscuss extension for Joomla [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156692</link>
+<guid isPermaLink="false">CVE-2026-156692#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 17:27:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Joomla Extension - stackideas.com - Unauthenticated SQL injection in comment loading in EasyDiscuss extension 1.0.0-5.0.20 - The list of excluded comment ids of the comment loading request was inserted into the database query without sanitization. Unauthenticated users can execute arbitrary SQL statements. The issue is fixed in version 5.0.21.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156692">https://www.cve.org/CVERecord?id=CVE-2026-156692</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156692">https://nvd.nist.gov/vuln/detail/CVE-2026-156692</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-149967 - fosrl pangolin [CVSS 9.6]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-149967</link>
@@ -821,14 +829,6 @@
 <category>CVSS</category>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Side-channel information leakage in V8 in Google Chrome prior to 140.0.7339.207 allowed a remote attacker to leak cross-origin data via a crafted HTML page. (Chromium security severity: High)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/SpiralBL0CK/CVE-2025-10890-lab">https://github.com/SpiralBL0CK/CVE-2025-10890-lab</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-10890">https://www.cve.org/CVERecord?id=CVE-2025-10890</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-10890">https://nvd.nist.gov/vuln/detail/CVE-2025-10890</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-10890.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-10890.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2017-10951 - Zero Day Initiative Foxit Reader [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2017-10951</link>
-<guid isPermaLink="false">CVE-2017-10951#poc</guid>
-<pubDate>Thu, 24 Dec 2026 07:59:22 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of Foxit Reader 8.3.0.14878. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within app.launchURL method. The issue results from the lack of proper validation of a user-supplied string before using it to execute a system call. An attacker can leverage this vulnerability to execute code under the context of the current process. Was ZDI-CAN-4724.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/SpiralBL0CK/CVE-2017-10951">https://github.com/SpiralBL0CK/CVE-2017-10951</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2017-10951">https://www.cve.org/CVERecord?id=CVE-2017-10951</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2017-10951">https://nvd.nist.gov/vuln/detail/CVE-2017-10951</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2017/CVE-2017-10951.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2017/CVE-2017-10951.json</a></p>]]></description>
 </item>
 </channel>
 </rss>

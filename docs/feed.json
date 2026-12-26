@@ -1,12 +1,53 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-26T16:36:55Z",
+ "generato": "2026-12-26T17:27:12Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-156692",
+   "primo_inserimento": "2026-12-26T17:27:12Z",
+   "storico": [
+    {
+     "data": "2026-12-26T17:27:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-26T17:27:12Z",
+   "pubblicata": "2026-12-26T16:39:33.342Z",
+   "descrizione": "Joomla Extension - stackideas.com - Unauthenticated SQL injection in comment loading in EasyDiscuss extension 1.0.0-5.0.20 - The list of excluded comment ids of the comment loading request was inserted into the database query without sanitization. Unauthenticated users can execute arbitrary SQL statements. The issue is fixed in version 5.0.21.",
+   "titolo_cna": "Joomla Extension - stackideas.com - Unauthenticated SQL injection in comment loading in EasyDiscuss extension 1.0.0-5.0.20",
+   "cwe": [
+    "CWE-89"
+   ],
+   "assigner": "Joomla",
+   "vendor": "stackideas.com",
+   "prodotto": "EasyDiscuss extension for Joomla",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156692",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156692"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.3 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-156692#cvss",
+   "titolo": "CVE-2026-156692 - stackideas.com EasyDiscuss extension for Joomla [CVSS 9.3]"
+  },
   {
    "cve": "CVE-2026-149967",
    "primo_inserimento": "2026-12-26T15:59:18Z",
@@ -22060,74 +22101,6 @@
      "url": "https://github.com/dinosn/CVE-2026-155121",
      "descrizione": "CVE-2026-155121 — Mitel MiCollab NuPoint DWR sleep PoC (RecordingUtils.installRecordingFile). For authorised testing only.",
      "stelle": 1
-    }
-   ]
-  },
-  {
-   "cve": "CVE-2026-146888",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    },
-    {
-     "data": "2026-12-20T14:42:57Z",
-     "evento": "aggiornamento",
-     "dettaglio": "aggiunto criterio PoC"
-    }
-   ],
-   "criteri": [
-    "cvss",
-    "kev",
-    "poc"
-   ],
-   "evento": "aggiornamento",
-   "aggiornato": "2026-12-20T14:42:57Z",
-   "pubblicata": "2026-12-18T15:19:58.488Z",
-   "descrizione": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
-   "cwe": [
-    "CWE-78"
-   ],
-   "assigner": "mitre",
-   "vendor": "Mitel",
-   "prodotto": "MiCollab",
-   "cvss": {
-    "punteggio": 9.0,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "kev": {
-    "dateAdded": "2026-12-18",
-    "dueDate": "2026-12-21",
-    "vendorProject": "Mitel",
-    "product": "MiCollab",
-    "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
-    "knownRansomwareCampaignUse": "Unknown",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input."
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-146888",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
-    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146888.json"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.0 (>= 9.0, fonte CNA)",
-    "Presente nel CISA KEV dal 2026-12-18",
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-146888#cvss+kev+poc",
-   "titolo": "AGGIORNAMENTO: CVE-2026-146888 - Mitel MiCollab [CVSS 9.0 | KEV | PoC]",
-   "poc": [
-    {
-     "url": "https://github.com/dinosn/CVE-2026-146888",
-     "descrizione": "CVE-2026-146888 — Mitel MiCollab AWV unauthenticated OS command injection (time-based sleep PoC). Requires a valid active conference call identifier (call_callid). For authorised testing only.",
-     "stelle": 2
     }
    ]
   }
