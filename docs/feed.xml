@@ -6,8 +6,32 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sat, 26 Dec 2026 02:40:41 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 03:38:43 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-160131 - smenikdov @smenikdov/libreoffice-convert [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160131</link>
+<guid isPermaLink="false">CVE-2026-160131#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 03:38:43 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>@smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute commands via unquoted outputDir and weakly validated extOutput arguments. Attackers who influence the output directory or format can inject shell metacharacters such as semicolons into the soffice command run by execSync(), executing commands as the Node.js process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160131">https://www.cve.org/CVERecord?id=CVE-2026-160131</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160131">https://nvd.nist.gov/vuln/detail/CVE-2026-160131</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-146900 - Solace PubSub+ [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-146900</link>
+<guid isPermaLink="false">CVE-2026-146900#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 03:38:43 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.9 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:H/AU:Y/R:U/V:C/RE:M/U:Red</code></p><p>In Solace Event Broker before 10.26.11.15216, an integer overflow and resultant heap-based buffer overflow in the web transport (HTTP/WebSocket) message reassembly in the message engine allows remote unauthenticated attackers to cause a denial of service (broker restart) or possibly other impact because of an incorrect length calculation. This affects Solace Event Broker (software broker, appliance and Solace Cloud) before 10.8.1.638, 10.25.0.435, 10.26.0.9280, and 10.26.11.15216.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146900">https://www.cve.org/CVERecord?id=CVE-2026-146900</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146900">https://nvd.nist.gov/vuln/detail/CVE-2026-146900</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-145737 - Solace PubSub+ [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-145737</link>
+<guid isPermaLink="false">CVE-2026-145737#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 03:38:43 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:H/AU:Y/R:U/V:C/RE:M/U:Red</code></p><p>In Solace Event Brokers before 10.8.1.638, 10.25.0.435, 10.26.0.9280, and 10.26.11.15216, a stack-based buffer overflow in the SMF XA transaction control request parser in the message engine allows remote authenticated attackers to execute arbitrary code within the message engine or cause a denial of service (broker shutdown), due to improper handling of a signed length value. This affects software event brokers, appliances, and Solace Cloud</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-145737">https://www.cve.org/CVERecord?id=CVE-2026-145737</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145737">https://nvd.nist.gov/vuln/detail/CVE-2026-145737</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-160093 - OpenSignLabs OpenSign [CVSS 9.3]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-160093</link>
@@ -803,30 +827,6 @@
 <pubDate>Thu, 24 Dec 2026 00:45:31 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H</code></p><p>Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.13.0 and prior to version 0.13.5, the Browser tab's terminal preview proxy normalizes the page path only after adding the preview-session prefix. With Tool Servers enabled, a page controlled by an attacker and opened by a user with access to a configured terminal server can escape the preview path and reach non-administrative terminal API operations using the connection's credentials. The resulting access includes file operations and code execution with the terminal service account's privileges, not access to the Open WebUI parent page or the terminal administrator API. Preview authorization has no expiry and survives preview closure, sign-out, and restart unless the user's terminal connection access or account is removed. This issue is fixed in 0.13.5.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154786">https://www.cve.org/CVERecord?id=CVE-2026-154786</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154786">https://nvd.nist.gov/vuln/detail/CVE-2026-154786</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-141841 - Google Chrome [CVSS 9.6]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-141841</link>
-<guid isPermaLink="false">CVE-2026-141841#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 23:30:29 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H</code></p><p>Out of bounds write in ANGLE in Google Chrome on Android prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-141841">https://www.cve.org/CVERecord?id=CVE-2026-141841</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-141841">https://nvd.nist.gov/vuln/detail/CVE-2026-141841</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-141691 - Google Chrome [CVSS 9.6]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-141691</link>
-<guid isPermaLink="false">CVE-2026-141691#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 23:30:29 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H</code></p><p>Use after free in ANGLE in Google Chrome on Android prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-141691">https://www.cve.org/CVERecord?id=CVE-2026-141691</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-141691">https://nvd.nist.gov/vuln/detail/CVE-2026-141691</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159120 - MongoDB Ops Manager [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159120</link>
-<guid isPermaLink="false">CVE-2026-159120#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 22:34:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L</code></p><p>A flaw in password reset handling in the Ops Manager login service can expose a valid password reset credential to an unauthenticated party. This affects user accounts that have no local password stored, which can happen after an instance moves from external authentication (LDAP, SAML or OIDC) to local authentication. An unauthenticated party could then set a new password on such an account and gain access with all of that user's privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159120">https://www.cve.org/CVERecord?id=CVE-2026-159120</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159120">https://nvd.nist.gov/vuln/detail/CVE-2026-159120</a></p>]]></description>
 </item>
 </channel>
 </rss>
