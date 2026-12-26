@@ -6,8 +6,24 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sat, 26 Dec 2026 12:38:43 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 13:39:30 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-160205 - studio-dots-ai dots.ocr [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160205</link>
+<guid isPermaLink="false">CVE-2026-160205#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 13:39:30 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching the 0.0.0.0-bound Gradio demo can abuse the exposed Path class and object introspection to escape _safe_builtins() and execute code as the demo user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160205">https://www.cve.org/CVERecord?id=CVE-2026-160205</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160205">https://nvd.nist.gov/vuln/detail/CVE-2026-160205</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-144598 - sysadminsmedia Homebox [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-144598</link>
+<guid isPermaLink="false">CVE-2026-144598#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 13:39:30 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Homebox 0.22.0-rc.2 through 0.27.1 contains an authentication bypass vulnerability in UserService.LoginOIDC that allows attackers to take over existing accounts by matching unverified OIDC email addresses. Attackers can self-register at the configured identity provider with a victim's email to log in as that user, including superusers, and rebind the account to their OIDC identity.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-144598">https://www.cve.org/CVERecord?id=CVE-2026-144598</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144598">https://nvd.nist.gov/vuln/detail/CVE-2026-144598</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-160191 - PruvaSoft Apinizer API GW [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-160191</link>
@@ -812,23 +828,6 @@
 <pubDate>Thu, 24 Dec 2026 02:45:40 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Access of resource using incompatible type ('type confusion') in Windows SSDP Service allows an authorized attacker to elevate privileges locally.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/SpiralBL0CK/CVE-2025-48815">https://github.com/SpiralBL0CK/CVE-2025-48815</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-48815">https://www.cve.org/CVERecord?id=CVE-2025-48815</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-48815">https://nvd.nist.gov/vuln/detail/CVE-2025-48815</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-48815.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-48815.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2025-46279 - Apple iOS and iPadOS [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2025-46279</link>
-<guid isPermaLink="false">CVE-2025-46279#cvss+poc</guid>
-<pubDate>Thu, 24 Dec 2026 02:45:40 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A permissions issue was addressed with additional restrictions. This issue is fixed in iOS 18.7.3 and iPadOS 18.7.3, iOS 26.2 and iPadOS 26.2, macOS Tahoe 26.2, tvOS 26.2, visionOS 26.2, watchOS 26.2. An app may be able to identify what other apps a user has installed.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/SpiralBL0CK/CVE-2025-46279">https://github.com/SpiralBL0CK/CVE-2025-46279</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-46279">https://www.cve.org/CVERecord?id=CVE-2025-46279</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-46279">https://nvd.nist.gov/vuln/detail/CVE-2025-46279</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-46279.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-46279.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2025-27209 - nodejs node [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2025-27209</link>
-<guid isPermaLink="false">CVE-2025-27209#poc</guid>
-<pubDate>Thu, 24 Dec 2026 02:45:40 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>The V8 release used in Node.js v24.0.0 has changed how string hashes are computed using rapidhash. This implementation re-introduces the HashDoS vulnerability as an attacker who can control the strings to be hashed can generate many hash collisions - an attacker can generate collisions even without knowing the hash-seed. * This vulnerability affects Node.js v24.x users.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/SpiralBL0CK/CVE-2025-27209">https://github.com/SpiralBL0CK/CVE-2025-27209</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-27209">https://www.cve.org/CVERecord?id=CVE-2025-27209</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-27209">https://nvd.nist.gov/vuln/detail/CVE-2025-27209</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-27209.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-27209.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
