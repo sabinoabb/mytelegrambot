@@ -6,8 +6,58 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sat, 26 Dec 2026 07:48:25 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 08:37:13 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-92543 - Docker Docker Engine [CVSS 7.6 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-92543</link>
+<guid isPermaLink="false">CVE-2026-92543#poc</guid>
+<pubDate>Sat, 26 Dec 2026 08:37:13 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 7.6 HIGH<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Docker Engine classifies a registry hostname as insecure using an any-match DNS check. loadInsecureRegistries() injects 127.0.0.0/8 and ::1/128 as insecure CIDRs by default. isCIDRMatch resolves all of the hostname's addresses and returns true if a single address is in the insecure CIDR list. Because the transport re-dials the hostname rather than the CIDR-matching address, a DNS answer set of one loopback IP plus a non-loopback attacker IP disables certificate verification and enables HTTP fallback for the registry connection.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/joomo-enterprises/docker-engine-cve-2026-92543">https://github.com/joomo-enterprises/docker-engine-cve-2026-92543</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-92543">https://www.cve.org/CVERecord?id=CVE-2026-92543</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-92543">https://nvd.nist.gov/vuln/detail/CVE-2026-92543</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-92543.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-92543.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-160087 - goauthentik authentik [CVSS 9.4 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160087</link>
+<guid isPermaLink="false">CVE-2026-160087#cvss+poc</guid>
+<pubDate>Sat, 26 Dec 2026 08:37:13 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in OAuth2 federated JWT handling that matches users only by username. Attackers who get a federated OIDC source to issue a JWT with a chosen username can obtain tokens as that existing user and convert the account into a service account.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-160087">https://github.com/googlesky/CVE-2026-160087</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160087">https://www.cve.org/CVERecord?id=CVE-2026-160087</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160087">https://nvd.nist.gov/vuln/detail/CVE-2026-160087</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160087.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160087.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-146294 - Linux Linux [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-146294</link>
+<guid isPermaLink="false">CVE-2026-146294#poc</guid>
+<pubDate>Sat, 26 Dec 2026 08:37:13 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>In the Linux kernel, the following vulnerability has been resolved: perf/core: Fix UAF from remove_on_exec with perf_event_open() perf_event_open() installs the event into the target context and then drops the target's exec_update_lock before linking event-&gt;owner_entry into current-&gt;perf_event_list. This leaves a window in which the target can exec() while the event is live in its context but not yet on the owner's list. If the event has attr.remove_on_exec set, perf_event_remove_on_exec() detaches it in that window through perf_remove_from_owner(), which does list_del_init(&amp;event-&gt;owner_entry) on the not-yet-linked entry and clears event-&gt;owner. perf_event_open() then continues and adds the now ownerless event to current-&gt;perf_event_list: CPU 0: perf_event_open() CPU 1: target task exec() ------------------------ ------------------------- perf_install_in_context(event) event-&gt;owner = current up_read(exec_update_lock) down_write(exec_update_lock) perf_event_remove_on_exec() perf_remove_from_owner(event) list_del_init(&amp;event-&gt;owner_entry) event-&gt;owner = NULL up_write(exec_update_lock) list_add_tail(&amp;event-&gt;owner_entry, &amp;current-&gt;perf_event_list) When the event fd is closed, perf_release() sees event-&gt;owner == NULL, skips unlinking owner_entry and frees the event, leaving a dangling entry on the opener's perf_event_list. The next walk of that list, e.g. perf_event_exit_task() or PR_TASK_PERF_EVENTS_{EN,DIS}ABLE, is a use-after-free. Fix this by linking the event into current-&gt;perf_event_list before releasing exec_update_lock, so exec() cannot observe the event until it is fully published. Lock order is exec_update_lock -&gt; perf_event_mutex, the same as perf_event_exit_task() called from exec, so no new dependency is introduced.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF">https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146294">https://www.cve.org/CVERecord?id=CVE-2026-146294</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146294">https://nvd.nist.gov/vuln/detail/CVE-2026-146294</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146294.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146294.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128050 - Nextgen Healthcare Mirth Connect [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128050</link>
+<guid isPermaLink="false">CVE-2026-128050#cvss+poc</guid>
+<pubDate>Sat, 26 Dec 2026 08:37:13 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is installed but remains default admin password is not changed and its API port is left exposed on the network, and the Role Based Access Control extension (Mirth Connect only) is not installed or configured to limit API privileges. A potential attacker could login to that server with the default admin credentials and create channels that execute arbitrary scripts that will run on that local machine.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/foxcornlab/mirth-connect-scanner">https://github.com/foxcornlab/mirth-connect-scanner</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128050">https://www.cve.org/CVERecord?id=CVE-2026-128050</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128050">https://nvd.nist.gov/vuln/detail/CVE-2026-128050</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-128050.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-128050.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2023-54429 - http-party http-proxy [CVSS 8.7 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2023-54429</link>
+<guid isPermaLink="false">CVE-2023-54429#poc</guid>
+<pubDate>Sat, 26 Dec 2026 08:37:13 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.7 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N</code></p><p>http-proxy 0.5.10 through 1.18.1 contains an uncaught exception vulnerability in setupOutgoing() in lib/http-proxy/common.js that copies the Trailer header into non-chunked outgoing requests. Remote unauthenticated attackers can send one HTTP request with a Trailer header to trigger ERR_HTTP_TRAILER_INVALID and crash the proxying Node.js process.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/zebbernCVE/CVE-2023-54429">https://github.com/zebbernCVE/CVE-2023-54429</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2023-54429">https://www.cve.org/CVERecord?id=CVE-2023-54429</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2023-54429">https://nvd.nist.gov/vuln/detail/CVE-2023-54429</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2023/CVE-2023-54429.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2023/CVE-2023-54429.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2022-51037 - node-fetch node-fetch [CVSS 8.7 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2022-51037</link>
+<guid isPermaLink="false">CVE-2022-51037#poc</guid>
+<pubDate>Sat, 26 Dec 2026 08:37:13 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.7 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N</code></p><p>node-fetch 3.0.0 through 3.3.2 and 4.0.0-beta.1 through 4.0.0-beta.4 contains an uncaught exception vulnerability in the fetch() redirect response listener in src/index.js. Attackers controlling a server or redirect target can send a redirect with credentials in the Location URL, or chain redirects, to crash the Node.js process.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/zebbernCVE/CVE-2022-51037">https://github.com/zebbernCVE/CVE-2022-51037</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2022-51037">https://www.cve.org/CVERecord?id=CVE-2022-51037</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2022-51037">https://nvd.nist.gov/vuln/detail/CVE-2022-51037</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2022/CVE-2022-51037.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2022/CVE-2022-51037.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-105084 - MittagQI translate5 [CVSS 9.1]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-105084</link>
@@ -63,14 +113,6 @@
 <pubDate>Sat, 26 Dec 2026 02:40:41 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Teable before 2026-11-26T23-38-15Z.4093 contains an improper authentication vulnerability in AppleStrategy.readProfile() that trusts the unsigned user email field in the Apple callback. Unauthenticated attackers can omit the email scope and submit a victim's email to POST /api/auth/apple/callback, taking over any account including the admin.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160088">https://www.cve.org/CVERecord?id=CVE-2026-160088</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160088">https://nvd.nist.gov/vuln/detail/CVE-2026-160088</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160087 - goauthentik authentik [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160087</link>
-<guid isPermaLink="false">CVE-2026-160087#cvss</guid>
-<pubDate>Sat, 26 Dec 2026 02:40:41 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in OAuth2 federated JWT handling that matches users only by username. Attackers who get a federated OIDC source to issue a JWT with a chosen username can obtain tokens as that existing user and convert the account into a service account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160087">https://www.cve.org/CVERecord?id=CVE-2026-160087</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160087">https://nvd.nist.gov/vuln/detail/CVE-2026-160087</a></p>]]></description>
 </item>
 <item>
 <title>CVE-2026-160086 - goauthentik authentik [CVSS 9.3]</title>
@@ -787,46 +829,6 @@
 <pubDate>Thu, 24 Dec 2026 00:45:31 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L</code></p><p>Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an attacker-supplied workflow with a pull_request_target event (with access to repository secrets) because a pull request can be created with an unintended Git reference as a base branch, as exploited in the wild in December 2026.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159194">https://www.cve.org/CVERecord?id=CVE-2026-159194</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159194">https://nvd.nist.gov/vuln/detail/CVE-2026-159194</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159174 - Tanq16 local-content-share [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159174</link>
-<guid isPermaLink="false">CVE-2026-159174#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 00:45:31 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Tanq16 local-content-share through 37 contains a path traversal vulnerability in the /raw/, /download/, /delete/, /edit/ and /rename/ handlers in main.go. Unauthenticated remote attackers can send encoded ../ sequences that filepath.Join resolves outside data/ to read, overwrite, delete or rename server-accessible files.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159174">https://www.cve.org/CVERecord?id=CVE-2026-159174</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159174">https://nvd.nist.gov/vuln/detail/CVE-2026-159174</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159160 - pb33f libopenapi-validator [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159160</link>
-<guid isPermaLink="false">CVE-2026-159160#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 00:45:31 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to evade security requirements by exploiting segment-unaware server base path prefix stripping. Attackers can send requests like /apistatus that compatibilityCandidates() and stripBaseFromPath() validate as a public operation, while the root router dispatches them to authenticated handlers.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159160">https://www.cve.org/CVERecord?id=CVE-2026-159160</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159160">https://nvd.nist.gov/vuln/detail/CVE-2026-159160</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159153 - blacklight platypush [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159153</link>
-<guid isPermaLink="false">CVE-2026-159153#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 00:45:31 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET /resources/&lt;path&gt; route that allows attackers to read files by bypassing an unnormalized startswith() check. Attackers can send ..%2f sequences to read config.yaml and main.db, then replay plaintext session tokens on /execute with shell.exec to run commands.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159153">https://www.cve.org/CVERecord?id=CVE-2026-159153</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159153">https://nvd.nist.gov/vuln/detail/CVE-2026-159153</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159152 - facileManager facileManager [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159152</link>
-<guid isPermaLink="false">CVE-2026-159152#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 00:45:31 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh_* options. Attackers can request ssh=key_priv using the fixed default account key to obtain the SSH private key and gain root on managed servers as fm_user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159152">https://www.cve.org/CVERecord?id=CVE-2026-159152</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159152">https://nvd.nist.gov/vuln/detail/CVE-2026-159152</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159138 - kirschbaum-development eloquent-power-joins [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159138</link>
-<guid isPermaLink="false">CVE-2026-159138#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 00:45:31 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Kirschbaum-development eloquent-power-joins before 4.4.0 contains an sql injection vulnerability that allows attackers to inject SQL by supplying a crafted aggregation argument to orderByPowerJoins(). Attackers controlling a forwarded sort aggregation value can inject SQL into the selectRaw() SELECT clause to read data from any table the database connection can access.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159138">https://www.cve.org/CVERecord?id=CVE-2026-159138</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159138">https://nvd.nist.gov/vuln/detail/CVE-2026-159138</a></p>]]></description>
 </item>
 </channel>
 </rss>
