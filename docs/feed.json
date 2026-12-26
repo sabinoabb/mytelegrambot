@@ -1,12 +1,393 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-26T01:52:46Z",
+ "generato": "2026-12-26T02:40:41Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-160093",
+   "primo_inserimento": "2026-12-26T02:40:41Z",
+   "storico": [
+    {
+     "data": "2026-12-26T02:40:41Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-26T02:40:41Z",
+   "pubblicata": "2026-12-26T02:04:38.085Z",
+   "descrizione": "OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class defaultdata_Otp that allows unauthenticated attackers to forge email login codes for any account. Attackers holding the public Parse application ID can write a chosen code via the Parse REST API, then call AuthLoginAsMail to obtain the victim's session token.",
+   "titolo_cna": "OpenSign before 3.3.1 Account Takeover via Client-Writable defaultdata_Otp Codes",
+   "cwe": [
+    "CWE-862"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "OpenSignLabs",
+   "prodotto": "OpenSign",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160093",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160093"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.3 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160093#cvss",
+   "titolo": "CVE-2026-160093 - OpenSignLabs OpenSign [CVSS 9.3]"
+  },
+  {
+   "cve": "CVE-2026-160090",
+   "primo_inserimento": "2026-12-26T02:40:41Z",
+   "storico": [
+    {
+     "data": "2026-12-26T02:40:41Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-26T02:40:41Z",
+   "pubblicata": "2026-12-26T02:04:41.480Z",
+   "descrizione": "OCO-Server before 1.3.0 contains an incorrect authorization vulnerability in CoreLogic::createDeploymentRule() and editDeploymentRule() that checks only group write permission, not per-computer deploy permission. Authenticated users with group write rights can create deployment rules installing packages on unauthorized computers, running commands as root or SYSTEM on managed systems.",
+   "titolo_cna": "OCO-Server before 1.3.0 Incorrect Authorization via createDeploymentRule and editDeploymentRule",
+   "cwe": [
+    "CWE-863"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "schorschii",
+   "prodotto": "OCO-Server",
+   "cvss": {
+    "punteggio": 9.4,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160090",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160090"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.4 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160090#cvss",
+   "titolo": "CVE-2026-160090 - schorschii OCO-Server [CVSS 9.4]"
+  },
+  {
+   "cve": "CVE-2026-160088",
+   "primo_inserimento": "2026-12-26T02:40:41Z",
+   "storico": [
+    {
+     "data": "2026-12-26T02:40:41Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-26T02:40:41Z",
+   "pubblicata": "2026-12-26T02:04:43.639Z",
+   "descrizione": "Teable before 2026-11-26T23-38-15Z.4093 contains an improper authentication vulnerability in AppleStrategy.readProfile() that trusts the unsigned user email field in the Apple callback. Unauthenticated attackers can omit the email scope and submit a victim's email to POST /api/auth/apple/callback, taking over any account including the admin.",
+   "titolo_cna": "Teable before 2026-11-26T23-38-15Z.4093 Account Takeover via Apple Sign-In Callback",
+   "cwe": [
+    "CWE-287"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "teableio",
+   "prodotto": "teable",
+   "cvss": {
+    "punteggio": 9.2,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160088",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160088"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.2 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160088#cvss",
+   "titolo": "CVE-2026-160088 - teableio teable [CVSS 9.2]"
+  },
+  {
+   "cve": "CVE-2026-160087",
+   "primo_inserimento": "2026-12-26T02:40:41Z",
+   "storico": [
+    {
+     "data": "2026-12-26T02:40:41Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-26T02:40:41Z",
+   "pubblicata": "2026-12-26T02:04:44.708Z",
+   "descrizione": "authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in OAuth2 federated JWT handling that matches users only by username. Attackers who get a federated OIDC source to issue a JWT with a chosen username can obtain tokens as that existing user and convert the account into a service account.",
+   "titolo_cna": "authentik before 2026.5.9 and 2026.8.7 Authentication Bypass via Federated JWT Username Matching",
+   "cwe": [
+    "CWE-287"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "goauthentik",
+   "prodotto": "authentik",
+   "cvss": {
+    "punteggio": 9.4,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160087",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160087"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.4 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160087#cvss",
+   "titolo": "CVE-2026-160087 - goauthentik authentik [CVSS 9.4]"
+  },
+  {
+   "cve": "CVE-2026-160086",
+   "primo_inserimento": "2026-12-26T02:40:41Z",
+   "storico": [
+    {
+     "data": "2026-12-26T02:40:41Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-26T02:40:41Z",
+   "pubblicata": "2026-12-26T02:04:45.842Z",
+   "descrizione": "authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in the proxy outpost's nginx forward-auth handler that lets requests skip session checks. Unauthenticated attackers can send crafted paths beginning with /outpost.goauthentik.io containing encoded traversal sequences, which nginx resolves to protected upstream resources, gaining anonymous read and write access to protected applications.",
+   "titolo_cna": "authentik before 2026.5.9 and 2026.8.7 Authentication Bypass via Nginx Forward-Auth Path Normalization",
+   "cwe": [
+    "CWE-436"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "goauthentik",
+   "prodotto": "authentik",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160086",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160086"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.3 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160086#cvss",
+   "titolo": "CVE-2026-160086 - goauthentik authentik [CVSS 9.3]"
+  },
+  {
+   "cve": "CVE-2026-160082",
+   "primo_inserimento": "2026-12-26T02:40:41Z",
+   "storico": [
+    {
+     "data": "2026-12-26T02:40:41Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-26T02:40:41Z",
+   "pubblicata": "2026-12-26T02:04:50.153Z",
+   "descrizione": "jackc pgx 5.0.0 before 5.14.0 contains an improper certificate host validation vulnerability in configTLS() in pgconn/config.go when sslmode=verify-ca is used without a root certificate. Network attackers holding any publicly trusted certificate can impersonate the PostgreSQL server to capture client passwords and read or alter query traffic.",
+   "titolo_cna": "jackc pgx 5.0.0 before 5.14.0 Improper Certificate Host Validation via sslmode=verify-ca",
+   "cwe": [
+    "CWE-297"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "jackc",
+   "prodotto": "pgx",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160082",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160082"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.1 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160082#cvss",
+   "titolo": "CVE-2026-160082 - jackc pgx [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-132470",
+   "primo_inserimento": "2026-12-26T02:40:41Z",
+   "storico": [
+    {
+     "data": "2026-12-26T02:40:41Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-26T02:40:41Z",
+   "pubblicata": "2026-12-14T21:21:53.782Z",
+   "descrizione": "A memory initialization issue was addressed with improved memory handling. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to disclose kernel memory.",
+   "assigner": "apple",
+   "vendor": "Apple",
+   "prodotto": "HomeView Software",
+   "cvss": {
+    "punteggio": 5.5,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
+    "severity": "MEDIUM",
+    "fonte": "CISA-ADP"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/ecc521/CVE-2026-132470",
+     "descrizione": "CVE-2026-132470: LZFSE truncated LZVN block reported as fully decoded, discloses uninitialized kernel memory (iOS/macOS)",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-132470",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-132470",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-132470.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-132470#poc",
+   "titolo": "CVE-2026-132470 - Apple HomeView Software [CVSS 5.5 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-132450",
+   "primo_inserimento": "2026-12-26T02:40:41Z",
+   "storico": [
+    {
+     "data": "2026-12-26T02:40:41Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-26T02:40:41Z",
+   "pubblicata": "2026-12-14T21:21:51.947Z",
+   "descrizione": "An authorization issue was addressed with improved state management. This issue is fixed in iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. A shortcut may be able to use sensitive data with certain actions without prompting the user.",
+   "assigner": "apple",
+   "vendor": "Apple",
+   "prodotto": "iOS and iPadOS",
+   "cvss": {
+    "punteggio": 7.5,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "severity": "HIGH",
+    "fonte": "CISA-ADP"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/OwenPawling/CVE-2026-132450",
+     "descrizione": "Information on the security content of Apple software updates",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-132450",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-132450",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-132450.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-132450#poc",
+   "titolo": "CVE-2026-132450 - Apple iOS and iPadOS [CVSS 7.5 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-112615",
+   "primo_inserimento": "2026-12-26T02:40:41Z",
+   "storico": [
+    {
+     "data": "2026-12-26T02:40:41Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-26T02:40:41Z",
+   "pubblicata": "2026-10-26T20:33:40.397Z",
+   "descrizione": "A use-after-free issue was addressed with improved memory management. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, tvOS 27.2, visionOS 27.2, watchOS 27.2. Processing maliciously crafted web content may lead to an unexpected process termination.",
+   "assigner": "apple",
+   "vendor": "Apple",
+   "prodotto": "Safari",
+   "cvss": {
+    "punteggio": 4.3,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
+    "severity": "MEDIUM",
+    "fonte": "CISA-ADP"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/3j27/sl0pra1n",
+     "descrizione": "iOS 27.0 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (style UaF) + CVE-2026-111497 (Brotli OOB) + CVE-2026-113897 (CoreIPC sandbox escape)",
+     "stelle": 13
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-112615",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-112615",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-112615.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-112615#poc",
+   "titolo": "CVE-2026-112615 - Apple Safari [CVSS 4.3 | PoC]"
+  },
   {
    "cve": "CVE-2026-111437",
    "primo_inserimento": "2026-12-26T01:52:46Z",
@@ -21729,424 +22110,6 @@
    ],
    "guid": "CVE-2026-155967#cvss",
    "titolo": "CVE-2026-155967 - DrayTek Vigor2960 [CVSS 9.4]"
-  },
-  {
-   "cve": "CVE-2026-155966",
-   "primo_inserimento": "2026-12-20T02:33:17Z",
-   "storico": [
-    {
-     "data": "2026-12-20T02:33:17Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-20T02:33:17Z",
-   "pubblicata": "2026-12-20T01:45:12.338Z",
-   "descrizione": "A security vulnerability has been detected in DrayTek Vigor2960 up to 1.5.1.6. The impacted element is the function set_ap_map_config of the file mainfunction.cgi. The manipulation of the argument map_number/previous_number leads to os command injection. The attack may be initiated remotely. The exploit has been disclosed publicly and may be used. Upgrading to version 1.5.1.7 is sufficient to resolve this issue. It is suggested to upgrade the affected component. The vendor explains: \"1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues.\"",
-   "titolo_cna": "DrayTek Vigor2960 mainfunction.cgi set_ap_map_config os command injection",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "assigner": "VulDB",
-   "vendor": "DrayTek",
-   "prodotto": "Vigor2960",
-   "cvss": {
-    "punteggio": 9.4,
-    "versione": "4.0",
-    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-155966",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-155966"
-   ],
-   "motivi": [
-    "CVSS 4.0 9.4 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-155966#cvss",
-   "titolo": "CVE-2026-155966 - DrayTek Vigor2960 [CVSS 9.4]"
-  },
-  {
-   "cve": "CVE-2026-152654",
-   "primo_inserimento": "2026-12-19T19:29:36Z",
-   "storico": [
-    {
-     "data": "2026-12-19T19:29:36Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    },
-    {
-     "data": "2026-12-20T02:33:17Z",
-     "evento": "aggiornamento",
-     "dettaglio": "aggiunto criterio PoC"
-    }
-   ],
-   "criteri": [
-    "cvss",
-    "poc"
-   ],
-   "evento": "aggiornamento",
-   "aggiornato": "2026-12-20T02:33:17Z",
-   "pubblicata": "2026-12-17T19:25:39.995Z",
-   "descrizione": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
-   "cwe": [
-    "CWE-288"
-   ],
-   "assigner": "sonicwall",
-   "vendor": "SonicWall",
-   "prodotto": "SMA1000",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CISA-ADP"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-152654",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-152654.json"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)",
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-152654#cvss+poc",
-   "titolo": "AGGIORNAMENTO: CVE-2026-152654 - SonicWall SMA1000 [CVSS 9.8 | PoC]",
-   "poc": [
-    {
-     "url": "https://github.com/0x45dd/CVE-2026-152654",
-     "descrizione": "CVE-2026-152654 - analysis and detection. The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentic",
-     "stelle": 0
-    }
-   ]
-  },
-  {
-   "cve": "CVE-2026-114461",
-   "primo_inserimento": "2026-12-20T02:33:17Z",
-   "storico": [
-    {
-     "data": "2026-12-20T02:33:17Z",
-     "evento": "nuova",
-     "dettaglio": "nuova PoC"
-    }
-   ],
-   "criteri": [
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-20T02:33:17Z",
-   "pubblicata": "2026-12-15T16:00:59.454Z",
-   "descrizione": "A flaw was found in the WebAuthn Passwordless Authenticator component of Keycloak, which provides secure, password-free login capabilities. The issue occurs when the system fails to verify if a user identity is already set before accepting a new username during the authentication process. This allows an attacker to silently swap their identity for a victim's identity, leading to a complete account takeover without needing the victim's credentials.",
-   "titolo_cna": "Keycloak-services: keycloak-services: authentication bypass to account takeover in webauthn passwordless authenticator",
-   "cwe": [
-    "CWE-287"
-   ],
-   "assigner": "redhat",
-   "vendor": "Red Hat",
-   "prodotto": "Red Hat build of Keycloak 26.4",
-   "cvss": {
-    "punteggio": 8.1,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
-    "severity": "HIGH",
-    "fonte": "CNA"
-   },
-   "poc": [
-    {
-     "url": "https://github.com/shinyColumn/CVE-2026-114461",
-     "descrizione": "",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-114461",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-114461",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-114461.json"
-   ],
-   "motivi": [
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-114461#poc",
-   "titolo": "CVE-2026-114461 - Red Hat Red Hat build of Keycloak 26.4 [CVSS 8.1 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-30007",
-   "primo_inserimento": "2026-12-19T20:35:47Z",
-   "storico": [
-    {
-     "data": "2026-12-19T20:35:47Z",
-     "evento": "nuova",
-     "dettaglio": "nuova PoC"
-    }
-   ],
-   "criteri": [
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T20:35:47Z",
-   "pubblicata": "2026-03-23T00:00:00.000Z",
-   "descrizione": "XnSoft NConvert 7.230 is vulnerable to Use-After-Free via a crafted .tiff file",
-   "assigner": "mitre",
-   "cvss": {
-    "punteggio": 6.2,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-    "severity": "MEDIUM",
-    "fonte": "CISA-ADP"
-   },
-   "poc": [
-    {
-     "url": "https://github.com/lordjerry0x01/nconvert-cve-2026-30007-rce-poc",
-     "descrizione": "CVE-2026-30007 NConvert 7.230 Linux x86-64 RCE proof of concept",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-30007",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-30007",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-30007.json"
-   ],
-   "motivi": [
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-30007#poc",
-   "titolo": "CVE-2026-30007 [CVSS 6.2 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-23448",
-   "primo_inserimento": "2026-12-19T20:35:47Z",
-   "storico": [
-    {
-     "data": "2026-12-19T20:35:47Z",
-     "evento": "nuova",
-     "dettaglio": "nuova PoC"
-    }
-   ],
-   "criteri": [
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T20:35:47Z",
-   "pubblicata": "2026-04-03T15:15:31.488Z",
-   "descrizione": "In the Linux kernel, the following vulnerability has been resolved: net: usb: cdc_ncm: add ndpoffset to NDP16 nframes bounds check cdc_ncm_rx_verify_ndp16() validates that the NDP header and its DPE entries fit within the skb. The first check correctly accounts for ndpoffset: if ((ndpoffset + sizeof(struct usb_cdc_ncm_ndp16)) > skb_in->len) but the second check omits it: if ((sizeof(struct usb_cdc_ncm_ndp16) + ret * (sizeof(struct usb_cdc_ncm_dpe16))) > skb_in->len) This validates the DPE array size against the total skb length as if the NDP were at offset 0, rather than at ndpoffset. When the NDP is placed near the end of the NTB (large wNdpIndex), the DPE entries can extend past the skb data buffer even though the check passes. cdc_ncm_rx_fixup() then reads out-of-bounds memory when iterating the DPE array. Add ndpoffset to the nframes bounds check and use struct_size_t() to express the NDP-plus-DPE-array size more clearly.",
-   "titolo_cna": "net: usb: cdc_ncm: add ndpoffset to NDP16 nframes bounds check",
-   "assigner": "Linux",
-   "vendor": "Linux",
-   "prodotto": "Linux",
-   "poc": [
-    {
-     "url": "https://github.com/tobgaertner/cdc-ncm-ndp-bounds-check",
-     "descrizione": "Write-up: an out-of-bounds read in the Linux cdc_ncm USB driver (CVE-2026-23448, CVE-2026-23447), the upstream fix, and a measurement of its real impact",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-23448",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-23448",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-23448.json"
-   ],
-   "motivi": [
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-23448#poc",
-   "titolo": "CVE-2026-23448 - Linux Linux [PoC]"
-  },
-  {
-   "cve": "CVE-2026-149818",
-   "primo_inserimento": "2026-12-19T20:35:47Z",
-   "storico": [
-    {
-     "data": "2026-12-19T20:35:47Z",
-     "evento": "nuova",
-     "dettaglio": "nuova PoC"
-    }
-   ],
-   "criteri": [
-    "cvss",
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T20:35:47Z",
-   "pubblicata": "2026-12-16T17:43:05.598Z",
-   "descrizione": "A use after free and an uncaught exception in the AsyncIO server (grpc.aio) of gRPC Python (grpcio) allow a remote attacker who can connect to the server to cause a denial of service and, on servers with registered methods, memory corruption that can lead to remote code execution, via an HTTP/2 request whose :path header (the method name) is not valid UTF-8. The request is processed before server interceptors and handlers run, including any authentication they perform. Turning the memory corruption into code execution also requires other RPCs that the attacker has open on the same server.",
-   "titolo_cna": "Remote Code Execution and Denial of Service in gRPC Python (grpcio) AsyncIO Server",
-   "cwe": [
-    "CWE-248",
-    "CWE-416"
-   ],
-   "assigner": "Google",
-   "vendor": "Google",
-   "prodotto": "gRPC Python (grpcio)",
-   "cvss": {
-    "punteggio": 9.2,
-    "versione": "4.0",
-    "vettore": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "poc": [
-    {
-     "url": "https://github.com/jeanmmiguel/CVE-2026-149818-POC",
-     "descrizione": "",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-149818",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-149818",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-149818.json"
-   ],
-   "motivi": [
-    "CVSS 4.0 9.2 (>= 9.0, fonte CNA)",
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-149818#cvss+poc",
-   "titolo": "CVE-2026-149818 - Google gRPC Python (grpcio) [CVSS 9.2 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-147579",
-   "primo_inserimento": "2026-12-19T20:35:47Z",
-   "storico": [
-    {
-     "data": "2026-12-19T20:35:47Z",
-     "evento": "nuova",
-     "dettaglio": "nuova PoC"
-    }
-   ],
-   "criteri": [
-    "cvss",
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T20:35:47Z",
-   "pubblicata": "2026-12-08T17:31:54.257Z",
-   "descrizione": "AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to skip API-key checks because the nginx static-file exemption regex matches $request_uri including the query string. Attackers can append ?x=.json to protected GET endpoints like /v1/file/download and /v1/shell/ws to read arbitrary files and obtain a gem user shell with passwordless sudo to root.",
-   "titolo_cna": "AIO Sandbox through 1.11.0 Authentication Bypass via nginx API-Key Gateway",
-   "cwe": [
-    "CWE-288"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "bytedance",
-   "prodotto": "AIO Sandbox",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "poc": [
-    {
-     "url": "https://github.com/numoru-ia/aio-sandbox-gateway-check",
-     "descrizione": "Offline check of deployment files and nginx configs for AIO Sandbox releases hit by CVE-2026-147579 (API key bypass to a root shell), gateway ports open on every interface, and nginx auth maps keyed on $request_uri (Go)",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-147579",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-147579",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-147579.json"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)",
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-147579#cvss+poc",
-   "titolo": "CVE-2026-147579 - bytedance AIO Sandbox [CVSS 9.8 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-12537",
-   "primo_inserimento": "2026-12-19T20:35:47Z",
-   "storico": [
-    {
-     "data": "2026-12-19T20:35:47Z",
-     "evento": "nuova",
-     "dettaglio": "nuova PoC"
-    }
-   ],
-   "criteri": [
-    "cvss",
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T20:35:47Z",
-   "pubblicata": "2026-06-24T13:37:21.872Z",
-   "descrizione": "Improper Neutralization used in an OS Command in the container launcher in Google Gemini CLI (versions prior to 0.39.1) and run-gemini-cli GitHub Action (versions prior to 0.1.22) on headless CI platforms allows an unprivileged attacker to achieve pre-sandbox host-level code execution a maliciously crafted .gemini/.env file.",
-   "titolo_cna": "Unauthenticated Remote Code Execution in Gemini CLI CI/CD Workflows",
-   "cwe": [
-    "CWE-20"
-   ],
-   "assigner": "GoogleCloud",
-   "vendor": "Google Cloud",
-   "prodotto": "Gemini CLI",
-   "cvss": {
-    "punteggio": 10.0,
-    "versione": "4.0",
-    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/U:Clear",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "poc": [
-    {
-     "url": "https://github.com/intius/preagent-gate",
-     "descrizione": "Zero-dependency, fail-closed pre-agent security gate for CI coding agents: blocks config poisoning (CVE-2026-12537 class), sanitizes untrusted GitHub inputs, and emits SARIF 2.1.0.",
-     "stelle": 1
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-12537",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-12537",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-12537.json"
-   ],
-   "motivi": [
-    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)",
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-12537#cvss+poc",
-   "titolo": "CVE-2026-12537 - Google Cloud Gemini CLI [CVSS 10.0 | PoC]"
-  },
-  {
-   "cve": "CVE-2021-44595",
-   "primo_inserimento": "2026-12-19T20:35:47Z",
-   "storico": [
-    {
-     "data": "2026-12-19T20:35:47Z",
-     "evento": "nuova",
-     "dettaglio": "nuova PoC"
-    }
-   ],
-   "criteri": [
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T20:35:47Z",
-   "pubblicata": "2022-04-29T11:23:46.000Z",
-   "descrizione": "Wondershare Dr. Fone Latest version as of 2021-12-06 is vulnerable to Incorrect Access Control. A normal user can send manually crafted packets to the ElevationService.exe and execute arbitrary code without any validation with SYSTEM privileges.",
-   "assigner": "mitre",
-   "poc": [
-    {
-     "url": "https://github.com/hackpatato/cve-2021-44595",
-     "descrizione": "cve-2021-44595  expolit",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2021-44595",
-    "https://nvd.nist.gov/vuln/detail/CVE-2021-44595",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2021/CVE-2021-44595.json"
-   ],
-   "motivi": [
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2021-44595#poc",
-   "titolo": "CVE-2021-44595 [PoC]"
   }
  ]
 }

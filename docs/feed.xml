@@ -6,8 +6,80 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sat, 26 Dec 2026 01:52:46 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 02:40:41 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-160093 - OpenSignLabs OpenSign [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160093</link>
+<guid isPermaLink="false">CVE-2026-160093#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 02:40:41 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class defaultdata_Otp that allows unauthenticated attackers to forge email login codes for any account. Attackers holding the public Parse application ID can write a chosen code via the Parse REST API, then call AuthLoginAsMail to obtain the victim's session token.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160093">https://www.cve.org/CVERecord?id=CVE-2026-160093</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160093">https://nvd.nist.gov/vuln/detail/CVE-2026-160093</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160090 - schorschii OCO-Server [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160090</link>
+<guid isPermaLink="false">CVE-2026-160090#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 02:40:41 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OCO-Server before 1.3.0 contains an incorrect authorization vulnerability in CoreLogic::createDeploymentRule() and editDeploymentRule() that checks only group write permission, not per-computer deploy permission. Authenticated users with group write rights can create deployment rules installing packages on unauthorized computers, running commands as root or SYSTEM on managed systems.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160090">https://www.cve.org/CVERecord?id=CVE-2026-160090</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160090">https://nvd.nist.gov/vuln/detail/CVE-2026-160090</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160088 - teableio teable [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160088</link>
+<guid isPermaLink="false">CVE-2026-160088#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 02:40:41 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Teable before 2026-11-26T23-38-15Z.4093 contains an improper authentication vulnerability in AppleStrategy.readProfile() that trusts the unsigned user email field in the Apple callback. Unauthenticated attackers can omit the email scope and submit a victim's email to POST /api/auth/apple/callback, taking over any account including the admin.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160088">https://www.cve.org/CVERecord?id=CVE-2026-160088</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160088">https://nvd.nist.gov/vuln/detail/CVE-2026-160088</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160087 - goauthentik authentik [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160087</link>
+<guid isPermaLink="false">CVE-2026-160087#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 02:40:41 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in OAuth2 federated JWT handling that matches users only by username. Attackers who get a federated OIDC source to issue a JWT with a chosen username can obtain tokens as that existing user and convert the account into a service account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160087">https://www.cve.org/CVERecord?id=CVE-2026-160087</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160087">https://nvd.nist.gov/vuln/detail/CVE-2026-160087</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160086 - goauthentik authentik [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160086</link>
+<guid isPermaLink="false">CVE-2026-160086#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 02:40:41 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in the proxy outpost's nginx forward-auth handler that lets requests skip session checks. Unauthenticated attackers can send crafted paths beginning with /outpost.goauthentik.io containing encoded traversal sequences, which nginx resolves to protected upstream resources, gaining anonymous read and write access to protected applications.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160086">https://www.cve.org/CVERecord?id=CVE-2026-160086</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160086">https://nvd.nist.gov/vuln/detail/CVE-2026-160086</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160082 - jackc pgx [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160082</link>
+<guid isPermaLink="false">CVE-2026-160082#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 02:40:41 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>jackc pgx 5.0.0 before 5.14.0 contains an improper certificate host validation vulnerability in configTLS() in pgconn/config.go when sslmode=verify-ca is used without a root certificate. Network attackers holding any publicly trusted certificate can impersonate the PostgreSQL server to capture client passwords and read or alter query traffic.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160082">https://www.cve.org/CVERecord?id=CVE-2026-160082</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160082">https://nvd.nist.gov/vuln/detail/CVE-2026-160082</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-132470 - Apple HomeView Software [CVSS 5.5 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-132470</link>
+<guid isPermaLink="false">CVE-2026-132470#poc</guid>
+<pubDate>Sat, 26 Dec 2026 02:40:41 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 5.5 MEDIUM<br/><code>CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N</code></p><p>A memory initialization issue was addressed with improved memory handling. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to disclose kernel memory.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ecc521/CVE-2026-132470">https://github.com/ecc521/CVE-2026-132470</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-132470">https://www.cve.org/CVERecord?id=CVE-2026-132470</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132470">https://nvd.nist.gov/vuln/detail/CVE-2026-132470</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-132470.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-132470.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-132450 - Apple iOS and iPadOS [CVSS 7.5 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-132450</link>
+<guid isPermaLink="false">CVE-2026-132450#poc</guid>
+<pubDate>Sat, 26 Dec 2026 02:40:41 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.5 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N</code></p><p>An authorization issue was addressed with improved state management. This issue is fixed in iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. A shortcut may be able to use sensitive data with certain actions without prompting the user.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/OwenPawling/CVE-2026-132450">https://github.com/OwenPawling/CVE-2026-132450</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-132450">https://www.cve.org/CVERecord?id=CVE-2026-132450</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132450">https://nvd.nist.gov/vuln/detail/CVE-2026-132450</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-132450.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-132450.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-112615 - Apple Safari [CVSS 4.3 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-112615</link>
+<guid isPermaLink="false">CVE-2026-112615#poc</guid>
+<pubDate>Sat, 26 Dec 2026 02:40:41 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 4.3 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L</code></p><p>A use-after-free issue was addressed with improved memory management. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, tvOS 27.2, visionOS 27.2, watchOS 27.2. Processing maliciously crafted web content may lead to an unexpected process termination.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/3j27/sl0pra1n">https://github.com/3j27/sl0pra1n</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-112615">https://www.cve.org/CVERecord?id=CVE-2026-112615</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-112615">https://nvd.nist.gov/vuln/detail/CVE-2026-112615</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-112615.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-112615.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-111437 - django-import-export django-import-export [CVSS 6.5 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-111437</link>
@@ -755,81 +827,6 @@
 <pubDate>Wed, 23 Dec 2026 22:34:26 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L</code></p><p>A flaw in password reset handling in the Ops Manager login service can expose a valid password reset credential to an unauthenticated party. This affects user accounts that have no local password stored, which can happen after an instance moves from external authentication (LDAP, SAML or OIDC) to local authentication. An unauthenticated party could then set a new password on such an account and gain access with all of that user's privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159120">https://www.cve.org/CVERecord?id=CVE-2026-159120</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159120">https://nvd.nist.gov/vuln/detail/CVE-2026-159120</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155723 - IBM Cloud Pak for Data [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155723</link>
-<guid isPermaLink="false">CVE-2026-155723#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 21:31:06 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H</code></p><p>IBM Cloud Pak for Data 5.4.0 is vulnerable to code injection and enables an advisory with platform admin privilege to achieve complete compromise of the Cloud Pak for Data platform through multiple attack vectors.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155723">https://www.cve.org/CVERecord?id=CVE-2026-155723</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155723">https://nvd.nist.gov/vuln/detail/CVE-2026-155723</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2022-51036 - Shenzhen Landray Software Co., Ltd. Landray Office Automation (OA) [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2022-51036</link>
-<guid isPermaLink="false">CVE-2022-51036#cvss</guid>
-<pubDate>Wed, 23 Dec 2026 21:31:06 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authentication. When s_bean is set to ruleFormulaValidate, the script parameter is evaluated as Java code by the formula validation engine. Unauthenticated remote attackers can submit a crafted POST request to execute arbitrary Java code and operating system commands with the privileges of the application server process. Exploitation evidence was first observed by the Shadowserver Foundation on 2026-06-26 (UTC).</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2022-51036">https://www.cve.org/CVERecord?id=CVE-2022-51036</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2022-51036">https://nvd.nist.gov/vuln/detail/CVE-2022-51036</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-99284 - Linux Linux [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-99284</link>
-<guid isPermaLink="false">CVE-2026-99284#poc</guid>
-<pubDate>Wed, 23 Dec 2026 20:32:49 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>In the Linux kernel, the following vulnerability has been resolved: net: skbuff: propagate shared-frag marker in skb_zerocopy() skb_zerocopy() moves frag descriptors from @from into @to and takes a reference on each frag, but it does not copy skb_shinfo(from)-&gt;flags into skb_shinfo(to)-&gt;flags. A destination skb holding the same page-cache backed frags as the source therefore reports skb_has_shared_frag() as false. That breaks the invariant relied on by later in-place writers. ESP input checks skb_has_shared_frag() before deciding whether an uncloned nonlinear skb can skip skb_cow_data(); with the marker lost, an skb that skb_zerocopy() built for nfnetlink_queue or for an openvswitch upcall is decrypted in place, letting an unprivileged user write into the page cache of a root-owned read-only file. Propagate SKBFL_SHARED_FRAG when frag descriptors are copied, as done for the other frag-transfer helpers.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Foresight5247/CVE-2026-99284-alpine-poc">https://github.com/Foresight5247/CVE-2026-99284-alpine-poc</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-99284">https://www.cve.org/CVERecord?id=CVE-2026-99284</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-99284">https://nvd.nist.gov/vuln/detail/CVE-2026-99284</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-99284.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-99284.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158941 - Meetecho Janus WebRTC Server [CVSS 8.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158941</link>
-<guid isPermaLink="false">CVE-2026-158941#poc</guid>
-<pubDate>Wed, 23 Dec 2026 20:32:49 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.8 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N</code></p><p>Janus WebRTC Server before 0.16.6 and 1.0.0 before 1.4.6 contains a heap-based buffer overflow in janus_audiobridge_participant_denoise() in the AudioBridge plugin when built with RNNoise. Remote participants joining a sub-48 kHz room with denoise enabled can send a 60 ms or 120 ms Opus packet to write up to 7680 bytes past scratch buffers, crashing Janus.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/D7EAD/CVE-2026-158941">https://github.com/D7EAD/CVE-2026-158941</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158941">https://www.cve.org/CVERecord?id=CVE-2026-158941</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158941">https://nvd.nist.gov/vuln/detail/CVE-2026-158941</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158941.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158941.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-158813 - milvus-io milvus [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158813</link>
-<guid isPermaLink="false">CVE-2026-158813#cvss+poc</guid>
-<pubDate>Wed, 23 Dec 2026 20:32:49 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() that allows unauthenticated attackers to write arbitrary etcd configuration keys via /management/config/alter. Attackers reaching management port 9091 can disable authorizationEnabled to read, modify or delete data, change superUsers, and redirect access logs to write files.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-158813">https://github.com/googlesky/CVE-2026-158813</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158813">https://www.cve.org/CVERecord?id=CVE-2026-158813</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158813">https://nvd.nist.gov/vuln/detail/CVE-2026-158813</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158813.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158813.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156442 - Quantum CatDV [CVSS 7.7 | KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156442</link>
-<guid isPermaLink="false">CVE-2026-156442#kev</guid>
-<pubDate>Wed, 23 Dec 2026 20:32:49 +0000</pubDate>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-23</p><p><b>CVSS 3.1:</b> 7.7 HIGH<br/><code>CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N</code></p><p>Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156442">https://www.cve.org/CVERecord?id=CVE-2026-156442</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156442">https://nvd.nist.gov/vuln/detail/CVE-2026-156442</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-156441 - Quantum CatDV [CVSS 9.1 | KEV | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156441</link>
-<guid isPermaLink="false">CVE-2026-156441#cvss+kev+poc</guid>
-<pubDate>Wed, 23 Dec 2026 20:32:49 +0000</pubDate>
-<category>CVSS</category>
-<category>KEV</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-23; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/foxcornlab/catdv-scanner">https://github.com/foxcornlab/catdv-scanner</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156441">https://www.cve.org/CVERecord?id=CVE-2026-156441</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156441">https://nvd.nist.gov/vuln/detail/CVE-2026-156441</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156441.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156441.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-144980 - Six Apart Ltd. Movable Type [CVSS 8.7 | KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-144980</link>
-<guid isPermaLink="false">CVE-2026-144980#kev</guid>
-<pubDate>Wed, 23 Dec 2026 20:32:49 +0000</pubDate>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-23</p><p><b>CVSS 4.0:</b> 8.7 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N</code></p><p>Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-144980">https://www.cve.org/CVERecord?id=CVE-2026-144980</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144980">https://nvd.nist.gov/vuln/detail/CVE-2026-144980</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-143210 - Linux Linux [CVSS 7.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-143210</link>
-<guid isPermaLink="false">CVE-2026-143210#poc</guid>
-<pubDate>Wed, 23 Dec 2026 20:32:49 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: net: skbuff: uncharge trimmed zerocopy frags on error __zerocopy_sg_from_iter() accounts for the frags that it adds even when it returns an error: it adds the growth of skb-&gt;truesize to sk_wmem_queued and, unless the skb is pure zerocopy, charges it to the socket. On error, skb_zerocopy_iter_stream() cannot free the skb, as it may hold data from an earlier send. It trims the new frags, but leaves skb-&gt;truesize and their accounting in place. Repeated failed sends to the same skb accumulate this stale accounting. This can inflate TCP memory accounting past tcp_mem, and can wrap skb-&gt;truesize, leading to a use-after-free of the socket. Undo the accounting after the trim. If the trim fails, the frags and their accounting remain. The trim only fails if the skb is cloned, which is not expected for the unsent skb at the TCP write queue tail. The issue was found by an LLM. [willemb: revised commit message]</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/FuckYourAndroid/CVE-2026-143210">https://github.com/FuckYourAndroid/CVE-2026-143210</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-143210">https://www.cve.org/CVERecord?id=CVE-2026-143210</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143210">https://nvd.nist.gov/vuln/detail/CVE-2026-143210</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-143210.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-143210.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
