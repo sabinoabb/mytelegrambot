@@ -1,12 +1,52 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-26T05:35:19Z",
+ "generato": "2026-12-26T06:43:43Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-105084",
+   "primo_inserimento": "2026-12-26T06:43:43Z",
+   "storico": [
+    {
+     "data": "2026-12-26T06:43:43Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-26T06:43:43Z",
+   "pubblicata": "2026-12-26T05:21:04.550Z",
+   "descrizione": "translate5 before 7.40.6 enables an obsolete worker API endpoint for background processing.",
+   "cwe": [
+    "CWE-306"
+   ],
+   "assigner": "mitre",
+   "vendor": "MittagQI",
+   "prodotto": "translate5",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-105084",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-105084"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.1 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-105084#cvss",
+   "titolo": "CVE-2026-105084 - MittagQI translate5 [CVSS 9.1]"
+  },
   {
    "cve": "CVE-2026-160131",
    "primo_inserimento": "2026-12-26T03:38:43Z",
@@ -22048,63 +22088,6 @@
    ],
    "guid": "CVE-2026-155980#cvss",
    "titolo": "CVE-2026-155980 - TRENDnet TEW-921DAP [CVSS 10.0]"
-  },
-  {
-   "cve": "CVE-2026-155970",
-   "primo_inserimento": "2026-12-20T02:33:17Z",
-   "storico": [
-    {
-     "data": "2026-12-20T02:33:17Z",
-     "evento": "nuova",
-     "dettaglio": "nuova PoC"
-    },
-    {
-     "data": "2026-12-20T03:34:05Z",
-     "evento": "aggiornamento",
-     "dettaglio": "aggiunto criterio CVSS"
-    }
-   ],
-   "criteri": [
-    "cvss",
-    "poc"
-   ],
-   "evento": "aggiornamento",
-   "aggiornato": "2026-12-20T03:34:05Z",
-   "poc": [
-    {
-     "url": "https://github.com/miguelgonpam/CVE-2026-155970",
-     "descrizione": "Disclosure for CVE-2026-155970, affecting MitraStar GPT-2741 GNAC router.",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-155970",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-155970",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155970.json"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)",
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-155970#cvss+poc",
-   "titolo": "AGGIORNAMENTO: CVE-2026-155970 - MitraStar GPT-2741GNAC [CVSS 9.9 | PoC]",
-   "pubblicata": "2026-12-20T03:15:11.602Z",
-   "descrizione": "A vulnerability was found in MitraStar GPT-2741GNAC ES_g8.10_110WVI0b47. Affected by this vulnerability is an unknown functionality of the file mhs_diagnose.cgi of the component minihttpd_root. Performing a manipulation of the argument diagAddr results in os command injection. The attack is possible to be carried out remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-   "titolo_cna": "MitraStar GPT-2741GNAC minihttpd_root mhs_diagnose.cgi os command injection",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "assigner": "VulDB",
-   "vendor": "MitraStar",
-   "prodotto": "GPT-2741GNAC",
-   "cvss": {
-    "punteggio": 9.9,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   }
   }
  ]
 }

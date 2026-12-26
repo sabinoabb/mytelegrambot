@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sat, 26 Dec 2026 05:35:19 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 06:43:43 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-105084 - MittagQI translate5 [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-105084</link>
+<guid isPermaLink="false">CVE-2026-105084#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 06:43:43 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>translate5 before 7.40.6 enables an obsolete worker API endpoint for background processing.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-105084">https://www.cve.org/CVERecord?id=CVE-2026-105084</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105084">https://nvd.nist.gov/vuln/detail/CVE-2026-105084</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-160131 - smenikdov @smenikdov/libreoffice-convert [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-160131</link>
@@ -819,14 +827,6 @@
 <pubDate>Thu, 24 Dec 2026 00:45:31 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Kirschbaum-development eloquent-power-joins before 4.4.0 contains an sql injection vulnerability that allows attackers to inject SQL by supplying a crafted aggregation argument to orderByPowerJoins(). Attackers controlling a forwarded sort aggregation value can inject SQL into the selectRaw() SELECT clause to read data from any table the database connection can access.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159138">https://www.cve.org/CVERecord?id=CVE-2026-159138</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159138">https://nvd.nist.gov/vuln/detail/CVE-2026-159138</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154786 - open-webui open-webui [CVSS 9.6]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154786</link>
-<guid isPermaLink="false">CVE-2026-154786#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 00:45:31 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H</code></p><p>Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.13.0 and prior to version 0.13.5, the Browser tab's terminal preview proxy normalizes the page path only after adding the preview-session prefix. With Tool Servers enabled, a page controlled by an attacker and opened by a user with access to a configured terminal server can escape the preview path and reach non-administrative terminal API operations using the connection's credentials. The resulting access includes file operations and code execution with the terminal service account's privileges, not access to the Open WebUI parent page or the terminal administrator API. Preview authorization has no expiry and survives preview closure, sign-out, and restart unless the user's terminal connection access or account is removed. This issue is fixed in 0.13.5.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154786">https://www.cve.org/CVERecord?id=CVE-2026-154786</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154786">https://nvd.nist.gov/vuln/detail/CVE-2026-154786</a></p>]]></description>
 </item>
 </channel>
 </rss>
