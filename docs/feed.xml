@@ -6,8 +6,32 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sat, 26 Dec 2026 21:03:21 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 21:59:45 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-160417 - robrichards xmlseclibs [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160417</link>
+<guid isPermaLink="false">CVE-2026-160417#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 21:59:45 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 contains an improper signature verification vulnerability in XMLSecurityKey::verifySignature() that accepts empty or unset HMAC-SHA1 keys. Unauthenticated attackers can compute a valid HMAC with the publicly known empty key to have forged XML, such as authentication assertions, accepted as signed.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160417">https://www.cve.org/CVERecord?id=CVE-2026-160417</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160417">https://nvd.nist.gov/vuln/detail/CVE-2026-160417</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160415 - volumio Volumio [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160415</link>
+<guid isPermaLink="false">CVE-2026-160415#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 21:59:45 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMethod event handler. Attackers reaching port 3000 can inject shell commands into methods like setTimezone() or setHostname(), executing them via execSync as the volumio user or as root.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160415">https://www.cve.org/CVERecord?id=CVE-2026-160415</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160415">https://nvd.nist.gov/vuln/detail/CVE-2026-160415</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160414 - OpenSignLabs OpenSign [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160414</link>
+<guid isPermaLink="false">CVE-2026-160414#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 21:59:45 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as contacts by using the contact's email address as both username and password. Attackers can authenticate through /app/login or the loginuser function to read, download, and modify signer documents and change the password to take over the account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160414">https://www.cve.org/CVERecord?id=CVE-2026-160414</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160414">https://nvd.nist.gov/vuln/detail/CVE-2026-160414</a></p>]]></description>
+</item>
 <item>
 <title>AGGIORNAMENTO: CVE-2026-160212 - mysql-net MySqlConnector [CVSS 9.1 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-160212</link>
@@ -804,30 +828,6 @@
 <pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function in git.js that concatenates the files argument into a git add command. Attackers who control the value passed to add() can inject shell metacharacters such as semicolons to execute operating system commands with Node.js process privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2020-37295">https://www.cve.org/CVERecord?id=CVE-2020-37295</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2020-37295">https://nvd.nist.gov/vuln/detail/CVE-2020-37295</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155576 - joomcoder.com JoomCCK extension for Joomla [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155576</link>
-<guid isPermaLink="false">CVE-2026-155576#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 13:54:00 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Joomla Extension - joomcoder.com - Unauthenticated remote code execution through file fields in JoomCCK extension 1.0-6.4.8 - The record copy task processed submitted file names of upload fields before the field access check and copied files without validating the source path or the target file extension. In combination with an Image field in upload mode, unauthenticated users can place an uploaded file with a PHP extension in the upload folder. The issue is fixed in version 6.4.9.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155576">https://www.cve.org/CVERecord?id=CVE-2026-155576</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155576">https://nvd.nist.gov/vuln/detail/CVE-2026-155576</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-35628 - OpenClaw OpenClaw [CVSS 6.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-35628</link>
-<guid isPermaLink="false">CVE-2026-35628#poc</guid>
-<pubDate>Thu, 24 Dec 2026 07:59:22 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 6.3 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N</code></p><p>OpenClaw before 2026.3.25 contains a missing rate limiting vulnerability in Telegram webhook authentication that allows attackers to brute-force weak webhook secrets. The vulnerability enables repeated authentication guesses without throttling, permitting attackers to systematically guess webhook secrets through brute-force attacks.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Halimovku/CVE-2026-35628-Demon-Atack">https://github.com/Halimovku/CVE-2026-35628-Demon-Atack</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-35628">https://www.cve.org/CVERecord?id=CVE-2026-35628</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-35628">https://nvd.nist.gov/vuln/detail/CVE-2026-35628</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-35628.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-35628.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159263 - ail-project LacusCore [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159263</link>
-<guid isPermaLink="false">CVE-2026-159263#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 07:59:22 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N</code></p><p>LacusCore, the capture engine used by Lacus and Lookyloo, includes an 'only_global_lookups' setting (enabled by default) that is intended to prevent server-side captures of private or loopback IP addresses. In affected versions the guard that enforces this setting is conditioned on the absence of a user-supplied proxy: the private-IP check is skipped entirely whenever a proxy object is present in the capture request. An unauthenticated remote attacker who can submit a capture job (e.g. via the /submit endpoint) can therefore supply a proxy whose server address resolves to a loopback or private-range host, or supply a proxy object with a 'bypass' entry naming an internal host so that the headless browser connects to it directly. The capture engine then fetches the internal resource on the attacker's behalf and returns the resulting page content, HAR archive, and screenshot through the normal export endpoints. This constitutes a Server-Side Request Forgery that allows anonymous disclosure of services reachable only from the Lookyloo server or its internal network, such as unauthenticated admin interfaces or cloud instance-metadata endpoints. No authentication, special configuration changes, or user interaction are required; the default configuration is sufficient. The vulnerability affects LacusCore prior to 1.28.10 and the dependent Lacus and Lookyloo applications that bundle it.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159263">https://www.cve.org/CVERecord?id=CVE-2026-159263</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159263">https://nvd.nist.gov/vuln/detail/CVE-2026-159263</a></p>]]></description>
 </item>
 </channel>
 </rss>
