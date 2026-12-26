@@ -6,8 +6,32 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sat, 26 Dec 2026 11:00:07 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 11:34:34 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-160191 - PruvaSoft Apinizer API GW [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160191</link>
+<guid isPermaLink="false">CVE-2026-160191#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 11:34:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160191">https://www.cve.org/CVERecord?id=CVE-2026-160191</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160191">https://nvd.nist.gov/vuln/detail/CVE-2026-160191</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160190 - PruvaSoft Apinizer API GW [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160190</link>
+<guid isPermaLink="false">CVE-2026-160190#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 11:34:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L</code></p><p>Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160190">https://www.cve.org/CVERecord?id=CVE-2026-160190</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160190">https://nvd.nist.gov/vuln/detail/CVE-2026-160190</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160189 - PruvaSoft Apinizer API GW [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160189</link>
+<guid isPermaLink="false">CVE-2026-160189#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 11:34:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160189">https://www.cve.org/CVERecord?id=CVE-2026-160189</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160189">https://nvd.nist.gov/vuln/detail/CVE-2026-160189</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-92543 - Docker Docker Engine [CVSS 7.6 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-92543</link>
@@ -805,30 +829,6 @@
 <pubDate>Thu, 24 Dec 2026 02:45:40 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>The V8 release used in Node.js v24.0.0 has changed how string hashes are computed using rapidhash. This implementation re-introduces the HashDoS vulnerability as an attacker who can control the strings to be hashed can generate many hash collisions - an attacker can generate collisions even without knowing the hash-seed. * This vulnerability affects Node.js v24.x users.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/SpiralBL0CK/CVE-2025-27209">https://github.com/SpiralBL0CK/CVE-2025-27209</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-27209">https://www.cve.org/CVERecord?id=CVE-2025-27209</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-27209">https://nvd.nist.gov/vuln/detail/CVE-2025-27209</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-27209.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-27209.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155099 - MongoDB Ops Manager [CVSS 9.5]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155099</link>
-<guid isPermaLink="false">CVE-2026-155099#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 01:55:21 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.5 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.5 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A</code></p><p>A memory-safety weakness in a third-party Java runtime bundled with Ops Manager may be reachable through Base64 decoding of input supplied by an unauthenticated party over the network, on certain CPU hardware. No effect on the confidentiality, integrity, or availability of Ops Manager has been shown, and no released Ops Manager version has been confirmed to include an affected runtime.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155099">https://www.cve.org/CVERecord?id=CVE-2026-155099</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155099">https://nvd.nist.gov/vuln/detail/CVE-2026-155099</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-102883 - esm-dev esm.sh [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-102883</link>
-<guid isPermaLink="false">CVE-2026-102883#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 01:55:21 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N</code></p><p>esm.sh is a no-build content delivery network (CDN) for web development. In versions 137_4 and earlier, when esm.sh builds a malicious npm package, its JSON-module resolver can use an unchecked package entry path to read outside the package directory. The server can return readable JSON files in the generated module, disclosing host data such as configuration secrets if present. The vulnerable branch embeds the file contents in its served module. This issue has been fixed in version 138.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-102883">https://www.cve.org/CVERecord?id=CVE-2026-102883</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-102883">https://nvd.nist.gov/vuln/detail/CVE-2026-102883</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159194 - Forgejo Forgejo [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159194</link>
-<guid isPermaLink="false">CVE-2026-159194#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 00:45:31 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L</code></p><p>Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an attacker-supplied workflow with a pull_request_target event (with access to repository secrets) because a pull request can be created with an unintended Git reference as a base branch, as exploited in the wild in December 2026.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159194">https://www.cve.org/CVERecord?id=CVE-2026-159194</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159194">https://nvd.nist.gov/vuln/detail/CVE-2026-159194</a></p>]]></description>
 </item>
 </channel>
 </rss>
