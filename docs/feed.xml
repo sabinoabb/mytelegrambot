@@ -6,8 +6,24 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sat, 26 Dec 2026 15:02:59 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 15:59:18 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-149967 - fosrl pangolin [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-149967</link>
+<guid isPermaLink="false">CVE-2026-149967#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 15:59:18 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N</code></p><p>Pangolin before 1.27.0 contains an incorrect authorization vulnerability in createTarget() and updateTarget() that fails to verify the supplied site belongs to the resource's organization. Attackers holding an API key with target creation rights can bind a resource to another organization's site via PUT /v1/resource/:resourceId/target, routing traffic through its tunnel to reach private hosts.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149967">https://www.cve.org/CVERecord?id=CVE-2026-149967</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149967">https://nvd.nist.gov/vuln/detail/CVE-2026-149967</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-149959 - kite-org Kite [CVSS 9.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-149959</link>
+<guid isPermaLink="false">CVE-2026-149959#cvss</guid>
+<pubDate>Sat, 26 Dec 2026 15:59:18 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Kite before 0.19.0 contains a cross-site WebSocket hijacking vulnerability because the shared upgrader in pkg/wsutil/wsutil.go accepts every request origin. Attackers controlling a same-site page can lure signed-in users to open log and terminal WebSockets, reading pod logs and driving pod, node or kubectl shells.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149959">https://www.cve.org/CVERecord?id=CVE-2026-149959</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149959">https://nvd.nist.gov/vuln/detail/CVE-2026-149959</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-160235 - ycode ycode [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-160235</link>
@@ -813,23 +829,6 @@
 <pubDate>Thu, 24 Dec 2026 07:59:22 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of Foxit Reader 8.3.0.14878. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The specific flaw exists within app.launchURL method. The issue results from the lack of proper validation of a user-supplied string before using it to execute a system call. An attacker can leverage this vulnerability to execute code under the context of the current process. Was ZDI-CAN-4724.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/SpiralBL0CK/CVE-2017-10951">https://github.com/SpiralBL0CK/CVE-2017-10951</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2017-10951">https://www.cve.org/CVERecord?id=CVE-2017-10951</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2017-10951">https://nvd.nist.gov/vuln/detail/CVE-2017-10951</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2017/CVE-2017-10951.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2017/CVE-2017-10951.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-67467 - NVIDIA Dynamo [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-67467</link>
-<guid isPermaLink="false">CVE-2026-67467#cvss+poc</guid>
-<pubDate>Thu, 24 Dec 2026 02:45:40 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>NVIDIA Dynamo for Linux contains a vulnerability where an unauthenticated network attacker could cause deserialization of untrusted data. A successful exploit of this vulnerability might lead to code execution, data tampering, denial of service, and information disclosure.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Dannners/CVE-2026-67467_POC">https://github.com/Dannners/CVE-2026-67467_POC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-67467">https://www.cve.org/CVERecord?id=CVE-2026-67467</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-67467">https://nvd.nist.gov/vuln/detail/CVE-2026-67467</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-67467.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-67467.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-18389 - Red Hat Red Hat OpenShift Dev Spaces 3.31 [CVSS 8.6 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-18389</link>
-<guid isPermaLink="false">CVE-2026-18389#poc</guid>
-<pubDate>Thu, 24 Dec 2026 02:45:40 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.6 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H</code></p><p>A flaw was found in the Red Hat Dependency Analytics VS Code extension. The extension processes tool executable paths from project-specific settings without proper validation. A remote attacker could exploit this by creating a malicious project with specially crafted settings. When a developer opens such a project and views a dependency manifest file, the extension can execute arbitrary code with the developer's full user privileges. This could lead to significant security breaches, including the theft of credentials, exfiltration of sensitive data, or compromise of the developer's system.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/aastikgakhar/CVE-2026-18389">https://github.com/aastikgakhar/CVE-2026-18389</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-18389">https://www.cve.org/CVERecord?id=CVE-2026-18389</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-18389">https://nvd.nist.gov/vuln/detail/CVE-2026-18389</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-18389.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-18389.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
