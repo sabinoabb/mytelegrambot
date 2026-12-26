@@ -1,12 +1,52 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-25T23:58:45Z",
+ "generato": "2026-12-26T00:56:36Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-103052",
+   "primo_inserimento": "2026-12-26T00:56:36Z",
+   "storico": [
+    {
+     "data": "2026-12-26T00:56:36Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-26T00:56:36Z",
+   "pubblicata": "2026-12-25T23:59:42.699Z",
+   "descrizione": "In RSA Authentication Manager before 8.9 P4, there is an unauthenticated remote code execution chain in the CT-KIP web service, a related issue to CVE-2026-90436. (CT-KIP is RSA's protocol for provisioning SecurID token material to end-user clients, and thus the ctkip-ws service is designed to face untrusted networks and requires no authentication by design.) The fixed versions are 8.9 P4, 8.8 P5, and 8.7 SP2 P8.",
+   "cwe": [
+    "CWE-290"
+   ],
+   "assigner": "mitre",
+   "vendor": "RSA",
+   "prodotto": "Authentication Manager",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-103052",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-103052"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-103052#cvss",
+   "titolo": "CVE-2026-103052 - RSA Authentication Manager [CVSS 9.8]"
+  },
   {
    "cve": "CVE-2026-150062",
    "primo_inserimento": "2026-12-25T23:58:45Z",
@@ -22100,47 +22140,6 @@
    ],
    "guid": "CVE-2026-152597#cvss",
    "titolo": "CVE-2026-152597 - Woostify Woostify Pro [CVSS 9.3]"
-  },
-  {
-   "cve": "CVE-2026-152461",
-   "primo_inserimento": "2026-12-19T19:29:36Z",
-   "storico": [
-    {
-     "data": "2026-12-19T19:29:36Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T19:29:36Z",
-   "pubblicata": "2026-12-18T08:00:19.709Z",
-   "descrizione": "Unrestricted Upload of File with Dangerous Type vulnerability in HustleWP Ultra Addons for Contact Form 7 Pro ultimate-addons-for-contact-form-7-pro allows Upload a Web Shell to a Web Server.This issue affects Ultra Addons for Contact Form 7 Pro: from n/a through 1.8.25.",
-   "titolo_cna": "WordPress Ultra Addons for Contact Form 7 Pro plugin <= 1.8.25 - Arbitrary File Upload vulnerability",
-   "cwe": [
-    "CWE-434"
-   ],
-   "assigner": "Patchstack",
-   "vendor": "HustleWP",
-   "prodotto": "Ultra Addons for Contact Form 7 Pro",
-   "cvss": {
-    "punteggio": 10.0,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-152461",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-152461"
-   ],
-   "motivi": [
-    "CVSS 3.1 10.0 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-152461#cvss",
-   "titolo": "CVE-2026-152461 - HustleWP Ultra Addons for Contact Form 7 Pro [CVSS 10.0]"
   }
  ]
 }
