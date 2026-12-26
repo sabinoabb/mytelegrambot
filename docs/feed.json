@@ -1,12 +1,60 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-26T00:56:36Z",
+ "generato": "2026-12-26T01:52:46Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-111437",
+   "primo_inserimento": "2026-12-26T01:52:46Z",
+   "storico": [
+    {
+     "data": "2026-12-26T01:52:46Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-26T01:52:46Z",
+   "pubblicata": "2026-12-26T01:03:48.926Z",
+   "descrizione": "IntegerWidget.clean() in import_export/widgets.py in django-import-export 2.7.0 through 4.x before 4.4.3 processes numeric cell values via int(Decimal(sanitize_separators(value))) without validating length or exponent limits. An authenticated staff user with import permissions can supply a crafted numeric string with a large exponent (e.g., 1e1000000), forcing an unbounded decimal-to-integer conversion that causes CPU resource exhaustion and leads to a Denial of Service (DoS) on server worker processes.",
+   "cwe": [
+    "CWE-770"
+   ],
+   "assigner": "mitre",
+   "vendor": "django-import-export",
+   "prodotto": "django-import-export",
+   "cvss": {
+    "punteggio": 6.5,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+    "severity": "MEDIUM",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/ulvigulmaliyev/CVE-2026-111437-Denial-of-Service-Advisory-Technical-Report",
+     "descrizione": "Official security advisory and technical report for CVE-2026-111437: CPU resource exhaustion and Denial of Service (DoS) in django-import-export (v2.7.0 to v4.4.1) via unvalidated integer conversion in IntegerWidget.clean()",
+     "stelle": 2
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-111437",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-111437",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-111437.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-111437#poc",
+   "titolo": "CVE-2026-111437 - django-import-export django-import-export [CVSS 6.5 | PoC]"
+  },
   {
    "cve": "CVE-2026-103052",
    "primo_inserimento": "2026-12-26T00:56:36Z",
@@ -22099,47 +22147,6 @@
    ],
    "guid": "CVE-2021-44595#poc",
    "titolo": "CVE-2021-44595 [PoC]"
-  },
-  {
-   "cve": "CVE-2026-152597",
-   "primo_inserimento": "2026-12-19T19:29:36Z",
-   "storico": [
-    {
-     "data": "2026-12-19T19:29:36Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-19T19:29:36Z",
-   "pubblicata": "2026-12-18T08:00:16.230Z",
-   "descrizione": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Woostify Woostify Pro woostify-pro allows Blind SQL Injection.This issue affects Woostify Pro: from n/a before 1.9.6.",
-   "titolo_cna": "WordPress Woostify Pro plugin < 1.9.6 - SQL Injection vulnerability",
-   "cwe": [
-    "CWE-89"
-   ],
-   "assigner": "Patchstack",
-   "vendor": "Woostify",
-   "prodotto": "Woostify Pro",
-   "cvss": {
-    "punteggio": 9.3,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-152597",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-152597"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.3 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-152597#cvss",
-   "titolo": "CVE-2026-152597 - Woostify Woostify Pro [CVSS 9.3]"
   }
  ]
 }

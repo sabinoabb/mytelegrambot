@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sat, 26 Dec 2026 00:56:36 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 01:52:46 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-111437 - django-import-export django-import-export [CVSS 6.5 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-111437</link>
+<guid isPermaLink="false">CVE-2026-111437#poc</guid>
+<pubDate>Sat, 26 Dec 2026 01:52:46 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 6.5 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H</code></p><p>IntegerWidget.clean() in import_export/widgets.py in django-import-export 2.7.0 through 4.x before 4.4.3 processes numeric cell values via int(Decimal(sanitize_separators(value))) without validating length or exponent limits. An authenticated staff user with import permissions can supply a crafted numeric string with a large exponent (e.g., 1e1000000), forcing an unbounded decimal-to-integer conversion that causes CPU resource exhaustion and leads to a Denial of Service (DoS) on server worker processes.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ulvigulmaliyev/CVE-2026-111437-Denial-of-Service-Advisory-Technical-Report">https://github.com/ulvigulmaliyev/CVE-2026-111437-Denial-of-Service-Advisory-Technical-Report</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-111437">https://www.cve.org/CVERecord?id=CVE-2026-111437</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-111437">https://nvd.nist.gov/vuln/detail/CVE-2026-111437</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-111437.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-111437.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-103052 - RSA Authentication Manager [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-103052</link>
@@ -822,16 +830,6 @@
 <pubDate>Wed, 23 Dec 2026 20:32:49 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: net: skbuff: uncharge trimmed zerocopy frags on error __zerocopy_sg_from_iter() accounts for the frags that it adds even when it returns an error: it adds the growth of skb-&gt;truesize to sk_wmem_queued and, unless the skb is pure zerocopy, charges it to the socket. On error, skb_zerocopy_iter_stream() cannot free the skb, as it may hold data from an earlier send. It trims the new frags, but leaves skb-&gt;truesize and their accounting in place. Repeated failed sends to the same skb accumulate this stale accounting. This can inflate TCP memory accounting past tcp_mem, and can wrap skb-&gt;truesize, leading to a use-after-free of the socket. Undo the accounting after the trim. If the trim fails, the frags and their accounting remain. The trim only fails if the skb is cloned, which is not expected for the unsent skb at the TCP write queue tail. The issue was found by an LLM. [willemb: revised commit message]</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/FuckYourAndroid/CVE-2026-143210">https://github.com/FuckYourAndroid/CVE-2026-143210</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-143210">https://www.cve.org/CVERecord?id=CVE-2026-143210</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143210">https://nvd.nist.gov/vuln/detail/CVE-2026-143210</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-143210.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-143210.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-125615 - Six Apart Ltd. Movable Type [CVSS 9.3 | KEV | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-125615</link>
-<guid isPermaLink="false">CVE-2026-125615#cvss+kev+poc</guid>
-<pubDate>Wed, 23 Dec 2026 20:32:49 +0000</pubDate>
-<category>CVSS</category>
-<category>KEV</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-23; PoC pubblica su GitHub (2 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/foxcornlab/movabletype-scanner">https://github.com/foxcornlab/movabletype-scanner</a><br/><a href="https://github.com/Augmaster/POC-CVE-2026-125615">https://github.com/Augmaster/POC-CVE-2026-125615</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-125615">https://www.cve.org/CVERecord?id=CVE-2026-125615</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125615">https://nvd.nist.gov/vuln/detail/CVE-2026-125615</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-125615.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-125615.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
