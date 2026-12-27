@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sun, 27 Dec 2026 17:07:17 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 17:58:16 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-160242 - GoYourLife GOLiFE CARE X [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160242</link>
+<guid isPermaLink="false">CVE-2026-160242#cvss</guid>
+<pubDate>Sun, 27 Dec 2026 17:58:16 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected is an unknown function of the component BLE Firmware Command Handler. Such manipulation leads to out-of-bounds write. The attack needs to be initiated within the local network. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer supported by the maintainer.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160242">https://www.cve.org/CVERecord?id=CVE-2026-160242</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160242">https://nvd.nist.gov/vuln/detail/CVE-2026-160242</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-160196 - OrchestratorInc agent-orchestrator [CVSS 9.6]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-160196</link>
@@ -824,14 +832,6 @@
 <pubDate>Thu, 24 Dec 2026 20:33:31 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>In the Linux kernel, the following vulnerability has been resolved: tun: clear the socket file pointer on release to fix a struct file UAF tun_chr_open() stores the file in the socket embedded in the tun_file, and nothing clears it when the file is released. A packet written to the fd is charged to that socket and keeps it alive, so the socket can outlive the file. For a packet that is still in the stack after close(), sk-&gt;sk_socket-&gt;file points to a freed struct file. xt_owner, nft_meta, nfnetlink_log, nfnetlink_queue, nf_log_syslog and cls_flow follow that pointer to read file-&gt;f_cred, a use-after-free: BUG: KASAN: slab-use-after-free in __nfqnl_enqueue_packet+0x33d0/0x38c0 Read of size 8 at addr ff11000010d09930 by task tun_nfqueue_uaf/270 An unprivileged user can trigger this from a user and network namespace, by queueing the frames of a bridged tun device (IFF_TAP) to nfnetlink_queue with NFQA_CFG_F_UID_GID, closing the fd and requeueing a frame with NF_REPEAT. nfnetlink_queue reports the fsuid and fsgid it finds through f_cred, so once the freed memory has been reused for data the user controls, f_cred is an address of the user's choosing and the eight bytes stored there are returned: an arbitrary kernel memory read. __tun_detach() used to clear the pointer. Commit 66d1b9263a37 ("tun: don't zeroize sock-&gt;file on detach") removed that in favour of sock_release(), which already skipped the tun socket by then and which tun no longer calls. Fix this by clearing the pointer in tun_chr_close(), as __sock_release() does for other sockets. vhost-net also uses the pointer, but only while it holds a reference to the file. Trees before v7.1 need the clear to be done under sk_callback_lock, which the netfilter readers still take there.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Quaerendir/cve-2026-146388-146391-tuntap-audit">https://github.com/Quaerendir/cve-2026-146388-146391-tuntap-audit</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146388">https://www.cve.org/CVERecord?id=CVE-2026-146388</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146388">https://nvd.nist.gov/vuln/detail/CVE-2026-146388</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146388.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146388.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2023-5139 - zephyrproject-rtos Zephyr [CVSS 4.4 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2023-5139</link>
-<guid isPermaLink="false">CVE-2023-5139#poc</guid>
-<pubDate>Thu, 24 Dec 2026 20:33:31 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 4.4 MEDIUM<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:L</code></p><p>Potential buffer overflow vulnerability at the following location in the Zephyr STM32 Crypto driver</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/SpiralBL0CK/CVE-2023-5139">https://github.com/SpiralBL0CK/CVE-2023-5139</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2023-5139">https://www.cve.org/CVERecord?id=CVE-2023-5139</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2023-5139">https://nvd.nist.gov/vuln/detail/CVE-2023-5139</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2023/CVE-2023-5139.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2023/CVE-2023-5139.json</a></p>]]></description>
 </item>
 </channel>
 </rss>

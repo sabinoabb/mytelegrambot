@@ -1,12 +1,54 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-27T17:07:17Z",
+ "generato": "2026-12-27T17:58:16Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-160242",
+   "primo_inserimento": "2026-12-27T17:58:16Z",
+   "storico": [
+    {
+     "data": "2026-12-27T17:58:16Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-27T17:58:16Z",
+   "pubblicata": "2026-12-27T17:45:08.757Z",
+   "descrizione": "A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected is an unknown function of the component BLE Firmware Command Handler. Such manipulation leads to out-of-bounds write. The attack needs to be initiated within the local network. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer supported by the maintainer.",
+   "titolo_cna": "GoYourLife GOLiFE CARE X BLE Firmware out-of-bounds write",
+   "cwe": [
+    "CWE-119",
+    "CWE-787"
+   ],
+   "assigner": "VulDB",
+   "vendor": "GoYourLife",
+   "prodotto": "GOLiFE CARE X",
+   "cvss": {
+    "punteggio": 9.6,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160242",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160242"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.6 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160242#cvss",
+   "titolo": "CVE-2026-160242 - GoYourLife GOLiFE CARE X [CVSS 9.6]"
+  },
   {
    "cve": "CVE-2026-160196",
    "primo_inserimento": "2026-12-27T17:07:17Z",
@@ -22152,75 +22194,6 @@
    ],
    "guid": "CVE-2026-143147#poc",
    "titolo": "CVE-2026-143147 - Linux Linux [CVSS 7.8 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-120017",
-   "primo_inserimento": "2026-12-19T10:56:34Z",
-   "storico": [
-    {
-     "data": "2026-12-19T10:56:34Z",
-     "evento": "nuova",
-     "dettaglio": "aggiunta al KEV"
-    },
-    {
-     "data": "2026-12-20T20:45:22Z",
-     "evento": "aggiornamento",
-     "dettaglio": "aggiunto criterio PoC"
-    }
-   ],
-   "criteri": [
-    "cvss",
-    "kev",
-    "poc"
-   ],
-   "evento": "aggiornamento",
-   "aggiornato": "2026-12-20T20:45:22Z",
-   "pubblicata": "2026-11-10T00:43:09.084Z",
-   "descrizione": "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application.",
-   "titolo_cna": "Missing Authentication in SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
-   "cwe": [
-    "CWE-347"
-   ],
-   "assigner": "sap",
-   "vendor": "SAP_SE",
-   "prodotto": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
-   "cvss": {
-    "punteggio": 10.0,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "kev": {
-    "dateAdded": "2026-12-16",
-    "dueDate": "2026-12-19",
-    "vendorProject": "SAP",
-    "product": "NetWeaver AS ABAP and ABAP Platform",
-    "vulnerabilityName": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-    "knownRansomwareCampaignUse": "Unknown",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "shortDescription": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems."
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-120017",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-120017.json"
-   ],
-   "motivi": [
-    "CVSS 3.1 10.0 (>= 9.0, fonte CNA)",
-    "Presente nel CISA KEV dal 2026-12-16",
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-120017#cvss+kev+poc",
-   "titolo": "AGGIORNAMENTO: CVE-2026-120017 - SAP_SE SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider) [CVSS 10.0 | KEV | PoC]",
-   "poc": [
-    {
-     "url": "https://github.com/helixml/sap-saml-ebpf-shield",
-     "descrizione": "CVE-2026-120017 (SAP SAML 2.0) eBPF HTTP shield lab: observation, containment and telemetry on stock Linux",
-     "stelle": 0
-    }
-   ]
   }
  ]
 }
