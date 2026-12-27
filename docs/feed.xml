@@ -6,8 +6,56 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sun, 27 Dec 2026 13:23:06 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 14:07:44 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-160579 - NASA CryptoLib [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160579</link>
+<guid isPermaLink="false">CVE-2026-160579#cvss</guid>
+<pubDate>Sun, 27 Dec 2026 14:07:44 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>NASA CryptoLib through 1.5.2 contains a key/nonce reuse vulnerability in Crypto_increment() that silently resets an overflowing Security Association IV counter to zero and returns success. Attackers observing TC, TM or AOS links using short IV fields can exploit AES-GCM nonce reuse after about 2^32 frames to recover plaintext relationships and forge authenticated frames.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160579">https://www.cve.org/CVERecord?id=CVE-2026-160579</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160579">https://nvd.nist.gov/vuln/detail/CVE-2026-160579</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160567 - Pajand opencoop [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160567</link>
+<guid isPermaLink="false">CVE-2026-160567#cvss</guid>
+<pubDate>Sun, 27 Dec 2026 14:07:44 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerability in host mode that allows remote attackers to dispatch MCP tool calls on /mcp, /sse and /messages without authenticating. Attackers reaching the 0.0.0.0 listener or public tunnel can call read_file and write_file to read and overwrite workspace files, and abuse /ui/api to read configuration and generate team invites.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160567">https://www.cve.org/CVERecord?id=CVE-2026-160567</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160567">https://nvd.nist.gov/vuln/detail/CVE-2026-160567</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160556 - sosedoff omxremote [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160556</link>
+<guid isPermaLink="false">CVE-2026-160556#cvss</guid>
+<pubDate>Sun, 27 Dec 2026 14:07:44 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>omxremote through 0.2.0 contains a path traversal vulnerability in httpRemoveFile() that allows unauthenticated attackers to delete files outside the media directory by injecting ../ sequences. Attackers can send a POST request to /remove with a crafted file parameter passed to os.RemoveAll() to recursively delete files and directories writable by the process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160556">https://www.cve.org/CVERecord?id=CVE-2026-160556</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160556">https://nvd.nist.gov/vuln/detail/CVE-2026-160556</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160555 - Ccapton brook-web [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160555</link>
+<guid isPermaLink="false">CVE-2026-160555#cvss</guid>
+<pubDate>Sun, 27 Dec 2026 14:07:44 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>brook-web through 1.1 contains an OS command injection vulnerability in the AddPort resource that allows unauthenticated attackers to execute commands via /api/addport. Attackers can inject shell metacharacters into the username or password parameter, which start_service() concatenates into os.system() calls, executing commands as the brook-web process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160555">https://www.cve.org/CVERecord?id=CVE-2026-160555</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160555">https://nvd.nist.gov/vuln/detail/CVE-2026-160555</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160551 - shuyudao sadfile [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160551</link>
+<guid isPermaLink="false">CVE-2026-160551#cvss</guid>
+<pubDate>Sun, 27 Dec 2026 14:07:44 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>SadFile through 2.0 contains an execution after redirect vulnerability in islogin() in function/function.php that allows unauthenticated attackers to bypass authentication because execution continues after redirecting. Attackers can send requests to function/api.php and function/postshare.php to read storage access and secret keys via getPolicyInfo, change the administrator password, rename files, delete storage policies, and create shares.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160551">https://www.cve.org/CVERecord?id=CVE-2026-160551</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160551">https://nvd.nist.gov/vuln/detail/CVE-2026-160551</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160180 - Linksys E5600 [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160180</link>
+<guid isPermaLink="false">CVE-2026-160180#cvss</guid>
+<pubDate>Sun, 27 Dec 2026 14:07:44 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an unknown function of the component mod_session. Such manipulation leads to improper authentication. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160180">https://www.cve.org/CVERecord?id=CVE-2026-160180</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160180">https://nvd.nist.gov/vuln/detail/CVE-2026-160180</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-160176 - D-Link DCS-6501LH [CVSS 10.0]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-160176</link>
@@ -785,54 +833,6 @@
 <category>CVSS</category>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>In Teltonika Networks RUTOS devices running versions from 7.22 through 7.24.2 and TSWOS devices running versions 1.9 through 1.10, a vulnerability exists whereby an unauthenticated user can directly call LUA functions, bypassing validations that might be called under normal API requests. Due to those requests not following proper flows, this could lead to OS command execution. This issue affects RUT: from 7.22 through 7.24.2; RUTX: from 7.22 through 7.24.2; RUTM: from 7.22 through 7.24.2; RUTC: from 7.22 through 7.24.2; ATRM: from 7.22 through 7.24.2; TAP: from 7.22 through 7.24.2; CAP: from 7.22 through 7.24.2; OXA: from 7.22 through 7.24.2; DAP: from 7.22 through 7.24.2; TRB: from 7.22 through 7.24.2; OTD: from 7.22 through 7.24.2; EBG: from 7.22 through 7.24.2; SWM: from 1.9 through 1.10; TSW: from 1.9 through 1.10.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Christbowel/CVE-2026-82104-POC">https://github.com/Christbowel/CVE-2026-82104-POC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-82104">https://www.cve.org/CVERecord?id=CVE-2026-82104</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-82104">https://nvd.nist.gov/vuln/detail/CVE-2026-82104</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-82104.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-82104.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159443 - facileManager facileManager [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159443</link>
-<guid isPermaLink="false">CVE-2026-159443#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. Attackers can use the default account key with addserial and update_from_client to read password hashes and SSH private keys via buildconf.php and activate unapproved servers.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159443">https://www.cve.org/CVERecord?id=CVE-2026-159443</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159443">https://nvd.nist.gov/vuln/detail/CVE-2026-159443</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159426 - certimate-go certimate [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159426</link>
-<guid isPermaLink="false">CVE-2026-159426#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Certimate through 0.4.42 contains a key exchange without entity authentication vulnerability that allows network attackers to impersonate SSH targets because the internal/tools/ssh client uses ssh.InsecureIgnoreHostKey() and defaults host key checking to none. Man-in-the-middle attackers between Certimate and a deployment target can capture configured SSH passwords, receive deployed certificate private keys, and run or alter deployment commands.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159426">https://www.cve.org/CVERecord?id=CVE-2026-159426</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159426">https://nvd.nist.gov/vuln/detail/CVE-2026-159426</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159425 - certimate-go certimate [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159425</link>
-<guid isPermaLink="false">CVE-2026-159425#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Certimate before 0.4.41 contains an improper certificate validation vulnerability in bizUploadNodeExecutor.Execute() that disables TLS verification when Upload workflow nodes download certificates and private keys from URLs. Man-in-the-middle attackers can present any certificate to read downloaded private keys or substitute attacker-chosen certificates and keys that Certimate stores and deploys.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159425">https://www.cve.org/CVERecord?id=CVE-2026-159425</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159425">https://nvd.nist.gov/vuln/detail/CVE-2026-159425</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159421 - convex convex-auth [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159421</link>
-<guid isPermaLink="false">CVE-2026-159421#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Convex Auth 0.0.25 before 0.0.98 contains an improper restriction of excessive authentication attempts in verifyCodeAndSignInImpl() and verifyCodeOnly() that allows unauthenticated attackers to bypass sign-in rate limits. Attackers can submit sign-in requests carrying only a code param to brute-force short OTP, email verification, or password reset codes and sign in as the matched user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159421">https://www.cve.org/CVERecord?id=CVE-2026-159421</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159421">https://nvd.nist.gov/vuln/detail/CVE-2026-159421</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159420 - convex convex-auth [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159420</link>
-<guid isPermaLink="false">CVE-2026-159420#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Convex Auth before 0.0.100 contains an improper restriction of excessive authentication attempts in verifyCodeAndSignInImpl() that keys failed-attempt limits on the client-supplied email param. Unauthenticated attackers can submit trimmed or case-varied email variants, each with separate counters, to brute-force emailed verify or reset codes and sign in as the user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159420">https://www.cve.org/CVERecord?id=CVE-2026-159420</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159420">https://nvd.nist.gov/vuln/detail/CVE-2026-159420</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155421 - Axiomtek AXWIO64.sys [CVSS 8.5 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155421</link>
-<guid isPermaLink="false">CVE-2026-155421#poc</guid>
-<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.5 HIGH<br/><code>CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>The AXWIO64.sys developed by Axiomtek has an Exposed IOCTL with Insufficient Access Control vulnerability. Authenticated local attackers can read and write arbitrary physical memory and I/O ports through the driver to read or modify kernel memory, escalate privileges, or cause a system crash.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/TheMalwareGuardian/CVE-2026-155421">https://github.com/TheMalwareGuardian/CVE-2026-155421</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155421">https://www.cve.org/CVERecord?id=CVE-2026-155421</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155421">https://nvd.nist.gov/vuln/detail/CVE-2026-155421</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155421.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155421.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
