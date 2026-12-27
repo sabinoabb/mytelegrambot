@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sun, 27 Dec 2026 14:07:44 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 14:59:54 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-160185 - HestiaCP [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160185</link>
+<guid isPermaLink="false">CVE-2026-160185#cvss</guid>
+<pubDate>Sun, 27 Dec 2026 14:59:54 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C</code></p><p>A vulnerability was determined in HestiaCP up to 1.10.5. Affected by this issue is some unknown functionality of the file /bin/v-change-web-domain-ftp-path. This manipulation of the argument ftp_path causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 1.10.6 can resolve this issue. Patch name: cd8970d37cf1d12584071ee057a186f68e42ee5f. It is recommended to upgrade the affected component.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160185">https://www.cve.org/CVERecord?id=CVE-2026-160185</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160185">https://nvd.nist.gov/vuln/detail/CVE-2026-160185</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-160579 - NASA CryptoLib [CVSS 9.1]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-160579</link>
@@ -824,15 +832,6 @@
 <pubDate>Thu, 24 Dec 2026 16:41:14 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>SeaDoc sdoc-server through 3.0.11 contains a prototype pollution vulnerability in applyOperations() that allows authenticated users or edit-enabled share link holders to write Object.prototype keys via crafted slate operations. Attackers can send set_node and insert_node operations with __proto__ paths to bypass auth checks, inject SQL through the MySQL connection, and execute OS commands via Seahub pickle deserialization.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157897">https://www.cve.org/CVERecord?id=CVE-2026-157897</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157897">https://nvd.nist.gov/vuln/detail/CVE-2026-157897</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-82104 - Teltonika Networks RUT [CVSS 9.4 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-82104</link>
-<guid isPermaLink="false">CVE-2026-82104#cvss+poc</guid>
-<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>In Teltonika Networks RUTOS devices running versions from 7.22 through 7.24.2 and TSWOS devices running versions 1.9 through 1.10, a vulnerability exists whereby an unauthenticated user can directly call LUA functions, bypassing validations that might be called under normal API requests. Due to those requests not following proper flows, this could lead to OS command execution. This issue affects RUT: from 7.22 through 7.24.2; RUTX: from 7.22 through 7.24.2; RUTM: from 7.22 through 7.24.2; RUTC: from 7.22 through 7.24.2; ATRM: from 7.22 through 7.24.2; TAP: from 7.22 through 7.24.2; CAP: from 7.22 through 7.24.2; OXA: from 7.22 through 7.24.2; DAP: from 7.22 through 7.24.2; TRB: from 7.22 through 7.24.2; OTD: from 7.22 through 7.24.2; EBG: from 7.22 through 7.24.2; SWM: from 1.9 through 1.10; TSW: from 1.9 through 1.10.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Christbowel/CVE-2026-82104-POC">https://github.com/Christbowel/CVE-2026-82104-POC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-82104">https://www.cve.org/CVERecord?id=CVE-2026-82104</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-82104">https://nvd.nist.gov/vuln/detail/CVE-2026-82104</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-82104.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-82104.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
