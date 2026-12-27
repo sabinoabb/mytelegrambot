@@ -6,8 +6,53 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sun, 27 Dec 2026 07:47:35 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 08:38:01 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-160417 - robrichards xmlseclibs [CVSS 9.1 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160417</link>
+<guid isPermaLink="false">CVE-2026-160417#cvss+poc</guid>
+<pubDate>Sun, 27 Dec 2026 08:38:01 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 contains an improper signature verification vulnerability in XMLSecurityKey::verifySignature() that accepts empty or unset HMAC-SHA1 keys. Unauthenticated attackers can compute a valid HMAC with the publicly known empty key to have forged XML, such as authentication assertions, accepted as signed.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-160417">https://github.com/googlesky/CVE-2026-160417</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160417">https://www.cve.org/CVERecord?id=CVE-2026-160417</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160417">https://nvd.nist.gov/vuln/detail/CVE-2026-160417</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160417.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160417.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-160415 - volumio Volumio [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160415</link>
+<guid isPermaLink="false">CVE-2026-160415#cvss+poc</guid>
+<pubDate>Sun, 27 Dec 2026 08:38:01 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMethod event handler. Attackers reaching port 3000 can inject shell commands into methods like setTimezone() or setHostname(), executing them via execSync as the volumio user or as root.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-160415">https://github.com/googlesky/CVE-2026-160415</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160415">https://www.cve.org/CVERecord?id=CVE-2026-160415</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160415">https://nvd.nist.gov/vuln/detail/CVE-2026-160415</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160415.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160415.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-159194 - Forgejo Forgejo [CVSS 9.9 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159194</link>
+<guid isPermaLink="false">CVE-2026-159194#cvss+poc</guid>
+<pubDate>Sun, 27 Dec 2026 08:38:01 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L</code></p><p>Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an attacker-supplied workflow with a pull_request_target event (with access to repository secrets) because a pull request can be created with an unintended Git reference as a base branch, as exploited in the wild in December 2026.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/foxcornlab/forgejo-scanner">https://github.com/foxcornlab/forgejo-scanner</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159194">https://www.cve.org/CVERecord?id=CVE-2026-159194</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159194">https://nvd.nist.gov/vuln/detail/CVE-2026-159194</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159194.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159194.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-140281 - bilibili GPT-SoVITS [CVSS 9.2 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-140281</link>
+<guid isPermaLink="false">CVE-2026-140281#cvss+poc</guid>
+<pubDate>Sun, 27 Dec 2026 08:38:01 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>GPT-SoVITS through 20250606v2pro contains an unsafe deserialization vulnerability in the api.py /set_model endpoint that allows unauthenticated attackers to load arbitrary model checkpoints. Attackers can set gpt_model_path or sovits_model_path to a crafted pickle file readable by the server, triggering torch.load with weights_only=False to execute code as the server process user.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/BlueRoseMike/CVE2">https://github.com/BlueRoseMike/CVE2</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-140281">https://www.cve.org/CVERecord?id=CVE-2026-140281</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140281">https://nvd.nist.gov/vuln/detail/CVE-2026-140281</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-140281.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-140281.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-115547 - Okta Okta Access Gateway [CVSS 9.1 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-115547</link>
+<guid isPermaLink="false">CVE-2026-115547#cvss+poc</guid>
+<pubDate>Sun, 27 Dec 2026 08:38:01 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H</code></p><p>An input validation issue in the Okta Access Gateway (OAG) Admin Console allows the processing of specially formatted configuration values. An authenticated administrator can leverage this to execute system commands within the context of the OAG service account.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone">https://github.com/CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-115547">https://www.cve.org/CVERecord?id=CVE-2026-115547</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115547">https://nvd.nist.gov/vuln/detail/CVE-2026-115547</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-115547.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-115547.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-132566 - Microsoft Windows 10 Version 1607 [CVSS 9.8 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-132566</link>
@@ -24,22 +69,6 @@
 <pubDate>Sun, 27 Dec 2026 02:42:09 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Out-of-bounds write in SQL Server allows an authorized attacker to elevate privileges over a network.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Dannners/CVE-2026-124237_POC">https://github.com/Dannners/CVE-2026-124237_POC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-124237">https://www.cve.org/CVERecord?id=CVE-2026-124237</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-124237">https://nvd.nist.gov/vuln/detail/CVE-2026-124237</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-124237.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-124237.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160417 - robrichards xmlseclibs [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160417</link>
-<guid isPermaLink="false">CVE-2026-160417#cvss</guid>
-<pubDate>Sat, 26 Dec 2026 21:59:45 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 contains an improper signature verification vulnerability in XMLSecurityKey::verifySignature() that accepts empty or unset HMAC-SHA1 keys. Unauthenticated attackers can compute a valid HMAC with the publicly known empty key to have forged XML, such as authentication assertions, accepted as signed.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160417">https://www.cve.org/CVERecord?id=CVE-2026-160417</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160417">https://nvd.nist.gov/vuln/detail/CVE-2026-160417</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160415 - volumio Volumio [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160415</link>
-<guid isPermaLink="false">CVE-2026-160415#cvss</guid>
-<pubDate>Sat, 26 Dec 2026 21:59:45 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMethod event handler. Attackers reaching port 3000 can inject shell commands into methods like setTimezone() or setHostname(), executing them via execSync as the volumio user or as root.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160415">https://www.cve.org/CVERecord?id=CVE-2026-160415</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160415">https://nvd.nist.gov/vuln/detail/CVE-2026-160415</a></p>]]></description>
 </item>
 <item>
 <title>CVE-2026-160414 - OpenSignLabs OpenSign [CVSS 9.3]</title>
@@ -804,31 +833,6 @@
 <pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.5 HIGH<br/><code>CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>SQLite through 3.55.0 built with FTS5 contains a heap buffer overflow vulnerability in fts5MergePrefixLists() that allows attackers to write past buffer bounds by supplying crafted FTS5 indexes. Attackers can provide a malicious database file or execute SQL building a malformed index, then trigger a prefix MATCH query to achieve code execution in the host process.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/3j27/sqlite2shell">https://github.com/3j27/sqlite2shell</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154740">https://www.cve.org/CVERecord?id=CVE-2026-154740</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154740">https://nvd.nist.gov/vuln/detail/CVE-2026-154740</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154740.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154740.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-142621 - Grafana Grafana OSS [CVSS 9.2 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-142621</link>
-<guid isPermaLink="false">CVE-2026-142621#cvss+poc</guid>
-<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewer role, or an anonymous visitor where anonymous access with the Viewer role is enabled, could submit a crafted SQL expression using a recursive common table expression in a grouped query, which could crash the Grafana server and could be used to execute arbitrary code as the Grafana process. SQL expressions are enabled by default from Grafana 13.1.0. Earlier affected versions are vulnerable only when the sqlExpressions feature toggle is enabled. Disabling the sqlExpressions feature toggle prevents the issue.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Christbowel/CVE-2026-142621-POC">https://github.com/Christbowel/CVE-2026-142621-POC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-142621">https://www.cve.org/CVERecord?id=CVE-2026-142621</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-142621">https://nvd.nist.gov/vuln/detail/CVE-2026-142621</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-142621.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-142621.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-128955 - Dell System Update [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-128955</link>
-<guid isPermaLink="false">CVE-2026-128955#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Dell System Update, versions prior to 2.3.0.2, contains a Stack-based Buffer Overflow vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability to execute arbitrary code.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128955">https://www.cve.org/CVERecord?id=CVE-2026-128955</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128955">https://nvd.nist.gov/vuln/detail/CVE-2026-128955</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-128953 - Dell System Update [CVSS 9.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-128953</link>
-<guid isPermaLink="false">CVE-2026-128953#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>Dell System Update, versions prior to 2.3.0.2, contains an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability to read, modify and delete arbitrary files.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128953">https://www.cve.org/CVERecord?id=CVE-2026-128953</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128953">https://nvd.nist.gov/vuln/detail/CVE-2026-128953</a></p>]]></description>
 </item>
 </channel>
 </rss>
