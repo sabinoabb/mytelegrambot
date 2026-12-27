@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sun, 27 Dec 2026 12:00:23 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 13:23:06 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-160176 - D-Link DCS-6501LH [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160176</link>
+<guid isPermaLink="false">CVE-2026-160176#cvss</guid>
+<pubDate>Sun, 27 Dec 2026 13:23:06 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function mydlink_set_hostname of the component aoni_ipc. Performing a manipulation results in os command injection. It is possible to initiate the attack remotely. The exploit has been made public and could be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160176">https://www.cve.org/CVERecord?id=CVE-2026-160176</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160176">https://nvd.nist.gov/vuln/detail/CVE-2026-160176</a></p>]]></description>
+</item>
 <item>
 <title>AGGIORNAMENTO: CVE-2026-160417 - robrichards xmlseclibs [CVSS 9.1 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-160417</link>
@@ -825,14 +833,6 @@
 <pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.5 HIGH<br/><code>CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>The AXWIO64.sys developed by Axiomtek has an Exposed IOCTL with Insufficient Access Control vulnerability. Authenticated local attackers can read and write arbitrary physical memory and I/O ports through the driver to read or modify kernel memory, escalate privileges, or cause a system crash.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/TheMalwareGuardian/CVE-2026-155421">https://github.com/TheMalwareGuardian/CVE-2026-155421</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155421">https://www.cve.org/CVERecord?id=CVE-2026-155421</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155421">https://nvd.nist.gov/vuln/detail/CVE-2026-155421</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155421.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155421.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154740 - SQLite SQLite [CVSS 8.5 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154740</link>
-<guid isPermaLink="false">CVE-2026-154740#poc</guid>
-<pubDate>Thu, 24 Dec 2026 14:44:05 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.5 HIGH<br/><code>CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>SQLite through 3.55.0 built with FTS5 contains a heap buffer overflow vulnerability in fts5MergePrefixLists() that allows attackers to write past buffer bounds by supplying crafted FTS5 indexes. Attackers can provide a malicious database file or execute SQL building a malformed index, then trigger a prefix MATCH query to achieve code execution in the host process.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/3j27/sqlite2shell">https://github.com/3j27/sqlite2shell</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154740">https://www.cve.org/CVERecord?id=CVE-2026-154740</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154740">https://nvd.nist.gov/vuln/detail/CVE-2026-154740</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154740.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154740.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
