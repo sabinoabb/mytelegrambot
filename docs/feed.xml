@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sun, 27 Dec 2026 21:04:49 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 22:00:07 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-160317 - Tektronix Series DPO [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160317</link>
+<guid isPermaLink="false">CVE-2026-160317#cvss</guid>
+<pubDate>Sun, 27 Dec 2026 22:00:07 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X</code></p><p>A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPAdapterInfo daemon. Performing a manipulation results in os command injection. Remote exploitation of the attack is possible. Upgrading to version 2.30.14 is able to address this issue. It is advisable to upgrade the affected component.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160317">https://www.cve.org/CVERecord?id=CVE-2026-160317</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160317">https://nvd.nist.gov/vuln/detail/CVE-2026-160317</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-160310 - Easypanel [CVSS 9.9]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-160310</link>
@@ -825,14 +833,6 @@
 <category>CVSS</category>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N</code></p><p>PlaywrightCapture, a browser-based capture library used by Lookyloo, contains an improper access control vulnerability in its route interception logic. The library uses Playwright route handlers to block access to local files (file:// URLs) and local network resources during page capture. However, these route handlers were registered on individual pages via page.route() rather than on the browser context via page.context.route(). When a submitted HTML document opens a new window (e.g., via window.open()), the new window is a separate page that does not inherit the page-level route interception, allowing it to access local files such as /etc/passwd or configuration files containing credentials (e.g., config/generic.json with admin passwords in plain text). The captured content, including the file contents, is recorded in the HAR archive and made available for download by the submitting user via the export endpoint. This affects Lookyloo deployments that accept anonymous document submissions, as the vulnerability requires no authentication to exploit. The same bypass also allows new windows to reach web services on the internal network.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-159278">https://github.com/googlesky/CVE-2026-159278</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159278">https://www.cve.org/CVERecord?id=CVE-2026-159278</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159278">https://nvd.nist.gov/vuln/detail/CVE-2026-159278</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159278.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159278.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2016-4323 - Pidgin Pidgin [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2016-4323</link>
-<guid isPermaLink="false">CVE-2016-4323#poc</guid>
-<pubDate>Fri, 25 Dec 2026 02:44:10 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>A directory traversal exists in the handling of the MXIT protocol in Pidgin. Specially crafted MXIT data sent from the server could potentially result in an overwrite of files. A malicious server or someone with access to the network traffic can provide an invalid filename for a splash image triggering the vulnerability.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/SpiralBL0CK/CVE-2016-4323">https://github.com/SpiralBL0CK/CVE-2016-4323</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2016-4323">https://www.cve.org/CVERecord?id=CVE-2016-4323</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2016-4323">https://nvd.nist.gov/vuln/detail/CVE-2016-4323</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2016/CVE-2016-4323.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2016/CVE-2016-4323.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
