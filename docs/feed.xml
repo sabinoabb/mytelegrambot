@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sun, 27 Dec 2026 20:27:48 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 21:04:49 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-160310 - Easypanel [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160310</link>
+<guid isPermaLink="false">CVE-2026-160310#cvss</guid>
+<pubDate>Sun, 27 Dec 2026 21:04:49 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A vulnerability was determined in Easypanel up to 2.32.0. Impacted is an unknown function of the file /api/upload-code of the component Source Code Upload API Endpoint. Executing a manipulation of the argument serviceName can lead to path traversal. It is possible to launch the attack remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160310">https://www.cve.org/CVERecord?id=CVE-2026-160310</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160310">https://nvd.nist.gov/vuln/detail/CVE-2026-160310</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-64865 - QuantumNous new-api [CVSS 6.0 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-64865</link>
@@ -825,14 +833,6 @@
 <pubDate>Fri, 25 Dec 2026 02:44:10 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>A directory traversal exists in the handling of the MXIT protocol in Pidgin. Specially crafted MXIT data sent from the server could potentially result in an overwrite of files. A malicious server or someone with access to the network traffic can provide an invalid filename for a splash image triggering the vulnerability.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/SpiralBL0CK/CVE-2016-4323">https://github.com/SpiralBL0CK/CVE-2016-4323</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2016-4323">https://www.cve.org/CVERecord?id=CVE-2016-4323</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2016-4323">https://nvd.nist.gov/vuln/detail/CVE-2016-4323</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2016/CVE-2016-4323.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2016/CVE-2016-4323.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159612 - MongoDB Ops Manager [CVSS 9.6]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159612</link>
-<guid isPermaLink="false">CVE-2026-159612#cvss</guid>
-<pubDate>Thu, 24 Dec 2026 23:11:43 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N</code></p><p>An information exposure weakness in the Ops Manager public administrative backup API may cause backing-store connection credentials to be returned in API responses. This affects users who hold a global read-only role. In those responses, stored database usernames and passwords may be returned in cleartext rather than masked, which may result in unintended disclosure of backup database credentials.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159612">https://www.cve.org/CVERecord?id=CVE-2026-159612</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159612">https://nvd.nist.gov/vuln/detail/CVE-2026-159612</a></p>]]></description>
 </item>
 </channel>
 </rss>
