@@ -6,8 +6,24 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sun, 27 Dec 2026 22:38:25 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 23:27:08 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-160639 - skyhook-io radar [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160639</link>
+<guid isPermaLink="false">CVE-2026-160639#cvss</guid>
+<pubDate>Sun, 27 Dec 2026 23:27:08 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant a malicious &lt;cluster&gt;-kubeconfig Cluster API Secret whose exec plugin runs on the operator's workstation upon Connect, exposing kubeconfig and cloud credentials.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160639">https://www.cve.org/CVERecord?id=CVE-2026-160639</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160639">https://nvd.nist.gov/vuln/detail/CVE-2026-160639</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160325 - Easypanel [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160325</link>
+<guid isPermaLink="false">CVE-2026-160325#cvss</guid>
+<pubDate>Sun, 27 Dec 2026 23:27:08 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C</code></p><p>A vulnerability was identified in Easypanel up to 2.32.0. This issue affects the function services.wordpress.activatePlugin/services.wordpress.createUser/services.wordpress.optionAdd/services.wordpress.installPlugin of the component tRPC Procedures. Such manipulation of the argument name/roles/display_name/value leads to os command injection. It is possible to launch the attack remotely. The exploit is publicly available and might be used. Upgrading to version 2.32.2 is capable of addressing this issue. It is recommended to upgrade the affected component.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160325">https://www.cve.org/CVERecord?id=CVE-2026-160325</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160325">https://nvd.nist.gov/vuln/detail/CVE-2026-160325</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-160320 - QiYou iYouInstaller [CVSS 9.3]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-160320</link>
@@ -816,22 +832,6 @@
 <category>CVSS</category>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>@remix-run/data-table before 1.1.0 contains a sql injection vulnerability in the sql tagged-template helper that treats any object with text and values properties as a trusted SQL fragment. Unauthenticated attackers can send a crafted JSON request body that is interpolated into sql or passed to db.exec() to inject SQL and read, modify or delete database data.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-154719">https://github.com/googlesky/CVE-2026-154719</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154719">https://www.cve.org/CVERecord?id=CVE-2026-154719</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154719">https://nvd.nist.gov/vuln/detail/CVE-2026-154719</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154719.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154719.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-127225 - Govee Govee Home [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-127225</link>
-<guid isPermaLink="false">CVE-2026-127225#cvss</guid>
-<pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>The Govee Home Android application (com.govee.home) through 7.6.21 embeds the HS256 secret used to sign session tokens accepted by the app2.govee.com cloud API, allowing unauthenticated remote attackers to forge valid sessions for any account. An attacker who extracts the secret from the published app package can sign a token for an arbitrary accountId, and because account IDs are small sequential integers, the forged tokens can be used to take over accounts and enumerate account email addresses, device inventories including WiFi SSIDs, and home GPS coordinates stored in automations across the user base. A forged token could also be exchanged at the token refresh endpoint for a genuine 60-day session and used to share a victim's devices. Govee deployed a server-side fix on November 5, 2026, after which forged tokens are rejected.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-127225">https://www.cve.org/CVERecord?id=CVE-2026-127225</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-127225">https://nvd.nist.gov/vuln/detail/CVE-2026-127225</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159651 - itzur Anacron [CVSS 7.0 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159651</link>
-<guid isPermaLink="false">CVE-2026-159651#poc</guid>
-<pubDate>Fri, 25 Dec 2026 02:44:10 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.0 HIGH<br/><code>CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executes by default, as root, in a current production non-LTS Linux desktop distribution. A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author. 2.3-53.1 is a fixed version.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ul0gic/anacron-check">https://github.com/ul0gic/anacron-check</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159651">https://www.cve.org/CVERecord?id=CVE-2026-159651</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159651">https://nvd.nist.gov/vuln/detail/CVE-2026-159651</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159651.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159651.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
