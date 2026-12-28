@@ -6,8 +6,56 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 28 Dec 2026 20:34:01 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 21:32:44 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-161269 - arangodb arangodb [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161269</link>
+<guid isPermaLink="false">CVE-2026-161269#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 21:32:44 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>ArangoDB is a native multi-model database for documents, graphs, and key-values. From 3.12.8 until 3.12.11, ES256 JWT folder mode trusts the token's algorithm header and can use an EC public-key PEM as an HS256 HMAC key. The affected implementation is also present on the development and 4.0 branches, while 3.12.7.2 and earlier do not support this path. A remote unauthenticated attacker who knows the public key can create a token accepted as a superuser or existing user, bypassing authentication and gaining database-wide privileges. This issue is fixed in version 3.12.11.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161269">https://www.cve.org/CVERecord?id=CVE-2026-161269</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161269">https://nvd.nist.gov/vuln/detail/CVE-2026-161269</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-161268 - arangodb arangodb [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161268</link>
+<guid isPermaLink="false">CVE-2026-161268#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 21:32:44 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, Foxx management actions under /_admin/foxx/ lack an authorization check for running service JavaScript in the unrestricted internal context. An authenticated user with database read access can invoke installed service code through the affected actions; installing service code requires database write access. Code invoked in this context can read or write host files with the privileges of the arangod process and make unrestricted outbound requests. This issue is fixed in version 3.12.12.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161268">https://www.cve.org/CVERecord?id=CVE-2026-161268</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161268">https://nvd.nist.gov/vuln/detail/CVE-2026-161268</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-161262 - arangodb arangodb [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161262</link>
+<guid isPermaLink="false">CVE-2026-161262#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 21:32:44 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>ArangoDB is a native multi-model database for documents, graphs, and key-values. From 3.12.0 until 3.12.10, requests under /_admin/aardvark/ receive an internal superuser context before authorization. An authenticated user can use AQL-capable routes under that prefix to read, modify, or delete data in databases and collections outside the user's granted permissions. ArangoDB also identifies affected releases in the end-of-life 3.10 and 3.11 lines without specifying exact version ranges. Version 3.12.10 fixes the 3.12 release line; the affected 3.10 and 3.11 releases will not receive fixes.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161262">https://www.cve.org/CVERecord?id=CVE-2026-161262</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161262">https://nvd.nist.gov/vuln/detail/CVE-2026-161262</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-161211 - validator validator [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161211</link>
+<guid isPermaLink="false">CVE-2026-161211#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 21:32:44 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account’s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared Saxon-HE dependency blocks command execution through Java extensions but remains affected by local-file disclosure. Standalone command-line use is not affected when only a trusted operator selects schemas, but services that pass untrusted schema locations to the command-line checker or SimpleDocumentValidator are affected. This issue is fixed in version 26.12.22.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161211">https://www.cve.org/CVERecord?id=CVE-2026-161211</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161211">https://nvd.nist.gov/vuln/detail/CVE-2026-161211</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160778 - Halo Service Solutions HaloPSA [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160778</link>
+<guid isPermaLink="false">CVE-2026-160778#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 21:32:44 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains a missing authorization vulnerability in the anonymous /api/kbarticle/vote endpoint, where the ticket created from negative knowledge base article feedback accepts additional actions supplied in the request and processes them with permission checks skipped. Unauthenticated attackers can exploit this on instances with the required feedback configuration to perform privileged actions without authentication.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160778">https://www.cve.org/CVERecord?id=CVE-2026-160778</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160778">https://nvd.nist.gov/vuln/detail/CVE-2026-160778</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160777 - Halo Service Solutions HaloPSA [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160777</link>
+<guid isPermaLink="false">CVE-2026-160777#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 21:32:44 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160777">https://www.cve.org/CVERecord?id=CVE-2026-160777</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160777">https://nvd.nist.gov/vuln/detail/CVE-2026-160777</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-99730 - Linux Linux [CVSS 7.8 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-99730</link>
@@ -773,54 +821,6 @@
 <pubDate>Mon, 28 Dec 2026 04:59:26 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.5 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.5 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Geode Server (geode-sdk/server) 0.39.2 before 0.61.2 treats a GitHub app installation token scoped to a single repository, including a GitHub Actions GITHUB_TOKEN, as proof of the repository owner's identity when the POST /v1/login/github/token endpoint cannot determine a user from the submitted token. A remote attacker who can run a GitHub Actions workflow in any repository owned by the victim (for example, as a collaborator or as a contributor whose pull requests trigger workflows), or who obtains a leaked token for such a repository, can exchange the token for a Geode authentication token and take over the repository owner's Geode account. For repositories owned by an organization, the attacker gains access to the organization's Geode account, which is created if it does not exist.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160691">https://www.cve.org/CVERecord?id=CVE-2026-160691</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160691">https://nvd.nist.gov/vuln/detail/CVE-2026-160691</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160690 - geode-sdk Geode Server [CVSS 9.6]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160690</link>
-<guid isPermaLink="false">CVE-2026-160690#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 04:59:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H</code></p><p>Geode Server (geode-sdk/server) 0.36.0 before 0.61.2 does not verify that a GitHub access token submitted to the POST /v1/login/github/token endpoint was issued to the server's own OAuth application. A remote attacker who obtains any valid GitHub access token for a victim's account, including a token with no scopes (for example, by getting the victim to authorize an attacker-controlled OAuth application), can exchange it for a Geode authentication token and take over the victim's Geode account, including verified developer, index staff, or administrator accounts that can publish or approve mod and loader updates.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160690">https://www.cve.org/CVERecord?id=CVE-2026-160690</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160690">https://nvd.nist.gov/vuln/detail/CVE-2026-160690</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-157206 - thinkm MiAPS Hybrid [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157206</link>
-<guid isPermaLink="false">CVE-2026-157206#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 04:59:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Path traversal: '/absolute/pathname/here' and Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in thinkm MiAPS Hybrid allows Path Traversal and SQL Injection. This issue affects MiAPS Hybrid: from MiAPS Enterprise Server 5.0.0 before MiAPS Enterprise Server 5.1.0.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157206">https://www.cve.org/CVERecord?id=CVE-2026-157206</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157206">https://nvd.nist.gov/vuln/detail/CVE-2026-157206</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-25302 - Qualcomm, Inc. Snapdragon [CVSS 7.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-25302</link>
-<guid isPermaLink="false">CVE-2026-25302#poc</guid>
-<pubDate>Mon, 28 Dec 2026 02:46:54 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.1 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H</code></p><p>Cryptographic Issue when processing non-ELF partitions, authentication and signature checks are bypassed, allowing unsigned or corrupted images to be mounted and processed.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/plomens/fold6-toolsfv-unlock">https://github.com/plomens/fold6-toolsfv-unlock</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-25302">https://www.cve.org/CVERecord?id=CVE-2026-25302</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-25302">https://nvd.nist.gov/vuln/detail/CVE-2026-25302</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-25302.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-25302.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160591 - Vim Vim [CVSS 8.5 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160591</link>
-<guid isPermaLink="false">CVE-2026-160591#poc</guid>
-<pubDate>Mon, 28 Dec 2026 02:46:54 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.5 HIGH<br/><code>CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a &lt;key&gt; name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the terminal sends by itself into key presses and execute commands when the file is opened.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-160591">https://github.com/superslop/CVE-2026-160591</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160591">https://www.cve.org/CVERecord?id=CVE-2026-160591</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160591">https://nvd.nist.gov/vuln/detail/CVE-2026-160591</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160591.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160591.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160487 - TRENDnet TEW-632BRP [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160487</link>
-<guid isPermaLink="false">CVE-2026-160487#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 02:46:54 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32. Impacted is the function httpd_main of the file /sbin/httpd of the component HNAP Handler. Such manipulation leads to missing authorization. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. TRENDnet confirmed that the TEW-632BRP has been EOL since 2012 and that there is no way for them to check whether the vulnerability exists or any method for them to patch it, confirming that no fix is planned for this product. This vulnerability only affects products that are no longer supported by the maintainer.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160487">https://www.cve.org/CVERecord?id=CVE-2026-160487</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160487">https://nvd.nist.gov/vuln/detail/CVE-2026-160487</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-138599 - Pexip Infinity [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-138599</link>
-<guid isPermaLink="false">CVE-2026-138599#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 02:46:54 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation that allows a remote attacker to execute code remotely as an unprivileged user on a Pexip Infinity Conferencing Node.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-138599">https://www.cve.org/CVERecord?id=CVE-2026-138599</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138599">https://nvd.nist.gov/vuln/detail/CVE-2026-138599</a></p>]]></description>
 </item>
 </channel>
 </rss>

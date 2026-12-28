@@ -1,12 +1,263 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-28T20:34:01Z",
+ "generato": "2026-12-28T21:32:44Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-161269",
+   "primo_inserimento": "2026-12-28T21:32:44Z",
+   "storico": [
+    {
+     "data": "2026-12-28T21:32:44Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-28T21:32:44Z",
+   "pubblicata": "2026-12-28T21:26:39.102Z",
+   "descrizione": "ArangoDB is a native multi-model database for documents, graphs, and key-values. From 3.12.8 until 3.12.11, ES256 JWT folder mode trusts the token's algorithm header and can use an EC public-key PEM as an HS256 HMAC key. The affected implementation is also present on the development and 4.0 branches, while 3.12.7.2 and earlier do not support this path. A remote unauthenticated attacker who knows the public key can create a token accepted as a superuser or existing user, bypassing authentication and gaining database-wide privileges. This issue is fixed in version 3.12.11.",
+   "titolo_cna": "ArangoDB: JWT algorithm confusion in ES256 folder mode: forged HS256 token signed with the EC *public* key authenticates as superuser",
+   "cwe": [
+    "CWE-327",
+    "CWE-347"
+   ],
+   "assigner": "GitHub_M",
+   "vendor": "arangodb",
+   "prodotto": "arangodb",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-161269",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-161269"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-161269#cvss",
+   "titolo": "CVE-2026-161269 - arangodb arangodb [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-161268",
+   "primo_inserimento": "2026-12-28T21:32:44Z",
+   "storico": [
+    {
+     "data": "2026-12-28T21:32:44Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-28T21:32:44Z",
+   "pubblicata": "2026-12-28T21:25:35.097Z",
+   "descrizione": "ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, Foxx management actions under /_admin/foxx/ lack an authorization check for running service JavaScript in the unrestricted internal context. An authenticated user with database read access can invoke installed service code through the affected actions; installing service code requires database write access. Code invoked in this context can read or write host files with the privileges of the arangod process and make unrestricted outbound requests. This issue is fixed in version 3.12.12.",
+   "titolo_cna": "ArangoDB Foxx management actions allow privileged JavaScript execution",
+   "cwe": [
+    "CWE-250",
+    "CWE-269",
+    "CWE-552",
+    "CWE-862"
+   ],
+   "assigner": "GitHub_M",
+   "vendor": "arangodb",
+   "prodotto": "arangodb",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-161268",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-161268"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-161268#cvss",
+   "titolo": "CVE-2026-161268 - arangodb arangodb [CVSS 9.9]"
+  },
+  {
+   "cve": "CVE-2026-161262",
+   "primo_inserimento": "2026-12-28T21:32:44Z",
+   "storico": [
+    {
+     "data": "2026-12-28T21:32:44Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-28T21:32:44Z",
+   "pubblicata": "2026-12-28T21:20:20.560Z",
+   "descrizione": "ArangoDB is a native multi-model database for documents, graphs, and key-values. From 3.12.0 until 3.12.10, requests under /_admin/aardvark/ receive an internal superuser context before authorization. An authenticated user can use AQL-capable routes under that prefix to read, modify, or delete data in databases and collections outside the user's granted permissions. ArangoDB also identifies affected releases in the end-of-life 3.10 and 3.11 lines without specifying exact version ranges. Version 3.12.10 fixes the 3.12 release line; the affected 3.10 and 3.11 releases will not receive fixes.",
+   "titolo_cna": "Cross-database authorization bypass via /_admin/aardvark grants superuser access to any authenticated user",
+   "cwe": [
+    "CWE-863"
+   ],
+   "assigner": "GitHub_M",
+   "vendor": "arangodb",
+   "prodotto": "arangodb",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-161262",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-161262"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-161262#cvss",
+   "titolo": "CVE-2026-161262 - arangodb arangodb [CVSS 9.9]"
+  },
+  {
+   "cve": "CVE-2026-161211",
+   "primo_inserimento": "2026-12-28T21:32:44Z",
+   "storico": [
+    {
+     "data": "2026-12-28T21:32:44Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-28T21:32:44Z",
+   "pubblicata": "2026-12-28T21:11:30.633Z",
+   "descrizione": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account’s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared Saxon-HE dependency blocks command execution through Java extensions but remains affected by local-file disclosure. Standalone command-line use is not affected when only a trusted operator selects schemas, but services that pass untrusted schema locations to the command-line checker or SimpleDocumentValidator are affected. This issue is fixed in version 26.12.22.",
+   "titolo_cna": "Nu Html Checker: Remote code execution in the checker service through request-supplied schemas",
+   "cwe": [
+    "CWE-73",
+    "CWE-94"
+   ],
+   "assigner": "GitHub_M",
+   "vendor": "validator",
+   "prodotto": "validator",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-161211",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-161211#cvss",
+   "titolo": "CVE-2026-161211 - validator validator [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-160778",
+   "primo_inserimento": "2026-12-28T21:32:44Z",
+   "storico": [
+    {
+     "data": "2026-12-28T21:32:44Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-28T21:32:44Z",
+   "pubblicata": "2026-12-28T21:25:22.085Z",
+   "descrizione": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains a missing authorization vulnerability in the anonymous /api/kbarticle/vote endpoint, where the ticket created from negative knowledge base article feedback accepts additional actions supplied in the request and processes them with permission checks skipped. Unauthenticated attackers can exploit this on instances with the required feedback configuration to perform privileged actions without authentication.",
+   "titolo_cna": "HaloPSA < 2.250.115 and Beta < 2.264.9 Missing Authorization via Knowledge Base Article Vote in /api/kbarticle/vote",
+   "cwe": [
+    "CWE-862"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "Halo Service Solutions",
+   "prodotto": "HaloPSA",
+   "cvss": {
+    "punteggio": 9.2,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160778",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160778"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.2 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160778#cvss",
+   "titolo": "CVE-2026-160778 - Halo Service Solutions HaloPSA [CVSS 9.2]"
+  },
+  {
+   "cve": "CVE-2026-160777",
+   "primo_inserimento": "2026-12-28T21:32:44Z",
+   "storico": [
+    {
+     "data": "2026-12-28T21:32:44Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-28T21:32:44Z",
+   "pubblicata": "2026-12-28T21:24:52.319Z",
+   "descrizione": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
+   "titolo_cna": "HaloPSA < 2.250.115 and Beta < 2.264.9 Unauthenticated Authentication Bypass via Slack Import in /api/Tickets",
+   "cwe": [
+    "CWE-288"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "Halo Service Solutions",
+   "prodotto": "HaloPSA",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160777",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160777#cvss",
+   "titolo": "CVE-2026-160777 - Halo Service Solutions HaloPSA [CVSS 9.8]"
+  },
   {
    "cve": "CVE-2026-99730",
    "primo_inserimento": "2026-12-28T20:34:01Z",
@@ -4977,7 +5228,23 @@
     "PoC pubblica su GitHub (1 repository indicizzati)"
    ],
    "guid": "CVE-2026-160577#poc",
-   "titolo": "CVE-2026-160577 [PoC]"
+   "titolo": "CVE-2026-160577 - lektor lektor [CVSS 8.8 | PoC]",
+   "pubblicata": "2026-12-27T13:42:16.494Z",
+   "descrizione": "Lektor through 3.3.14 and 3.4.0b15 contains a path traversal vulnerability that allows unauthenticated attackers to write files outside the output directory via '..' segments in child slugs. Attackers can create records through the admin API with crafted titles to write a Jinja template into the templates directory, achieving remote code execution on the next build.",
+   "titolo_cna": "Lektor through 3.3.14 and 3.4.0b15 Path Traversal via Child Slug Artifact Name",
+   "cwe": [
+    "CWE-22"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "lektor",
+   "prodotto": "lektor",
+   "cvss": {
+    "punteggio": 8.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   }
   },
   {
    "cve": "CVE-2026-160569",
@@ -22102,255 +22369,6 @@
    ],
    "guid": "CVE-2026-156587#cvss",
    "titolo": "CVE-2026-156587 - TRENDnet TV-IP121W [CVSS 10.0]"
-  },
-  {
-   "cve": "CVE-2026-156586",
-   "primo_inserimento": "2026-12-22T01:40:19Z",
-   "storico": [
-    {
-     "data": "2026-12-22T01:40:19Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-22T01:40:19Z",
-   "pubblicata": "2026-12-22T00:15:14.752Z",
-   "descrizione": "A vulnerability was determined in TOTOLINK A3700R 9.1.2u.6322_20220609. This affects the function setWiFiScheduleCfg of the file /www/cgi-bin/cstecgi.cgi. This manipulation causes stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized.",
-   "titolo_cna": "TOTOLINK A3700R cstecgi.cgi setWiFiScheduleCfg stack-based overflow",
-   "cwe": [
-    "CWE-119",
-    "CWE-121"
-   ],
-   "assigner": "VulDB",
-   "vendor": "TOTOLINK",
-   "prodotto": "A3700R",
-   "cvss": {
-    "punteggio": 9.9,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-156586",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-156586"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-156586#cvss",
-   "titolo": "CVE-2026-156586 - TOTOLINK A3700R [CVSS 9.9]"
-  },
-  {
-   "cve": "CVE-2026-123004",
-   "primo_inserimento": "2026-12-22T01:40:19Z",
-   "storico": [
-    {
-     "data": "2026-12-22T01:40:19Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-22T01:40:19Z",
-   "pubblicata": "2026-12-11T01:07:18.724Z",
-   "descrizione": "A path traversal vulnerability exists in the profile import functionality that could allow an authenticated administrator to achieve arbitrary code execution with elevated privileges on Windows systems. The vulnerability stems from insufficient validation of executable file paths contained within imported profile data. An attacker with administrative access can craft a malicious profile that specifies an executable path outside of the application's intended command directory.",
-   "titolo_cna": "CyberPower Systems PowerPanel Business Edition (PPBE) Path Traversal",
-   "cwe": [
-    "CWE-22"
-   ],
-   "assigner": "icscert",
-   "vendor": "CyberPower Systems",
-   "prodotto": "PowerPanel Business",
-   "cvss": {
-    "punteggio": 9.4,
-    "versione": "4.0",
-    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-123004",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-123004"
-   ],
-   "motivi": [
-    "CVSS 4.0 9.4 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-123004#cvss",
-   "titolo": "CVE-2026-123004 - CyberPower Systems PowerPanel Business [CVSS 9.4]"
-  },
-  {
-   "cve": "CVE-2026-156584",
-   "primo_inserimento": "2026-12-22T00:05:42Z",
-   "storico": [
-    {
-     "data": "2026-12-22T00:05:42Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-22T00:05:42Z",
-   "pubblicata": "2026-12-21T23:45:13.836Z",
-   "descrizione": "A vulnerability has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. The affected element is the function mac_del_split of the file /www/cgi-bin/cstecgi.cgi. The manipulation leads to out-of-bounds write. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used.",
-   "titolo_cna": "TOTOLINK A3700R cstecgi.cgi mac_del_split out-of-bounds write",
-   "cwe": [
-    "CWE-119",
-    "CWE-787"
-   ],
-   "assigner": "VulDB",
-   "vendor": "TOTOLINK",
-   "prodotto": "A3700R",
-   "cvss": {
-    "punteggio": 9.9,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-156584",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-156584"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-156584#cvss",
-   "titolo": "CVE-2026-156584 - TOTOLINK A3700R [CVSS 9.9]"
-  },
-  {
-   "cve": "CVE-2026-156583",
-   "primo_inserimento": "2026-12-22T00:05:42Z",
-   "storico": [
-    {
-     "data": "2026-12-22T00:05:42Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-22T00:05:42Z",
-   "pubblicata": "2026-12-21T23:30:19.464Z",
-   "descrizione": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Impacted is the function setStaticDhcpRules of the file /www/cgi-bin/cstecgi.cgi. Executing a manipulation of the argument mac can lead to os command injection. The attack may be launched remotely. The exploit has been published and may be used.",
-   "titolo_cna": "TOTOLINK A3700R cstecgi.cgi setStaticDhcpRules os command injection",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "assigner": "VulDB",
-   "vendor": "TOTOLINK",
-   "prodotto": "A3700R",
-   "cvss": {
-    "punteggio": 9.4,
-    "versione": "4.0",
-    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-156583",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-156583"
-   ],
-   "motivi": [
-    "CVSS 4.0 9.4 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-156583#cvss",
-   "titolo": "CVE-2026-156583 - TOTOLINK A3700R [CVSS 9.4]"
-  },
-  {
-   "cve": "CVE-2026-156935",
-   "primo_inserimento": "2026-12-21T23:29:23Z",
-   "storico": [
-    {
-     "data": "2026-12-21T23:29:23Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T23:29:23Z",
-   "pubblicata": "2026-12-21T22:45:49.061Z",
-   "descrizione": "SModelS before 3.3.0 contains an eval injection vulnerability in DatabaseServer.lookUpResult() that allows unauthenticated attackers to execute code by sending crafted query packets. Attackers who can connect to the unauthenticated database server socket can place Python code in the last colon-separated query field to run code as the server user.",
-   "titolo_cna": "SModelS before 3.3.0 Unauthenticated Code Execution via eval() in databaseServer",
-   "cwe": [
-    "CWE-95"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "SModelS",
-   "prodotto": "smodels",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-156935",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-156935"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-156935#cvss",
-   "titolo": "CVE-2026-156935 - SModelS smodels [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-156925",
-   "primo_inserimento": "2026-12-21T23:29:23Z",
-   "storico": [
-    {
-     "data": "2026-12-21T23:29:23Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T23:29:23Z",
-   "pubblicata": "2026-12-21T22:46:00.340Z",
-   "descrizione": "Ikaros 0.11.0 before 1.2.7 contains a missing authentication vulnerability that allows unauthenticated attackers to access Spring Boot Actuator endpoints because /actuator/** requests match no security filter chain. Attackers can read management data, change logger levels, and retrieve the plaintext super-master password from /actuator/logfile to log in to the /console administration interface.",
-   "titolo_cna": "Ikaros 0.11.0 before 1.2.7 Missing Authentication on Actuator Endpoints",
-   "cwe": [
-    "CWE-306"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "ikaros-dev",
-   "prodotto": "ikaros",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-156925",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-156925"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-156925#cvss",
-   "titolo": "CVE-2026-156925 - ikaros-dev ikaros [CVSS 9.8]"
   }
  ]
 }
