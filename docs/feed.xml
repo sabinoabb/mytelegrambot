@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 28 Dec 2026 13:58:18 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 14:52:47 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-160819 - xwiki xwiki-platform [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160819</link>
+<guid isPermaLink="false">CVE-2026-160819#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 14:52:47 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:N</code></p><p>XWiki Platform is a generic wiki platform. Any user with view right on the page WikiManager.CreateWiki, which includes unauthenticated users by default, can execute arbitrary code on the server with the rights of the author of that page, through the wikiId URL parameter. This compromises the confidentiality, integrity and availability of the whole XWiki installation. The vulnerability has been patched in XWiki 16.10.18, 17.10.9 and 18.4.0-rc-1. As a workaround, the page WikiManager.CreateWiki can be deleted on instances that do not need to create wikis.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160819">https://www.cve.org/CVERecord?id=CVE-2026-160819</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160819">https://nvd.nist.gov/vuln/detail/CVE-2026-160819</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-89746 - Linux Linux [CVSS 7.8 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-89746</link>
@@ -821,14 +829,6 @@
 <pubDate>Sat, 26 Dec 2026 08:37:13 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.7 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N</code></p><p>node-fetch 3.0.0 through 3.3.2 and 4.0.0-beta.1 through 4.0.0-beta.4 contains an uncaught exception vulnerability in the fetch() redirect response listener in src/index.js. Attackers controlling a server or redirect target can send a redirect with credentials in the Location URL, or chain redirects, to crash the Node.js process.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/zebbernCVE/CVE-2022-51037">https://github.com/zebbernCVE/CVE-2022-51037</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2022-51037">https://www.cve.org/CVERecord?id=CVE-2022-51037</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2022-51037">https://nvd.nist.gov/vuln/detail/CVE-2022-51037</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2022/CVE-2022-51037.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2022/CVE-2022-51037.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-105084 - MittagQI translate5 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-105084</link>
-<guid isPermaLink="false">CVE-2026-105084#cvss</guid>
-<pubDate>Sat, 26 Dec 2026 06:43:43 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>translate5 before 7.40.6 enables an obsolete worker API endpoint for background processing.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-105084">https://www.cve.org/CVERecord?id=CVE-2026-105084</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105084">https://nvd.nist.gov/vuln/detail/CVE-2026-105084</a></p>]]></description>
 </item>
 </channel>
 </rss>
