@@ -6,15 +6,90 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 28 Dec 2026 07:23:21 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 08:42:21 +0000</lastBuildDate>
 <ttl>30</ttl>
 <item>
-<title>CVE-2026-160603 - Mercury MAX1500G [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160603</link>
-<guid isPermaLink="false">CVE-2026-160603#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 07:23:21 +0000</pubDate>
+<title>CVE-2026-80778 - Linux Linux [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-80778</link>
+<guid isPermaLink="false">CVE-2026-80778#poc</guid>
+<pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>In the Linux kernel, the following vulnerability has been resolved: futex/pi: Reject cross-mm private futex owners A private futex key borrows the waiter's mm without taking an mm_users reference. Nevertheless, attach_to_pi_owner() currently accepts an owner from a different address space and copies the private key into the owner's PI state. When that owner exits, exit_pi_state_list() uses the saved key to find the hash bucket and acquires a reference to the waiter's private hash. If the last user of the waiter's mm exits concurrently, futex_hash_free() frees the hash while the owner still uses its bucket and reference. Prevent this by validating in attach_to_pi_owner() that, for private futexes, the owner mm and waiter mm are the same. Perform the check with the owner's pi_lock held and after validating owner::futex::state to serialize against a concurrent PI-state exit cleanup. [ tglx: Amended comment ]</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/AwesomeHyper/CVE-2026-80778">https://github.com/AwesomeHyper/CVE-2026-80778</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-80778">https://www.cve.org/CVERecord?id=CVE-2026-80778</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-80778">https://nvd.nist.gov/vuln/detail/CVE-2026-80778</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-80778.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-80778.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-68458 - Linux Linux [CVSS 7.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-68458</link>
+<guid isPermaLink="false">CVE-2026-68458#poc</guid>
+<pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: binder: cache secctx size before release zeroes it binder_transaction() bounds the scatter-gather buffer area with sg_buf_end_offset and subtracts the aligned LSM context size because the secctx is written at the tail of that area. The subtraction reads lsmctx.len, but that field has already been cleared by the time the line runs: security_secid_to_secctx(secid, &amp;lsmctx) /* lsmctx.len set */ lsmctx_aligned_size = ALIGN(lsmctx.len, sizeof(u64)) extra_buffers_size += lsmctx_aligned_size ... security_release_secctx(&amp;lsmctx) /* memset zeroes len */ ... sg_buf_end_offset = sg_buf_offset + extra_buffers_size - ALIGN(lsmctx.len, sizeof(u64)) /* ALIGN(0,8) */ security_release_secctx() does memset(cp, 0, sizeof(*cp)), so lsmctx.len reads back as 0 and the subtraction contributes nothing, leaving sg_buf_end_offset too large by the aligned secctx size on every transaction to a txn_security_ctx node. Each BINDER_TYPE_PTR object then derives buf_left = sg_buf_end_offset - sg_buf_offset as the sole upper bound on its copy, so the inflated end offset lets the copy run into the bytes that already hold the secctx. The aligned size must therefore be cached before release rather than re-read from the now-cleared field. Fix by caching it in lsmctx_aligned_size at function scope when it is first computed and subtracting lsmctx_aligned_size instead of re-reading lsmctx.len after release. Reuse the same value for the earlier buf_offset computation.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/AwesomeHyper/CVE-2026-68458">https://github.com/AwesomeHyper/CVE-2026-68458</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-68458">https://www.cve.org/CVERecord?id=CVE-2026-68458</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-68458">https://nvd.nist.gov/vuln/detail/CVE-2026-68458</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-68458.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-68458.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160662 - runatlantis atlantis [CVSS 8.6 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160662</link>
+<guid isPermaLink="false">CVE-2026-160662#poc</guid>
+<pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.6 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Atlantis 0.30.0 before 0.50.0 contains an OS command injection vulnerability in buildCommandString() that allows attackers to execute commands by embedding shell metacharacters in repository names. Attackers who can name a Bitbucket Server project or Azure DevOps repository can run commands via sh -c as the Atlantis process, steal credentials, and forge allowlist output to bypass apply policy.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-160662">https://github.com/superslop/CVE-2026-160662</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160662">https://www.cve.org/CVERecord?id=CVE-2026-160662</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160662">https://nvd.nist.gov/vuln/detail/CVE-2026-160662</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160662.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160662.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160661 - liketrek TREK [CVSS 8.5 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160661</link>
+<guid isPermaLink="false">CVE-2026-160661#poc</guid>
+<pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.5 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>TREK 5.0.0 before 5.2.0 contains an authentication bypass vulnerability because the email_self_asserted backfill migration skips admin-created accounts, letting the OIDC login guard link SSO identities by email. Authenticated members who changed their email to a colleague's before upgrading can capture the colleague's next SSO login, read their data, and potentially gain admin privileges.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-160661">https://github.com/superslop/CVE-2026-160661</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160661">https://www.cve.org/CVERecord?id=CVE-2026-160661</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160661">https://nvd.nist.gov/vuln/detail/CVE-2026-160661</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160661.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160661.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-160651 - tg123 sshpiper [CVSS 10.0 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160651</link>
+<guid isPermaLink="false">CVE-2026-160651#cvss+poc</guid>
+<pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
 <category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X</code></p><p>A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affects unknown code of the component dms. The manipulation results in os command injection. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160603">https://www.cve.org/CVERecord?id=CVE-2026-160603</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160603">https://nvd.nist.gov/vuln/detail/CVE-2026-160603</a></p>]]></description>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in with any password and reach upstream hosts or pods using stored keys, secrets or pods/exec access.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-160651">https://github.com/googlesky/CVE-2026-160651</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160651">https://www.cve.org/CVERecord?id=CVE-2026-160651</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160651">https://nvd.nist.gov/vuln/detail/CVE-2026-160651</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160651.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160651.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-160639 - skyhook-io radar [CVSS 9.4 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160639</link>
+<guid isPermaLink="false">CVE-2026-160639#cvss+poc</guid>
+<pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant a malicious &lt;cluster&gt;-kubeconfig Cluster API Secret whose exec plugin runs on the operator's workstation upon Connect, exposing kubeconfig and cloud credentials.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-160639">https://github.com/googlesky/CVE-2026-160639</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160639">https://www.cve.org/CVERecord?id=CVE-2026-160639</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160639">https://nvd.nist.gov/vuln/detail/CVE-2026-160639</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160639.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160639.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-160603 - Mercury MAX1500G [CVSS 10.0 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160603</link>
+<guid isPermaLink="false">CVE-2026-160603#cvss+poc</guid>
+<pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X</code></p><p>A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affects unknown code of the file /bin/dms of the component dms. The manipulation of the argument cmd with the input JSON results in os command injection. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/xiaobai718-ab/CVE-2026-160603">https://github.com/xiaobai718-ab/CVE-2026-160603</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160603">https://www.cve.org/CVERecord?id=CVE-2026-160603</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160603">https://nvd.nist.gov/vuln/detail/CVE-2026-160603</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160603.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160603.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-146299 - Linux Linux [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-146299</link>
+<guid isPermaLink="false">CVE-2026-146299#poc</guid>
+<pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>In the Linux kernel, the following vulnerability has been resolved: perf/core: Check perf_allow_kernel() in PERF_EVENT_IOC_SET_FILTER Under perf_event_paranoid = 2, an unprivileged caller can open a task-scoped counting trace event (including tracepoints and tracefs uprobes) with attr.exclude_kernel = 1 and attach trace event filters via PERF_EVENT_IOC_SET_FILTER without passing perf_allow_kernel(). Trace event filter predicates are parsed by create_filter() and support kernel symbol and address matching (such as the .function modifier), exposing kernel address information to callers that are not allowed kernel profiling. Require perf_allow_kernel() before applying trace event filters in perf_event_set_filter().</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/AwesomeHyper/CVE-2026-146299">https://github.com/AwesomeHyper/CVE-2026-146299</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146299">https://www.cve.org/CVERecord?id=CVE-2026-146299</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146299">https://nvd.nist.gov/vuln/detail/CVE-2026-146299</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146299.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146299.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-145931 - Linux Linux [CVSS 6.7 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-145931</link>
+<guid isPermaLink="false">CVE-2026-145931#poc</guid>
+<pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 6.7 MEDIUM<br/><code>CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: ntfs3: fix OOB write in attr_wof_frame_info() In attr_wof_frame_info(), the offset-table read range for a nonresident WofCompressedData stream is: u64 from = vbo[i] &amp; ~(u64)(PAGE_SIZE - 1); u64 to = min(from + PAGE_SIZE, wof_size); ... ntfs_read_run(sbi, run, addr, from, to - from); A crafted image sets WofCompressedData.nres.data_size to 0xfff while the file is large enough to request frame 1024 (offset 0x400000). This gives from=0x1000, to=0xfff. The unsigned (to - from) wraps to 0xffffffffffffffff and ntfs_read_write_run() overflows the single-page offs_folio via memcpy. Triggered by pread() on a mounted NTFS image. Depending on adjacent memory layout at the time of the overflow, KASAN reports this as slab-out-of-bounds, use-after-free, or slab-use-after-free all at ntfs_read_write_run(). Secondary corruption/panic paths were also observed. Reject the read when the offset-table page is outside the stream.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/akiyamatsiyuki/CVE-2026-145931">https://github.com/akiyamatsiyuki/CVE-2026-145931</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-145931">https://www.cve.org/CVERecord?id=CVE-2026-145931</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145931">https://nvd.nist.gov/vuln/detail/CVE-2026-145931</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145931.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145931.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-105478 [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-105478</link>
+<guid isPermaLink="false">CVE-2026-105478#poc</guid>
+<pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/suce0155/CVE-2026-105478">https://github.com/suce0155/CVE-2026-105478</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-105478">https://www.cve.org/CVERecord?id=CVE-2026-105478</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105478">https://nvd.nist.gov/vuln/detail/CVE-2026-105478</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-105478.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-105478.json</a></p>]]></description>
 </item>
 <item>
 <title>CVE-2026-160697 - LeedRSS Leed [CVSS 9.3]</title>
@@ -121,14 +196,6 @@
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Papercut SMTP 8.0.0 before 8.1.1 contains a missing authentication vulnerability in the PUT /api/rules handler that allows unauthenticated attackers to store Invoke Process rules. Attackers can set ProcessToRun and ProcessCommandLine values, then send one SMTP message to execute an arbitrary program as the service user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160657">https://www.cve.org/CVERecord?id=CVE-2026-160657</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160657">https://nvd.nist.gov/vuln/detail/CVE-2026-160657</a></p>]]></description>
 </item>
 <item>
-<title>CVE-2026-160651 - tg123 sshpiper [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160651</link>
-<guid isPermaLink="false">CVE-2026-160651#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 01:45:20 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in with any password and reach upstream hosts or pods using stored keys, secrets or pods/exec access.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160651">https://www.cve.org/CVERecord?id=CVE-2026-160651</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160651">https://nvd.nist.gov/vuln/detail/CVE-2026-160651</a></p>]]></description>
-</item>
-<item>
 <title>CVE-2026-160465 - GL.iNet GL-AR150 [CVSS 9.4]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-160465</link>
 <guid isPermaLink="false">CVE-2026-160465#cvss</guid>
@@ -143,14 +210,6 @@
 <pubDate>Mon, 28 Dec 2026 00:00:23 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C</code></p><p>A security flaw has been discovered in GL.iNet AR150, SF1200, S1300 and USB150 3.216/3.218. Impacted is an unknown function of the file /api/internet/ping of the component Ping/Traceroute. Performing a manipulation of the argument ping_addr/trace_addr results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160464">https://www.cve.org/CVERecord?id=CVE-2026-160464</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160464">https://nvd.nist.gov/vuln/detail/CVE-2026-160464</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160639 - skyhook-io radar [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160639</link>
-<guid isPermaLink="false">CVE-2026-160639#cvss</guid>
-<pubDate>Sun, 27 Dec 2026 23:27:08 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant a malicious &lt;cluster&gt;-kubeconfig Cluster API Secret whose exec plugin runs on the operator's workstation upon Connect, exposing kubeconfig and cloud credentials.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160639">https://www.cve.org/CVERecord?id=CVE-2026-160639</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160639">https://nvd.nist.gov/vuln/detail/CVE-2026-160639</a></p>]]></description>
 </item>
 <item>
 <title>CVE-2026-160325 - Easypanel [CVSS 9.9]</title>
@@ -768,64 +827,6 @@
 <pubDate>Fri, 25 Dec 2026 23:58:45 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L</code></p><p>InfoScale License Management Service (LMS) 9 before 9.2.0 allows OS command injection.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-112890">https://www.cve.org/CVERecord?id=CVE-2026-112890</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-112890">https://nvd.nist.gov/vuln/detail/CVE-2026-112890</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-110355 - pirobase-imperia imperia CMS [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-110355</link>
-<guid isPermaLink="false">CVE-2026-110355#cvss</guid>
-<pubDate>Fri, 25 Dec 2026 23:58:45 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>In imperia CMS before 11.8.0, the unauthenticated cgi-bin/site_active.pl endpoint passes request parameters directly into Imperia::SiteActive-&gt;process, where the TEMPLATE parameter can be used as an Imperia view template name. A crafted {SITE_ACTIVE} template value escapes the generated include wrapper, injects attacker-controlled template output, and then reaches the post-conversion pipeline. This allows unauthenticated server-side template injection and can trigger the PHPExec converter for command execution when a PHP binary is available.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-110355">https://www.cve.org/CVERecord?id=CVE-2026-110355</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-110355">https://nvd.nist.gov/vuln/detail/CVE-2026-110355</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-108172 - Docusnap Docusnap [CVSS 9.6]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-108172</link>
-<guid isPermaLink="false">CVE-2026-108172#cvss</guid>
-<pubDate>Fri, 25 Dec 2026 23:01:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N</code></p><p>Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting for processing snapshots supplied by discovery clients, and derives the passwords of the discovery clients using a static salt. Consequently, unauthenticated attackers with network access to the Docusnap HTTPS API could send malicious snapshots to run arbitrary system commands.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-108172">https://www.cve.org/CVERecord?id=CVE-2026-108172</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-108172">https://nvd.nist.gov/vuln/detail/CVE-2026-108172</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-147724 - Bricksforge Bricksforge [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-147724</link>
-<guid isPermaLink="false">CVE-2026-147724#cvss+poc</guid>
-<pubDate>Fri, 25 Dec 2026 20:02:18 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The Bricksforge plugin for WordPress is vulnerable to Unauthenticated Arbitrary File Upload leading to Remote Code Execution in all versions up to, and including, 4.1.0. Bricksforge's 3D Model element registers an 'add_attachment' hook that, for any newly created attachment ending in .zip, extracts the archive server-side with ZipArchive::extractTo() into the web-served directory wp-content/uploads/bricksforge/models/{attachment_id}/ (which has no .htaccess or index.php guard). The plugin only CHECKS that one archive entry name contains '.glb'/'.gltf'; it then extracts ALL entries - arbitrary .php files included - without validating entry names or extensions. Separately, the Pro Forms upload routes /wp-json/bricksforge/v1/form_file_upload and /form_submit are gated only by a wp_rest nonce, which is exposed to unauthenticated visitors. Chaining both, an unauthenticated attacker submits a crafted ZIP (a dummy .glb plus a PHP webshell) through a public Pro Form whose file field accepts the 'zip' type; the file is added to the Media Library, add_attachment fires, unzip_model() extracts the webshell to a publicly reachable path, and requesting it yields remote code execution in the web-server context.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/im0xfay/CVE-2026-147724">https://github.com/im0xfay/CVE-2026-147724</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-147724">https://www.cve.org/CVERecord?id=CVE-2026-147724</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-147724">https://nvd.nist.gov/vuln/detail/CVE-2026-147724</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-147724.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-147724.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-118633 - Sophos SG UTM [CVSS 9.2 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-118633</link>
-<guid isPermaLink="false">CVE-2026-118633#cvss+poc</guid>
-<pubDate>Fri, 25 Dec 2026 20:02:18 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>A path traversal vulnerability allows a remote unauthenticated attacker to execute arbitrary code as root in Sophos UTM (all versions) after winning a race condition by sustaining repeated attacks for a few minutes when the email proxy is used with scanning enabled. Sophos UTM is end-of-life and the patch must be installed manually.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/jjjeanmax/cve-2026-118633">https://github.com/jjjeanmax/cve-2026-118633</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-118633">https://www.cve.org/CVERecord?id=CVE-2026-118633</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-118633">https://nvd.nist.gov/vuln/detail/CVE-2026-118633</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-118633.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-118633.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2021-36050 - Adobe XMP Toolkit [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2021-36050</link>
-<guid isPermaLink="false">CVE-2021-36050#poc</guid>
-<pubDate>Fri, 25 Dec 2026 20:02:18 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>XMP Toolkit SDK version 2020.1 (and earlier) is affected by a buffer overflow vulnerability potentially resulting in arbitrary code execution in the context of the current user. Exploitation requires user interaction in that a victim must open a crafted file.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/phishdestroy/taylor-wessing-data-breach-toolkit">https://github.com/phishdestroy/taylor-wessing-data-breach-toolkit</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2021-36050">https://www.cve.org/CVERecord?id=CVE-2021-36050</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2021-36050">https://nvd.nist.gov/vuln/detail/CVE-2021-36050</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2021/CVE-2021-36050.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2021/CVE-2021-36050.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-88464 [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-88464</link>
-<guid isPermaLink="false">CVE-2026-88464#poc</guid>
-<pubDate>Fri, 25 Dec 2026 14:17:05 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/BinopsyAI/Mikrotik-CVE-2026-88464">https://github.com/BinopsyAI/Mikrotik-CVE-2026-88464</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-88464">https://www.cve.org/CVERecord?id=CVE-2026-88464</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-88464">https://nvd.nist.gov/vuln/detail/CVE-2026-88464</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-88464.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-88464.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159710 - Ylianst MeshCentral [CVSS 6.9 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159710</link>
-<guid isPermaLink="false">CVE-2026-159710#poc</guid>
-<pubDate>Fri, 25 Dec 2026 14:17:05 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 6.9 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N</code></p><p>An authorization bypass in the getNotes WebSocket command handler (meshuser.js) in MeshCentral before 1.3.3 allows a remote authenticated user who has the "Manage Users" permission and is restricted to specific user groups to read the notes of users outside those groups, including full administrators, by sending a getNotes request with the target user's ID. The setNotes handler enforced this group restriction, but getNotes did not. Notes may contain sensitive information such as credentials.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/tarxtuga/CVE-2026-159710">https://github.com/tarxtuga/CVE-2026-159710</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159710">https://www.cve.org/CVERecord?id=CVE-2026-159710</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159710">https://nvd.nist.gov/vuln/detail/CVE-2026-159710</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159710.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159710.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
