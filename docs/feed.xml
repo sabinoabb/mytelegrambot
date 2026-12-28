@@ -6,8 +6,56 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 28 Dec 2026 03:51:41 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 04:59:26 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-160697 - LeedRSS Leed [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160697</link>
+<guid isPermaLink="false">CVE-2026-160697#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 04:59:26 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin action in action.php omits an authentication check, allowing a remote user to invoke Plugin::install() in Plugin.class.php with an arbitrary archive URL that is extracted into the plugins/ directory and automatically included via common.php when declared with @type component.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160697">https://www.cve.org/CVERecord?id=CVE-2026-160697</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160697">https://nvd.nist.gov/vuln/detail/CVE-2026-160697</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160694 - ITfoxtec ITfoxtec.Identity.Saml2 [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160694</link>
+<guid isPermaLink="false">CVE-2026-160694#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 04:59:26 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>ITfoxtec.Identity.Saml2 before 4.23.1 verifies the signature of an HTTP-Redirect binding message over a query string rebuilt by its own regex-based parser, but reads the SAML message itself from the web framework's parsed query collection. A remote attacker who holds any HTTP-Redirect SAMLResponse signed by a trusted identity provider, for example a signed LogoutResponse, can place a forged, unsigned SAMLResponse in front of it with a percent-encoded parameter name or a second '?' in the query string. The signature check passes on the genuine message and the forged one is processed, which allows authentication as any user at a service provider whose assertion consumer service accepts GET requests, as in the project's sample application. The ASP.NET Core (MvcCore) and .NET Framework (Mvc) packages are affected.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160694">https://www.cve.org/CVERecord?id=CVE-2026-160694</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160694">https://nvd.nist.gov/vuln/detail/CVE-2026-160694</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160692 - geode-sdk Geode Server [CVSS 9.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160692</link>
+<guid isPermaLink="false">CVE-2026-160692#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 04:59:26 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Geode Server (geode-sdk/server) 0.1.0 before 0.61.3 keys GitHub device-flow login attempts by client IP address, and the POST /v1/login/github endpoint returns an existing unexpired login attempt to any client with the same IP address. A remote attacker who shares a public IP address with a victim (for example, behind CGNAT, a VPN, or a campus or corporate network), or who spoofs the victim's IP address, can obtain the victim's login attempt identifier and poll POST /v1/login/github/poll to receive the victim's Geode session once the victim completes GitHub authorization, resulting in account takeover.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160692">https://www.cve.org/CVERecord?id=CVE-2026-160692</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160692">https://nvd.nist.gov/vuln/detail/CVE-2026-160692</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160691 - geode-sdk Geode Server [CVSS 9.5]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160691</link>
+<guid isPermaLink="false">CVE-2026-160691#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 04:59:26 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.5 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.5 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Geode Server (geode-sdk/server) 0.39.2 before 0.61.2 treats a GitHub app installation token scoped to a single repository, including a GitHub Actions GITHUB_TOKEN, as proof of the repository owner's identity when the POST /v1/login/github/token endpoint cannot determine a user from the submitted token. A remote attacker who can run a GitHub Actions workflow in any repository owned by the victim (for example, as a collaborator or as a contributor whose pull requests trigger workflows), or who obtains a leaked token for such a repository, can exchange the token for a Geode authentication token and take over the repository owner's Geode account. For repositories owned by an organization, the attacker gains access to the organization's Geode account, which is created if it does not exist.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160691">https://www.cve.org/CVERecord?id=CVE-2026-160691</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160691">https://nvd.nist.gov/vuln/detail/CVE-2026-160691</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160690 - geode-sdk Geode Server [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160690</link>
+<guid isPermaLink="false">CVE-2026-160690#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 04:59:26 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H</code></p><p>Geode Server (geode-sdk/server) 0.36.0 before 0.61.2 does not verify that a GitHub access token submitted to the POST /v1/login/github/token endpoint was issued to the server's own OAuth application. A remote attacker who obtains any valid GitHub access token for a victim's account, including a token with no scopes (for example, by getting the victim to authorize an attacker-controlled OAuth application), can exchange it for a Geode authentication token and take over the victim's Geode account, including verified developer, index staff, or administrator accounts that can publish or approve mod and loader updates.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160690">https://www.cve.org/CVERecord?id=CVE-2026-160690</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160690">https://nvd.nist.gov/vuln/detail/CVE-2026-160690</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157206 - thinkm MiAPS Hybrid [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157206</link>
+<guid isPermaLink="false">CVE-2026-157206#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 04:59:26 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Path traversal: '/absolute/pathname/here' and Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in thinkm MiAPS Hybrid allows Path Traversal and SQL Injection. This issue affects MiAPS Hybrid: from MiAPS Enterprise Server 5.0.0 before MiAPS Enterprise Server 5.1.0.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157206">https://www.cve.org/CVERecord?id=CVE-2026-157206</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157206">https://nvd.nist.gov/vuln/detail/CVE-2026-157206</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-25302 - Qualcomm, Inc. Snapdragon [CVSS 7.1 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-25302</link>
@@ -778,57 +826,6 @@
 <pubDate>Fri, 25 Dec 2026 14:17:05 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.8 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N</code></p><p>HAProxy 3.5.0 before 3.5.2 contains a heap-based buffer overflow in ssl_ocsp_create_request_details() that serializes OCSP requests into a fixed-size buffer without length checks. Remote attackers can present a client certificate with an oversized serialNumber to a TLS frontend running do-ocsp-request, overflowing the heap and crashing the worker process.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-159626">https://github.com/superslop/CVE-2026-159626</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159626">https://www.cve.org/CVERecord?id=CVE-2026-159626</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159626">https://nvd.nist.gov/vuln/detail/CVE-2026-159626</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159626.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159626.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159700 - tastyigniter core [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159700</link>
-<guid isPermaLink="false">CVE-2026-159700#cvss</guid>
-<pubDate>Fri, 25 Dec 2026 12:04:57 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>TastyIgniter core 4.0.0 before 4.6.5 contains a stored cross-site scripting vulnerability in the admin Table widget that renders unescaped cell values as HTML. Authenticated customers can set their name to a script payload that executes when administrators view tables like coupon redemption history, allowing creation of super user accounts.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159700">https://www.cve.org/CVERecord?id=CVE-2026-159700</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159700">https://nvd.nist.gov/vuln/detail/CVE-2026-159700</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-34182 - OpenSSL OpenSSL [CVSS 9.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-34182</link>
-<guid isPermaLink="false">CVE-2026-34182#cvss+poc</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:38 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Issue Summary: Cryptographic Message Services (CMS) processing fails to perform sufficient input validation on the cipher and tag length fields of AuthEnvelopedData containers, leading to various potential compromises. Impact Summary: Attackers making use of these vulnerabilities may achieve key-equivalent functionality for a given CMS recipient and/or bypass integrity validation for a given message. In one use case, an attacker may send a CMS message containing AuthEnvelopedData with the cipher specified as a non-AEAD cipher. OpenSSL erroneously allows this selection, and attempts to decrypt and validate the message. An on-path attacker who captures one legitimate AES-GCM AuthEnvelopedData addressed to the victim can re-emit it with the recipientInfos set left byte-for-byte intact, so the victim's private key still unwraps the genuine CEK (the content-encryption key), but with the inner OID rewritten to AES-256-OFB (Output Feedback Mode, an unauthenticated keystream mode) and with an attacker-chosen IV and ciphertext. The victim initializes AES-256-OFB under the real CEK, never consults the MAC field, and CMS_decrypt() returns success. If the application under attack responds to the attacker with any indicator showing success or failure of the decryption effort, it is possible for the attacker to use this as an oracle to obtain key equivalent functionality for the CEK used for the chosen recipient of the message. In another use case, an attacker can reduce the tag length of the chosen AEAD cipher for a given AuthEnvelopedData container to be a single byte long, allowing an attacker to brute force CMS decryption, producing an integrity bypass for applications that trust CMS_decrypt() to reject modified content. The FIPS modules are not affected by this issue.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/kutumin/CVE-2026-34182-cms-authenvelopeddata-poc">https://github.com/kutumin/CVE-2026-34182-cms-authenvelopeddata-poc</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-34182">https://www.cve.org/CVERecord?id=CVE-2026-34182</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-34182">https://nvd.nist.gov/vuln/detail/CVE-2026-34182</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-34182.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-34182.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-159640 - Dokploy dokploy [CVSS 9.9 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159640</link>
-<guid isPermaLink="false">CVE-2026-159640#cvss+poc</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:38 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. Attackers with service create permission can store a patch via patch.create or patch.saveFileAsPatch containing command substitution or ../ sequences to execute commands or modify files outside the code directory during deployment.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-159640">https://github.com/googlesky/CVE-2026-159640</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159640">https://www.cve.org/CVERecord?id=CVE-2026-159640</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159640">https://nvd.nist.gov/vuln/detail/CVE-2026-159640</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159640.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159640.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-159580 - argoproj argo-cd [CVSS 9.0 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159580</link>
-<guid isPermaLink="false">CVE-2026-159580#cvss+poc</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:38 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Argo CD from 2.8.0 before 2.10.0 fails to enforce the --allowed-scm-providers allowlist for Bitbucket Cloud and Azure DevOps pull request generators. Non-admin users who can manage ApplicationSets can point generators at attacker-controlled hosts with a tokenRef to leak secrets like argocd-secret and mint admin tokens.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-159580">https://github.com/googlesky/CVE-2026-159580</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159580">https://www.cve.org/CVERecord?id=CVE-2026-159580</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159580">https://nvd.nist.gov/vuln/detail/CVE-2026-159580</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159580.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159580.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159430 - erikdubbelboer phpRedisAdmin [CVSS 8.6 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159430</link>
-<guid isPermaLink="false">CVE-2026-159430#poc</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:38 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.6 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>phpRedisAdmin through 1.29.0 contains a command injection vulnerability in export_redis() in export.php that escapes exported keys and values only with addslashes(), leaving newline characters intact. Attackers who can store keys or values in Redis can embed newlines followed by Redis commands that execute when an administrator replays the export with redis-cli.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/yora1928/CVE-2026-159430-phpRedisAdmin-Export-Injection">https://github.com/yora1928/CVE-2026-159430-phpRedisAdmin-Export-Injection</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159430">https://www.cve.org/CVERecord?id=CVE-2026-159430</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159430">https://nvd.nist.gov/vuln/detail/CVE-2026-159430</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159430.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159430.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-143802 - Vestel Smart Life API [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-143802</link>
-<guid isPermaLink="false">CVE-2026-143802#cvss</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:38 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life API, part of the vendor-hosted Vestel Smart Life cloud backend, allows an authenticated attacker to take control of another customer's home by modifying the client-writable custom:record_id AWS Cognito attribute. A successful attack lets the attacker view the victim's rooms, home members and devices, control those devices, create home invitations, and obtain authorization codes for third-party integrations. This issue affects Vestel Smart Life accounts in Turkey that were created before 2024-04-15.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-143802">https://www.cve.org/CVERecord?id=CVE-2026-143802</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143802">https://nvd.nist.gov/vuln/detail/CVE-2026-143802</a></p>]]></description>
 </item>
 </channel>
 </rss>
