@@ -6,8 +6,88 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 28 Dec 2026 21:32:44 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 22:34:27 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-161281 - arangodb arangodb [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161281</link>
+<guid isPermaLink="false">CVE-2026-161281#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 22:34:27 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.11, POST /_api/tasks accepts a client-controlled isSystem flag and uses it to select the unrestricted internal JavaScript security context without checking that the caller is internal. Any authenticated user with write access to one database can run a task with the arangod process's filesystem and outbound-network privileges, allowing host file access and server compromise. This issue is fixed in version 3.12.11.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161281">https://www.cve.org/CVERecord?id=CVE-2026-161281</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161281">https://nvd.nist.gov/vuln/detail/CVE-2026-161281</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-161273 - arangodb arangodb [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161273</link>
+<guid isPermaLink="false">CVE-2026-161273#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 22:34:27 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.9, self-hosted deployments that do not explicitly configure JavaScript security allowlists permit server-side JavaScript, including user-defined functions, to access files, environment variables, startup options, and outbound network endpoints with the arangod process's permissions. An authenticated user able to register user-defined functions can expose secrets, modify files, or make server-side requests, while managed AMP deployments are not affected. This issue is fixed in version 3.12.9.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161273">https://www.cve.org/CVERecord?id=CVE-2026-161273</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161273">https://nvd.nist.gov/vuln/detail/CVE-2026-161273</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155046 [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155046</link>
+<guid isPermaLink="false">CVE-2026-155046#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 22:34:27 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>Template::Stash::XS versions before 3.107 for Perl write below the Perl argument stack when method calls fail during a dotted variable lookup. Template::Stash::XS is the default XS implementation of the Template Toolkit variable store. When a method call made during a lookup dies and the stash treats the error as a missing method, it pops a value the failed call never left on the stack. Each such failure lowers the stack pointer by one slot. A long dotted variable over objects whose methods fail this way moves it below the start of the stack, and later pushes write there. For long method names the error text the stash compares against is truncated before the package name, so Perl's own missing-method error from an AUTOLOAD that delegates to another object also matches. A template that looks up such a variable corrupts memory in the rendering process, which can crash it.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155046">https://www.cve.org/CVERecord?id=CVE-2026-155046</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155046">https://nvd.nist.gov/vuln/detail/CVE-2026-155046</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155042 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155042</link>
+<guid isPermaLink="false">CVE-2026-155042#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 22:34:27 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Parser versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a single-quoted string ending in a backslash. Template::Parser compiles templates into Perl code. A single-quoted string in a template is copied into the generated Perl without escaping a trailing backslash. In a string such as 'a\' the backslash escapes the closing quote in Perl, so the string runs on and the following template text is compiled as Perl code. BLOCK names, file names and CONSTANTS values were emitted with similarly incomplete escaping. Anyone who can write a template can run arbitrary Perl in the rendering process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155042">https://www.cve.org/CVERecord?id=CVE-2026-155042</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155042">https://nvd.nist.gov/vuln/detail/CVE-2026-155042</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155041 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155041</link>
+<guid isPermaLink="false">CVE-2026-155041#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 22:34:27 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Stash versions before 3.107 for Perl allow templates to call any loaded Perl function through package-qualified method names. Template::Stash stores template variables and resolves dotted variable names, calling object methods by name. Both the Perl and the XS stash call a variable's item as a method of the object without refusing names that contain "::". Perl resolves such a name in the named package, so a method name such as File::Path::remove_tree calls that function with the template's arguments. Calling can() from a template also returns a code reference to a method whose name starts with an underscore, which the template can then call although the stash refuses such methods. A template author can call any function loaded in the process, such as deleting directories with File::Path.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155041">https://www.cve.org/CVERecord?id=CVE-2026-155041</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155041">https://nvd.nist.gov/vuln/detail/CVE-2026-155041</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155040 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155040</link>
+<guid isPermaLink="false">CVE-2026-155040#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 22:34:27 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Directive versions before 3.107 for Perl allow request data to run Perl through a list value in an interpolated variable name. Template::Directive generates the Perl code for template directives. The interpolated form ${name} looks up the value of name and uses it as a variable name. When that value is an array reference, the stash walks it as a variable path of names and arguments instead, so the value chooses which methods are called and with what arguments. A path through the template variable reaches the Template::Document constructor, which compiles Perl from its argument. An attacker who can make that value a list, for example through a decoded JSON body, can call methods on template variables with chosen arguments and run Perl with EVAL_PERL disabled.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155040">https://www.cve.org/CVERecord?id=CVE-2026-155040</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155040">https://nvd.nist.gov/vuln/detail/CVE-2026-155040</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155037 [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155037</link>
+<guid isPermaLink="false">CVE-2026-155037#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 22:34:27 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>Template::App::ttree versions before 3.107 for Perl keep the setuid bit after a failed chown with --preserve and write through destination symlinks with --link. Template::App::ttree is the backend of the ttree command, which processes a directory tree of templates. With --preserve, ttree sets each file's mode after calling chown, even when the chown failed. A setuid or setgid source file then becomes a setuid or setgid file owned by the user running ttree. With --link, ttree copies the file when the hard link fails, and the copy follows a symbolic link already present at the destination. A user who can write to the source or destination tree can obtain a setuid program owned by the user running ttree, or overwrite files that user can write.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155037">https://www.cve.org/CVERecord?id=CVE-2026-155037</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155037">https://nvd.nist.gov/vuln/detail/CVE-2026-155037</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155036 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155036</link>
+<guid isPermaLink="false">CVE-2026-155036#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 22:34:27 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Plugin::String versions before 3.107 for Perl allow request data passed to String() to select output filters that run code. Template::Plugin::String provides an object interface for string manipulation in templates. When the value passed to String() is a hash reference, the plugin reads it as its configuration, including the filter option that sets output filters. Request data shaped as a hash, such as a decoded JSON field, can select the evaltt, perl or redirect filter, which is applied when the string is rendered. An attacker can run template code with access to the application's template variables, write files through redirect where OUTPUT_PATH is set, or run Perl where EVAL_PERL is enabled.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155036">https://www.cve.org/CVERecord?id=CVE-2026-155036</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155036">https://nvd.nist.gov/vuln/detail/CVE-2026-155036</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155035 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155035</link>
+<guid isPermaLink="false">CVE-2026-155035#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 22:34:27 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Provider versions before 3.107 for Perl write and load compiled templates outside COMPILE_DIR via parent-directory elements in a template name. Template::Provider loads and compiles templates. The compiled file name is the template's path appended to COMPILE_DIR. With ABSOLUTE or RELATIVE enabled, ".." elements in a template name are kept, so the compiled Perl is written to, and later loaded from, a path outside COMPILE_DIR. On Windows, the RELATIVE check and the redirect filter's parent-directory check look only for "/", so names using "..\" or a drive-relative "C:x" are not refused. An attacker who controls a template name can make the application write compiled Perl outside COMPILE_DIR, and load and run any compiled template file found at the resulting path.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155035">https://www.cve.org/CVERecord?id=CVE-2026-155035</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155035">https://nvd.nist.gov/vuln/detail/CVE-2026-155035</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155034 [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155034</link>
+<guid isPermaLink="false">CVE-2026-155034#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 22:34:27 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>Template::Stash::XS versions before 3.107 for Perl read freed memory when code run during a variable lookup frees the value being read. Template::Stash::XS is the default XS implementation of the Template Toolkit variable store. A lookup can run Perl code, such as an overloaded key object or a code reference in the stash, and that code can free the value being read. The XS stash takes a key's string before its overload code runs, and uses a hash slice's hash, the intermediate values of a dotted variable and the list join separator without holding a reference to them. Reading freed or out-of-bounds memory can crash the rendering process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155034">https://www.cve.org/CVERecord?id=CVE-2026-155034</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155034">https://nvd.nist.gov/vuln/detail/CVE-2026-155034</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-161269 - arangodb arangodb [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-161269</link>
@@ -738,89 +818,6 @@
 <pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.6 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Atlantis 0.30.0 before 0.50.0 contains an OS command injection vulnerability in buildCommandString() that allows attackers to execute commands by embedding shell metacharacters in repository names. Attackers who can name a Bitbucket Server project or Azure DevOps repository can run commands via sh -c as the Atlantis process, steal credentials, and forge allowlist output to bypass apply policy.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-160662">https://github.com/superslop/CVE-2026-160662</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160662">https://www.cve.org/CVERecord?id=CVE-2026-160662</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160662">https://nvd.nist.gov/vuln/detail/CVE-2026-160662</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160662.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160662.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160661 - liketrek TREK [CVSS 8.5 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160661</link>
-<guid isPermaLink="false">CVE-2026-160661#poc</guid>
-<pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.5 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>TREK 5.0.0 before 5.2.0 contains an authentication bypass vulnerability because the email_self_asserted backfill migration skips admin-created accounts, letting the OIDC login guard link SSO identities by email. Authenticated members who changed their email to a colleague's before upgrading can capture the colleague's next SSO login, read their data, and potentially gain admin privileges.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-160661">https://github.com/superslop/CVE-2026-160661</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160661">https://www.cve.org/CVERecord?id=CVE-2026-160661</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160661">https://nvd.nist.gov/vuln/detail/CVE-2026-160661</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160661.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160661.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-160651 - tg123 sshpiper [CVSS 10.0 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160651</link>
-<guid isPermaLink="false">CVE-2026-160651#cvss+poc</guid>
-<pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in with any password and reach upstream hosts or pods using stored keys, secrets or pods/exec access.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-160651">https://github.com/googlesky/CVE-2026-160651</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160651">https://www.cve.org/CVERecord?id=CVE-2026-160651</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160651">https://nvd.nist.gov/vuln/detail/CVE-2026-160651</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160651.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160651.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-160639 - skyhook-io radar [CVSS 9.4 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160639</link>
-<guid isPermaLink="false">CVE-2026-160639#cvss+poc</guid>
-<pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant a malicious &lt;cluster&gt;-kubeconfig Cluster API Secret whose exec plugin runs on the operator's workstation upon Connect, exposing kubeconfig and cloud credentials.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-160639">https://github.com/googlesky/CVE-2026-160639</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160639">https://www.cve.org/CVERecord?id=CVE-2026-160639</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160639">https://nvd.nist.gov/vuln/detail/CVE-2026-160639</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160639.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160639.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-160603 - Mercury MAX1500G [CVSS 10.0 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160603</link>
-<guid isPermaLink="false">CVE-2026-160603#cvss+poc</guid>
-<pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X</code></p><p>A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affects unknown code of the file /bin/dms of the component dms. The manipulation of the argument cmd with the input JSON results in os command injection. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/xiaobai718-ab/CVE-2026-160603">https://github.com/xiaobai718-ab/CVE-2026-160603</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160603">https://www.cve.org/CVERecord?id=CVE-2026-160603</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160603">https://nvd.nist.gov/vuln/detail/CVE-2026-160603</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160603.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160603.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-146299 - Linux Linux [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-146299</link>
-<guid isPermaLink="false">CVE-2026-146299#poc</guid>
-<pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>In the Linux kernel, the following vulnerability has been resolved: perf/core: Check perf_allow_kernel() in PERF_EVENT_IOC_SET_FILTER Under perf_event_paranoid = 2, an unprivileged caller can open a task-scoped counting trace event (including tracepoints and tracefs uprobes) with attr.exclude_kernel = 1 and attach trace event filters via PERF_EVENT_IOC_SET_FILTER without passing perf_allow_kernel(). Trace event filter predicates are parsed by create_filter() and support kernel symbol and address matching (such as the .function modifier), exposing kernel address information to callers that are not allowed kernel profiling. Require perf_allow_kernel() before applying trace event filters in perf_event_set_filter().</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/AwesomeHyper/CVE-2026-146299">https://github.com/AwesomeHyper/CVE-2026-146299</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146299">https://www.cve.org/CVERecord?id=CVE-2026-146299</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146299">https://nvd.nist.gov/vuln/detail/CVE-2026-146299</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146299.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146299.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-145931 - Linux Linux [CVSS 6.7 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-145931</link>
-<guid isPermaLink="false">CVE-2026-145931#poc</guid>
-<pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 6.7 MEDIUM<br/><code>CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: ntfs3: fix OOB write in attr_wof_frame_info() In attr_wof_frame_info(), the offset-table read range for a nonresident WofCompressedData stream is: u64 from = vbo[i] &amp; ~(u64)(PAGE_SIZE - 1); u64 to = min(from + PAGE_SIZE, wof_size); ... ntfs_read_run(sbi, run, addr, from, to - from); A crafted image sets WofCompressedData.nres.data_size to 0xfff while the file is large enough to request frame 1024 (offset 0x400000). This gives from=0x1000, to=0xfff. The unsigned (to - from) wraps to 0xffffffffffffffff and ntfs_read_write_run() overflows the single-page offs_folio via memcpy. Triggered by pread() on a mounted NTFS image. Depending on adjacent memory layout at the time of the overflow, KASAN reports this as slab-out-of-bounds, use-after-free, or slab-use-after-free all at ntfs_read_write_run(). Secondary corruption/panic paths were also observed. Reject the read when the offset-table page is outside the stream.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/akiyamatsiyuki/CVE-2026-145931">https://github.com/akiyamatsiyuki/CVE-2026-145931</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-145931">https://www.cve.org/CVERecord?id=CVE-2026-145931</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145931">https://nvd.nist.gov/vuln/detail/CVE-2026-145931</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145931.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145931.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-105478 [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-105478</link>
-<guid isPermaLink="false">CVE-2026-105478#poc</guid>
-<pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/suce0155/CVE-2026-105478">https://github.com/suce0155/CVE-2026-105478</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-105478">https://www.cve.org/CVERecord?id=CVE-2026-105478</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105478">https://nvd.nist.gov/vuln/detail/CVE-2026-105478</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-105478.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-105478.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160694 - ITfoxtec ITfoxtec.Identity.Saml2 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160694</link>
-<guid isPermaLink="false">CVE-2026-160694#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 04:59:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>ITfoxtec.Identity.Saml2 before 4.23.1 verifies the signature of an HTTP-Redirect binding message over a query string rebuilt by its own regex-based parser, but reads the SAML message itself from the web framework's parsed query collection. A remote attacker who holds any HTTP-Redirect SAMLResponse signed by a trusted identity provider, for example a signed LogoutResponse, can place a forged, unsigned SAMLResponse in front of it with a percent-encoded parameter name or a second '?' in the query string. The signature check passes on the genuine message and the forged one is processed, which allows authentication as any user at a service provider whose assertion consumer service accepts GET requests, as in the project's sample application. The ASP.NET Core (MvcCore) and .NET Framework (Mvc) packages are affected.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160694">https://www.cve.org/CVERecord?id=CVE-2026-160694</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160694">https://nvd.nist.gov/vuln/detail/CVE-2026-160694</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160692 - geode-sdk Geode Server [CVSS 9.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160692</link>
-<guid isPermaLink="false">CVE-2026-160692#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 04:59:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Geode Server (geode-sdk/server) 0.1.0 before 0.61.3 keys GitHub device-flow login attempts by client IP address, and the POST /v1/login/github endpoint returns an existing unexpired login attempt to any client with the same IP address. A remote attacker who shares a public IP address with a victim (for example, behind CGNAT, a VPN, or a campus or corporate network), or who spoofs the victim's IP address, can obtain the victim's login attempt identifier and poll POST /v1/login/github/poll to receive the victim's Geode session once the victim completes GitHub authorization, resulting in account takeover.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160692">https://www.cve.org/CVERecord?id=CVE-2026-160692</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160692">https://nvd.nist.gov/vuln/detail/CVE-2026-160692</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160691 - geode-sdk Geode Server [CVSS 9.5]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160691</link>
-<guid isPermaLink="false">CVE-2026-160691#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 04:59:26 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.5 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.5 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Geode Server (geode-sdk/server) 0.39.2 before 0.61.2 treats a GitHub app installation token scoped to a single repository, including a GitHub Actions GITHUB_TOKEN, as proof of the repository owner's identity when the POST /v1/login/github/token endpoint cannot determine a user from the submitted token. A remote attacker who can run a GitHub Actions workflow in any repository owned by the victim (for example, as a collaborator or as a contributor whose pull requests trigger workflows), or who obtains a leaked token for such a repository, can exchange the token for a Geode authentication token and take over the repository owner's Geode account. For repositories owned by an organization, the attacker gains access to the organization's Geode account, which is created if it does not exist.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160691">https://www.cve.org/CVERecord?id=CVE-2026-160691</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160691">https://nvd.nist.gov/vuln/detail/CVE-2026-160691</a></p>]]></description>
 </item>
 </channel>
 </rss>
