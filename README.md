@@ -15,7 +15,8 @@ Il tutto gira gratis su GitHub: **GitHub Actions** esegue lo script ogni 30 minu
 ```
 cve_feed.py                          lo script (solo Python standard, nessun pacchetto da installare)
 .github/workflows/aggiorna-feed.yml  il "timer" che lo esegue ogni 30 minuti
-docs/                                cartella pubblicata: feed.xml, feed.json, index.html
+incidenti_feed.py                    lo script del feed incidenti (docs/incidenti.json)
+docs/                                cartella pubblicata: feed.xml, feed.json, incidenti.json, index.html
 esempi/bot_telegram.py               esempio di bot che legge il feed
 ```
 
@@ -176,6 +177,14 @@ A ogni esecuzione lo script:
 5. scrive `feed.xml`, `feed.json` e `state.json` nella cartella `docs`.
 
 Una CVE vecchia entra nel feed solo se viene aggiunta al KEV o se compare la sua prima PoC.
+
+## Feed incidenti (`incidenti.json`)
+
+Lo stesso workflow esegue `incidenti_feed.py`, che raccoglie i titoli di notizie su attacchi e furti di dati, anche senza rivendicazione. Fonti: Google News (ricerche generiche in italiano), Cybersecurity360, Security Affairs, BleepingComputer ed elenco "cyberattacks" di ransomware.live.
+
+- Il filtro è a parole chiave sui titoli (`INCIDENTE` ed `ESCLUSO` nello script). Le voci restano nel feed 21 giorni.
+- `fonti` indica per ogni fonte se l'ultima lettura è riuscita (`ok`) e quando (`ultima_lettura`).
+- Il repository è pubblico: **non inserire qui nomi di clienti o fornitori**. Il confronto con le keyword avviene nel bot.
 
 ## Limiti da tenere presenti
 
