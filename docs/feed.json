@@ -1,12 +1,54 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-27T23:27:08Z",
+ "generato": "2026-12-28T00:00:23Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-160464",
+   "primo_inserimento": "2026-12-28T00:00:23Z",
+   "storico": [
+    {
+     "data": "2026-12-28T00:00:23Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-28T00:00:23Z",
+   "pubblicata": "2026-12-27T23:45:09.991Z",
+   "descrizione": "A security flaw has been discovered in GL.iNet AR150, SF1200, S1300 and USB150 3.216/3.218. Impacted is an unknown function of the file /api/internet/ping of the component Ping/Traceroute. Performing a manipulation of the argument ping_addr/trace_addr results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure.",
+   "titolo_cna": "GL.iNet AR150/SF1200/S1300/USB150 Ping/Traceroute ping os command injection",
+   "cwe": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "assigner": "VulDB",
+   "vendor": "GL.iNet",
+   "prodotto": "AR150",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160464",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160464"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160464#cvss",
+   "titolo": "CVE-2026-160464 - GL.iNet AR150 [CVSS 9.9]"
+  },
   {
    "cve": "CVE-2026-160639",
    "primo_inserimento": "2026-12-27T23:27:08Z",
@@ -22104,47 +22146,6 @@
    ],
    "guid": "CVE-2026-156256#cvss",
    "titolo": "CVE-2026-156256 - Linksys Velop LN1100 [CVSS 10.0]"
-  },
-  {
-   "cve": "CVE-2026-156255",
-   "primo_inserimento": "2026-12-21T02:28:44Z",
-   "storico": [
-    {
-     "data": "2026-12-21T02:28:44Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T02:28:44Z",
-   "pubblicata": "2026-12-21T01:30:11.222Z",
-   "descrizione": "A security vulnerability has been detected in Linksys Velop LN1100 1.0.9.216616. This impacts an unknown function of the file /cgi-bin/container.cgi?CMD=install of the component Web Interface CGI Handler. Such manipulation of the argument c_name leads to path traversal. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-   "titolo_cna": "Linksys Velop LN1100 Web Interface CGI container.cgi install path traversal",
-   "cwe": [
-    "CWE-22"
-   ],
-   "assigner": "VulDB",
-   "vendor": "Linksys",
-   "prodotto": "Velop LN1100",
-   "cvss": {
-    "punteggio": 9.9,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-156255",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-156255"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-156255#cvss",
-   "titolo": "CVE-2026-156255 - Linksys Velop LN1100 [CVSS 9.9]"
   }
  ]
 }

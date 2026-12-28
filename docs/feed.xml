@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sun, 27 Dec 2026 23:27:08 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 00:00:23 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-160464 - GL.iNet AR150 [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160464</link>
+<guid isPermaLink="false">CVE-2026-160464#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 00:00:23 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C</code></p><p>A security flaw has been discovered in GL.iNet AR150, SF1200, S1300 and USB150 3.216/3.218. Impacted is an unknown function of the file /api/internet/ping of the component Ping/Traceroute. Performing a manipulation of the argument ping_addr/trace_addr results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160464">https://www.cve.org/CVERecord?id=CVE-2026-160464</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160464">https://nvd.nist.gov/vuln/detail/CVE-2026-160464</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-160639 - skyhook-io radar [CVSS 9.4]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-160639</link>
@@ -823,15 +831,6 @@
 <pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>MintHCM before 4.3.6 contains a weak password recovery vulnerability in AuthController::resetForgetPassword() that allows unauthenticated attackers to reset any account password by supplying an unrelated valid token. Attackers can request a reset token for their own account, then submit it to /api/reset_forget_password with username=admin to take over administrator accounts.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154822">https://www.cve.org/CVERecord?id=CVE-2026-154822</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154822">https://nvd.nist.gov/vuln/detail/CVE-2026-154822</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154719 - remix-run @remix-run/data-table [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154719</link>
-<guid isPermaLink="false">CVE-2026-154719#cvss+poc</guid>
-<pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>@remix-run/data-table before 1.1.0 contains a sql injection vulnerability in the sql tagged-template helper that treats any object with text and values properties as a trusted SQL fragment. Unauthenticated attackers can send a crafted JSON request body that is interpolated into sql or passed to db.exec() to inject SQL and read, modify or delete database data.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-154719">https://github.com/googlesky/CVE-2026-154719</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154719">https://www.cve.org/CVERecord?id=CVE-2026-154719</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154719">https://nvd.nist.gov/vuln/detail/CVE-2026-154719</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154719.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154719.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
