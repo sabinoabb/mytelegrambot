@@ -3,8 +3,8 @@
 Feed degli incidenti informatici riportati dalla stampa, anche senza rivendicazione.
 
 Fonti:
-  - Google News, ricerche generiche in italiano (mai nomi di clienti o fornitori)
-  - Cybersecurity360, Security Affairs, BleepingComputer (feed RSS)
+  - Google News, ricerche generiche in italiano e in inglese (mai nomi di clienti o fornitori)
+  - Cybersecurity360, Security Affairs, BleepingComputer, DataBreaches.net, The Record (feed RSS)
   - ransomware.live, elenco "cyberattacks" (solo attacchi non rivendicati:
     quelli rivendicati sono gia nel feed delle vittime letto dal bot)
 
@@ -26,21 +26,35 @@ import html
 import json
 import re
 import sys
+import time
+import urllib.error
 import urllib.parse
+import urllib.request
 import xml.etree.ElementTree as ET
 
-from cve_feed import OUT_DIR, http_get, iso, load_json, log, now_utc, parse_iso
+from cve_feed import OUT_DIR, USER_AGENT, http_get, iso, load_json, log, now_utc, parse_iso
 
 OUT_FILE = OUT_DIR / "incidenti.json"
 RETENTION_DAYS = 21  # copre un'assenza del PC di circa tre settimane
+RETENTION = {"Google News (inglese)": 10}  # centinaia di titoli al giorno: il file resta leggero
+GOOGLE_MAX = 100  # voci massime restituite da una ricerca
+GOOGLE_PAUSE = 2.5  # secondi tra una ricerca e l'altra: Google blocca le raffiche (errore 429)
 
-GOOGLE_NEWS = "https://news.google.com/rss/search?hl=it&gl=IT&ceid=IT:it&q="
-GOOGLE_QUERIES = ('"attacco informatico" OR cyberattacco', '"attacco hacker" OR hackerato',
-                  '"data breach" OR "violazione dei dati"', '"dati rubati" OR "rubati dati" OR "furto di dati"')
+GOOGLE_NEWS = "https://news.google.com/rss/search?"
+GOOGLE = {  # nome della fonte: (lingua e paese, ricerche)
+    "Google News": ("hl=it&gl=IT&ceid=IT:it", (
+        '"attacco informatico" OR cyberattacco', '"attacco hacker" OR hackerato',
+        '"data breach" OR "violazione dei dati"', '"dati rubati" OR "rubati dati" OR "furto di dati"')),
+    "Google News (inglese)": ("hl=en-US&gl=US&ceid=US:en", (
+        '"data breach"', 'cyberattack OR "cyber attack"', '"security incident" OR "cyber incident"',
+        '"hackers stole" OR "stolen data" OR "data theft"')),
+}
 RSS = {
     "Cybersecurity360": "https://www.cybersecurity360.it/feed/",
     "Security Affairs": "https://securityaffairs.com/feed",
     "BleepingComputer": "https://www.bleepingcomputer.com/feed/",
+    "DataBreaches.net": "https://databreaches.net/feed/",
+    "The Record": "https://therecord.media/feed",
 }
 CYBERATTACKS = "https://api.ransomware.live/v2/recentcyberattacks"
 
@@ -48,7 +62,7 @@ CYBERATTACKS = "https://api.ransomware.live/v2/recentcyberattacks"
 INCIDENTE = re.compile(r"""\b(
     attacc\w+\s+(informatic\w+|hacker|cyber|cibernetic\w+|ransomware|ddos)
   | sotto\s+attacco | attacco\s+(a|ad|al|alla|allo|agli|alle|ai|contro)
-  | (cyber|ciber)[\s-]?(attacc\w+|attack\w*|incident\w*) | hackerat\w+ | hacked | violat[oaie]
+  | (cyber|ciber)[\s-]?(attacc\w+|attack\w*|incident\w*) | hackerat\w+ | hacked | hack | violat[oaie]
   | incident\w*\s+(informatic\w+|cyber|di\s+(cyber)?sicurezza) | (security|cybersecurity)\s+incident
   | data\s?(breach\w*|leak\w*|theft) | breach(es|ed)? | ransomware
   | violazione\s+(dei|di|dati|informatica) | access\w+\s+(non\s+autorizzat\w+|abusiv\w+) | unauthorized\s+access
@@ -93,12 +107,37 @@ def parse_rss(raw: bytes, fonte: str) -> tuple[list[dict], int]:
     return items, total
 
 
-def fetch_google(first: bool) -> tuple[list[dict], int]:
+class Partial(Exception):
+    """Lettura interrotta: in items ci sono le voci lette prima dell'errore."""
+    def __init__(self, items: list[dict], cause: Exception):
+        super().__init__(f"interrotta dopo {len(items)} voci ({cause})")
+        self.items = items
+
+
+def google_get(url: str) -> bytes:
+    time.sleep(GOOGLE_PAUSE)
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=30) as r:  # nessun nuovo tentativo: peggiorerebbe il blocco
+        return r.read()
+
+
+def fetch_google(name: str, first: bool) -> tuple[list[dict], int]:
+    """Prima lettura: un giorno alla volta per una settimana. Poi gli ultimi 2 giorni,
+    restringendo il periodo quando la ricerca raggiunge il limite di voci."""
+    region, queries = GOOGLE[name]
+    today = now_utc().date()
+    days = [f"after:{today - dt.timedelta(days=n)} before:{today - dt.timedelta(days=n - 1)}" for n in range(7)]
     items, total = [], 0
-    for query in GOOGLE_QUERIES:
-        q = f"({query}) when:{'7d' if first else '2d'}"
-        found, n = parse_rss(http_get(GOOGLE_NEWS + urllib.parse.quote(q)) or b"", "Google News")
-        items, total = items + found, total + n
+    for query in queries:
+        for window in (days if first else ("when:2d", "when:12h", "when:3h")):
+            q = urllib.parse.quote(f"({query}) {window}")
+            try:
+                found, n = parse_rss(google_get(f"{GOOGLE_NEWS}{region}&q={q}"), name)
+            except Exception as e:
+                raise Partial(items, e) from None
+            items, total = items + found, total + n
+            if not first and n < GOOGLE_MAX * 0.9:
+                break  # periodo coperto per intero
     return items, total
 
 
@@ -118,13 +157,14 @@ def fetch_cyberattacks() -> tuple[list[dict], int]:
 def main() -> int:
     old = load_json(OUT_FILE, {})
     now = now_utc()
-    sources = {"Google News": lambda: fetch_google(not old),
+    known = old.get("fonti", {})  # una fonte nuova parte dagli ultimi 7 giorni
+    sources = {**{name: (lambda n=name: fetch_google(n, not known.get(n, {}).get("ultima_lettura"))) for name in GOOGLE},
                **{name: (lambda n=name, u=url: parse_rss(http_get(u) or b"", n)) for name, url in RSS.items()},
                "ransomware.live": fetch_cyberattacks}
     entries = {x["id"]: x for x in old.get("voci", [])}
     status = {}
     for name, fetch in sources.items():
-        last_ok = old.get("fonti", {}).get(name, {}).get("ultima_lettura")
+        last_ok = known.get(name, {}).get("ultima_lettura")
         try:
             found, total = fetch()
             if not total:
@@ -132,13 +172,19 @@ def main() -> int:
         except Exception as e:  # una fonte in errore non blocca le altre
             log(f"{name}: ERRORE {type(e).__name__}: {e}")
             status[name] = {"ok": False, "ultima_lettura": last_ok}
-            continue
-        new = [x for x in found if x["id"] not in entries]
+            found, total = getattr(e, "items", []), 0
+        # lo stesso articolo ripreso da piu testate conta una volta sola
+        titles = {x["titolo"].lower() for x in entries.values()}
+        new = []
+        for x in sorted(found, key=lambda x: x["data"]):
+            if x["id"] not in entries and x["titolo"].lower() not in titles:
+                titles.add(x["titolo"].lower())
+                new.append(x)
         entries.update((x["id"], x) for x in new)
-        status[name] = {"ok": True, "ultima_lettura": iso(now)}
+        status.setdefault(name, {"ok": True, "ultima_lettura": iso(now)})
         log(f"{name}: {total} lette, {len(found)} su incidenti, {len(new)} nuove")
-    limit = iso(now - dt.timedelta(days=RETENTION_DAYS))
-    items = sorted((x for x in entries.values() if x["data"] >= limit), key=lambda x: x["data"], reverse=True)
+    limit = {n: iso(now - dt.timedelta(days=RETENTION.get(n, RETENTION_DAYS))) for n in sources}
+    items = sorted((x for x in entries.values() if x["data"] >= limit.get(x["fonte"], "")), key=lambda x: x["data"], reverse=True)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     OUT_FILE.write_text(json.dumps({"aggiornato": iso(now), "fonti": status, "voci": items},
                                    ensure_ascii=False, indent=0), encoding="utf-8")

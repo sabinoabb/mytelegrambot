@@ -180,7 +180,7 @@ Una CVE vecchia entra nel feed solo se viene aggiunta al KEV o se compare la sua
 
 ## Feed incidenti (`incidenti.json`)
 
-Lo stesso workflow esegue `incidenti_feed.py`, che raccoglie i titoli di notizie su attacchi e furti di dati, anche senza rivendicazione. Fonti: Google News (ricerche generiche in italiano), Cybersecurity360, Security Affairs, BleepingComputer ed elenco "cyberattacks" di ransomware.live.
+Lo stesso workflow esegue `incidenti_feed.py`, che raccoglie i titoli di notizie su attacchi e furti di dati, anche senza rivendicazione. Fonti: Google News (ricerche generiche in italiano e in inglese), Cybersecurity360, Security Affairs, BleepingComputer, DataBreaches.net, The Record ed elenco "cyberattacks" di ransomware.live.
 
 - Il filtro è a parole chiave sui titoli (`INCIDENTE` ed `ESCLUSO` nello script). Le voci restano nel feed 21 giorni.
 - `fonti` indica per ogni fonte se l'ultima lettura è riuscita (`ok`) e quando (`ultima_lettura`).
