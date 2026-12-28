@@ -6,8 +6,328 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 28 Dec 2026 16:44:47 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 17:41:09 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-96240 - Microsoft Microsoft Identity Manager [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-96240</link>
+<guid isPermaLink="false">CVE-2026-96240#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C</code></p><p>Incorrect authorization in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-96240">https://www.cve.org/CVERecord?id=CVE-2026-96240</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-96240">https://nvd.nist.gov/vuln/detail/CVE-2026-96240</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-84255 - PrivateContent Free [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-84255</link>
+<guid isPermaLink="false">CVE-2026-84255#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The PrivateContent Free WordPress plugin before 1.6.0, Private Content WordPress plugin before 9.11.0 do not correctly validate a token before issuing an authentication cookie for a user identifier taken from the request, allowing unauthenticated attackers to obtain a session as any user, including administrators.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-84255">https://www.cve.org/CVERecord?id=CVE-2026-84255</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-84255">https://nvd.nist.gov/vuln/detail/CVE-2026-84255</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-48742 - coollabsio coolify [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-48742</link>
+<guid isPermaLink="false">CVE-2026-48742#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Coolify is an open-source and self-hostable tool for managing servers, applications, and databases. From 4.0.0 until 4.1.1, app/Livewire/Project/Service/Index.php, app/Livewire/Project/Service/DatabaseBackups.php, and app/Livewire/Project/Database/Import.php load service resources without current-team scoping, while app/Livewire/Project/Service/Heading.php performs service actions without effective authorization. An authenticated user with another team's service_uuid and stack_service_uuid can read or alter service application and database settings, regenerate deployment configuration, start or stop services, delete resources, or deploy an attacker-controlled container image on the victim's server. This issue is fixed in version 4.1.1.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-48742">https://www.cve.org/CVERecord?id=CVE-2026-48742</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-48742">https://nvd.nist.gov/vuln/detail/CVE-2026-48742</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-45493 - Microsoft Microsoft Identity Manager [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-45493</link>
+<guid isPermaLink="false">CVE-2026-45493#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-45493">https://www.cve.org/CVERecord?id=CVE-2026-45493</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-45493">https://nvd.nist.gov/vuln/detail/CVE-2026-45493</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-44816 - Microsoft Microsoft Identity Manager [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-44816</link>
+<guid isPermaLink="false">CVE-2026-44816#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Improper check for dropped privileges in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-44816">https://www.cve.org/CVERecord?id=CVE-2026-44816</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-44816">https://nvd.nist.gov/vuln/detail/CVE-2026-44816</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160967 - TestLinkOpenSourceTRMS TestLink [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160967</link>
+<guid isPermaLink="false">CVE-2026-160967#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>TestLink version 1.9.20 and prior contains an unauthenticated code injection vulnerability in install/installNewDB.php that allows remote attackers to execute arbitrary PHP code. The installer remains reachable after installation and writes the tl_loginpassword value unescaped into the DB_PASS definition in config_db.inc.php, which is included on every page. Attackers can point the installer at a database server they control and supply a password containing a single quote to inject PHP code. This is an incomplete fix of CVE-2018-7466.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160967">https://www.cve.org/CVERecord?id=CVE-2026-160967</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160967">https://nvd.nist.gov/vuln/detail/CVE-2026-160967</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160960 - hydropix TranslateBooksWithLLMs [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160960</link>
+<guid isPermaLink="false">CVE-2026-160960#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>TranslateBooksWithLLMs before 1.8.2 contains a path traversal vulnerability in CheckpointManager.delete_checkpoint() that allows remote attackers to delete directories via the translation_id URL segment. Attackers using the API token embedded in the unauthenticated index page can send '..' to delete the job and glossary databases, or Windows paths to delete writable directories.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160960">https://www.cve.org/CVERecord?id=CVE-2026-160960</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160960">https://nvd.nist.gov/vuln/detail/CVE-2026-160960</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160954 - Alinto SOGo [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160954</link>
+<guid isPermaLink="false">CVE-2026-160954#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>SOGo 2.0.0 before 5.12.13 contains an sql injection vulnerability in recordForEntryWithID: in GCSSessionsFolder.m that allows unauthenticated attackers to inject SQL through an unescaped session key. Attackers can send a crafted authentication cookie processed by SOGoSession valueForSessionKey: to read or modify the SOGo database and authenticate as existing users.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160954">https://www.cve.org/CVERecord?id=CVE-2026-160954</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160954">https://nvd.nist.gov/vuln/detail/CVE-2026-160954</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160913 - ikus-soft rdiffweb [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160913</link>
+<guid isPermaLink="false">CVE-2026-160913#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdiffweb/core/librdiff.py in ikus-soft rdiffweb 7.2.2 and earlier (since 2.4.0) allows an authenticated user to read other users' backups and, as a Maintainer, delete other users' repositories or arbitrary files on the server via a symbolic link stored in the user's own backup repository and a crafted path in the restore, download, history and delete endpoints</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160913">https://www.cve.org/CVERecord?id=CVE-2026-160913</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160913">https://nvd.nist.gov/vuln/detail/CVE-2026-160913</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156691 - joomsky.com JS Jobs extension for Joomla [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156691</link>
+<guid isPermaLink="false">CVE-2026-156691#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1 in JS Jobs extension 1.0.0-1.5.9 - Values of checkbox and multi-select custom job fields were inserted into the job list query with HTML escaping only, which does not escape single quotes on PHP versions below 8.1. On such sites with a published field of that type, unauthenticated users can execute arbitrary SQL statements. The issue is fixed in version 1.6.0.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156691">https://www.cve.org/CVERecord?id=CVE-2026-156691</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156691">https://nvd.nist.gov/vuln/detail/CVE-2026-156691</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-145705 - Microsoft Windows 10 Version 1809 [CVSS 7.5 | KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-145705</link>
+<guid isPermaLink="false">CVE-2026-145705#kev+poc</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-16; PoC pubblica su GitHub (5 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.5 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C</code></p><p>Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/YOLOP0wn/iis2bleed-exploit">https://github.com/YOLOP0wn/iis2bleed-exploit</a><br/><a href="https://github.com/caveeroo/IIS2BLEED">https://github.com/caveeroo/IIS2BLEED</a><br/><a href="https://github.com/Ibonok/CVE-2026-145705-Poc">https://github.com/Ibonok/CVE-2026-145705-Poc</a><br/><a href="https://github.com/shamo0/CVE-2026-145705-iis2bleed-Scanner">https://github.com/shamo0/CVE-2026-145705-iis2bleed-Scanner</a><br/><a href="https://github.com/soufianetahiri/iis2bleed-nemesiis-iocs">https://github.com/soufianetahiri/iis2bleed-nemesiis-iocs</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-145705">https://www.cve.org/CVERecord?id=CVE-2026-145705</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145705">https://nvd.nist.gov/vuln/detail/CVE-2026-145705</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145705.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145705.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-145700 - Microsoft Microsoft Tunnel VPN Gateway [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-145700</link>
+<guid isPermaLink="false">CVE-2026-145700#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Heap-based buffer overflow in Microsoft Intune allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-145700">https://www.cve.org/CVERecord?id=CVE-2026-145700</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145700">https://nvd.nist.gov/vuln/detail/CVE-2026-145700</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-145693 - Microsoft Microsoft Exchange Server Subscription Edition RTM [CVSS 9.3 | KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-145693</link>
+<guid isPermaLink="false">CVE-2026-145693#cvss+kev+poc</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-07; PoC pubblica su GitHub (5 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N/E:F/RL:O/RC:C</code></p><p>Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/slabbdev/exchange-owa-cve-2026-145693">https://github.com/slabbdev/exchange-owa-cve-2026-145693</a><br/><a href="https://github.com/Fland0ru/CVE-2026-145693-Exploit">https://github.com/Fland0ru/CVE-2026-145693-Exploit</a><br/><a href="https://github.com/ubitquity/cve-2026-145693-exchange-virtual-patch">https://github.com/ubitquity/cve-2026-145693-exchange-virtual-patch</a><br/><a href="https://github.com/ucanml/CVE-2026-145693-poc">https://github.com/ucanml/CVE-2026-145693-poc</a><br/><a href="https://github.com/renadg0/CVE-2026-145693">https://github.com/renadg0/CVE-2026-145693</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-145693">https://www.cve.org/CVERecord?id=CVE-2026-145693</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145693">https://nvd.nist.gov/vuln/detail/CVE-2026-145693</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145693.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145693.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-144371 - Microsoft Windows 10 Version 1607 [CVSS 9.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-144371</link>
+<guid isPermaLink="false">CVE-2026-144371#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Use after free in Windows Hyper-V allows an unauthorized attacker to elevate privileges over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-144371">https://www.cve.org/CVERecord?id=CVE-2026-144371</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144371">https://nvd.nist.gov/vuln/detail/CVE-2026-144371</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-142748 - Microsoft Microsoft .NET Framework 3.5 [CVSS 9.8 | KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-142748</link>
+<guid isPermaLink="false">CVE-2026-142748#cvss+kev+poc</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-09, uso noto in campagne ransomware; PoC pubblica su GitHub (5 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C</code></p><p>Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/IroncladSec/NemesIIS-Mitigation">https://github.com/IroncladSec/NemesIIS-Mitigation</a><br/><a href="https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening">https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening</a><br/><a href="https://github.com/owencherry/CVE-2026-142748-Defender">https://github.com/owencherry/CVE-2026-142748-Defender</a><br/><a href="https://github.com/owencherry/NemesIIS-Shield">https://github.com/owencherry/NemesIIS-Shield</a><br/><a href="https://github.com/AabyssZG/NemesIIS-CVE-2026-142748">https://github.com/AabyssZG/NemesIIS-CVE-2026-142748</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-142748">https://www.cve.org/CVERecord?id=CVE-2026-142748</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-142748">https://nvd.nist.gov/vuln/detail/CVE-2026-142748</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-142748.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-142748.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-141666 - Microsoft Microsoft Office for Android [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-141666</link>
+<guid isPermaLink="false">CVE-2026-141666#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Heap-based buffer overflow in Windows Imaging Component allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-141666">https://www.cve.org/CVERecord?id=CVE-2026-141666</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-141666">https://nvd.nist.gov/vuln/detail/CVE-2026-141666</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-139934 - Microsoft Azure API Management (APIM) [CVSS 9.8 | KEV]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-139934</link>
+<guid isPermaLink="false">CVE-2026-139934#cvss+kev</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-04</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C</code></p><p>Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-139934">https://www.cve.org/CVERecord?id=CVE-2026-139934</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139934">https://nvd.nist.gov/vuln/detail/CVE-2026-139934</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-139933 - Microsoft Microsoft Teams SDK [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-139933</link>
+<guid isPermaLink="false">CVE-2026-139933#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:U/RL:O/RC:C</code></p><p>Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-139933">https://www.cve.org/CVERecord?id=CVE-2026-139933</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139933">https://nvd.nist.gov/vuln/detail/CVE-2026-139933</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-136562 - Microsoft Microsoft SharePoint Server Subscription Edition [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-136562</link>
+<guid isPermaLink="false">CVE-2026-136562#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-136562">https://www.cve.org/CVERecord?id=CVE-2026-136562</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136562">https://nvd.nist.gov/vuln/detail/CVE-2026-136562</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-136561 - Microsoft Microsoft SharePoint Online [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-136561</link>
+<guid isPermaLink="false">CVE-2026-136561#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-136561">https://www.cve.org/CVERecord?id=CVE-2026-136561</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136561">https://nvd.nist.gov/vuln/detail/CVE-2026-136561</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-136558 - Microsoft Azure Kubernetes Service [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-136558</link>
+<guid isPermaLink="false">CVE-2026-136558#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C</code></p><p>Incorrect authorization in Microsoft Azure Kubernetes Service allows an authorized attacker to elevate privileges over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-136558">https://www.cve.org/CVERecord?id=CVE-2026-136558</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136558">https://nvd.nist.gov/vuln/detail/CVE-2026-136558</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-135353 - Microsoft Windows 10 Version 1607 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-135353</link>
+<guid isPermaLink="false">CVE-2026-135353#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-135353">https://www.cve.org/CVERecord?id=CVE-2026-135353</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-135353">https://nvd.nist.gov/vuln/detail/CVE-2026-135353</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-135352 - Microsoft .NET 10.0 installed on Windows [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-135352</link>
+<guid isPermaLink="false">CVE-2026-135352#cvss+poc</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Fland0ru/CVE-2026-135352-Exploit">https://github.com/Fland0ru/CVE-2026-135352-Exploit</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-135352">https://www.cve.org/CVERecord?id=CVE-2026-135352</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-135352">https://nvd.nist.gov/vuln/detail/CVE-2026-135352</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-135352.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-135352.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-135332 - Microsoft Windows Defender [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-135332</link>
+<guid isPermaLink="false">CVE-2026-135332#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Heap-based buffer overflow in Microsoft Defender allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-135332">https://www.cve.org/CVERecord?id=CVE-2026-135332</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-135332">https://nvd.nist.gov/vuln/detail/CVE-2026-135332</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-133300 - Microsoft Azure Center for SAP Solutions [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-133300</link>
+<guid isPermaLink="false">CVE-2026-133300#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-133300">https://www.cve.org/CVERecord?id=CVE-2026-133300</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133300">https://nvd.nist.gov/vuln/detail/CVE-2026-133300</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-132575 - Microsoft Microsoft Exchange Server Subscription Edition CU1 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-132575</link>
+<guid isPermaLink="false">CVE-2026-132575#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-132575">https://www.cve.org/CVERecord?id=CVE-2026-132575</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132575">https://nvd.nist.gov/vuln/detail/CVE-2026-132575</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-132573 - Microsoft Microsoft Exchange Server Subscription Edition CU1 [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-132573</link>
+<guid isPermaLink="false">CVE-2026-132573#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N/E:U/RL:O/RC:C</code></p><p>Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-132573">https://www.cve.org/CVERecord?id=CVE-2026-132573</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132573">https://nvd.nist.gov/vuln/detail/CVE-2026-132573</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-131664 - Microsoft Microsoft Exchange Online [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-131664</link>
+<guid isPermaLink="false">CVE-2026-131664#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-131664">https://www.cve.org/CVERecord?id=CVE-2026-131664</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-131664">https://nvd.nist.gov/vuln/detail/CVE-2026-131664</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-130196 - Microsoft Microsoft SharePoint Server Subscription Edition [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-130196</link>
+<guid isPermaLink="false">CVE-2026-130196#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-130196">https://www.cve.org/CVERecord?id=CVE-2026-130196</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-130196">https://nvd.nist.gov/vuln/detail/CVE-2026-130196</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-130098 - Microsoft Microsoft 365 Apps for Enterprise [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-130098</link>
+<guid isPermaLink="false">CVE-2026-130098#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-130098">https://www.cve.org/CVERecord?id=CVE-2026-130098</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-130098">https://nvd.nist.gov/vuln/detail/CVE-2026-130098</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-130095 - Microsoft Microsoft 365 Apps for Enterprise [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-130095</link>
+<guid isPermaLink="false">CVE-2026-130095#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-130095">https://www.cve.org/CVERecord?id=CVE-2026-130095</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-130095">https://nvd.nist.gov/vuln/detail/CVE-2026-130095</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128529 [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128529</link>
+<guid isPermaLink="false">CVE-2026-128529#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>ShareOwnerGuard in Pingvin Share through 1.13.0 (backend/src/share/guard/shareOwner.guard.ts) returns owner-level authorization for any share whose creatorId is null. A remote attacker — without authentication for most of the sub-chains — can read owner-only share metadata and the full file list while bypassing the share password, un-complete a share to lock out its recipients, and delete a victim's files.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128529">https://www.cve.org/CVERecord?id=CVE-2026-128529</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128529">https://nvd.nist.gov/vuln/detail/CVE-2026-128529</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128173 - Microsoft Microsoft Exchange Online [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128173</link>
+<guid isPermaLink="false">CVE-2026-128173#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128173">https://www.cve.org/CVERecord?id=CVE-2026-128173</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128173">https://nvd.nist.gov/vuln/detail/CVE-2026-128173</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-125570 - Microsoft Windows 10 Version 1809 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-125570</link>
+<guid isPermaLink="false">CVE-2026-125570#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Stack-based buffer overflow in OpenSSH for Windows allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-125570">https://www.cve.org/CVERecord?id=CVE-2026-125570</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125570">https://nvd.nist.gov/vuln/detail/CVE-2026-125570</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-125148 - Microsoft Microsoft Purview [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-125148</link>
+<guid isPermaLink="false">CVE-2026-125148#cvss+poc</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Fland0ru/CVE-2026-125148-Exploit">https://github.com/Fland0ru/CVE-2026-125148-Exploit</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-125148">https://www.cve.org/CVERecord?id=CVE-2026-125148</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125148">https://nvd.nist.gov/vuln/detail/CVE-2026-125148</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-125148.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-125148.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-122851 - Microsoft Windows Server 2016 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-122851</link>
+<guid isPermaLink="false">CVE-2026-122851#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Heap-based buffer overflow in Windows DNS allows an unauthorized attacker to elevate privileges over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-122851">https://www.cve.org/CVERecord?id=CVE-2026-122851</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-122851">https://nvd.nist.gov/vuln/detail/CVE-2026-122851</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-122186 - Microsoft Microsoft Dataverse [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-122186</link>
+<guid isPermaLink="false">CVE-2026-122186#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:L/A:N/E:P/RL:O/RC:C</code></p><p>Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-122186">https://www.cve.org/CVERecord?id=CVE-2026-122186</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-122186">https://nvd.nist.gov/vuln/detail/CVE-2026-122186</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-118743 - Microsoft Microsoft Copilot [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-118743</link>
+<guid isPermaLink="false">CVE-2026-118743#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N/E:U/RL:O/RC:C</code></p><p>Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-118743">https://www.cve.org/CVERecord?id=CVE-2026-118743</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-118743">https://nvd.nist.gov/vuln/detail/CVE-2026-118743</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-118158 - Microsoft Microsoft Exchange Server Subscription Edition CU1 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-118158</link>
+<guid isPermaLink="false">CVE-2026-118158#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-118158">https://www.cve.org/CVERecord?id=CVE-2026-118158</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-118158">https://nvd.nist.gov/vuln/detail/CVE-2026-118158</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-160938 - xwiki oidc [CVSS 9.3]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-160938</link>
@@ -500,332 +820,6 @@
 <pubDate>Sun, 27 Dec 2026 20:27:48 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/zapstiko/CVE-2026-160577">https://github.com/zapstiko/CVE-2026-160577</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160577">https://www.cve.org/CVERecord?id=CVE-2026-160577</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160577">https://nvd.nist.gov/vuln/detail/CVE-2026-160577</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160577.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160577.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160569 - espnet espnet [CVSS 8.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160569</link>
-<guid isPermaLink="false">CVE-2026-160569#poc</guid>
-<pubDate>Sun, 27 Dec 2026 20:27:48 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H</code></p><p>ESPnet before 202609.post2 contains an unsafe deserialization vulnerability in ParallelWaveGANPretrainedVocoder, which parses vocoder config.yml with yaml.load() and the full yaml.Loader. Attackers can supply a crafted ParallelWaveGAN vocoder bundle containing Python object tags to execute code when victims load it through Text2Speech.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-160569">https://github.com/superslop/CVE-2026-160569</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160569">https://www.cve.org/CVERecord?id=CVE-2026-160569</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160569">https://nvd.nist.gov/vuln/detail/CVE-2026-160569</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160569.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160569.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-160567 - Pajand opencoop [CVSS 9.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160567</link>
-<guid isPermaLink="false">CVE-2026-160567#cvss+poc</guid>
-<pubDate>Sun, 27 Dec 2026 20:27:48 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerability in host mode that allows remote attackers to dispatch MCP tool calls on /mcp, /sse and /messages without authenticating. Attackers reaching the 0.0.0.0 listener or public tunnel can call read_file and write_file to read and overwrite workspace files, and abuse /ui/api to read configuration and generate team invites.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-160567">https://github.com/googlesky/CVE-2026-160567</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160567">https://www.cve.org/CVERecord?id=CVE-2026-160567</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160567">https://nvd.nist.gov/vuln/detail/CVE-2026-160567</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160567.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160567.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160309 - Easypanel [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160309</link>
-<guid isPermaLink="false">CVE-2026-160309#cvss</guid>
-<pubDate>Sun, 27 Dec 2026 20:27:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A vulnerability was found in Easypanel up to 2.32.0. This issue affects some unknown processing of the file /ws/serviceLogs of the component serviceLogs WebSocket Endpoint. Performing a manipulation of the argument composeInternalService results in os command injection. It is possible to initiate the attack remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160309">https://www.cve.org/CVERecord?id=CVE-2026-160309</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160309">https://nvd.nist.gov/vuln/detail/CVE-2026-160309</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160308 - Easypanel [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160308</link>
-<guid isPermaLink="false">CVE-2026-160308#cvss</guid>
-<pubDate>Sun, 27 Dec 2026 20:27:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A vulnerability has been found in Easypanel up to 2.32.0. This vulnerability affects the function projects.getDockerContainers of the component tRPC Endpoint. Such manipulation leads to missing authorization. The attack may be performed from remote. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160308">https://www.cve.org/CVERecord?id=CVE-2026-160308</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160308">https://nvd.nist.gov/vuln/detail/CVE-2026-160308</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160307 - Easypanel [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160307</link>
-<guid isPermaLink="false">CVE-2026-160307#cvss</guid>
-<pubDate>Sun, 27 Dec 2026 20:27:48 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C</code></p><p>A flaw has been found in Easypanel up to 2.30.0. This affects an unknown part of the file /ws/containerShell of the component Container Shell. This manipulation causes missing authorization. The attack is possible to be carried out remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160307">https://www.cve.org/CVERecord?id=CVE-2026-160307</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160307">https://nvd.nist.gov/vuln/detail/CVE-2026-160307</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-145683 - PgBouncer [CVSS 9.9 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-145683</link>
-<guid isPermaLink="false">CVE-2026-145683#cvss+poc</guid>
-<pubDate>Sun, 27 Dec 2026 20:27:48 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>In transaction and statement pooling mode, PgBouncer before 1.26.2 can release a server connection back to the pool while its client is still forwarding a packet to it. The rest of that packet is then sent to whichever server connection next reuses the same slot, including one in another pool authenticated as a different user. An authenticated client can use this to execute SQL as another user, in another database.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Dannners/CVE-2026-145683_POC">https://github.com/Dannners/CVE-2026-145683_POC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-145683">https://www.cve.org/CVERecord?id=CVE-2026-145683</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145683">https://nvd.nist.gov/vuln/detail/CVE-2026-145683</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145683.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145683.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160242 - GoYourLife GOLiFE CARE X [CVSS 9.6]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160242</link>
-<guid isPermaLink="false">CVE-2026-160242#cvss</guid>
-<pubDate>Sun, 27 Dec 2026 17:58:16 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected is an unknown function of the component BLE Firmware Command Handler. Such manipulation leads to out-of-bounds write. The attack needs to be initiated within the local network. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer supported by the maintainer.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160242">https://www.cve.org/CVERecord?id=CVE-2026-160242</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160242">https://nvd.nist.gov/vuln/detail/CVE-2026-160242</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160196 - OrchestratorInc agent-orchestrator [CVSS 9.6]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160196</link>
-<guid isPermaLink="false">CVE-2026-160196#cvss</guid>
-<pubDate>Sun, 27 Dec 2026 17:07:17 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C</code></p><p>A vulnerability was found in OrchestratorInc agent-orchestrator up to 0.14.5. This impacts the function terminalMuxHandler of the file backend/internal/httpd/terminal_mux.go of the component Terminal Mux WebSocket. Performing a manipulation results in missing authorization. The attack is possible to be carried out remotely. The exploit has been made public and could be used. Upgrading to version 0.14.6 will fix this issue. The patch is named b087ce794d2eb21d4868cb07a9e57feb24887454. Upgrading the affected component is advised.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160196">https://www.cve.org/CVERecord?id=CVE-2026-160196</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160196">https://nvd.nist.gov/vuln/detail/CVE-2026-160196</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160185 - HestiaCP [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160185</link>
-<guid isPermaLink="false">CVE-2026-160185#cvss</guid>
-<pubDate>Sun, 27 Dec 2026 14:59:54 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C</code></p><p>A vulnerability was determined in HestiaCP up to 1.10.5. Affected by this issue is some unknown functionality of the file /bin/v-change-web-domain-ftp-path. This manipulation of the argument ftp_path causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 1.10.6 can resolve this issue. Patch name: cd8970d37cf1d12584071ee057a186f68e42ee5f. It is recommended to upgrade the affected component.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160185">https://www.cve.org/CVERecord?id=CVE-2026-160185</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160185">https://nvd.nist.gov/vuln/detail/CVE-2026-160185</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160579 - NASA CryptoLib [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160579</link>
-<guid isPermaLink="false">CVE-2026-160579#cvss</guid>
-<pubDate>Sun, 27 Dec 2026 14:07:44 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>NASA CryptoLib through 1.5.2 contains a key/nonce reuse vulnerability in Crypto_increment() that silently resets an overflowing Security Association IV counter to zero and returns success. Attackers observing TC, TM or AOS links using short IV fields can exploit AES-GCM nonce reuse after about 2^32 frames to recover plaintext relationships and forge authenticated frames.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160579">https://www.cve.org/CVERecord?id=CVE-2026-160579</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160579">https://nvd.nist.gov/vuln/detail/CVE-2026-160579</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160556 - sosedoff omxremote [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160556</link>
-<guid isPermaLink="false">CVE-2026-160556#cvss</guid>
-<pubDate>Sun, 27 Dec 2026 14:07:44 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>omxremote through 0.2.0 contains a path traversal vulnerability in httpRemoveFile() that allows unauthenticated attackers to delete files outside the media directory by injecting ../ sequences. Attackers can send a POST request to /remove with a crafted file parameter passed to os.RemoveAll() to recursively delete files and directories writable by the process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160556">https://www.cve.org/CVERecord?id=CVE-2026-160556</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160556">https://nvd.nist.gov/vuln/detail/CVE-2026-160556</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160555 - Ccapton brook-web [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160555</link>
-<guid isPermaLink="false">CVE-2026-160555#cvss</guid>
-<pubDate>Sun, 27 Dec 2026 14:07:44 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>brook-web through 1.1 contains an OS command injection vulnerability in the AddPort resource that allows unauthenticated attackers to execute commands via /api/addport. Attackers can inject shell metacharacters into the username or password parameter, which start_service() concatenates into os.system() calls, executing commands as the brook-web process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160555">https://www.cve.org/CVERecord?id=CVE-2026-160555</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160555">https://nvd.nist.gov/vuln/detail/CVE-2026-160555</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160551 - shuyudao sadfile [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160551</link>
-<guid isPermaLink="false">CVE-2026-160551#cvss</guid>
-<pubDate>Sun, 27 Dec 2026 14:07:44 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>SadFile through 2.0 contains an execution after redirect vulnerability in islogin() in function/function.php that allows unauthenticated attackers to bypass authentication because execution continues after redirecting. Attackers can send requests to function/api.php and function/postshare.php to read storage access and secret keys via getPolicyInfo, change the administrator password, rename files, delete storage policies, and create shares.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160551">https://www.cve.org/CVERecord?id=CVE-2026-160551</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160551">https://nvd.nist.gov/vuln/detail/CVE-2026-160551</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160180 - Linksys E5600 [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160180</link>
-<guid isPermaLink="false">CVE-2026-160180#cvss</guid>
-<pubDate>Sun, 27 Dec 2026 14:07:44 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an unknown function of the component mod_session. Such manipulation leads to improper authentication. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160180">https://www.cve.org/CVERecord?id=CVE-2026-160180</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160180">https://nvd.nist.gov/vuln/detail/CVE-2026-160180</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160176 - D-Link DCS-6501LH [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160176</link>
-<guid isPermaLink="false">CVE-2026-160176#cvss</guid>
-<pubDate>Sun, 27 Dec 2026 13:23:06 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function mydlink_set_hostname of the component aoni_ipc. Performing a manipulation results in os command injection. It is possible to initiate the attack remotely. The exploit has been made public and could be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160176">https://www.cve.org/CVERecord?id=CVE-2026-160176</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160176">https://nvd.nist.gov/vuln/detail/CVE-2026-160176</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-160417 - robrichards xmlseclibs [CVSS 9.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160417</link>
-<guid isPermaLink="false">CVE-2026-160417#cvss+poc</guid>
-<pubDate>Sun, 27 Dec 2026 08:38:01 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 contains an improper signature verification vulnerability in XMLSecurityKey::verifySignature() that accepts empty or unset HMAC-SHA1 keys. Unauthenticated attackers can compute a valid HMAC with the publicly known empty key to have forged XML, such as authentication assertions, accepted as signed.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-160417">https://github.com/googlesky/CVE-2026-160417</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160417">https://www.cve.org/CVERecord?id=CVE-2026-160417</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160417">https://nvd.nist.gov/vuln/detail/CVE-2026-160417</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160417.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160417.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-160415 - volumio Volumio [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160415</link>
-<guid isPermaLink="false">CVE-2026-160415#cvss+poc</guid>
-<pubDate>Sun, 27 Dec 2026 08:38:01 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMethod event handler. Attackers reaching port 3000 can inject shell commands into methods like setTimezone() or setHostname(), executing them via execSync as the volumio user or as root.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-160415">https://github.com/googlesky/CVE-2026-160415</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160415">https://www.cve.org/CVERecord?id=CVE-2026-160415</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160415">https://nvd.nist.gov/vuln/detail/CVE-2026-160415</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160415.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160415.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-159194 - Forgejo Forgejo [CVSS 9.9 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159194</link>
-<guid isPermaLink="false">CVE-2026-159194#cvss+poc</guid>
-<pubDate>Sun, 27 Dec 2026 08:38:01 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L</code></p><p>Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an attacker-supplied workflow with a pull_request_target event (with access to repository secrets) because a pull request can be created with an unintended Git reference as a base branch, as exploited in the wild in December 2026.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/foxcornlab/forgejo-scanner">https://github.com/foxcornlab/forgejo-scanner</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159194">https://www.cve.org/CVERecord?id=CVE-2026-159194</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159194">https://nvd.nist.gov/vuln/detail/CVE-2026-159194</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159194.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159194.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-140281 - bilibili GPT-SoVITS [CVSS 9.2 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-140281</link>
-<guid isPermaLink="false">CVE-2026-140281#cvss+poc</guid>
-<pubDate>Sun, 27 Dec 2026 08:38:01 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>GPT-SoVITS through 20250606v2pro contains an unsafe deserialization vulnerability in the api.py /set_model endpoint that allows unauthenticated attackers to load arbitrary model checkpoints. Attackers can set gpt_model_path or sovits_model_path to a crafted pickle file readable by the server, triggering torch.load with weights_only=False to execute code as the server process user.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/BlueRoseMike/CVE2">https://github.com/BlueRoseMike/CVE2</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-140281">https://www.cve.org/CVERecord?id=CVE-2026-140281</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140281">https://nvd.nist.gov/vuln/detail/CVE-2026-140281</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-140281.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-140281.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-115547 - Okta Okta Access Gateway [CVSS 9.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-115547</link>
-<guid isPermaLink="false">CVE-2026-115547#cvss+poc</guid>
-<pubDate>Sun, 27 Dec 2026 08:38:01 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H</code></p><p>An input validation issue in the Okta Access Gateway (OAG) Admin Console allows the processing of specially formatted configuration values. An authenticated administrator can leverage this to execute system commands within the context of the OAG service account.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone">https://github.com/CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-115547">https://www.cve.org/CVERecord?id=CVE-2026-115547</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115547">https://nvd.nist.gov/vuln/detail/CVE-2026-115547</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-115547.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-115547.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-132566 - Microsoft Windows 10 Version 1607 [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-132566</link>
-<guid isPermaLink="false">CVE-2026-132566#cvss+poc</guid>
-<pubDate>Sun, 27 Dec 2026 02:42:09 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code over a network.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Dannners/CVE-2026-132566_POC">https://github.com/Dannners/CVE-2026-132566_POC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-132566">https://www.cve.org/CVERecord?id=CVE-2026-132566</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132566">https://nvd.nist.gov/vuln/detail/CVE-2026-132566</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-132566.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-132566.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-124237 - Microsoft Microsoft SQL Server 2022 (GDR) [CVSS 8.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-124237</link>
-<guid isPermaLink="false">CVE-2026-124237#poc</guid>
-<pubDate>Sun, 27 Dec 2026 02:42:09 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Out-of-bounds write in SQL Server allows an authorized attacker to elevate privileges over a network.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Dannners/CVE-2026-124237_POC">https://github.com/Dannners/CVE-2026-124237_POC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-124237">https://www.cve.org/CVERecord?id=CVE-2026-124237</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-124237">https://nvd.nist.gov/vuln/detail/CVE-2026-124237</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-124237.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-124237.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-160212 - mysql-net MySqlConnector [CVSS 9.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160212</link>
-<guid isPermaLink="false">CVE-2026-160212#cvss+poc</guid>
-<pubDate>Sat, 26 Dec 2026 20:27:33 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>MySqlConnector 2.4.0 before 3.1.0 contains an improper certificate validation vulnerability in ServerSession that accepts any TLS certificate before authentication with SslMode=VerifyCA or VerifyFull. Network-positioned attackers can present any certificate, relay the server scramble and replay the client response to obtain authenticated database sessions as the application's account.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-160212">https://github.com/superslop/CVE-2026-160212</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160212">https://www.cve.org/CVERecord?id=CVE-2026-160212</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160212">https://nvd.nist.gov/vuln/detail/CVE-2026-160212</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160212.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160212.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160203 - The Indie Stone Project Zomboid [CVSS 8.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160203</link>
-<guid isPermaLink="false">CVE-2026-160203#poc</guid>
-<pubDate>Sat, 26 Dec 2026 20:27:33 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H</code></p><p>The Indie Stone Project Zomboid before Build 42.23 contains a path traversal vulnerability in ServerSettings.saveSpawnPointsFile that allows malicious Lua mods to write files outside the server settings folder. Attackers can supply a ../ relative path and newline-injected profession names to write attacker-controlled lines into the Windows Startup folder, achieving code execution outside the Lua sandbox.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/drbloop2000/Project-Zomboid-RCE">https://github.com/drbloop2000/Project-Zomboid-RCE</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160203">https://www.cve.org/CVERecord?id=CVE-2026-160203</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160203">https://nvd.nist.gov/vuln/detail/CVE-2026-160203</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160203.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160203.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-15459 - wpmudev WPMU DEV Dashboard [CVSS 8.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-15459</link>
-<guid isPermaLink="false">CVE-2026-15459#poc</guid>
-<pubDate>Sat, 26 Dec 2026 20:27:33 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.1 HIGH<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The WPMU DEV Dashboard plugin for WordPress is vulnerable to Authentication Bypass in all versions up to, and including, 5.0.0. On sites not yet connected to the WPMU DEV Hub — the default state after installation — the site API key that keys the WDP-AUTH request signature is empty, making the signature verified by validate_hash() trivially forgeable; version 5.0.0 additionally removed the replay check in validate_nonce(), and the remote handler is bound to the public init hook with no capability check. This makes it possible for unauthenticated attackers to invoke privileged Hub actions — including installing and activating a plugin from an attacker-supplied URL (resulting in remote code execution), deleting plugins and themes, upgrading WordPress core, or logging in as an administrator via SSO. Sites connected to a WPMU DEV account, which have a non-empty 64-character API key, are not affected.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/SomratChandraRoy/CVE-2026-15459-shell-zip">https://github.com/SomratChandraRoy/CVE-2026-15459-shell-zip</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-15459">https://www.cve.org/CVERecord?id=CVE-2026-15459</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-15459">https://nvd.nist.gov/vuln/detail/CVE-2026-15459</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-15459.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-15459.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-127584 - Oracle Corporation Oracle VM VirtualBox [CVSS 5.5 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-127584</link>
-<guid isPermaLink="false">CVE-2026-127584#poc</guid>
-<pubDate>Sat, 26 Dec 2026 20:27:33 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 5.5 MEDIUM<br/><code>CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H</code></p><p>Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core). The supported version that is affected is 7.2.22. Easily exploitable vulnerability allows unauthenticated attacker with logon to the infrastructure where Oracle VM VirtualBox executes to compromise Oracle VM VirtualBox. Successful attacks require human interaction from a person other than the attacker. Successful attacks of this vulnerability can result in unauthorized ability to cause a hang or frequently repeatable crash (complete DOS) of Oracle VM VirtualBox. CVSS 3.1 Base Score 5.5 (Availability impacts). CVSS Vector: (CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H).</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/gatekeeperrr/CVE-2026-127584">https://github.com/gatekeeperrr/CVE-2026-127584</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-127584">https://www.cve.org/CVERecord?id=CVE-2026-127584</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-127584">https://nvd.nist.gov/vuln/detail/CVE-2026-127584</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-127584.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-127584.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-0124 - Google Android [CVSS 10.0 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-0124</link>
-<guid isPermaLink="false">CVE-2026-0124#cvss+poc</guid>
-<pubDate>Sat, 26 Dec 2026 20:27:33 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>There is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/z905888415-beep/pixel8pro-arb-unbrick-guide">https://github.com/z905888415-beep/pixel8pro-arb-unbrick-guide</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-0124">https://www.cve.org/CVERecord?id=CVE-2026-0124</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-0124">https://nvd.nist.gov/vuln/detail/CVE-2026-0124</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-0124.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-0124.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2022-32845 - Apple macOS [CVSS 10.0 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2022-32845</link>
-<guid isPermaLink="false">CVE-2022-32845#cvss+poc</guid>
-<pubDate>Sat, 26 Dec 2026 20:27:33 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CISA-ADP); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>This issue was addressed with improved checks. This issue is fixed in watchOS 8.7, iOS 15.6 and iPadOS 15.6, macOS Monterey 12.5. An app may be able to break out of its sandbox.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ghh-jb/anedPathTraversalFix">https://github.com/ghh-jb/anedPathTraversalFix</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2022-32845">https://www.cve.org/CVERecord?id=CVE-2022-32845</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2022-32845">https://nvd.nist.gov/vuln/detail/CVE-2022-32845</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2022/CVE-2022-32845.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2022/CVE-2022-32845.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2022-0594 - Professional Social Sharing Buttons, Icons &amp; Related Posts – Shareaholic [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2022-0594</link>
-<guid isPermaLink="false">CVE-2022-0594#poc</guid>
-<pubDate>Sat, 26 Dec 2026 20:27:33 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>The Professional Social Sharing Buttons, Icons &amp; Related Posts WordPress plugin before 9.7.6 does not have proper authorisation check in one of the AJAX action, available to unauthenticated (in v &lt; 9.7.5) and author+ (in v9.7.5) users, allowing them to call it and retrieve various information such as the list of active plugins, various version like PHP, cURL, WP etc.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/noctasecurity/NL-2026-002">https://github.com/noctasecurity/NL-2026-002</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2022-0594">https://www.cve.org/CVERecord?id=CVE-2022-0594</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2022-0594">https://nvd.nist.gov/vuln/detail/CVE-2022-0594</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2022/CVE-2022-0594.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2022/CVE-2022-0594.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156692 - stackideas.com EasyDiscuss extension for Joomla [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156692</link>
-<guid isPermaLink="false">CVE-2026-156692#cvss</guid>
-<pubDate>Sat, 26 Dec 2026 17:27:12 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Joomla Extension - stackideas.com - Unauthenticated SQL injection in comment loading in EasyDiscuss extension 1.0.0-5.0.20 - The list of excluded comment ids of the comment loading request was inserted into the database query without sanitization. Unauthenticated users can execute arbitrary SQL statements. The issue is fixed in version 5.0.21.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156692">https://www.cve.org/CVERecord?id=CVE-2026-156692</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156692">https://nvd.nist.gov/vuln/detail/CVE-2026-156692</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-149967 - fosrl pangolin [CVSS 9.6]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-149967</link>
-<guid isPermaLink="false">CVE-2026-149967#cvss</guid>
-<pubDate>Sat, 26 Dec 2026 15:59:18 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N</code></p><p>Pangolin before 1.27.0 contains an incorrect authorization vulnerability in createTarget() and updateTarget() that fails to verify the supplied site belongs to the resource's organization. Attackers holding an API key with target creation rights can bind a resource to another organization's site via PUT /v1/resource/:resourceId/target, routing traffic through its tunnel to reach private hosts.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149967">https://www.cve.org/CVERecord?id=CVE-2026-149967</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149967">https://nvd.nist.gov/vuln/detail/CVE-2026-149967</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-149959 - kite-org Kite [CVSS 9.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-149959</link>
-<guid isPermaLink="false">CVE-2026-149959#cvss</guid>
-<pubDate>Sat, 26 Dec 2026 15:59:18 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Kite before 0.19.0 contains a cross-site WebSocket hijacking vulnerability because the shared upgrader in pkg/wsutil/wsutil.go accepts every request origin. Attackers controlling a same-site page can lure signed-in users to open log and terminal WebSockets, reading pod logs and driving pod, node or kubectl shells.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149959">https://www.cve.org/CVERecord?id=CVE-2026-149959</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149959">https://nvd.nist.gov/vuln/detail/CVE-2026-149959</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160235 - ycode ycode [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160235</link>
-<guid isPermaLink="false">CVE-2026-160235#cvss</guid>
-<pubDate>Sat, 26 Dec 2026 14:27:43 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth() in proxy.ts that fails open when getSupabaseEnvConfig() returns null. Unauthenticated attackers can call protected /ycode/api/* routes on direct-connection configured instances to mint API keys, publish content, upload files, and take over the site builder.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160235">https://www.cve.org/CVERecord?id=CVE-2026-160235</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160235">https://nvd.nist.gov/vuln/detail/CVE-2026-160235</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160227 - PGYER codefever [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160227</link>
-<guid isPermaLink="false">CVE-2026-160227#cvss</guid>
-<pubDate>Sat, 26 Dec 2026 14:27:43 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>PGYER CodeFever before commit 21078db contains an improper restriction of excessive authentication attempts vulnerability in the resetPassword() action of application/controllers/user.php. Unauthenticated attackers knowing an account email can brute-force weak TOTP reset codes, which are multiples of 4 across 21 time steps, to reset passwords and take over accounts.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160227">https://www.cve.org/CVERecord?id=CVE-2026-160227</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160227">https://nvd.nist.gov/vuln/detail/CVE-2026-160227</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160222 - daq-tools kotori [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160222</link>
-<guid isPermaLink="false">CVE-2026-160222#cvss</guid>
-<pubDate>Sat, 26 Dec 2026 14:27:43 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Kotori through 0.29.1 contains an eval injection vulnerability in get_timedelta() that allows unauthenticated attackers to execute Python by supplying non-date from or to query parameters. Attackers can send crafted values to the HTTP export data endpoint, or the PNG plot theme parameter, to run arbitrary Python as the Kotori service user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160222">https://www.cve.org/CVERecord?id=CVE-2026-160222</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160222">https://nvd.nist.gov/vuln/detail/CVE-2026-160222</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-160093 - OpenSignLabs OpenSign [CVSS 9.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160093</link>
-<guid isPermaLink="false">CVE-2026-160093#cvss+poc</guid>
-<pubDate>Sat, 26 Dec 2026 14:27:43 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class defaultdata_Otp that allows unauthenticated attackers to forge email login codes for any account. Attackers holding the public Parse application ID can write a chosen code via the Parse REST API, then call AuthLoginAsMail to obtain the victim's session token.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-160093">https://github.com/superslop/CVE-2026-160093</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160093">https://www.cve.org/CVERecord?id=CVE-2026-160093</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160093">https://nvd.nist.gov/vuln/detail/CVE-2026-160093</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160093.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160093.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160089 - team-charls CharLS [CVSS 8.7 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160089</link>
-<guid isPermaLink="false">CVE-2026-160089#poc</guid>
-<pubDate>Sat, 26 Dec 2026 14:27:43 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.7 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N</code></p><p>CharLS 1.0 before 2.4.6 contains a heap buffer over-read in jls_codec_factory::create_codec() that selects a single-component codec for sample-interleaved scans with non-default RESET values. Remote attackers can supply crafted JPEG-LS files to read past heap line buffers on every row, leaking heap memory as pixel data while decoding reports success.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/D7EAD/CVE-2026-160089">https://github.com/D7EAD/CVE-2026-160089</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160089">https://www.cve.org/CVERecord?id=CVE-2026-160089</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160089">https://nvd.nist.gov/vuln/detail/CVE-2026-160089</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160089.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160089.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-160088 - teableio teable [CVSS 9.2 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160088</link>
-<guid isPermaLink="false">CVE-2026-160088#cvss+poc</guid>
-<pubDate>Sat, 26 Dec 2026 14:27:43 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Teable before 2026-11-26T23-38-15Z.4093 contains an improper authentication vulnerability in AppleStrategy.readProfile() that trusts the unsigned user email field in the Apple callback. Unauthenticated attackers can omit the email scope and submit a victim's email to POST /api/auth/apple/callback, taking over any account including the admin.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-160088">https://github.com/superslop/CVE-2026-160088</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160088">https://www.cve.org/CVERecord?id=CVE-2026-160088</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160088">https://nvd.nist.gov/vuln/detail/CVE-2026-160088</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160088.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160088.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-160086 - goauthentik authentik [CVSS 9.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160086</link>
-<guid isPermaLink="false">CVE-2026-160086#cvss+poc</guid>
-<pubDate>Sat, 26 Dec 2026 14:27:43 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in the proxy outpost's nginx forward-auth handler that lets requests skip session checks. Unauthenticated attackers can send crafted paths beginning with /outpost.goauthentik.io containing encoded traversal sequences, which nginx resolves to protected upstream resources, gaining anonymous read and write access to protected applications.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-160086">https://github.com/superslop/CVE-2026-160086</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160086">https://www.cve.org/CVERecord?id=CVE-2026-160086</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160086">https://nvd.nist.gov/vuln/detail/CVE-2026-160086</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160086.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160086.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
