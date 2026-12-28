@@ -6,8 +6,48 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 28 Dec 2026 17:41:09 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 18:35:46 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-161180 - marcpope borgbackupserver [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161180</link>
+<guid isPermaLink="false">CVE-2026-161180#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 18:35:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Borg Backup Server is a GUI manager for multiple Borg endpoints. Prior to 2.94.1, an authenticated non-admin user with access to an agent and the agent-scoped manage_plans permission can execute operating-system commands on the associated client machine by placing Borg's --content-from-command option in a backup plan's advanced_options field, or as a line in the newline-separated directories field, and placing a command plus its arguments in the directories field. The server stores both fields without a security allowlist, BorgCommandBuilder appends them to the Borg argument list without an end-of-options delimiter, and the agent executes Borg without validating the arguments. The default Linux systemd unit runs the agent as root. This issue is fixed in version 2.94.1.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161180">https://www.cve.org/CVERecord?id=CVE-2026-161180</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161180">https://nvd.nist.gov/vuln/detail/CVE-2026-161180</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-161178 - arkeep-io arkeep [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161178</link>
+<guid isPermaLink="false">CVE-2026-161178#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 18:35:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Arkeep is a self-hosted backup management tool for multiple servers built on Restic and Rclone. Prior to 0.6.0, an authenticated user with the non-admin user role can execute arbitrary shell commands on any agent host by placing a restic command-line flag in a backup policy's sources list. The agent passed source paths to restic in buildBackupArgs in agent/internal/restic/wrapper.go without an end-of-options delimiter, so an entry such as --password-command was parsed by restic as a flag and its value was run through a shell, bypassing the restriction that only admins may configure pre/post-backup hooks. Both the server and every agent must be upgraded. This issue is fixed in version 0.6.0.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161178">https://www.cve.org/CVERecord?id=CVE-2026-161178</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161178">https://nvd.nist.gov/vuln/detail/CVE-2026-161178</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-124824 - IndyPress [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-124824</link>
+<guid isPermaLink="false">CVE-2026-124824#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 18:35:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The IndyPress WordPress plugin through 1.1.0 does not properly validate the type and extension of uploaded files in an AJAX action available to unauthenticated users, allowing them to upload arbitrary files such as PHP and achieve remote code execution on sites running PHP versions below 8.0.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-124824">https://www.cve.org/CVERecord?id=CVE-2026-124824</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-124824">https://nvd.nist.gov/vuln/detail/CVE-2026-124824</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-124821 - Ultimate Addons for Elementor Forms [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-124821</link>
+<guid isPermaLink="false">CVE-2026-124821#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 18:35:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The Ultimate Addons for Elementor Forms WordPress plugin through 1.0.9 does not ensure an activation key is actually stored before accepting an account activation request, allowing unauthenticated users to re-activate any account an administrator has deactivated through the Ultimate Addons for Elementor Forms WordPress plugin through 1.0.9.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-124821">https://www.cve.org/CVERecord?id=CVE-2026-124821</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-124821">https://nvd.nist.gov/vuln/detail/CVE-2026-124821</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-115737 - Bigship REST API [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-115737</link>
+<guid isPermaLink="false">CVE-2026-115737#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 18:35:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>The Bigship REST API WordPress plugin before 1.0.11 does not correctly restrict access to several of its REST API routes, as their shared permission check fails to deny unauthenticated requests, allowing any unauthenticated user to disclose a store administrator's WooCommerce API credentials, change the status of arbitrary orders, and delete WooCommerce API keys.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-115737">https://www.cve.org/CVERecord?id=CVE-2026-115737</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115737">https://nvd.nist.gov/vuln/detail/CVE-2026-115737</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-96240 - Microsoft Microsoft Identity Manager [CVSS 9.9]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-96240</link>
@@ -780,46 +820,6 @@
 <pubDate>Sun, 27 Dec 2026 22:00:07 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X</code></p><p>A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPAdapterInfo daemon. Performing a manipulation results in os command injection. Remote exploitation of the attack is possible. Upgrading to version 2.30.14 is able to address this issue. It is advisable to upgrade the affected component.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160317">https://www.cve.org/CVERecord?id=CVE-2026-160317</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160317">https://nvd.nist.gov/vuln/detail/CVE-2026-160317</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160310 - Easypanel [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160310</link>
-<guid isPermaLink="false">CVE-2026-160310#cvss</guid>
-<pubDate>Sun, 27 Dec 2026 21:04:49 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A vulnerability was determined in Easypanel up to 2.32.0. Impacted is an unknown function of the file /api/upload-code of the component Source Code Upload API Endpoint. Executing a manipulation of the argument serviceName can lead to path traversal. It is possible to launch the attack remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160310">https://www.cve.org/CVERecord?id=CVE-2026-160310</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160310">https://nvd.nist.gov/vuln/detail/CVE-2026-160310</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-64865 - QuantumNous new-api [CVSS 6.0 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-64865</link>
-<guid isPermaLink="false">CVE-2026-64865#poc</guid>
-<pubDate>Sun, 27 Dec 2026 20:27:48 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 6.0 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N</code></p><p>New API is a large language mode (LLM) gateway and artificial intelligence (AI) asset management system. Prior to 1.0.0-rc.16, repeated PUT /api/user/self requests that update language or sidebar_modules can race relay billing because controller/user.go calls User.Update and updateUserCache performs a full RedisHSetObj write to user:.Quota, overwriting concurrent HINCRBY deductions and allowing an authenticated user to keep cached quota artificially high. This issue is fixed in version 1.0.0-rc.16.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/TerryHank/newapi-quota-cve-kit">https://github.com/TerryHank/newapi-quota-cve-kit</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-64865">https://www.cve.org/CVERecord?id=CVE-2026-64865</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-64865">https://nvd.nist.gov/vuln/detail/CVE-2026-64865</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-64865.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-64865.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-35678 - EduplusCampus EduplusCollege [CVSS 5.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-35678</link>
-<guid isPermaLink="false">CVE-2026-35678#poc</guid>
-<pubDate>Sun, 27 Dec 2026 20:27:48 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 5.3 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N</code></p><p>EduplusCampus EduplusCollege through 2026-04-06 allows Insecure Direct Object Reference (IDOR) via the ExamForm/viewSubmitExamForm formid parameter, for reading the email addresses of students and the names of their exam forms (e.g., B.Tech).</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/sharma19d/CVE-2026-35678">https://github.com/sharma19d/CVE-2026-35678</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-35678">https://www.cve.org/CVERecord?id=CVE-2026-35678</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-35678">https://nvd.nist.gov/vuln/detail/CVE-2026-35678</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-35678.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-35678.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160584 - affaan-m ECC [CVSS 7.7 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160584</link>
-<guid isPermaLink="false">CVE-2026-160584#poc</guid>
-<pubDate>Sun, 27 Dec 2026 20:27:48 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 7.7 HIGH<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>ECC (ecc-universal) 1.10.0 before 2.2.2 contains an OS command injection vulnerability in scripts/hooks/mcp-health-check.js that allows attackers to run shell commands via unsanitized MCP server names. Attackers using prompt injection can trigger a failing MCP call whose server name contains shell metacharacters, which reconnectCommand() inserts into ECC_MCP_RECONNECT_COMMAND for spawnSync execution as the user.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-160584">https://github.com/superslop/CVE-2026-160584</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160584">https://www.cve.org/CVERecord?id=CVE-2026-160584</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160584">https://nvd.nist.gov/vuln/detail/CVE-2026-160584</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160584.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160584.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160577 [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160577</link>
-<guid isPermaLink="false">CVE-2026-160577#poc</guid>
-<pubDate>Sun, 27 Dec 2026 20:27:48 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/zapstiko/CVE-2026-160577">https://github.com/zapstiko/CVE-2026-160577</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160577">https://www.cve.org/CVERecord?id=CVE-2026-160577</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160577">https://nvd.nist.gov/vuln/detail/CVE-2026-160577</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160577.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160577.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
