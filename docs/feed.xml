@@ -6,8 +6,112 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 28 Dec 2026 14:52:47 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 15:44:07 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-160897 - authorizerdev authorizer [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160897</link>
+<guid isPermaLink="false">CVE-2026-160897#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 15:44:07 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Authorizer 2.0.0-rc.1 before 2.5.4 contains an MFA bypass vulnerability that lets attackers obtain challenge sessions from ResendOTP by supplying only an e-mail or phone number. Attackers who can read a victim's e-mail or SMS can submit the code to VerifyOTP for full access tokens, bypassing TOTP, passkeys, and lock_mfa.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160897">https://www.cve.org/CVERecord?id=CVE-2026-160897</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160897">https://nvd.nist.gov/vuln/detail/CVE-2026-160897</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160891 - folbricht routedns [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160891</link>
+<guid isPermaLink="false">CVE-2026-160891#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 15:44:07 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>RouteDNS before 1.0.6 contains an improper certificate hostname verification vulnerability in NewDTLSClient() in dtlsclient.go that sets the DTLS ServerName only when a bootstrap address is configured. Man-in-the-middle attackers holding any trusted CA-signed certificate can impersonate DNS-over-DTLS resolvers lacking bootstrap-address to read DNS queries and forge responses.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160891">https://www.cve.org/CVERecord?id=CVE-2026-160891</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160891">https://nvd.nist.gov/vuln/detail/CVE-2026-160891</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160890 - SenseUnit dumbproxy [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160890</link>
+<guid isPermaLink="false">CVE-2026-160890#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 15:44:07 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>dumbproxy before 1.52.5 contains an improper certificate validation vulnerability in TLSFactoryFromURL() that skips server certificate verification when upstream URLs combine utls-fp with sni or peername. Man-in-the-middle attackers can impersonate the upstream proxy because VerifyConnection is not copied into the uTLS configuration, allowing them to read and modify proxied traffic.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160890">https://www.cve.org/CVERecord?id=CVE-2026-160890</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160890">https://nvd.nist.gov/vuln/detail/CVE-2026-160890</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160887 - fosrl pangolin [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160887</link>
+<guid isPermaLink="false">CVE-2026-160887#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 15:44:07 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N</code></p><p>Pangolin 1.0.0-beta.9 before 1.26.0 contains an authentication bypass vulnerability in verifyResourceSession() that caches validated sessions by token alone, skipping resource binding checks on cache hits. Attackers holding a password, PIN, or email-whitelist session for any resource can reuse it within 5 seconds to access another organization's protected resource.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160887">https://www.cve.org/CVERecord?id=CVE-2026-160887</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160887">https://nvd.nist.gov/vuln/detail/CVE-2026-160887</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160873 - BYTEDz PCLink [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160873</link>
+<guid isPermaLink="false">CVE-2026-160873#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 15:44:07 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>PCLink before 5.2.1 contains a missing authentication vulnerability in the /ui/pairing routes that allows unauthenticated attackers to approve their own pairing requests. Attackers who can reach the PCLink port can obtain a valid API key and abuse default macros permission with command-type macro steps to execute shell commands on the host.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160873">https://www.cve.org/CVERecord?id=CVE-2026-160873</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160873">https://nvd.nist.gov/vuln/detail/CVE-2026-160873</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160872 - outdoorbits little-backup-box [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160872</link>
+<guid isPermaLink="false">CVE-2026-160872#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 15:44:07 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Little Backup Box through 1.0.0 contains an OS command injection vulnerability in exec_command() in scripts/cmd.php that allows unauthenticated attackers to run commands via PARAM2. Attackers can inject $() or backtick substitution that survives quoting inside sh -c, executing commands as root through www-data's passwordless sudo.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160872">https://www.cve.org/CVERecord?id=CVE-2026-160872</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160872">https://nvd.nist.gov/vuln/detail/CVE-2026-160872</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160861 - engigu baihu-panel [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160861</link>
+<guid isPermaLink="false">CVE-2026-160861#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 15:44:07 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Baihu Panel 1.1.17 before 1.8.2 contains a missing authentication vulnerability in TravelProxyMiddleware that allows unauthenticated attackers to proxy requests to child nodes with stored admin tokens. Attackers can set the active_interconnect_node_id cookie to a known child node ID to act as administrator, managing and running its scripts and tasks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160861">https://www.cve.org/CVERecord?id=CVE-2026-160861</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160861">https://nvd.nist.gov/vuln/detail/CVE-2026-160861</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160850 - gggeek phpxmlrpc [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160850</link>
+<guid isPermaLink="false">CVE-2026-160850#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 15:44:07 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>phpxmlrpc before 4.11.8 contains a PHP code injection vulnerability in Wrapper::buildWrapMethodSource() that allows malicious XML-RPC servers to inject code via unescaped method signature types. Attackers can return system.methodSignature type strings containing the */ sequence to close generated doc comments, executing PHP in the client when return_source wrapper code is loaded.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160850">https://www.cve.org/CVERecord?id=CVE-2026-160850</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160850">https://nvd.nist.gov/vuln/detail/CVE-2026-160850</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160829 - openwrt luci [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160829</link>
+<guid isPermaLink="false">CVE-2026-160829#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 15:44:07 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>LuCI luci-app-firewall through 25.12.7 contains a stored cross-site scripting vulnerability in rule_src_txt() that places unescaped DHCP host names into a data-tooltip attribute rendered as HTML. Adjacent network attackers can set a malicious DHCP client host name on a device matched by a source MAC rule to run script in administrators' LuCI sessions viewing Traffic Rules or Port Forwards.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160829">https://www.cve.org/CVERecord?id=CVE-2026-160829</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160829">https://nvd.nist.gov/vuln/detail/CVE-2026-160829</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160826 - WonderCMS wondercms [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160826</link>
+<guid isPermaLink="false">CVE-2026-160826#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 15:44:07 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>WonderCMS before 3.7.2 contains an improper restriction of excessive authentication attempts vulnerability in loginAction() in index.php that lacks throttling, delay, or lockout. Unauthenticated remote attackers can brute-force the single admin password at server response speed to gain administrative access when passwords are weak or reused.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160826">https://www.cve.org/CVERecord?id=CVE-2026-160826</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160826">https://nvd.nist.gov/vuln/detail/CVE-2026-160826</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-145722 - Systancia CyberElements Gate [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-145722</link>
+<guid isPermaLink="false">CVE-2026-145722#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 15:44:07 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A</code></p><p>Local file inclusion in the mediation server of Systancia CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A remote attacker could exploit it in order to execute arbitrary commands on the server with "zope" user privileges. When chained with CVE-2026-145723, this leads to arbitrary command execution as root. This vulnerability has been exploited in the wild.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-145722">https://www.cve.org/CVERecord?id=CVE-2026-145722</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145722">https://nvd.nist.gov/vuln/detail/CVE-2026-145722</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-140889 - HCL Software Digital Experience [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-140889</link>
+<guid isPermaLink="false">CVE-2026-140889#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 15:44:07 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:N</code></p><p>In HCL Digital Experience and HCL Digital Experience Compose, Web Content Manager presentation templates are vulnerable to stored cross-site scripting (XSS).</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-140889">https://www.cve.org/CVERecord?id=CVE-2026-140889</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140889">https://nvd.nist.gov/vuln/detail/CVE-2026-140889</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-140888 - HCL Software Digital Experience [CVSS 9.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-140888</link>
+<guid isPermaLink="false">CVE-2026-140888#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 15:44:07 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>Insufficient encryption controls in HCL Digital Experience Compose could enable user impersonation, including of administrators, under specific conditions.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-140888">https://www.cve.org/CVERecord?id=CVE-2026-140888</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-140888">https://nvd.nist.gov/vuln/detail/CVE-2026-140888</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-160819 - xwiki xwiki-platform [CVSS 9.3]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-160819</link>
@@ -723,112 +827,6 @@
 <category>CVSS</category>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>jackc pgx 5.0.0 before 5.14.0 contains an improper certificate host validation vulnerability in configTLS() in pgconn/config.go when sslmode=verify-ca is used without a root certificate. Network attackers holding any publicly trusted certificate can impersonate the PostgreSQL server to capture client passwords and read or alter query traffic.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-160082">https://github.com/superslop/CVE-2026-160082</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160082">https://www.cve.org/CVERecord?id=CVE-2026-160082</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160082">https://nvd.nist.gov/vuln/detail/CVE-2026-160082</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160082.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160082.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-107803 - ProcessMaker processmaker [CVSS 6.5 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-107803</link>
-<guid isPermaLink="false">CVE-2026-107803#poc</guid>
-<pubDate>Sat, 26 Dec 2026 14:27:43 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 6.5 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N</code></p><p>ProcessMaker is an open source workflow management software suite. Prior to 2026.14.3, the `GET /api/1.0/tasks` endpoint in ProcessMaker is vulnerable to SQL injection through the order_by parameter because `ProcessMaker\Traits\TaskControllerIndexMethods::applyColumnOrdering()` concatenates a user-controlled process_requests column name into a DB::raw() SQL subquery without validation or parameter binding. Any authenticated user can use blind, time-based queries to infer and extract data accessible to the ProcessMaker database account. This issue is fixed in version 2026.14.3.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/TurkiTheCreator/CVE-2026-107803">https://github.com/TurkiTheCreator/CVE-2026-107803</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-107803">https://www.cve.org/CVERecord?id=CVE-2026-107803</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107803">https://nvd.nist.gov/vuln/detail/CVE-2026-107803</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-107803.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-107803.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2023-54430 - EventSource eventsource [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2023-54430</link>
-<guid isPermaLink="false">CVE-2023-54430#cvss</guid>
-<pubDate>Sat, 26 Dec 2026 14:27:43 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>eventsource 1.0.0 before 3.0.0 contains an improper certificate validation vulnerability in the EventSource constructor that disables TLS verification when eventSourceInitDict omits rejectUnauthorized. Network-positioned attackers can impersonate the event stream server with any certificate to read credentials in request headers and inject forged events.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2023-54430">https://www.cve.org/CVERecord?id=CVE-2023-54430</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2023-54430">https://nvd.nist.gov/vuln/detail/CVE-2023-54430</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160205 - studio-dots-ai dots.ocr [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160205</link>
-<guid isPermaLink="false">CVE-2026-160205#cvss</guid>
-<pubDate>Sat, 26 Dec 2026 13:39:30 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching the 0.0.0.0-bound Gradio demo can abuse the exposed Path class and object introspection to escape _safe_builtins() and execute code as the demo user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160205">https://www.cve.org/CVERecord?id=CVE-2026-160205</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160205">https://nvd.nist.gov/vuln/detail/CVE-2026-160205</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-144598 - sysadminsmedia Homebox [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-144598</link>
-<guid isPermaLink="false">CVE-2026-144598#cvss</guid>
-<pubDate>Sat, 26 Dec 2026 13:39:30 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Homebox 0.22.0-rc.2 through 0.27.1 contains an authentication bypass vulnerability in UserService.LoginOIDC that allows attackers to take over existing accounts by matching unverified OIDC email addresses. Attackers can self-register at the configured identity provider with a victim's email to log in as that user, including superusers, and rebind the account to their OIDC identity.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-144598">https://www.cve.org/CVERecord?id=CVE-2026-144598</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144598">https://nvd.nist.gov/vuln/detail/CVE-2026-144598</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160191 - PruvaSoft Apinizer API GW [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160191</link>
-<guid isPermaLink="false">CVE-2026-160191#cvss</guid>
-<pubDate>Sat, 26 Dec 2026 11:34:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160191">https://www.cve.org/CVERecord?id=CVE-2026-160191</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160191">https://nvd.nist.gov/vuln/detail/CVE-2026-160191</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160190 - PruvaSoft Apinizer API GW [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160190</link>
-<guid isPermaLink="false">CVE-2026-160190#cvss</guid>
-<pubDate>Sat, 26 Dec 2026 11:34:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L</code></p><p>Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160190">https://www.cve.org/CVERecord?id=CVE-2026-160190</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160190">https://nvd.nist.gov/vuln/detail/CVE-2026-160190</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160189 - PruvaSoft Apinizer API GW [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160189</link>
-<guid isPermaLink="false">CVE-2026-160189#cvss</guid>
-<pubDate>Sat, 26 Dec 2026 11:34:34 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160189">https://www.cve.org/CVERecord?id=CVE-2026-160189</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160189">https://nvd.nist.gov/vuln/detail/CVE-2026-160189</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-92543 - Docker Docker Engine [CVSS 7.6 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-92543</link>
-<guid isPermaLink="false">CVE-2026-92543#poc</guid>
-<pubDate>Sat, 26 Dec 2026 08:37:13 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 7.6 HIGH<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Docker Engine classifies a registry hostname as insecure using an any-match DNS check. loadInsecureRegistries() injects 127.0.0.0/8 and ::1/128 as insecure CIDRs by default. isCIDRMatch resolves all of the hostname's addresses and returns true if a single address is in the insecure CIDR list. Because the transport re-dials the hostname rather than the CIDR-matching address, a DNS answer set of one loopback IP plus a non-loopback attacker IP disables certificate verification and enables HTTP fallback for the registry connection.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/joomo-enterprises/docker-engine-cve-2026-92543">https://github.com/joomo-enterprises/docker-engine-cve-2026-92543</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-92543">https://www.cve.org/CVERecord?id=CVE-2026-92543</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-92543">https://nvd.nist.gov/vuln/detail/CVE-2026-92543</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-92543.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-92543.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-160087 - goauthentik authentik [CVSS 9.4 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160087</link>
-<guid isPermaLink="false">CVE-2026-160087#cvss+poc</guid>
-<pubDate>Sat, 26 Dec 2026 08:37:13 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in OAuth2 federated JWT handling that matches users only by username. Attackers who get a federated OIDC source to issue a JWT with a chosen username can obtain tokens as that existing user and convert the account into a service account.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-160087">https://github.com/googlesky/CVE-2026-160087</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160087">https://www.cve.org/CVERecord?id=CVE-2026-160087</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160087">https://nvd.nist.gov/vuln/detail/CVE-2026-160087</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160087.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160087.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-146294 - Linux Linux [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-146294</link>
-<guid isPermaLink="false">CVE-2026-146294#poc</guid>
-<pubDate>Sat, 26 Dec 2026 08:37:13 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>In the Linux kernel, the following vulnerability has been resolved: perf/core: Fix UAF from remove_on_exec with perf_event_open() perf_event_open() installs the event into the target context and then drops the target's exec_update_lock before linking event-&gt;owner_entry into current-&gt;perf_event_list. This leaves a window in which the target can exec() while the event is live in its context but not yet on the owner's list. If the event has attr.remove_on_exec set, perf_event_remove_on_exec() detaches it in that window through perf_remove_from_owner(), which does list_del_init(&amp;event-&gt;owner_entry) on the not-yet-linked entry and clears event-&gt;owner. perf_event_open() then continues and adds the now ownerless event to current-&gt;perf_event_list: CPU 0: perf_event_open() CPU 1: target task exec() ------------------------ ------------------------- perf_install_in_context(event) event-&gt;owner = current up_read(exec_update_lock) down_write(exec_update_lock) perf_event_remove_on_exec() perf_remove_from_owner(event) list_del_init(&amp;event-&gt;owner_entry) event-&gt;owner = NULL up_write(exec_update_lock) list_add_tail(&amp;event-&gt;owner_entry, &amp;current-&gt;perf_event_list) When the event fd is closed, perf_release() sees event-&gt;owner == NULL, skips unlinking owner_entry and frees the event, leaving a dangling entry on the opener's perf_event_list. The next walk of that list, e.g. perf_event_exit_task() or PR_TASK_PERF_EVENTS_{EN,DIS}ABLE, is a use-after-free. Fix this by linking the event into current-&gt;perf_event_list before releasing exec_update_lock, so exec() cannot observe the event until it is fully published. Lock order is exec_update_lock -&gt; perf_event_mutex, the same as perf_event_exit_task() called from exec, so no new dependency is introduced.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF">https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146294">https://www.cve.org/CVERecord?id=CVE-2026-146294</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146294">https://nvd.nist.gov/vuln/detail/CVE-2026-146294</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146294.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146294.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-128050 - Nextgen Healthcare Mirth Connect [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-128050</link>
-<guid isPermaLink="false">CVE-2026-128050#cvss+poc</guid>
-<pubDate>Sat, 26 Dec 2026 08:37:13 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is installed but remains default admin password is not changed and its API port is left exposed on the network, and the Role Based Access Control extension (Mirth Connect only) is not installed or configured to limit API privileges. A potential attacker could login to that server with the default admin credentials and create channels that execute arbitrary scripts that will run on that local machine.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/foxcornlab/mirth-connect-scanner">https://github.com/foxcornlab/mirth-connect-scanner</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128050">https://www.cve.org/CVERecord?id=CVE-2026-128050</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128050">https://nvd.nist.gov/vuln/detail/CVE-2026-128050</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-128050.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-128050.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2023-54429 - http-party http-proxy [CVSS 8.7 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2023-54429</link>
-<guid isPermaLink="false">CVE-2023-54429#poc</guid>
-<pubDate>Sat, 26 Dec 2026 08:37:13 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.7 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N</code></p><p>http-proxy 0.5.10 through 1.18.1 contains an uncaught exception vulnerability in setupOutgoing() in lib/http-proxy/common.js that copies the Trailer header into non-chunked outgoing requests. Remote unauthenticated attackers can send one HTTP request with a Trailer header to trigger ERR_HTTP_TRAILER_INVALID and crash the proxying Node.js process.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/zebbernCVE/CVE-2023-54429">https://github.com/zebbernCVE/CVE-2023-54429</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2023-54429">https://www.cve.org/CVERecord?id=CVE-2023-54429</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2023-54429">https://nvd.nist.gov/vuln/detail/CVE-2023-54429</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2023/CVE-2023-54429.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2023/CVE-2023-54429.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2022-51037 - node-fetch node-fetch [CVSS 8.7 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2022-51037</link>
-<guid isPermaLink="false">CVE-2022-51037#poc</guid>
-<pubDate>Sat, 26 Dec 2026 08:37:13 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.7 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N</code></p><p>node-fetch 3.0.0 through 3.3.2 and 4.0.0-beta.1 through 4.0.0-beta.4 contains an uncaught exception vulnerability in the fetch() redirect response listener in src/index.js. Attackers controlling a server or redirect target can send a redirect with credentials in the Location URL, or chain redirects, to crash the Node.js process.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/zebbernCVE/CVE-2022-51037">https://github.com/zebbernCVE/CVE-2022-51037</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2022-51037">https://www.cve.org/CVERecord?id=CVE-2022-51037</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2022-51037">https://nvd.nist.gov/vuln/detail/CVE-2022-51037</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2022/CVE-2022-51037.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2022/CVE-2022-51037.json</a></p>]]></description>
 </item>
 </channel>
 </rss>

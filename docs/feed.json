@@ -1,12 +1,539 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-28T14:52:47Z",
+ "generato": "2026-12-28T15:44:07Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-160897",
+   "primo_inserimento": "2026-12-28T15:44:07Z",
+   "storico": [
+    {
+     "data": "2026-12-28T15:44:07Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-28T15:44:07Z",
+   "pubblicata": "2026-12-28T15:34:54.604Z",
+   "descrizione": "Authorizer 2.0.0-rc.1 before 2.5.4 contains an MFA bypass vulnerability that lets attackers obtain challenge sessions from ResendOTP by supplying only an e-mail or phone number. Attackers who can read a victim's e-mail or SMS can submit the code to VerifyOTP for full access tokens, bypassing TOTP, passkeys, and lock_mfa.",
+   "titolo_cna": "Authorizer 2.0.0-rc.1 before 2.5.4 MFA Bypass via resend_otp Challenge Session",
+   "cwe": [
+    "CWE-304"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "authorizerdev",
+   "prodotto": "authorizer",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160897",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160897"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.1 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160897#cvss",
+   "titolo": "CVE-2026-160897 - authorizerdev authorizer [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-160891",
+   "primo_inserimento": "2026-12-28T15:44:07Z",
+   "storico": [
+    {
+     "data": "2026-12-28T15:44:07Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-28T15:44:07Z",
+   "pubblicata": "2026-12-28T15:35:01.598Z",
+   "descrizione": "RouteDNS before 1.0.6 contains an improper certificate hostname verification vulnerability in NewDTLSClient() in dtlsclient.go that sets the DTLS ServerName only when a bootstrap address is configured. Man-in-the-middle attackers holding any trusted CA-signed certificate can impersonate DNS-over-DTLS resolvers lacking bootstrap-address to read DNS queries and forge responses.",
+   "titolo_cna": "RouteDNS before 1.0.6 Improper Hostname Verification in DTLS Client",
+   "cwe": [
+    "CWE-297"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "folbricht",
+   "prodotto": "routedns",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160891",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160891"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.1 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160891#cvss",
+   "titolo": "CVE-2026-160891 - folbricht routedns [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-160890",
+   "primo_inserimento": "2026-12-28T15:44:07Z",
+   "storico": [
+    {
+     "data": "2026-12-28T15:44:07Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-28T15:44:07Z",
+   "pubblicata": "2026-12-28T15:35:02.745Z",
+   "descrizione": "dumbproxy before 1.52.5 contains an improper certificate validation vulnerability in TLSFactoryFromURL() that skips server certificate verification when upstream URLs combine utls-fp with sni or peername. Man-in-the-middle attackers can impersonate the upstream proxy because VerifyConnection is not copied into the uTLS configuration, allowing them to read and modify proxied traffic.",
+   "titolo_cna": "dumbproxy before 1.52.5 Improper Certificate Validation via utls-fp with sni or peername",
+   "cwe": [
+    "CWE-295"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "SenseUnit",
+   "prodotto": "dumbproxy",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160890",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160890"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.1 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160890#cvss",
+   "titolo": "CVE-2026-160890 - SenseUnit dumbproxy [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-160887",
+   "primo_inserimento": "2026-12-28T15:44:07Z",
+   "storico": [
+    {
+     "data": "2026-12-28T15:44:07Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-28T15:44:07Z",
+   "pubblicata": "2026-12-28T15:35:06.064Z",
+   "descrizione": "Pangolin 1.0.0-beta.9 before 1.26.0 contains an authentication bypass vulnerability in verifyResourceSession() that caches validated sessions by token alone, skipping resource binding checks on cache hits. Attackers holding a password, PIN, or email-whitelist session for any resource can reuse it within 5 seconds to access another organization's protected resource.",
+   "titolo_cna": "Pangolin 1.0.0-beta.9 before 1.26.0 Authentication Bypass via verifyResourceSession Cache",
+   "cwe": [
+    "CWE-863"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "fosrl",
+   "prodotto": "pangolin",
+   "cvss": {
+    "punteggio": 9.6,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160887",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160887"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.6 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160887#cvss",
+   "titolo": "CVE-2026-160887 - fosrl pangolin [CVSS 9.6]"
+  },
+  {
+   "cve": "CVE-2026-160873",
+   "primo_inserimento": "2026-12-28T15:44:07Z",
+   "storico": [
+    {
+     "data": "2026-12-28T15:44:07Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-28T15:44:07Z",
+   "pubblicata": "2026-12-28T15:35:21.828Z",
+   "descrizione": "PCLink before 5.2.1 contains a missing authentication vulnerability in the /ui/pairing routes that allows unauthenticated attackers to approve their own pairing requests. Attackers who can reach the PCLink port can obtain a valid API key and abuse default macros permission with command-type macro steps to execute shell commands on the host.",
+   "titolo_cna": "PCLink before 5.2.1 Missing Authentication via /ui/pairing/approve Leading to RCE",
+   "cwe": [
+    "CWE-306"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "BYTEDz",
+   "prodotto": "PCLink",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160873",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160873"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160873#cvss",
+   "titolo": "CVE-2026-160873 - BYTEDz PCLink [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-160872",
+   "primo_inserimento": "2026-12-28T15:44:07Z",
+   "storico": [
+    {
+     "data": "2026-12-28T15:44:07Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-28T15:44:07Z",
+   "pubblicata": "2026-12-28T15:35:22.960Z",
+   "descrizione": "Little Backup Box through 1.0.0 contains an OS command injection vulnerability in exec_command() in scripts/cmd.php that allows unauthenticated attackers to run commands via PARAM2. Attackers can inject $() or backtick substitution that survives quoting inside sh -c, executing commands as root through www-data's passwordless sudo.",
+   "titolo_cna": "Little Backup Box through 1.0.0 OS Command Injection via PARAM2 in cmd.php",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "outdoorbits",
+   "prodotto": "little-backup-box",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160872",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160872"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160872#cvss",
+   "titolo": "CVE-2026-160872 - outdoorbits little-backup-box [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-160861",
+   "primo_inserimento": "2026-12-28T15:44:07Z",
+   "storico": [
+    {
+     "data": "2026-12-28T15:44:07Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-28T15:44:07Z",
+   "pubblicata": "2026-12-28T15:35:35.469Z",
+   "descrizione": "Baihu Panel 1.1.17 before 1.8.2 contains a missing authentication vulnerability in TravelProxyMiddleware that allows unauthenticated attackers to proxy requests to child nodes with stored admin tokens. Attackers can set the active_interconnect_node_id cookie to a known child node ID to act as administrator, managing and running its scripts and tasks.",
+   "titolo_cna": "Baihu Panel 1.1.17 before 1.8.2 Missing Authentication via TravelProxyMiddleware",
+   "cwe": [
+    "CWE-306"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "engigu",
+   "prodotto": "baihu-panel",
+   "cvss": {
+    "punteggio": 9.2,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160861",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160861"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.2 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160861#cvss",
+   "titolo": "CVE-2026-160861 - engigu baihu-panel [CVSS 9.2]"
+  },
+  {
+   "cve": "CVE-2026-160850",
+   "primo_inserimento": "2026-12-28T15:44:07Z",
+   "storico": [
+    {
+     "data": "2026-12-28T15:44:07Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-28T15:44:07Z",
+   "pubblicata": "2026-12-28T15:35:48.397Z",
+   "descrizione": "phpxmlrpc before 4.11.8 contains a PHP code injection vulnerability in Wrapper::buildWrapMethodSource() that allows malicious XML-RPC servers to inject code via unescaped method signature types. Attackers can return system.methodSignature type strings containing the */ sequence to close generated doc comments, executing PHP in the client when return_source wrapper code is loaded.",
+   "titolo_cna": "phpxmlrpc before 4.11.8 PHP Code Injection via Wrapper::buildWrapMethodSource",
+   "cwe": [
+    "CWE-94"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "gggeek",
+   "prodotto": "phpxmlrpc",
+   "cvss": {
+    "punteggio": 9.2,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160850",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160850"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.2 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160850#cvss",
+   "titolo": "CVE-2026-160850 - gggeek phpxmlrpc [CVSS 9.2]"
+  },
+  {
+   "cve": "CVE-2026-160829",
+   "primo_inserimento": "2026-12-28T15:44:07Z",
+   "storico": [
+    {
+     "data": "2026-12-28T15:44:07Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-28T15:44:07Z",
+   "pubblicata": "2026-12-28T15:36:14.622Z",
+   "descrizione": "LuCI luci-app-firewall through 25.12.7 contains a stored cross-site scripting vulnerability in rule_src_txt() that places unescaped DHCP host names into a data-tooltip attribute rendered as HTML. Adjacent network attackers can set a malicious DHCP client host name on a device matched by a source MAC rule to run script in administrators' LuCI sessions viewing Traffic Rules or Port Forwards.",
+   "titolo_cna": "LuCI luci-app-firewall through 25.12.7 Stored XSS via DHCP Host Name Tooltip",
+   "cwe": [
+    "CWE-79"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "openwrt",
+   "prodotto": "luci",
+   "cvss": {
+    "punteggio": 9.4,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160829",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160829"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.4 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160829#cvss",
+   "titolo": "CVE-2026-160829 - openwrt luci [CVSS 9.4]"
+  },
+  {
+   "cve": "CVE-2026-160826",
+   "primo_inserimento": "2026-12-28T15:44:07Z",
+   "storico": [
+    {
+     "data": "2026-12-28T15:44:07Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-28T15:44:07Z",
+   "pubblicata": "2026-12-28T15:36:18.072Z",
+   "descrizione": "WonderCMS before 3.7.2 contains an improper restriction of excessive authentication attempts vulnerability in loginAction() in index.php that lacks throttling, delay, or lockout. Unauthenticated remote attackers can brute-force the single admin password at server response speed to gain administrative access when passwords are weak or reused.",
+   "titolo_cna": "WonderCMS before 3.7.2 Missing Login Rate Limiting via loginAction",
+   "cwe": [
+    "CWE-307"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "WonderCMS",
+   "prodotto": "wondercms",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160826",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160826"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.1 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160826#cvss",
+   "titolo": "CVE-2026-160826 - WonderCMS wondercms [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-145722",
+   "primo_inserimento": "2026-12-28T15:44:07Z",
+   "storico": [
+    {
+     "data": "2026-12-28T15:44:07Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-28T15:44:07Z",
+   "pubblicata": "2026-12-28T14:44:37.489Z",
+   "descrizione": "Local file inclusion in the mediation server of Systancia CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A remote attacker could exploit it in order to execute arbitrary commands on the server with \"zope\" user privileges. When chained with CVE-2026-145723, this leads to arbitrary command execution as root. This vulnerability has been exploited in the wild.",
+   "titolo_cna": "Systancia CyberElements Gate and CyberElements Cleanroom Mediation Server Remote Code Execution",
+   "cwe": [
+    "CWE-829"
+   ],
+   "assigner": "OCD",
+   "vendor": "Systancia",
+   "prodotto": "CyberElements Gate",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-145722",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-145722"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-145722#cvss",
+   "titolo": "CVE-2026-145722 - Systancia CyberElements Gate [CVSS 10.0]"
+  },
+  {
+   "cve": "CVE-2026-140889",
+   "primo_inserimento": "2026-12-28T15:44:07Z",
+   "storico": [
+    {
+     "data": "2026-12-28T15:44:07Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-28T15:44:07Z",
+   "pubblicata": "2026-12-28T15:04:36.713Z",
+   "descrizione": "In HCL Digital Experience and HCL Digital Experience Compose, Web Content Manager presentation templates are vulnerable to stored cross-site scripting (XSS).",
+   "titolo_cna": "HCL Digital Experience and Digital Experience Compose may be affected by multiple vulnerabilities in HCL code and in open source components.",
+   "assigner": "HCL",
+   "vendor": "HCL Software",
+   "prodotto": "Digital Experience",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-140889",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-140889"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.3 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-140889#cvss",
+   "titolo": "CVE-2026-140889 - HCL Software Digital Experience [CVSS 9.3]"
+  },
+  {
+   "cve": "CVE-2026-140888",
+   "primo_inserimento": "2026-12-28T15:44:07Z",
+   "storico": [
+    {
+     "data": "2026-12-28T15:44:07Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-28T15:44:07Z",
+   "pubblicata": "2026-12-28T15:06:07.375Z",
+   "descrizione": "Insufficient encryption controls in HCL Digital Experience Compose could enable user impersonation, including of administrators, under specific conditions.",
+   "titolo_cna": "HCL Digital Experience and Digital Experience Compose may be affected by multiple vulnerabilities in HCL code and in open source components.",
+   "assigner": "HCL",
+   "vendor": "HCL Software",
+   "prodotto": "Digital Experience",
+   "cvss": {
+    "punteggio": 9.0,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-140888",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-140888"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-140888#cvss",
+   "titolo": "CVE-2026-140888 - HCL Software Digital Experience [CVSS 9.0]"
+  },
   {
    "cve": "CVE-2026-160819",
    "primo_inserimento": "2026-12-28T14:52:47Z",
@@ -21711,551 +22238,6 @@
    ],
    "guid": "CVE-2026-156570#cvss",
    "titolo": "CVE-2026-156570 - xtekky gpt4free [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-156555",
-   "primo_inserimento": "2026-12-21T14:47:48Z",
-   "storico": [
-    {
-     "data": "2026-12-21T14:47:48Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T14:47:48Z",
-   "pubblicata": "2026-12-21T14:28:28.425Z",
-   "descrizione": "WGDashboard before 4.3.5 contains a race condition in the auth_req hook that stores API key validation in process-wide DashboardConfig.APIAccessed state, enabling authentication bypass. Unauthenticated attackers can send invalid login requests to POST /api/authenticate while a valid API key request runs concurrently, obtaining an administrator session.",
-   "titolo_cna": "WGDashboard before 4.3.5 Authentication Bypass via Race Condition in APIAccessed",
-   "cwe": [
-    "CWE-362"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "WGDashboard",
-   "prodotto": "WGDashboard",
-   "cvss": {
-    "punteggio": 9.2,
-    "versione": "4.0",
-    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-156555",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-156555"
-   ],
-   "motivi": [
-    "CVSS 4.0 9.2 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-156555#cvss",
-   "titolo": "CVE-2026-156555 - WGDashboard WGDashboard [CVSS 9.2]"
-  },
-  {
-   "cve": "CVE-2026-156537",
-   "primo_inserimento": "2026-12-21T14:47:48Z",
-   "storico": [
-    {
-     "data": "2026-12-21T14:47:48Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T14:47:48Z",
-   "pubblicata": "2026-12-21T14:28:38.354Z",
-   "descrizione": "Guard Core before 3.13.0 contains an authentication bypass vulnerability in the require_auth and api_key_auth decorators because validate_auth_header accepts any Bearer or Basic prefixed value without validating credentials. Unauthenticated remote attackers can send arbitrary Bearer, Basic, or API-key header values to access protected endpoints in FastAPI Guard and other adapter applications.",
-   "titolo_cna": "Guard Core before 3.13.0 Authentication Bypass via require_auth and api_key_auth",
-   "cwe": [
-    "CWE-287"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "Guard-Core",
-   "prodotto": "guard-core",
-   "cvss": {
-    "punteggio": 9.3,
-    "versione": "4.0",
-    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-156537",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-156537"
-   ],
-   "motivi": [
-    "CVSS 4.0 9.3 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-156537#cvss",
-   "titolo": "CVE-2026-156537 - Guard-Core guard-core [CVSS 9.3]"
-  },
-  {
-   "cve": "CVE-2026-149801",
-   "primo_inserimento": "2026-12-21T14:47:48Z",
-   "storico": [
-    {
-     "data": "2026-12-21T14:47:48Z",
-     "evento": "nuova",
-     "dettaglio": "nuova PoC"
-    }
-   ],
-   "criteri": [
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T14:47:48Z",
-   "pubblicata": "2026-12-10T18:36:02.600Z",
-   "descrizione": "TUXEDO Control Center 2.1.8 before 3.0.10 contains an OS command injection vulnerability in the root tccd daemon that allows local unprivileged users to execute commands as root via harvested environment variables. Attackers can start a process with shell metacharacters in DISPLAY or XAUTHORITY, which XDisplayRefreshRateController reads from /proc/<pid>/environ and interpolates into execSync() calls.",
-   "titolo_cna": "TUXEDO Control Center 2.1.8 before 3.0.10 OS Command Injection via tccd DisplayRefreshRateWorker",
-   "cwe": [
-    "CWE-78"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "TUXEDO Computers",
-   "prodotto": "TUXEDO Control Center",
-   "cvss": {
-    "punteggio": 8.5,
-    "versione": "4.0",
-    "vettore": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-    "severity": "HIGH",
-    "fonte": "CNA"
-   },
-   "poc": [
-    {
-     "url": "https://github.com/yuwkaaa/CVE-2026-149801",
-     "descrizione": "TUXEDO Control Center tccd local privilege escalation: unprivileged environment variables reach a root shell",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-149801",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-149801",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-149801.json"
-   ],
-   "motivi": [
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-149801#poc",
-   "titolo": "CVE-2026-149801 - TUXEDO Computers TUXEDO Control Center [CVSS 8.5 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-146654",
-   "primo_inserimento": "2026-12-21T14:47:48Z",
-   "storico": [
-    {
-     "data": "2026-12-21T14:47:48Z",
-     "evento": "nuova",
-     "dettaglio": "nuova PoC"
-    }
-   ],
-   "criteri": [
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T14:47:48Z",
-   "pubblicata": "2026-12-07T14:46:49.121Z",
-   "descrizione": "DataHub from 0.8.34.2 before 1.9.0.3 contains a path traversal vulnerability in the Kafka source's PROTOBUF schema handling that allows schema registrants to write files outside the temporary directory. Attackers can register schema references with absolute paths or '../' names in the Schema Registry to create or overwrite files writable by the ingestion process.",
-   "titolo_cna": "DataHub before 1.9.0.3 Path Traversal via Kafka PROTOBUF Schema References",
-   "cwe": [
-    "CWE-22"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "datahub-project",
-   "prodotto": "datahub",
-   "cvss": {
-    "punteggio": 7.1,
-    "versione": "4.0",
-    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
-    "severity": "HIGH",
-    "fonte": "CNA"
-   },
-   "poc": [
-    {
-     "url": "https://github.com/rahulreddykarne/CVE-2026-146654-DataHub",
-     "descrizione": "Path Traversal in DataHub (acryl-datahub) via Kafka PROTOBUF schema references",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-146654",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-146654",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146654.json"
-   ],
-   "motivi": [
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-146654#poc",
-   "titolo": "CVE-2026-146654 - datahub-project datahub [CVSS 7.1 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-145404",
-   "primo_inserimento": "2026-12-21T14:47:48Z",
-   "storico": [
-    {
-     "data": "2026-12-21T14:47:48Z",
-     "evento": "nuova",
-     "dettaglio": "nuova PoC"
-    }
-   ],
-   "criteri": [
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T14:47:48Z",
-   "pubblicata": "2026-12-14T21:22:04.114Z",
-   "descrizione": "A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
-   "assigner": "apple",
-   "vendor": "Apple",
-   "prodotto": "Safari",
-   "cvss": {
-    "punteggio": 8.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-    "severity": "HIGH",
-    "fonte": "CISA-ADP"
-   },
-   "poc": [
-    {
-     "url": "https://github.com/speedyfriend433/CVE-2026-145404-PoC",
-     "descrizione": "My version of CVE-2026-145404",
-     "stelle": 5
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-145404",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-145404",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-145404.json"
-   ],
-   "motivi": [
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-145404#poc",
-   "titolo": "CVE-2026-145404 - Apple Safari [CVSS 8.8 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-130877",
-   "primo_inserimento": "2026-12-21T14:47:48Z",
-   "storico": [
-    {
-     "data": "2026-12-21T14:47:48Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T14:47:48Z",
-   "pubblicata": "2026-12-12T18:27:45.878Z",
-   "descrizione": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination. An attacker can use this intercepted credential to access sensitive cluster data and obtain full cluster administrator privileges.",
-   "titolo_cna": "External-secrets: bug in external secrets operator for red hat openshift",
-   "cwe": [
-    "CWE-200"
-   ],
-   "assigner": "redhat",
-   "vendor": "Red Hat",
-   "prodotto": "external secrets operator for Red Hat OpenShift 1.0",
-   "cvss": {
-    "punteggio": 9.9,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-130877",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-130877"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-130877#cvss",
-   "titolo": "CVE-2026-130877 - Red Hat external secrets operator for Red Hat OpenShift 1.0 [CVSS 9.9]"
-  },
-  {
-   "cve": "CVE-2026-156532",
-   "primo_inserimento": "2026-12-21T13:55:49Z",
-   "storico": [
-    {
-     "data": "2026-12-21T13:55:49Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T13:55:49Z",
-   "pubblicata": "2026-12-21T12:53:57.428Z",
-   "descrizione": "OpenPanel before 3.16.2 decodes images fetched from caller-supplied URLs in its unauthenticated /misc/og and /misc/favicon endpoints with sharp (libvips), which selects its decoder by magic bytes despite a Content-Type check. Remote attackers can serve crafted images that trigger libvips memory corruption, executing code in the API container and accessing secrets and the database.",
-   "titolo_cna": "OpenPanel before 3.16.2 Unauthenticated RCE via /misc/og and /misc/favicon",
-   "cwe": [
-    "CWE-787"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "Openpanel-dev",
-   "prodotto": "openpanel",
-   "cvss": {
-    "punteggio": 9.5,
-    "versione": "4.0",
-    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-156532",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-156532"
-   ],
-   "motivi": [
-    "CVSS 4.0 9.5 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-156532#cvss",
-   "titolo": "CVE-2026-156532 - Openpanel-dev openpanel [CVSS 9.5]"
-  },
-  {
-   "cve": "CVE-2026-156530",
-   "primo_inserimento": "2026-12-21T13:55:49Z",
-   "storico": [
-    {
-     "data": "2026-12-21T13:55:49Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T13:55:49Z",
-   "pubblicata": "2026-12-21T12:53:59.523Z",
-   "descrizione": "OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to execute host-realm code. Attackers can shadow globalThis and Reflect via callback parameters and rebind built-ins under allowlisted method names to reach the host Function, executing commands and reading worker database, ClickHouse and Redis credentials.",
-   "titolo_cna": "OpenPanel before 3.38.0 Webhook Template Sandbox Escape RCE via validate.ts",
-   "cwe": [
-    "CWE-94"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "Openpanel-dev",
-   "prodotto": "openpanel",
-   "cvss": {
-    "punteggio": 9.9,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-156530",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-156530"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-156530#cvss",
-   "titolo": "CVE-2026-156530 - Openpanel-dev openpanel [CVSS 9.9]"
-  },
-  {
-   "cve": "CVE-2026-156447",
-   "primo_inserimento": "2026-12-21T11:41:00Z",
-   "storico": [
-    {
-     "data": "2026-12-21T11:41:00Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T11:41:00Z",
-   "pubblicata": "2026-12-21T10:52:03.894Z",
-   "descrizione": "The file transfer service of Yealink Devices does not enforce path scope restrictions. An actor with valid credentials may read sensitive device information or overwrite files accessible within the privilege scope of the service process.",
-   "titolo_cna": "Arbitrary File Read and Write Vulnerability in File Transfer of Yealink Devices",
-   "cwe": [
-    "CWE-22"
-   ],
-   "assigner": "Yealink",
-   "vendor": "Yealink",
-   "prodotto": "MeetingBar A40",
-   "cvss": {
-    "punteggio": 9.6,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-156447",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-156447"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.6 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-156447#cvss",
-   "titolo": "CVE-2026-156447 - Yealink MeetingBar A40 [CVSS 9.6]"
-  },
-  {
-   "cve": "CVE-2026-156354",
-   "primo_inserimento": "2026-12-21T10:46:28Z",
-   "storico": [
-    {
-     "data": "2026-12-21T10:46:28Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T10:46:28Z",
-   "pubblicata": "2026-12-21T10:00:17.569Z",
-   "descrizione": "A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has been published and may be used.",
-   "titolo_cna": "D-Link DCS-933L lanconfig landap_change_idpassword os command injection",
-   "cwe": [
-    "CWE-77",
-    "CWE-78"
-   ],
-   "assigner": "VulDB",
-   "vendor": "D-Link",
-   "prodotto": "DCS-933L",
-   "cvss": {
-    "punteggio": 10.0,
-    "versione": "4.0",
-    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-156354",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-156354"
-   ],
-   "motivi": [
-    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-156354#cvss",
-   "titolo": "CVE-2026-156354 - D-Link DCS-933L [CVSS 10.0]"
-  },
-  {
-   "cve": "CVE-2026-99895",
-   "primo_inserimento": "2026-12-21T09:52:33Z",
-   "storico": [
-    {
-     "data": "2026-12-21T09:52:33Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T09:52:33Z",
-   "pubblicata": "2026-11-30T13:18:03.568Z",
-   "descrizione": "In the Linux kernel, the following vulnerability has been resolved: libceph: fix out-of-bounds reads from repeated CRUSH bucket entries decode_choose_arg() assumes that its destination is zero-initialized. Although decode_choose_args() zeroes the argument array, it does not reject a repeated bucket_index and can decode into an already populated entry. Repeating a bucket with weight_set_size=0 preserves its existing weight_set pointer but clears the count. Placement then reads weight_set[-1].weights and dereferences the resulting pointer. A malformed monitor OSDMap triggers this during RBD placement: BUG: KASAN: slab-out-of-bounds in crush_bucket_choose+0xdd1/0xf90 Read of size 8 at addr ffff88800290df70 by task init/75 Reject populated arguments before decoding another entry, so the error path can free their original allocations.",
-   "titolo_cna": "libceph: fix out-of-bounds reads from repeated CRUSH bucket entries",
-   "assigner": "Linux",
-   "vendor": "Linux",
-   "prodotto": "Linux",
-   "cvss": {
-    "punteggio": 9.1,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-99895",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-99895"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.1 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-99895#cvss",
-   "titolo": "CVE-2026-99895 - Linux Linux [CVSS 9.1]"
-  },
-  {
-   "cve": "CVE-2026-99894",
-   "primo_inserimento": "2026-12-21T09:52:33Z",
-   "storico": [
-    {
-     "data": "2026-12-21T09:52:33Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T09:52:33Z",
-   "pubblicata": "2026-11-30T13:18:03.009Z",
-   "descrizione": "In the Linux kernel, the following vulnerability has been resolved: libceph: initialize CRUSH choose argument weights Initialize the CRUSH choose argument weight-set array before decoding so entries start in a defined state while the decoder fills them.",
-   "titolo_cna": "libceph: initialize CRUSH choose argument weights",
-   "assigner": "Linux",
-   "vendor": "Linux",
-   "prodotto": "Linux",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-99894",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-99894"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-99894#cvss",
-   "titolo": "CVE-2026-99894 - Linux Linux [CVSS 9.8]"
-  },
-  {
-   "cve": "CVE-2026-99891",
-   "primo_inserimento": "2026-12-21T09:52:33Z",
-   "storico": [
-    {
-     "data": "2026-12-21T09:52:33Z",
-     "evento": "nuova",
-     "dettaglio": "record aggiornato"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-21T09:52:33Z",
-   "pubblicata": "2026-11-30T13:18:01.338Z",
-   "descrizione": "In the Linux kernel, the following vulnerability has been resolved: ceph: bound name skips in ceph_mdsmap_decode() by the message end ceph_mdsmap_decode() reads two remote u32 name lengths and advances its parser cursor without checking that either string remains in the message. On a 32-bit client, a sufficiently large length can wrap the cursor below `end`. The following numerical bounds check then succeeds and dereferences the wrapped address. Use ceph_decode_skip_n() for both names so the remaining bytes are checked before the cursor advances. The issue produced a page fault in ceph_mdsmap_decode twice on the tested i386 baseline. The same frame was rejected without a fault twice after this change, while a normal MDSMap continued to be accepted.",
-   "titolo_cna": "ceph: bound name skips in ceph_mdsmap_decode() by the message end",
-   "assigner": "Linux",
-   "vendor": "Linux",
-   "prodotto": "Linux",
-   "cvss": {
-    "punteggio": 9.1,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-99891",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-99891"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.1 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-99891#cvss",
-   "titolo": "CVE-2026-99891 - Linux Linux [CVSS 9.1]"
   }
  ]
 }
