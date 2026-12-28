@@ -6,8 +6,48 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 28 Dec 2026 01:45:20 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 02:46:54 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-25302 - Qualcomm, Inc. Snapdragon [CVSS 7.1 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-25302</link>
+<guid isPermaLink="false">CVE-2026-25302#poc</guid>
+<pubDate>Mon, 28 Dec 2026 02:46:54 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.1 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H</code></p><p>Cryptographic Issue when processing non-ELF partitions, authentication and signature checks are bypassed, allowing unsigned or corrupted images to be mounted and processed.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/plomens/fold6-toolsfv-unlock">https://github.com/plomens/fold6-toolsfv-unlock</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-25302">https://www.cve.org/CVERecord?id=CVE-2026-25302</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-25302">https://nvd.nist.gov/vuln/detail/CVE-2026-25302</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-25302.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-25302.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160591 - Vim Vim [CVSS 8.5 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160591</link>
+<guid isPermaLink="false">CVE-2026-160591#poc</guid>
+<pubDate>Mon, 28 Dec 2026 02:46:54 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.5 HIGH<br/><code>CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a &lt;key&gt; name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the terminal sends by itself into key presses and execute commands when the file is opened.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-160591">https://github.com/superslop/CVE-2026-160591</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160591">https://www.cve.org/CVERecord?id=CVE-2026-160591</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160591">https://nvd.nist.gov/vuln/detail/CVE-2026-160591</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160591.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160591.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160487 - TRENDnet TEW-632BRP [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160487</link>
+<guid isPermaLink="false">CVE-2026-160487#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 02:46:54 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32. Impacted is the function httpd_main of the file /sbin/httpd of the component HNAP Handler. Such manipulation leads to missing authorization. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. TRENDnet confirmed that the TEW-632BRP has been EOL since 2012 and that there is no way for them to check whether the vulnerability exists or any method for them to patch it, confirming that no fix is planned for this product. This vulnerability only affects products that are no longer supported by the maintainer.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160487">https://www.cve.org/CVERecord?id=CVE-2026-160487</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160487">https://nvd.nist.gov/vuln/detail/CVE-2026-160487</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-138599 - Pexip Infinity [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-138599</link>
+<guid isPermaLink="false">CVE-2026-138599#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 02:46:54 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation that allows a remote attacker to execute code remotely as an unprivileged user on a Pexip Infinity Conferencing Node.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-138599">https://www.cve.org/CVERecord?id=CVE-2026-138599</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138599">https://nvd.nist.gov/vuln/detail/CVE-2026-138599</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-132519 - Apple Safari [CVSS 8.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-132519</link>
+<guid isPermaLink="false">CVE-2026-132519#poc</guid>
+<pubDate>Mon, 28 Dec 2026 02:46:54 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H</code></p><p>An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/0xbadbeeef/Safari-27.2.1-arw">https://github.com/0xbadbeeef/Safari-27.2.1-arw</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-132519">https://www.cve.org/CVERecord?id=CVE-2026-132519</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132519">https://nvd.nist.gov/vuln/detail/CVE-2026-132519</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-132519.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-132519.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-160675 - polterguy magic [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-160675</link>
@@ -789,48 +829,6 @@
 <pubDate>Fri, 25 Dec 2026 08:00:38 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life API, part of the vendor-hosted Vestel Smart Life cloud backend, allows an authenticated attacker to take control of another customer's home by modifying the client-writable custom:record_id AWS Cognito attribute. A successful attack lets the attacker view the victim's rooms, home members and devices, control those devices, create home invitations, and obtain authorization codes for third-party integrations. This issue affects Vestel Smart Life accounts in Turkey that were created before 2024-04-15.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-143802">https://www.cve.org/CVERecord?id=CVE-2026-143802</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143802">https://nvd.nist.gov/vuln/detail/CVE-2026-143802</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-138442 - ServiceNow ServiceNow AI Platform [CVSS 9.3 | KEV | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-138442</link>
-<guid isPermaLink="false">CVE-2026-138442#cvss+kev+poc</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:38 +0000</pubDate>
-<category>CVSS</category>
-<category>KEV</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-22; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/foxcornlab/servicenow-scanner">https://github.com/foxcornlab/servicenow-scanner</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-138442">https://www.cve.org/CVERecord?id=CVE-2026-138442</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138442">https://nvd.nist.gov/vuln/detail/CVE-2026-138442</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138442.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138442.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2025-29891 - Apache Software Foundation Apache Camel [CVSS 4.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2025-29891</link>
-<guid isPermaLink="false">CVE-2025-29891#poc</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:38 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 4.8 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L</code></p><p>Bypass/Injection vulnerability in Apache Camel. This issue affects Apache Camel: from 4.10.0 before 4.10.2, from 4.8.0 before 4.8.5, from 3.10.0 before 3.22.4. Users are recommended to upgrade to version 4.10.2 for 4.10.x LTS, 4.8.5 for 4.8.x LTS and 3.22.4 for 3.x releases. This vulnerability is present in Camel's default incoming header filter, that allows an attacker to include Camel specific headers that for some Camel components can alter the behaviours such as the camel-bean component, or the camel-exec component. If you have Camel applications that are directly connected to the internet via HTTP, then an attacker could include parameters in the HTTP requests that are sent to the Camel application that get translated into headers. The headers could be both provided as request parameters for an HTTP methods invocation or as part of the payload of the HTTP methods invocation. All the known Camel HTTP component such as camel-servlet, camel-jetty, camel-undertow, camel-platform-http, and camel-netty-http would be vulnerable out of the box. This CVE is related to the CVE-2025-27636: while they have the same root cause and are fixed with the same fix, CVE-2025-27636 was assumed to only be exploitable if an attacker could add malicious HTTP headers, while we have now determined that it is also exploitable via HTTP parameters. Like in CVE-2025-27636, exploitation is only possible if the Camel route uses particular vulnerable components.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/DilshanAberathna/offsec-CVE-2025-29891">https://github.com/DilshanAberathna/offsec-CVE-2025-29891</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-29891">https://www.cve.org/CVERecord?id=CVE-2025-29891</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-29891">https://nvd.nist.gov/vuln/detail/CVE-2025-29891</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-29891.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-29891.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-113346 - NEC Platforms, Ltd UC Suite Contact Center, UC Suite InControl [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-113346</link>
-<guid isPermaLink="false">CVE-2026-113346#cvss</guid>
-<pubDate>Fri, 25 Dec 2026 05:47:58 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Missing Critical Step in Authentication in NEC Platforms,Ltd UNIVERGE SV9100 UC Suite V7.7.3 and earlier allows an unauthenticated third party to gain unauthorized access to information on the server and execute arbitrary programs.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-113346">https://www.cve.org/CVERecord?id=CVE-2026-113346</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-113346">https://nvd.nist.gov/vuln/detail/CVE-2026-113346</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-93417 - kata-containers kata-containers [CVSS 9.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-93417</link>
-<guid isPermaLink="false">CVE-2026-93417#cvss</guid>
-<pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Kata Containers is an open source implementation of lightweight Virtual Machines (VMs) that perform like containers. In versions on the 3.x branch, Kata Containers' Dragonball virtio-blk emulation does not check that guest-supplied buffer lengths stay within mapped guest memory. An attacker who controls the guest kernel can cause out-of-bounds reads and writes in the root-privileged host shim, enabling guest-to-host escape and code execution as root on the node. Version 4.0.0 is listed as patched.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-93417">https://www.cve.org/CVERecord?id=CVE-2026-93417</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-93417">https://nvd.nist.gov/vuln/detail/CVE-2026-93417</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159629 - dariol83 ccsds [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159629</link>
-<guid isPermaLink="false">CVE-2026-159629#cvss</guid>
-<pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>The ccsds CFDP module 0.4.0 through 1.0.8 contains a path traversal vulnerability in FilesystemBasedFilestore.constructTarget() that allows unauthenticated remote CFDP entities to escape the filestore root. Attackers can send Metadata PDUs or filestore requests with '../' or '..\' file names to create, overwrite, rename, or delete files outside the configured root directory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159629">https://www.cve.org/CVERecord?id=CVE-2026-159629</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159629">https://nvd.nist.gov/vuln/detail/CVE-2026-159629</a></p>]]></description>
 </item>
 </channel>
 </rss>
