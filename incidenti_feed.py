@@ -24,6 +24,7 @@ import email.utils
 import hashlib
 import html
 import json
+import random
 import re
 import sys
 import time
@@ -38,7 +39,7 @@ OUT_FILE = OUT_DIR / "incidenti.json"
 RETENTION_DAYS = 21  # copre un'assenza del PC di circa tre settimane
 RETENTION = {"Google News (inglese)": 10}  # centinaia di titoli al giorno: il file resta leggero
 GOOGLE_MAX = 100  # voci massime restituite da una ricerca
-GOOGLE_PAUSE = 2.5  # secondi tra una ricerca e l'altra: Google blocca le raffiche (errore 429)
+GOOGLE_PAUSE = 3  # secondi tra una ricerca e l'altra: Google blocca le raffiche (errore 429)
 
 GOOGLE_NEWS = "https://news.google.com/rss/search?"
 GOOGLE = {  # nome della fonte: (lingua e paese, ricerche)
@@ -115,28 +116,35 @@ class Partial(Exception):
 
 
 def google_get(url: str) -> bytes:
-    time.sleep(GOOGLE_PAUSE)
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=30) as r:  # nessun nuovo tentativo: peggiorerebbe il blocco
-        return r.read()
+    for wait in (GOOGLE_PAUSE, 30):  # un solo nuovo tentativo, dopo una pausa lunga
+        time.sleep(wait)
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            error = e
+            if e.code != 429:
+                break
+    raise error
 
 
 def fetch_google(name: str, first: bool) -> tuple[list[dict], int]:
-    """Prima lettura: un giorno alla volta per una settimana. Poi gli ultimi 2 giorni,
-    restringendo il periodo quando la ricerca raggiunge il limite di voci."""
+    """Legge gli ultimi 2 giorni (7 la prima volta), restringendo il periodo
+    quando la ricerca raggiunge il limite di voci."""
     region, queries = GOOGLE[name]
-    today = now_utc().date()
-    days = [f"after:{today - dt.timedelta(days=n)} before:{today - dt.timedelta(days=n - 1)}" for n in range(7)]
+    windows = (("when:7d",) if first else ()) + ("when:2d", "when:12h", "when:3h")
     items, total = [], 0
-    for query in queries:
-        for window in (days if first else ("when:2d", "when:12h", "when:3h")):
+    # ordine casuale: se Google interrompe la lettura, non resta fuori sempre la stessa ricerca
+    for query in random.sample(queries, len(queries)):
+        for window in windows:
             q = urllib.parse.quote(f"({query}) {window}")
             try:
                 found, n = parse_rss(google_get(f"{GOOGLE_NEWS}{region}&q={q}"), name)
             except Exception as e:
                 raise Partial(items, e) from None
             items, total = items + found, total + n
-            if not first and n < GOOGLE_MAX * 0.9:
+            if n < GOOGLE_MAX * 0.9:
                 break  # periodo coperto per intero
     return items, total
 
