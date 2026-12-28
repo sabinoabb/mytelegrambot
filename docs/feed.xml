@@ -6,8 +6,40 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 28 Dec 2026 00:00:23 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 01:45:20 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-160675 - polterguy magic [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160675</link>
+<guid isPermaLink="false">CVE-2026-160675#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 01:45:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Magic before 24.5.19 contains an unverified password change vulnerability in the magic.auth.change-password slot that allows attackers to reset passwords without the old password or role verification. Attackers can register as root through a self-registration flow issuing server-signed tokens, then call PUT /magic/system/auth/change-password to take over the real root account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160675">https://www.cve.org/CVERecord?id=CVE-2026-160675</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160675">https://nvd.nist.gov/vuln/detail/CVE-2026-160675</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160657 - ChangemakerStudios Papercut-SMTP [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160657</link>
+<guid isPermaLink="false">CVE-2026-160657#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 01:45:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Papercut SMTP 8.0.0 before 8.1.1 contains a missing authentication vulnerability in the PUT /api/rules handler that allows unauthenticated attackers to store Invoke Process rules. Attackers can set ProcessToRun and ProcessCommandLine values, then send one SMTP message to execute an arbitrary program as the service user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160657">https://www.cve.org/CVERecord?id=CVE-2026-160657</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160657">https://nvd.nist.gov/vuln/detail/CVE-2026-160657</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160651 - tg123 sshpiper [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160651</link>
+<guid isPermaLink="false">CVE-2026-160651#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 01:45:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in with any password and reach upstream hosts or pods using stored keys, secrets or pods/exec access.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160651">https://www.cve.org/CVERecord?id=CVE-2026-160651</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160651">https://nvd.nist.gov/vuln/detail/CVE-2026-160651</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160465 - GL.iNet GL-AR150 [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160465</link>
+<guid isPermaLink="false">CVE-2026-160465#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 01:45:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in GL.iNet GL-AR150, GL-S1300, GL-SF1200 and GL-USB150 3.216/3.218. The affected element is an unknown function of the file /www/api of the component DNS Set Handler. Executing a manipulation of the argument nextdns_id can lead to os command injection. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160465">https://www.cve.org/CVERecord?id=CVE-2026-160465</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160465">https://nvd.nist.gov/vuln/detail/CVE-2026-160465</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-160464 - GL.iNet AR150 [CVSS 9.9]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-160464</link>
@@ -799,38 +831,6 @@
 <pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>The ccsds CFDP module 0.4.0 through 1.0.8 contains a path traversal vulnerability in FilesystemBasedFilestore.constructTarget() that allows unauthenticated remote CFDP entities to escape the filestore root. Attackers can send Metadata PDUs or filestore requests with '../' or '..\' file names to create, overwrite, rename, or delete files outside the configured root directory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159629">https://www.cve.org/CVERecord?id=CVE-2026-159629</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159629">https://nvd.nist.gov/vuln/detail/CVE-2026-159629</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155181 - DrayTek Vigor2960 [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155181</link>
-<guid isPermaLink="false">CVE-2026-155181#cvss</guid>
-<pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C</code></p><p>A vulnerability was identified in DrayTek Vigor2960 1.5.1.6. Impacted is the function doAPMUpload of the file mainfunction.cgi of the component apmupload Handler. The manipulation leads to command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. Upgrading to version 1.5.1.7 is recommended to address this issue. It is advisable to upgrade the affected component. The vendor explains: "1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues."</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155181">https://www.cve.org/CVERecord?id=CVE-2026-155181</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155181">https://nvd.nist.gov/vuln/detail/CVE-2026-155181</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154860 - BiJetSoft BIOS Report [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154860</link>
-<guid isPermaLink="false">CVE-2026-154860#cvss</guid>
-<pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authentication Remember-Me Cookie Handler. The manipulation results in use of hard-coded cryptographic key . The attack may be performed from remote. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154860">https://www.cve.org/CVERecord?id=CVE-2026-154860</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154860">https://nvd.nist.gov/vuln/detail/CVE-2026-154860</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154827 - monoscope-tech monoscope [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154827</link>
-<guid isPermaLink="false">CVE-2026-154827#cvss</guid>
-<pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Monoscope before 0.6.32 contains an SQL injection vulnerability in the unauthenticated GET /chart_data_shot endpoint that allows remote attackers to run arbitrary SQL via the query_sql parameter. Attackers can supply crafted SQL that executes unparameterized without project_id scoping to read logs, spans, metrics, and other data of every tenant.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154827">https://www.cve.org/CVERecord?id=CVE-2026-154827</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154827">https://nvd.nist.gov/vuln/detail/CVE-2026-154827</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154822 - minthcm minthcm [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154822</link>
-<guid isPermaLink="false">CVE-2026-154822#cvss</guid>
-<pubDate>Fri, 25 Dec 2026 03:45:20 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>MintHCM before 4.3.6 contains a weak password recovery vulnerability in AuthController::resetForgetPassword() that allows unauthenticated attackers to reset any account password by supplying an unrelated valid token. Attackers can request a reset token for their own account, then submit it to /api/reset_forget_password with username=admin to take over administrator accounts.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154822">https://www.cve.org/CVERecord?id=CVE-2026-154822</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154822">https://nvd.nist.gov/vuln/detail/CVE-2026-154822</a></p>]]></description>
 </item>
 </channel>
 </rss>
