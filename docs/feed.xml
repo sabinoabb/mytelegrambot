@@ -6,8 +6,24 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Mon, 28 Dec 2026 22:34:27 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 23:34:20 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-160620 - PaperCut PaperCut NG, PaperCut MF [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160620</link>
+<guid isPermaLink="false">CVE-2026-160620#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 23:34:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authenticated account. This allows an attacker to register a user, whose name normalizes to that of an administrator.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160620">https://www.cve.org/CVERecord?id=CVE-2026-160620</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160620">https://nvd.nist.gov/vuln/detail/CVE-2026-160620</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160619 - PaperCut NG, MF [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160619</link>
+<guid isPermaLink="false">CVE-2026-160619#cvss</guid>
+<pubDate>Mon, 28 Dec 2026 23:34:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160619">https://www.cve.org/CVERecord?id=CVE-2026-160619</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160619">https://nvd.nist.gov/vuln/detail/CVE-2026-160619</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-161281 - arangodb arangodb [CVSS 9.9]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-161281</link>
@@ -802,22 +818,6 @@
 <pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>In the Linux kernel, the following vulnerability has been resolved: futex/pi: Reject cross-mm private futex owners A private futex key borrows the waiter's mm without taking an mm_users reference. Nevertheless, attach_to_pi_owner() currently accepts an owner from a different address space and copies the private key into the owner's PI state. When that owner exits, exit_pi_state_list() uses the saved key to find the hash bucket and acquires a reference to the waiter's private hash. If the last user of the waiter's mm exits concurrently, futex_hash_free() frees the hash while the owner still uses its bucket and reference. Prevent this by validating in attach_to_pi_owner() that, for private futexes, the owner mm and waiter mm are the same. Perform the check with the owner's pi_lock held and after validating owner::futex::state to serialize against a concurrent PI-state exit cleanup. [ tglx: Amended comment ]</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/AwesomeHyper/CVE-2026-80778">https://github.com/AwesomeHyper/CVE-2026-80778</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-80778">https://www.cve.org/CVERecord?id=CVE-2026-80778</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-80778">https://nvd.nist.gov/vuln/detail/CVE-2026-80778</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-80778.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-80778.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-68458 - Linux Linux [CVSS 7.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-68458</link>
-<guid isPermaLink="false">CVE-2026-68458#poc</guid>
-<pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: binder: cache secctx size before release zeroes it binder_transaction() bounds the scatter-gather buffer area with sg_buf_end_offset and subtracts the aligned LSM context size because the secctx is written at the tail of that area. The subtraction reads lsmctx.len, but that field has already been cleared by the time the line runs: security_secid_to_secctx(secid, &amp;lsmctx) /* lsmctx.len set */ lsmctx_aligned_size = ALIGN(lsmctx.len, sizeof(u64)) extra_buffers_size += lsmctx_aligned_size ... security_release_secctx(&amp;lsmctx) /* memset zeroes len */ ... sg_buf_end_offset = sg_buf_offset + extra_buffers_size - ALIGN(lsmctx.len, sizeof(u64)) /* ALIGN(0,8) */ security_release_secctx() does memset(cp, 0, sizeof(*cp)), so lsmctx.len reads back as 0 and the subtraction contributes nothing, leaving sg_buf_end_offset too large by the aligned secctx size on every transaction to a txn_security_ctx node. Each BINDER_TYPE_PTR object then derives buf_left = sg_buf_end_offset - sg_buf_offset as the sole upper bound on its copy, so the inflated end offset lets the copy run into the bytes that already hold the secctx. The aligned size must therefore be cached before release rather than re-read from the now-cleared field. Fix by caching it in lsmctx_aligned_size at function scope when it is first computed and subtracting lsmctx_aligned_size instead of re-reading lsmctx.len after release. Reuse the same value for the earlier buf_offset computation.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/AwesomeHyper/CVE-2026-68458">https://github.com/AwesomeHyper/CVE-2026-68458</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-68458">https://www.cve.org/CVERecord?id=CVE-2026-68458</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-68458">https://nvd.nist.gov/vuln/detail/CVE-2026-68458</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-68458.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-68458.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160662 - runatlantis atlantis [CVSS 8.6 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160662</link>
-<guid isPermaLink="false">CVE-2026-160662#poc</guid>
-<pubDate>Mon, 28 Dec 2026 08:42:21 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.6 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Atlantis 0.30.0 before 0.50.0 contains an OS command injection vulnerability in buildCommandString() that allows attackers to execute commands by embedding shell metacharacters in repository names. Attackers who can name a Bitbucket Server project or Azure DevOps repository can run commands via sh -c as the Atlantis process, steal credentials, and forge allowlist output to bypass apply policy.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-160662">https://github.com/superslop/CVE-2026-160662</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160662">https://www.cve.org/CVERecord?id=CVE-2026-160662</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160662">https://nvd.nist.gov/vuln/detail/CVE-2026-160662</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160662.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160662.json</a></p>]]></description>
 </item>
 </channel>
 </rss>

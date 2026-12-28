@@ -1,40 +1,49 @@
 {
-"aggiornato": "2026-12-28T22:34:28Z",
+"aggiornato": "2026-12-28T23:34:22Z",
 "fonti": {
 "Google News": {
-"ok": true,
+"ok": false,
 "ultima_lettura": "2026-12-28T22:34:28Z"
 },
 "Google News (inglese)": {
-"ok": true,
+"ok": false,
 "ultima_lettura": "2026-12-28T22:34:28Z"
 },
 "Cybersecurity360": {
 "ok": true,
-"ultima_lettura": "2026-12-28T22:34:28Z"
+"ultima_lettura": "2026-12-28T23:34:22Z"
 },
 "Security Affairs": {
 "ok": true,
-"ultima_lettura": "2026-12-28T22:34:28Z"
+"ultima_lettura": "2026-12-28T23:34:22Z"
 },
 "BleepingComputer": {
 "ok": true,
-"ultima_lettura": "2026-12-28T22:34:28Z"
+"ultima_lettura": "2026-12-28T23:34:22Z"
 },
 "DataBreaches.net": {
 "ok": true,
-"ultima_lettura": "2026-12-28T22:34:28Z"
+"ultima_lettura": "2026-12-28T23:34:22Z"
 },
 "The Record": {
 "ok": true,
-"ultima_lettura": "2026-12-28T22:34:28Z"
+"ultima_lettura": "2026-12-28T23:34:22Z"
 },
 "ransomware.live": {
 "ok": true,
-"ultima_lettura": "2026-12-28T22:34:28Z"
+"ultima_lettura": "2026-12-28T23:34:22Z"
 }
 },
 "voci": [
+{
+"id": "e2c69bf01c5fc84d",
+"titolo": "Japan suspends some online services after My Number Portal breach",
+"vittima": "",
+"testata": "BleepingComputer",
+"fonte": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+"data": "2026-12-28T22:51:08Z"
+},
 {
 "id": "4c97c248f1971dcc",
 "titolo": "Ransomware Gang Claims Data Theft At Michigan CU",
