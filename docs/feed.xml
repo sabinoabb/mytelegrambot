@@ -6,8 +6,139 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 29 Dec 2026 17:39:20 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 18:43:46 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-61395 - Nokia Cloud Mobility Manager (CMM) [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-61395</link>
+<guid isPermaLink="false">CVE-2026-61395#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A Key management weakness vulnerability discovered in CMM versions prior to CMM25.7.0.15/ CMM26.7.0.4. Successful exploitation may result in disclosure or modification of administrative session content.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-61395">https://www.cve.org/CVERecord?id=CVE-2026-61395</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-61395">https://nvd.nist.gov/vuln/detail/CVE-2026-61395</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-52728 - pluginsGLPI genericobject [CVSS 8.9 | KEV]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-52728</link>
+<guid isPermaLink="false">CVE-2026-52728#kev</guid>
+<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
+<category>KEV</category>
+<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-29</p><p><b>CVSS 4.0:</b> 8.9 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. The injection occurs during locale-file generation after a custom type is renamed. Version 2.14.15 fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-52728">https://www.cve.org/CVERecord?id=CVE-2026-52728</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-52728">https://nvd.nist.gov/vuln/detail/CVE-2026-52728</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162081 - coaidev CoAI [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162081</link>
+<guid isPermaLink="false">CVE-2026-162081#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in utils/net.go that disables TLS verification by setting InsecureSkipVerify to true for all outbound provider HTTP clients and http.DefaultTransport. Man-in-the-middle attackers between CoAI and AI providers can present any certificate to read provider API keys and prompts and return forged model responses.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162081">https://www.cve.org/CVERecord?id=CVE-2026-162081</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162081">https://nvd.nist.gov/vuln/detail/CVE-2026-162081</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162078 - uvdesk core-framework [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162078</link>
+<guid isPermaLink="false">CVE-2026-162078#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>UVdesk core-framework through 1.1.7 contains a path traversal vulnerability in TicketService::saveThreadEmailAttachments() that allows unauthenticated attackers to write files using unsanitized Microsoft 365 attachment names. Attackers can email a helpdesk mailbox with an attachment filename containing ../ sequences to write a PHP file into the web root for remote code execution.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162078">https://www.cve.org/CVERecord?id=CVE-2026-162078</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162078">https://nvd.nist.gov/vuln/detail/CVE-2026-162078</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162076 - RasaHQ rasa [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162076</link>
+<guid isPermaLink="false">CVE-2026-162076#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Rasa through 3.6.21 contains a path traversal vulnerability in _pull_model_and_fingerprint() in rasa/core/agent.py that allows arbitrary file writes via unsanitized model server filename headers. Attackers controlling or intercepting model server responses can supply absolute paths or ../ sequences to overwrite cron or startup files, leading to code execution.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162076">https://www.cve.org/CVERecord?id=CVE-2026-162076</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162076">https://nvd.nist.gov/vuln/detail/CVE-2026-162076</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162065 - openJiuwen-ai jiuwenswarm [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162065</link>
+<guid isPermaLink="false">CVE-2026-162065#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBox sandbox server, which listens on all interfaces and skips token checks when JIUWENBOX_API_TOKEN is unset. Unauthenticated attackers can call the /api/v1/sandboxes routes to manage sandboxes, transfer files, and execute arbitrary commands via the exec endpoint.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162065">https://www.cve.org/CVERecord?id=CVE-2026-162065</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162065">https://nvd.nist.gov/vuln/detail/CVE-2026-162065</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162058 - sapientorius Nebulynk [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162058</link>
+<guid isPermaLink="false">CVE-2026-162058#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Nebulynk before 0.8.6 contains an authentication bypass vulnerability in backend/src/authentication.js that exposes the Feathers local strategy without the second-factor challenge enforced by POST /auth/login. Attackers knowing an account password can send credentials with strategy local to POST /authentication over REST or Socket.IO to obtain access tokens and change the account password.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162058">https://www.cve.org/CVERecord?id=CVE-2026-162058</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162058">https://nvd.nist.gov/vuln/detail/CVE-2026-162058</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162051 - NocoBase NocoBase [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162051</link>
+<guid isPermaLink="false">CVE-2026-162051#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>NocoBase @nocobase/plugin-ai 2.1.0 before 2.2.66 contains a missing authorization vulnerability that allows logged-in users to escalate privileges via the aiWorkflowTasks resource. Attackers with the default member role can call aiWorkflowTasks:create with updateAssociationValues set to users and users.roles to grant themselves admin, or read and modify other users' AI workflow tasks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162051">https://www.cve.org/CVERecord?id=CVE-2026-162051</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162051">https://nvd.nist.gov/vuln/detail/CVE-2026-162051</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162050 - iMerica dj-rest-auth [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162050</link>
+<guid isPermaLink="false">CVE-2026-162050#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>dj-rest-auth 7.2.0 before 7.3.2 contains an authentication bypass by capture-replay vulnerability in TOTP.validate_code() that lets attackers reuse previously used TOTP codes. Attackers knowing the victim's password can replay an observed code in parallel requests or after a newer code is used to obtain an authenticated session.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162050">https://www.cve.org/CVERecord?id=CVE-2026-162050</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162050">https://nvd.nist.gov/vuln/detail/CVE-2026-162050</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-161211 - validator validator [CVSS 9.8 | KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161211</link>
+<guid isPermaLink="false">CVE-2026-161211#cvss+kev+poc</guid>
+<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-29; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account’s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared Saxon-HE dependency blocks command execution through Java extensions but remains affected by local-file disclosure. Standalone command-line use is not affected when only a trusted operator selects schemas, but services that pass untrusted schema locations to the command-line checker or SimpleDocumentValidator are affected. This issue is fixed in version 26.12.22.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-161211">https://github.com/googlesky/CVE-2026-161211</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161211">https://www.cve.org/CVERecord?id=CVE-2026-161211</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161211">https://nvd.nist.gov/vuln/detail/CVE-2026-161211</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161211.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161211.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-149380 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-149380</link>
+<guid isPermaLink="false">CVE-2026-149380#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>JSON::Schema::Validate versions before 0.9.3 for Perl accept non-ASCII digits in the ipv4 format and out-of-range octets in IPv6 addresses with an embedded IPv4 address. JSON::Schema::Validate is a JSON Schema validator. The ipv4 format installed by register_builtin_formats matches octets with \d, which matches any Unicode decimal digit in a decoded JSON string, so an address written in Arabic-Indic digits passes. The ipv6 format checks an embedded IPv4 address only for one to three digits per octet, so ::ffff:999.999.999.999 passes. An application that relies on these formats before using the value in an allow-list or address lookup receives a value that converts to a different address or to none.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149380">https://www.cve.org/CVERecord?id=CVE-2026-149380</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149380">https://nvd.nist.gov/vuln/detail/CVE-2026-149380</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-149358 - CAREL boss Supervisors [KEV]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-149358</link>
+<guid isPermaLink="false">CVE-2026-149358#kev</guid>
+<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
+<category>KEV</category>
+<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-29</p><p>CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149358">https://www.cve.org/CVERecord?id=CVE-2026-149358</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149358">https://nvd.nist.gov/vuln/detail/CVE-2026-149358</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-146782 - Apache Software Foundation Apache Beam ElasticsearchIO [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-146782</link>
+<guid isPermaLink="false">CVE-2026-146782#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Improper neutralization of CRLF sequences ('CRLF injection') vulnerability in Apache Beam Java SDK ElasticsearchIO (org.apache.beam:beam-sdks-java-io-elasticsearch). This issue affects Apache Beam Java SDK ElasticsearchIO: from 0.5.0 before 2.79.0. In affected versions, `ElasticsearchIO.write()` and `ElasticsearchIO.docToBulk()` interpolate input elements directly into Elasticsearch newline-delimited `_bulk` API requests and JSON action wrappers without validating that each element is a single JSON object or neutralizing raw line breaks. In pipelines that forward untrusted, unvalidated strings (for example, from messaging queues or external inputs) and without compact JSON re-serialization or line splitting to `ElasticsearchIO`, an attacker who controls input elements can inject arbitrary `_bulk` actions (such as cross-index `delete`, `index`, or `update` requests, including inline Painless scripts if enabled on the cluster) or break out of JSON wrappers on partial-update and scripted-upsert paths, within the permissions of the Elasticsearch credentials configured for the pipeline. This vulnerability affects only the write transforms (`ElasticsearchIO.write()` and `ElasticsearchIO.docToBulk()`) in the Java SDK ElasticsearchIO connector artifact (`org.apache.beam:beam-sdks-java-io-elasticsearch`). Pipelines that only use `ElasticsearchIO.read()` are not affected. Apache Beam pipelines and deployments that do not use `org.apache.beam:beam-sdks-java-io-elasticsearch` — including other Beam Java SDK modules and I/O connectors, as well as the other SDKs — are not affected. Users are recommended to upgrade `org.apache.beam:beam-sdks-java-io-elasticsearch` to Apache Beam version 2.79.0, which validates every input element as a single JSON object with no trailing tokens, compacts valid multi-line JSON objects onto a single line, and adds `ErrorHandler` support via `withErrorHandler(...)`. Mitigation: Upgrade `org.apache.beam:beam-sdks-java-io-elasticsearch` to version 2.79.0 or later. If an immediate upgrade is not possible, validate and serialize each input element as a compact (single-line) RFC 8259 JSON object with no trailing tokens before passing it to `ElasticsearchIO.write()` or `ElasticsearchIO.docToBulk()`, and restrict the Elasticsearch credentials used by the pipeline to least-privilege index permissions.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146782">https://www.cve.org/CVERecord?id=CVE-2026-146782</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146782">https://nvd.nist.gov/vuln/detail/CVE-2026-146782</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-118033 - Apache Software Foundation Apache Artemis [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-118033</link>
+<guid isPermaLink="false">CVE-2026-118033#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>An unauthenticated MQTT client can cause the broker to buffer up to 256 MB of heap per connection before authentication occurs. This issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 1.1.0 through 2.44.0. Users are recommended to upgrade to version 2.58.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-118033">https://www.cve.org/CVERecord?id=CVE-2026-118033</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-118033">https://nvd.nist.gov/vuln/detail/CVE-2026-118033</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-110722 - Apache Software Foundation Apache Artemis [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-110722</link>
+<guid isPermaLink="false">CVE-2026-110722#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>When an unauthenticated attacker sends an MQTT CONNECT packet with a known subscriber's client ID and fails authentication, the broker inadvertently removes the subscriber's persistent subscription state, forcing the subscriber to re-subscribe when it reconnects. This issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 2.24.0 through 2.44.0. Users are recommended to upgrade to version 2.58.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-110722">https://www.cve.org/CVERecord?id=CVE-2026-110722</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-110722">https://nvd.nist.gov/vuln/detail/CVE-2026-110722</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2020-15175 - glpi-project glpi [CVSS 7.4 | KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2020-15175</link>
+<guid isPermaLink="false">CVE-2020-15175#kev+poc</guid>
+<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-29; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.4 HIGH<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>In GLPI before version 9.5.2, the `​pluginimage.send.php​` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in “/files/”. Some of the sensitive information that is compromised are the user sessions, logs, and more. An attacker would be able to get the Administrators session token and use that to authenticate. The issue is patched in version 9.5.2.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Xn2/GLPwn">https://github.com/Xn2/GLPwn</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2020-15175">https://www.cve.org/CVERecord?id=CVE-2020-15175</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2020-15175">https://nvd.nist.gov/vuln/detail/CVE-2020-15175</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2020/CVE-2020-15175.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2020/CVE-2020-15175.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-162003 - twobirdsfly Hentai-Park [CVSS 9.3]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-162003</link>
@@ -611,15 +742,6 @@
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows unauthenticated attackers to inject SQL through the user_token parameter. Attackers can read any database data, including private bookmarks and password reset tokens, and use reset tokens to take over accounts.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161347">https://www.cve.org/CVERecord?id=CVE-2026-161347</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161347">https://nvd.nist.gov/vuln/detail/CVE-2026-161347</a></p>]]></description>
 </item>
 <item>
-<title>AGGIORNAMENTO: CVE-2026-161211 - validator validator [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-161211</link>
-<guid isPermaLink="false">CVE-2026-161211#cvss+poc</guid>
-<pubDate>Tue, 29 Dec 2026 03:24:13 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account’s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared Saxon-HE dependency blocks command execution through Java extensions but remains affected by local-file disclosure. Standalone command-line use is not affected when only a trusted operator selects schemas, but services that pass untrusted schema locations to the command-line checker or SimpleDocumentValidator are affected. This issue is fixed in version 26.12.22.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-161211">https://github.com/googlesky/CVE-2026-161211</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161211">https://www.cve.org/CVERecord?id=CVE-2026-161211</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161211">https://nvd.nist.gov/vuln/detail/CVE-2026-161211</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161211.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161211.json</a></p>]]></description>
-</item>
-<item>
 <title>CVE-2026-161174 - inventree InvenTree [CVSS 8.6 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-161174</link>
 <guid isPermaLink="false">CVE-2026-161174#poc</guid>
@@ -705,127 +827,6 @@
 <pubDate>Tue, 29 Dec 2026 03:24:13 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>The k_pipe_init() system call verifier z_vrfy_k_pipe_init() in kernel/pipe.c checks only that the calling thread can write the supplied buffer. It does not limit buffer_size to RING_BUFFER_MAX_SIZE. The value goes to ring_buf_init(), whose only size check is an __ASSERT that is compiled out in production builds. In the header-only ring buffer introduced for v4.5.0, read and write indices are 16-bit by default (without CONFIG_RING_BUFFER_LARGE) and run over [0, 2N). A pipe capacity N between 32769 and 65535 therefore makes the index arithmetic wrap. A user-mode thread on a CONFIG_USERSPACE system can trigger this if it has access to an uninitialized k_pipe object (granted to it, or allocated with k_object_alloc()) and at least 32 KiB of its own writable memory. It initializes the pipe with an oversized buffer, then issues a short sequence of k_pipe_write() and k_pipe_read() calls. After the wrap, ring_buf_put_ptr() and ring_buf_get_ptr() return available lengths that reach past the end of the pipe buffer. The kernel then runs memcpy() beyond the buffer in supervisor mode. The write path copies attacker-controlled data past the end of the user-supplied buffer, which the attacker can place at the edge of its memory domain. This corrupts kernel or other-domain memory and can lead to privilege escalation out of the userspace sandbox. The read path copies memory beyond the buffer into the caller's buffer, disclosing kernel memory. The fix rejects buffer_size values above RING_BUFFER_MAX_SIZE in the verifier.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-120029">https://github.com/superslop/CVE-2026-120029</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-120029">https://www.cve.org/CVERecord?id=CVE-2026-120029</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120029">https://nvd.nist.gov/vuln/detail/CVE-2026-120029</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-120029.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-120029.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-120028 - zephyrproject zephyr [CVSS 7.0 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-120028</link>
-<guid isPermaLink="false">CVE-2026-120028#poc</guid>
-<pubDate>Tue, 29 Dec 2026 03:24:13 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.0 HIGH<br/><code>CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>The eSPI syscall verification handlers in drivers/espi/espi_handlers.c copied the caller's packet structure into a kernel-side snapshot but range-checked the buf/data and len fields by re-reading them from the live user-space structure. In addition, z_vrfy_espi_read_flash() passed the original user pointer, not the validated snapshot, to z_impl_espi_read_flash(), so the driver dereferenced a structure still under user-mode control. With CONFIG_USERSPACE enabled, a user-mode thread that has been granted access to an eSPI device can race a second thread against the syscall. In espi_read_flash(), drivers such as espi_xec_flash_read() and espi_npcx_flash_read() block waiting for the flash completion, then re-read pckt-&gt;buf (and, for Microchip XEC, pckt-&gt;len) from user memory before copying the received data. Rewriting those fields during the sleep redirects the kernel-mode write to an arbitrary address and length. The remaining verifiers (espi_receive_oob(), espi_send_oob(), espi_write_flash(), espi_flash_erase(), espi_write_request()) have a narrower double-fetch window between the snapshot and the check. Successful exploitation lets an unprivileged user thread write attacker-chosen kernel memory, or for the read-direction calls disclose kernel memory over the eSPI bus. This defeats the userspace isolation boundary and can lead to full kernel compromise. Builds without CONFIG_USERSPACE are not affected.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-120028">https://github.com/superslop/CVE-2026-120028</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-120028">https://www.cve.org/CVERecord?id=CVE-2026-120028</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120028">https://nvd.nist.gov/vuln/detail/CVE-2026-120028</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-120028.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-120028.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2019-8394 - Zoho ManageEngine [CVSS 7.5 | KEV | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2019-8394</link>
-<guid isPermaLink="false">CVE-2019-8394#kev+poc</guid>
-<pubDate>Tue, 29 Dec 2026 03:24:13 +0000</pubDate>
-<category>KEV</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2021-11-03; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.5 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N</code></p><p>Zoho ManageEngine ServiceDesk Plus (SDP) before 10.0 build 10012 allows remote attackers to upload arbitrary files via login page customization.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/rajshevde-01/appliance-sentinel-core-">https://github.com/rajshevde-01/appliance-sentinel-core-</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2019-8394">https://www.cve.org/CVERecord?id=CVE-2019-8394</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2019-8394">https://nvd.nist.gov/vuln/detail/CVE-2019-8394</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2019/CVE-2019-8394.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2019/CVE-2019-8394.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160620 - PaperCut PaperCut NG, PaperCut MF [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160620</link>
-<guid isPermaLink="false">CVE-2026-160620#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 23:34:20 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authenticated account. This allows an attacker to register a user, whose name normalizes to that of an administrator.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160620">https://www.cve.org/CVERecord?id=CVE-2026-160620</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160620">https://nvd.nist.gov/vuln/detail/CVE-2026-160620</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-161281 - arangodb arangodb [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-161281</link>
-<guid isPermaLink="false">CVE-2026-161281#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 22:34:27 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.11, POST /_api/tasks accepts a client-controlled isSystem flag and uses it to select the unrestricted internal JavaScript security context without checking that the caller is internal. Any authenticated user with write access to one database can run a task with the arangod process's filesystem and outbound-network privileges, allowing host file access and server compromise. This issue is fixed in version 3.12.11.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161281">https://www.cve.org/CVERecord?id=CVE-2026-161281</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161281">https://nvd.nist.gov/vuln/detail/CVE-2026-161281</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-161273 - arangodb arangodb [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-161273</link>
-<guid isPermaLink="false">CVE-2026-161273#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 22:34:27 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.9, self-hosted deployments that do not explicitly configure JavaScript security allowlists permit server-side JavaScript, including user-defined functions, to access files, environment variables, startup options, and outbound network endpoints with the arangod process's permissions. An authenticated user able to register user-defined functions can expose secrets, modify files, or make server-side requests, while managed AMP deployments are not affected. This issue is fixed in version 3.12.9.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161273">https://www.cve.org/CVERecord?id=CVE-2026-161273</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161273">https://nvd.nist.gov/vuln/detail/CVE-2026-161273</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155046 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155046</link>
-<guid isPermaLink="false">CVE-2026-155046#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 22:34:27 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>Template::Stash::XS versions before 3.107 for Perl write below the Perl argument stack when method calls fail during a dotted variable lookup. Template::Stash::XS is the default XS implementation of the Template Toolkit variable store. When a method call made during a lookup dies and the stash treats the error as a missing method, it pops a value the failed call never left on the stack. Each such failure lowers the stack pointer by one slot. A long dotted variable over objects whose methods fail this way moves it below the start of the stack, and later pushes write there. For long method names the error text the stash compares against is truncated before the package name, so Perl's own missing-method error from an AUTOLOAD that delegates to another object also matches. A template that looks up such a variable corrupts memory in the rendering process, which can crash it.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155046">https://www.cve.org/CVERecord?id=CVE-2026-155046</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155046">https://nvd.nist.gov/vuln/detail/CVE-2026-155046</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155042 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155042</link>
-<guid isPermaLink="false">CVE-2026-155042#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 22:34:27 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Parser versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a single-quoted string ending in a backslash. Template::Parser compiles templates into Perl code. A single-quoted string in a template is copied into the generated Perl without escaping a trailing backslash. In a string such as 'a\' the backslash escapes the closing quote in Perl, so the string runs on and the following template text is compiled as Perl code. BLOCK names, file names and CONSTANTS values were emitted with similarly incomplete escaping. Anyone who can write a template can run arbitrary Perl in the rendering process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155042">https://www.cve.org/CVERecord?id=CVE-2026-155042</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155042">https://nvd.nist.gov/vuln/detail/CVE-2026-155042</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155041 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155041</link>
-<guid isPermaLink="false">CVE-2026-155041#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 22:34:27 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Stash versions before 3.107 for Perl allow templates to call any loaded Perl function through package-qualified method names. Template::Stash stores template variables and resolves dotted variable names, calling object methods by name. Both the Perl and the XS stash call a variable's item as a method of the object without refusing names that contain "::". Perl resolves such a name in the named package, so a method name such as File::Path::remove_tree calls that function with the template's arguments. Calling can() from a template also returns a code reference to a method whose name starts with an underscore, which the template can then call although the stash refuses such methods. A template author can call any function loaded in the process, such as deleting directories with File::Path.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155041">https://www.cve.org/CVERecord?id=CVE-2026-155041</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155041">https://nvd.nist.gov/vuln/detail/CVE-2026-155041</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155040 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155040</link>
-<guid isPermaLink="false">CVE-2026-155040#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 22:34:27 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Directive versions before 3.107 for Perl allow request data to run Perl through a list value in an interpolated variable name. Template::Directive generates the Perl code for template directives. The interpolated form ${name} looks up the value of name and uses it as a variable name. When that value is an array reference, the stash walks it as a variable path of names and arguments instead, so the value chooses which methods are called and with what arguments. A path through the template variable reaches the Template::Document constructor, which compiles Perl from its argument. An attacker who can make that value a list, for example through a decoded JSON body, can call methods on template variables with chosen arguments and run Perl with EVAL_PERL disabled.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155040">https://www.cve.org/CVERecord?id=CVE-2026-155040</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155040">https://nvd.nist.gov/vuln/detail/CVE-2026-155040</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155037 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155037</link>
-<guid isPermaLink="false">CVE-2026-155037#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 22:34:27 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>Template::App::ttree versions before 3.107 for Perl keep the setuid bit after a failed chown with --preserve and write through destination symlinks with --link. Template::App::ttree is the backend of the ttree command, which processes a directory tree of templates. With --preserve, ttree sets each file's mode after calling chown, even when the chown failed. A setuid or setgid source file then becomes a setuid or setgid file owned by the user running ttree. With --link, ttree copies the file when the hard link fails, and the copy follows a symbolic link already present at the destination. A user who can write to the source or destination tree can obtain a setuid program owned by the user running ttree, or overwrite files that user can write.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155037">https://www.cve.org/CVERecord?id=CVE-2026-155037</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155037">https://nvd.nist.gov/vuln/detail/CVE-2026-155037</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155036 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155036</link>
-<guid isPermaLink="false">CVE-2026-155036#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 22:34:27 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Plugin::String versions before 3.107 for Perl allow request data passed to String() to select output filters that run code. Template::Plugin::String provides an object interface for string manipulation in templates. When the value passed to String() is a hash reference, the plugin reads it as its configuration, including the filter option that sets output filters. Request data shaped as a hash, such as a decoded JSON field, can select the evaltt, perl or redirect filter, which is applied when the string is rendered. An attacker can run template code with access to the application's template variables, write files through redirect where OUTPUT_PATH is set, or run Perl where EVAL_PERL is enabled.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155036">https://www.cve.org/CVERecord?id=CVE-2026-155036</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155036">https://nvd.nist.gov/vuln/detail/CVE-2026-155036</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155035 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155035</link>
-<guid isPermaLink="false">CVE-2026-155035#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 22:34:27 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Provider versions before 3.107 for Perl write and load compiled templates outside COMPILE_DIR via parent-directory elements in a template name. Template::Provider loads and compiles templates. The compiled file name is the template's path appended to COMPILE_DIR. With ABSOLUTE or RELATIVE enabled, ".." elements in a template name are kept, so the compiled Perl is written to, and later loaded from, a path outside COMPILE_DIR. On Windows, the RELATIVE check and the redirect filter's parent-directory check look only for "/", so names using "..\" or a drive-relative "C:x" are not refused. An attacker who controls a template name can make the application write compiled Perl outside COMPILE_DIR, and load and run any compiled template file found at the resulting path.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155035">https://www.cve.org/CVERecord?id=CVE-2026-155035</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155035">https://nvd.nist.gov/vuln/detail/CVE-2026-155035</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155034 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155034</link>
-<guid isPermaLink="false">CVE-2026-155034#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 22:34:27 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>Template::Stash::XS versions before 3.107 for Perl read freed memory when code run during a variable lookup frees the value being read. Template::Stash::XS is the default XS implementation of the Template Toolkit variable store. A lookup can run Perl code, such as an overloaded key object or a code reference in the stash, and that code can free the value being read. The XS stash takes a key's string before its overload code runs, and uses a hash slice's hash, the intermediate values of a dotted variable and the list join separator without holding a reference to them. Reading freed or out-of-bounds memory can crash the rendering process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155034">https://www.cve.org/CVERecord?id=CVE-2026-155034</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155034">https://nvd.nist.gov/vuln/detail/CVE-2026-155034</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-161269 - arangodb arangodb [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-161269</link>
-<guid isPermaLink="false">CVE-2026-161269#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 21:32:44 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>ArangoDB is a native multi-model database for documents, graphs, and key-values. From 3.12.8 until 3.12.11, ES256 JWT folder mode trusts the token's algorithm header and can use an EC public-key PEM as an HS256 HMAC key. The affected implementation is also present on the development and 4.0 branches, while 3.12.7.2 and earlier do not support this path. A remote unauthenticated attacker who knows the public key can create a token accepted as a superuser or existing user, bypassing authentication and gaining database-wide privileges. This issue is fixed in version 3.12.11.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161269">https://www.cve.org/CVERecord?id=CVE-2026-161269</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161269">https://nvd.nist.gov/vuln/detail/CVE-2026-161269</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-161268 - arangodb arangodb [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-161268</link>
-<guid isPermaLink="false">CVE-2026-161268#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 21:32:44 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, Foxx management actions under /_admin/foxx/ lack an authorization check for running service JavaScript in the unrestricted internal context. An authenticated user with database read access can invoke installed service code through the affected actions; installing service code requires database write access. Code invoked in this context can read or write host files with the privileges of the arangod process and make unrestricted outbound requests. This issue is fixed in version 3.12.12.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161268">https://www.cve.org/CVERecord?id=CVE-2026-161268</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161268">https://nvd.nist.gov/vuln/detail/CVE-2026-161268</a></p>]]></description>
 </item>
 </channel>
 </rss>

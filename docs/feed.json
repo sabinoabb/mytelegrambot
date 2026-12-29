@@ -1,12 +1,729 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-29T17:39:20Z",
+ "generato": "2026-12-29T18:43:46Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-61395",
+   "primo_inserimento": "2026-12-29T18:43:46Z",
+   "storico": [
+    {
+     "data": "2026-12-29T18:43:46Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T18:43:46Z",
+   "pubblicata": "2026-12-28T10:10:22.449Z",
+   "descrizione": "A Key management weakness vulnerability discovered in CMM versions prior to CMM25.7.0.15/ CMM26.7.0.4. Successful exploitation may result in disclosure or modification of administrative session content.",
+   "titolo_cna": "A Key Management Weakness Vulnerability in Nokia Cloud Mobility Manager (CMM)",
+   "assigner": "Nokia",
+   "vendor": "Nokia",
+   "prodotto": "Cloud Mobility Manager (CMM)",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-61395",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-61395"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-61395#cvss",
+   "titolo": "CVE-2026-61395 - Nokia Cloud Mobility Manager (CMM) [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-52728",
+   "primo_inserimento": "2026-12-29T18:43:46Z",
+   "storico": [
+    {
+     "data": "2026-12-29T18:43:46Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "kev"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T18:43:46Z",
+   "pubblicata": "2026-12-23T18:41:56.054Z",
+   "descrizione": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. The injection occurs during locale-file generation after a custom type is renamed. Version 2.14.15 fixes the issue.",
+   "titolo_cna": "GenericObject: Authenticated RCE via type-name substitution into generated locale PHP file",
+   "cwe": [
+    "CWE-78",
+    "CWE-94"
+   ],
+   "assigner": "GitHub_M",
+   "vendor": "pluginsGLPI",
+   "prodotto": "genericobject",
+   "cvss": {
+    "punteggio": 8.9,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "kev": {
+    "dateAdded": "2026-12-29",
+    "dueDate": "2027-01-01",
+    "vendorProject": "pluginsGLPI",
+    "product": "GenericObject",
+    "vulnerabilityName": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+    "knownRansomwareCampaignUse": "Unknown",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "shortDescription": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution."
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-52728",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+   ],
+   "motivi": [
+    "Presente nel CISA KEV dal 2026-12-29"
+   ],
+   "guid": "CVE-2026-52728#kev",
+   "titolo": "CVE-2026-52728 - pluginsGLPI genericobject [CVSS 8.9 | KEV]"
+  },
+  {
+   "cve": "CVE-2026-162081",
+   "primo_inserimento": "2026-12-29T18:43:46Z",
+   "storico": [
+    {
+     "data": "2026-12-29T18:43:46Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T18:43:46Z",
+   "pubblicata": "2026-12-29T18:12:13.433Z",
+   "descrizione": "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in utils/net.go that disables TLS verification by setting InsecureSkipVerify to true for all outbound provider HTTP clients and http.DefaultTransport. Man-in-the-middle attackers between CoAI and AI providers can present any certificate to read provider API keys and prompts and return forged model responses.",
+   "titolo_cna": "CoAI through 4.0.0 Improper Certificate Validation via newClient() in utils/net.go",
+   "cwe": [
+    "CWE-295"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "coaidev",
+   "prodotto": "CoAI",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-162081",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-162081"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.1 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-162081#cvss",
+   "titolo": "CVE-2026-162081 - coaidev CoAI [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-162078",
+   "primo_inserimento": "2026-12-29T18:43:46Z",
+   "storico": [
+    {
+     "data": "2026-12-29T18:43:46Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T18:43:46Z",
+   "pubblicata": "2026-12-29T18:12:16.901Z",
+   "descrizione": "UVdesk core-framework through 1.1.7 contains a path traversal vulnerability in TicketService::saveThreadEmailAttachments() that allows unauthenticated attackers to write files using unsanitized Microsoft 365 attachment names. Attackers can email a helpdesk mailbox with an attachment filename containing ../ sequences to write a PHP file into the web root for remote code execution.",
+   "titolo_cna": "UVdesk core-framework through 1.1.7 Path Traversal via Microsoft 365 Email Attachment Filename",
+   "cwe": [
+    "CWE-22"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "uvdesk",
+   "prodotto": "core-framework",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-162078",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-162078"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-162078#cvss",
+   "titolo": "CVE-2026-162078 - uvdesk core-framework [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-162076",
+   "primo_inserimento": "2026-12-29T18:43:46Z",
+   "storico": [
+    {
+     "data": "2026-12-29T18:43:46Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T18:43:46Z",
+   "pubblicata": "2026-12-29T18:12:19.086Z",
+   "descrizione": "Rasa through 3.6.21 contains a path traversal vulnerability in _pull_model_and_fingerprint() in rasa/core/agent.py that allows arbitrary file writes via unsanitized model server filename headers. Attackers controlling or intercepting model server responses can supply absolute paths or ../ sequences to overwrite cron or startup files, leading to code execution.",
+   "titolo_cna": "Rasa through 3.6.21 Path Traversal via Model Server filename Header",
+   "cwe": [
+    "CWE-22"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "RasaHQ",
+   "prodotto": "rasa",
+   "cvss": {
+    "punteggio": 9.2,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-162076",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-162076"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.2 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-162076#cvss",
+   "titolo": "CVE-2026-162076 - RasaHQ rasa [CVSS 9.2]"
+  },
+  {
+   "cve": "CVE-2026-162065",
+   "primo_inserimento": "2026-12-29T18:43:46Z",
+   "storico": [
+    {
+     "data": "2026-12-29T18:43:46Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T18:43:46Z",
+   "pubblicata": "2026-12-29T18:12:31.658Z",
+   "descrizione": "jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBox sandbox server, which listens on all interfaces and skips token checks when JIUWENBOX_API_TOKEN is unset. Unauthenticated attackers can call the /api/v1/sandboxes routes to manage sandboxes, transfer files, and execute arbitrary commands via the exec endpoint.",
+   "titolo_cna": "jiuwenswarm through 0.2.11 Missing Authentication via JiuwenBox Sandbox Management API",
+   "cwe": [
+    "CWE-306"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "openJiuwen-ai",
+   "prodotto": "jiuwenswarm",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-162065",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-162065"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-162065#cvss",
+   "titolo": "CVE-2026-162065 - openJiuwen-ai jiuwenswarm [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-162058",
+   "primo_inserimento": "2026-12-29T18:43:46Z",
+   "storico": [
+    {
+     "data": "2026-12-29T18:43:46Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T18:43:46Z",
+   "pubblicata": "2026-12-29T18:12:39.615Z",
+   "descrizione": "Nebulynk before 0.8.6 contains an authentication bypass vulnerability in backend/src/authentication.js that exposes the Feathers local strategy without the second-factor challenge enforced by POST /auth/login. Attackers knowing an account password can send credentials with strategy local to POST /authentication over REST or Socket.IO to obtain access tokens and change the account password.",
+   "titolo_cna": "Nebulynk before 0.8.6 Two-Factor Authentication Bypass via POST /authentication",
+   "cwe": [
+    "CWE-288"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "sapientorius",
+   "prodotto": "Nebulynk",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-162058",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-162058"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.1 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-162058#cvss",
+   "titolo": "CVE-2026-162058 - sapientorius Nebulynk [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-162051",
+   "primo_inserimento": "2026-12-29T18:43:46Z",
+   "storico": [
+    {
+     "data": "2026-12-29T18:43:46Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T18:43:46Z",
+   "pubblicata": "2026-12-29T18:12:48.519Z",
+   "descrizione": "NocoBase @nocobase/plugin-ai 2.1.0 before 2.2.66 contains a missing authorization vulnerability that allows logged-in users to escalate privileges via the aiWorkflowTasks resource. Attackers with the default member role can call aiWorkflowTasks:create with updateAssociationValues set to users and users.roles to grant themselves admin, or read and modify other users' AI workflow tasks.",
+   "titolo_cna": "NocoBase plugin-ai 2.1.0 before 2.2.66 Privilege Escalation via aiWorkflowTasks:create",
+   "cwe": [
+    "CWE-862"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "NocoBase",
+   "prodotto": "NocoBase",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-162051",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-162051"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-162051#cvss",
+   "titolo": "CVE-2026-162051 - NocoBase NocoBase [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-162050",
+   "primo_inserimento": "2026-12-29T18:43:46Z",
+   "storico": [
+    {
+     "data": "2026-12-29T18:43:46Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T18:43:46Z",
+   "pubblicata": "2026-12-29T18:12:49.636Z",
+   "descrizione": "dj-rest-auth 7.2.0 before 7.3.2 contains an authentication bypass by capture-replay vulnerability in TOTP.validate_code() that lets attackers reuse previously used TOTP codes. Attackers knowing the victim's password can replay an observed code in parallel requests or after a newer code is used to obtain an authenticated session.",
+   "titolo_cna": "dj-rest-auth 7.2.0 before 7.3.2 TOTP Code Replay via TOTP.validate_code",
+   "cwe": [
+    "CWE-294"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "iMerica",
+   "prodotto": "dj-rest-auth",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-162050",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-162050"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.1 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-162050#cvss",
+   "titolo": "CVE-2026-162050 - iMerica dj-rest-auth [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-161211",
+   "primo_inserimento": "2026-12-28T21:32:44Z",
+   "storico": [
+    {
+     "data": "2026-12-28T21:32:44Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    },
+    {
+     "data": "2026-12-29T03:24:13Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio PoC"
+    },
+    {
+     "data": "2026-12-29T18:43:46Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio KEV"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "kev",
+    "poc"
+   ],
+   "evento": "aggiornamento",
+   "aggiornato": "2026-12-29T18:43:46Z",
+   "pubblicata": "2026-12-28T21:11:30.633Z",
+   "descrizione": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account’s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared Saxon-HE dependency blocks command execution through Java extensions but remains affected by local-file disclosure. Standalone command-line use is not affected when only a trusted operator selects schemas, but services that pass untrusted schema locations to the command-line checker or SimpleDocumentValidator are affected. This issue is fixed in version 26.12.22.",
+   "titolo_cna": "Nu Html Checker: Remote code execution in the checker service through request-supplied schemas",
+   "cwe": [
+    "CWE-73",
+    "CWE-94"
+   ],
+   "assigner": "GitHub_M",
+   "vendor": "validator",
+   "prodotto": "validator",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-161211",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161211.json"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)",
+    "Presente nel CISA KEV dal 2026-12-29",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-161211#cvss+kev+poc",
+   "titolo": "AGGIORNAMENTO: CVE-2026-161211 - validator validator [CVSS 9.8 | KEV | PoC]",
+   "poc": [
+    {
+     "url": "https://github.com/googlesky/CVE-2026-161211",
+     "descrizione": "nu.validator RCE (CVE-2026-161211, CRITICAL): request-supplied Schematron schema compiled by Saxon. Differential: vuln compiles, fixed rejects. Includes lab, PoC, exploit.",
+     "stelle": 0
+    }
+   ],
+   "kev": {
+    "dateAdded": "2026-12-29",
+    "dueDate": "2027-01-01",
+    "vendorProject": "Validator",
+    "product": "Nu.Validator",
+    "vulnerabilityName": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+    "knownRansomwareCampaignUse": "Unknown",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "shortDescription": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service."
+   }
+  },
+  {
+   "cve": "CVE-2026-149380",
+   "primo_inserimento": "2026-12-29T18:43:46Z",
+   "storico": [
+    {
+     "data": "2026-12-29T18:43:46Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T18:43:46Z",
+   "pubblicata": "2026-12-24T00:59:43.200Z",
+   "descrizione": "JSON::Schema::Validate versions before 0.9.3 for Perl accept non-ASCII digits in the ipv4 format and out-of-range octets in IPv6 addresses with an embedded IPv4 address. JSON::Schema::Validate is a JSON Schema validator. The ipv4 format installed by register_builtin_formats matches octets with \\d, which matches any Unicode decimal digit in a decoded JSON string, so an address written in Arabic-Indic digits passes. The ipv6 format checks an embedded IPv4 address only for one to three digits per octet, so ::ffff:999.999.999.999 passes. An application that relies on these formats before using the value in an allow-list or address lookup receives a value that converts to a different address or to none.",
+   "titolo_cna": "JSON::Schema::Validate versions before 0.9.3 for Perl accept non-ASCII digits in the ipv4 format and out-of-range octets in IPv6 addresses with an embedded IPv4 address",
+   "cwe": [
+    "CWE-1286",
+    "CWE-1289"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-149380",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-149380"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-149380#cvss",
+   "titolo": "CVE-2026-149380 [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-149358",
+   "primo_inserimento": "2026-12-29T18:43:46Z",
+   "storico": [
+    {
+     "data": "2026-12-29T18:43:46Z",
+     "evento": "nuova",
+     "dettaglio": "aggiunta al KEV"
+    }
+   ],
+   "criteri": [
+    "kev"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T18:43:46Z",
+   "kev": {
+    "dateAdded": "2026-12-29",
+    "dueDate": "2027-01-01",
+    "vendorProject": "CAREL",
+    "product": "boss Supervisors",
+    "vulnerabilityName": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+    "knownRansomwareCampaignUse": "Unknown",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "shortDescription": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision."
+   },
+   "vendor": "CAREL",
+   "prodotto": "boss Supervisors",
+   "descrizione": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-149358",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+   ],
+   "motivi": [
+    "Presente nel CISA KEV dal 2026-12-29"
+   ],
+   "guid": "CVE-2026-149358#kev",
+   "titolo": "CVE-2026-149358 - CAREL boss Supervisors [KEV]"
+  },
+  {
+   "cve": "CVE-2026-146782",
+   "primo_inserimento": "2026-12-29T18:43:46Z",
+   "storico": [
+    {
+     "data": "2026-12-29T18:43:46Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T18:43:46Z",
+   "pubblicata": "2026-12-23T20:34:59.301Z",
+   "descrizione": "Improper neutralization of CRLF sequences ('CRLF injection') vulnerability in Apache Beam Java SDK ElasticsearchIO (org.apache.beam:beam-sdks-java-io-elasticsearch). This issue affects Apache Beam Java SDK ElasticsearchIO: from 0.5.0 before 2.79.0. In affected versions, `ElasticsearchIO.write()` and `ElasticsearchIO.docToBulk()` interpolate input elements directly into Elasticsearch newline-delimited `_bulk` API requests and JSON action wrappers without validating that each element is a single JSON object or neutralizing raw line breaks. In pipelines that forward untrusted, unvalidated strings (for example, from messaging queues or external inputs) and without compact JSON re-serialization or line splitting to `ElasticsearchIO`, an attacker who controls input elements can inject arbitrary `_bulk` actions (such as cross-index `delete`, `index`, or `update` requests, including inline Painless scripts if enabled on the cluster) or break out of JSON wrappers on partial-update and scripted-upsert paths, within the permissions of the Elasticsearch credentials configured for the pipeline. This vulnerability affects only the write transforms (`ElasticsearchIO.write()` and `ElasticsearchIO.docToBulk()`) in the Java SDK ElasticsearchIO connector artifact (`org.apache.beam:beam-sdks-java-io-elasticsearch`). Pipelines that only use `ElasticsearchIO.read()` are not affected. Apache Beam pipelines and deployments that do not use `org.apache.beam:beam-sdks-java-io-elasticsearch` — including other Beam Java SDK modules and I/O connectors, as well as the other SDKs — are not affected. Users are recommended to upgrade `org.apache.beam:beam-sdks-java-io-elasticsearch` to Apache Beam version 2.79.0, which validates every input element as a single JSON object with no trailing tokens, compacts valid multi-line JSON objects onto a single line, and adds `ErrorHandler` support via `withErrorHandler(...)`. Mitigation: Upgrade `org.apache.beam:beam-sdks-java-io-elasticsearch` to version 2.79.0 or later. If an immediate upgrade is not possible, validate and serialize each input element as a compact (single-line) RFC 8259 JSON object with no trailing tokens before passing it to `ElasticsearchIO.write()` or `ElasticsearchIO.docToBulk()`, and restrict the Elasticsearch credentials used by the pipeline to least-privilege index permissions.",
+   "titolo_cna": "Apache Beam ElasticsearchIO: Java SDK ElasticsearchIO bulk request injection",
+   "cwe": [
+    "CWE-93"
+   ],
+   "assigner": "apache",
+   "vendor": "Apache Software Foundation",
+   "prodotto": "Apache Beam ElasticsearchIO",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-146782",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146782"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-146782#cvss",
+   "titolo": "CVE-2026-146782 - Apache Software Foundation Apache Beam ElasticsearchIO [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-118033",
+   "primo_inserimento": "2026-12-29T18:43:46Z",
+   "storico": [
+    {
+     "data": "2026-12-29T18:43:46Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T18:43:46Z",
+   "pubblicata": "2026-12-23T20:47:54.900Z",
+   "descrizione": "An unauthenticated MQTT client can cause the broker to buffer up to 256 MB of heap per connection before authentication occurs. This issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 1.1.0 through 2.44.0. Users are recommended to upgrade to version 2.58.0, which fixes the issue.",
+   "titolo_cna": "Apache Artemis, Apache ActiveMQ Artemis: Large MQTT packets can exhaust broker memory",
+   "cwe": [
+    "CWE-770"
+   ],
+   "assigner": "apache",
+   "vendor": "Apache Software Foundation",
+   "prodotto": "Apache Artemis",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-118033",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-118033"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.1 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-118033#cvss",
+   "titolo": "CVE-2026-118033 - Apache Software Foundation Apache Artemis [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-110722",
+   "primo_inserimento": "2026-12-29T18:43:46Z",
+   "storico": [
+    {
+     "data": "2026-12-29T18:43:46Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T18:43:46Z",
+   "pubblicata": "2026-12-23T20:45:59.748Z",
+   "descrizione": "When an unauthenticated attacker sends an MQTT CONNECT packet with a known subscriber's client ID and fails authentication, the broker inadvertently removes the subscriber's persistent subscription state, forcing the subscriber to re-subscribe when it reconnects. This issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 2.24.0 through 2.44.0. Users are recommended to upgrade to version 2.58.0, which fixes the issue.",
+   "titolo_cna": "Apache Artemis, Apache ActiveMQ Artemis: A refused MQTT CONNECT destroys the persistent subscription state of the named client ID",
+   "cwe": [
+    "CWE-863"
+   ],
+   "assigner": "apache",
+   "vendor": "Apache Software Foundation",
+   "prodotto": "Apache Artemis",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-110722",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-110722"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-110722#cvss",
+   "titolo": "CVE-2026-110722 - Apache Software Foundation Apache Artemis [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2020-15175",
+   "primo_inserimento": "2026-12-29T18:43:46Z",
+   "storico": [
+    {
+     "data": "2026-12-29T18:43:46Z",
+     "evento": "nuova",
+     "dettaglio": "aggiunta al KEV"
+    }
+   ],
+   "criteri": [
+    "kev",
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T18:43:46Z",
+   "pubblicata": "2020-10-07T18:45:14.000Z",
+   "descrizione": "In GLPI before version 9.5.2, the `​pluginimage.send.php​` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in “/files/”. Some of the sensitive information that is compromised are the user sessions, logs, and more. An attacker would be able to get the Administrators session token and use that to authenticate. The issue is patched in version 9.5.2.",
+   "titolo_cna": "Unauthenticated File Deletion in GLPI",
+   "cwe": [
+    "CWE-552"
+   ],
+   "assigner": "GitHub_M",
+   "vendor": "glpi-project",
+   "prodotto": "glpi",
+   "cvss": {
+    "punteggio": 7.4,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "kev": {
+    "dateAdded": "2026-12-29",
+    "dueDate": "2027-01-01",
+    "vendorProject": "GLPI Project / Teclib",
+    "product": "GLPI",
+    "vulnerabilityName": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+    "knownRansomwareCampaignUse": "Unknown",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "shortDescription": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials."
+   },
+   "poc": [
+    {
+     "url": "https://github.com/Xn2/GLPwn",
+     "descrizione": "GLPI automatic exploitation tool for CVE-2020-15175",
+     "stelle": 5
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2020-15175",
+    "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2020/CVE-2020-15175.json"
+   ],
+   "motivi": [
+    "Presente nel CISA KEV dal 2026-12-29",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2020-15175#kev+poc",
+   "titolo": "CVE-2020-15175 - glpi-project glpi [CVSS 7.4 | KEV | PoC]"
+  },
   {
    "cve": "CVE-2026-162003",
    "primo_inserimento": "2026-12-29T17:39:20Z",
@@ -3314,63 +4031,6 @@
    ],
    "guid": "CVE-2026-161347#cvss",
    "titolo": "CVE-2026-161347 - cdevroe unmark [CVSS 9.3]"
-  },
-  {
-   "cve": "CVE-2026-161211",
-   "primo_inserimento": "2026-12-28T21:32:44Z",
-   "storico": [
-    {
-     "data": "2026-12-28T21:32:44Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    },
-    {
-     "data": "2026-12-29T03:24:13Z",
-     "evento": "aggiornamento",
-     "dettaglio": "aggiunto criterio PoC"
-    }
-   ],
-   "criteri": [
-    "cvss",
-    "poc"
-   ],
-   "evento": "aggiornamento",
-   "aggiornato": "2026-12-29T03:24:13Z",
-   "pubblicata": "2026-12-28T21:11:30.633Z",
-   "descrizione": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account’s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared Saxon-HE dependency blocks command execution through Java extensions but remains affected by local-file disclosure. Standalone command-line use is not affected when only a trusted operator selects schemas, but services that pass untrusted schema locations to the command-line checker or SimpleDocumentValidator are affected. This issue is fixed in version 26.12.22.",
-   "titolo_cna": "Nu Html Checker: Remote code execution in the checker service through request-supplied schemas",
-   "cwe": [
-    "CWE-73",
-    "CWE-94"
-   ],
-   "assigner": "GitHub_M",
-   "vendor": "validator",
-   "prodotto": "validator",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-161211",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161211.json"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)",
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-161211#cvss+poc",
-   "titolo": "AGGIORNAMENTO: CVE-2026-161211 - validator validator [CVSS 9.8 | PoC]",
-   "poc": [
-    {
-     "url": "https://github.com/googlesky/CVE-2026-161211",
-     "descrizione": "nu.validator RCE (CVE-2026-161211, CRITICAL): request-supplied Schematron schema compiled by Saxon. Differential: vuln compiles, fixed rejects. Includes lab, PoC, exploit.",
-     "stelle": 0
-    }
-   ]
   },
   {
    "cve": "CVE-2026-161174",
