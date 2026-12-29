@@ -1,12 +1,1389 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-29T20:38:10Z",
+ "generato": "2026-12-29T21:35:02Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-89015",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-29T20:52:48.410Z",
+   "descrizione": "DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an authentication bypass vulnerability in /cgi-bin/webproc.cgi. Operation 552 is on the pre-authentication exception list, and a request to it with an empty body returns a success code that the web wrapper treats as a successful login, issuing a valid session cookie and CSRF token without checking any password. Remote unauthenticated attackers can obtain an administrative session to read the device configuration and secrets and change settings.",
+   "titolo_cna": "DrayTek VigorAP DrayOS5 before 5.1.2 Authentication Bypass via Empty op=552 Request",
+   "cwe": [
+    "CWE-287"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "DrayTek Corporation",
+   "prodotto": "VigorAP 805",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-89015",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-89015"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-89015#cvss",
+   "titolo": "CVE-2026-89015 - DrayTek Corporation VigorAP 805 [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-89014",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-29T20:52:25.061Z",
+   "descrizione": "DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an unauthenticated OS command injection vulnerability in the json_proc handler of the libseeds.so web-management library. The handler builds a cp shell command from the pid request field without quoting or validation and runs it through popen() before the requested operation is dispatched, and operation 552 of /cgi-bin/webproc.cgi is exempt from the session check. Remote unauthenticated attackers can send a single crafted request to execute arbitrary commands as root.",
+   "titolo_cna": "DrayTek VigorAP DrayOS5 before 5.1.2 Unauthenticated OS Command Injection via pid Parameter",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "DrayTek Corporation",
+   "prodotto": "VigorAP 805",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-89014",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-89014"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-89014#cvss",
+   "titolo": "CVE-2026-89014 - DrayTek Corporation VigorAP 805 [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-65691",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-29T21:03:34.433Z",
+   "descrizione": "Microweber CMS before 2.0.21 contains an unsafe reflection vulnerability in the /api/{all} route handled by ApiController::api() that allows unauthenticated attackers to invoke methods of arbitrary already-loaded PHP classes. The route is in the public.web middleware group with no authentication or CSRF check, and the dispatcher's class_is_already_here branch instantiates the class named in the URL path and calls the requested method with attacker-controlled request parameters without checking the api_expose allow-list that the autoload branch enforces. Attackers can call classes such as DatabaseManager to read and write the database directly, for example to create an administrator account.",
+   "titolo_cna": "Microweber CMS before 2.0.21 Unauthenticated Arbitrary Class Method Invocation via /api Dispatcher",
+   "cwe": [
+    "CWE-470"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "Microweber",
+   "prodotto": "Microweber CMS",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-65691",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-65691"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-65691#cvss",
+   "titolo": "CVE-2026-65691 - Microweber Microweber CMS [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-61522",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-29T21:07:12.125Z",
+   "descrizione": "cohere-terrarium through 1.0.1 contains a sandbox escape vulnerability in its Pyodide-based Python sandbox that allows attackers who can submit code for execution to run arbitrary code on the host. The ctypes module is not blocked, so sandboxed code can call ctypes.CDLL(None) to load the main program's symbol table and invoke emscripten_run_script and related functions, which execute arbitrary JavaScript in the host Node.js process. The project is no longer maintained and the repository is archived.",
+   "titolo_cna": "cohere-terrarium through 1.0.1 Sandbox Escape via Unrestricted ctypes Module",
+   "cwe": [
+    "CWE-693"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "Cohere",
+   "prodotto": "cohere-terrarium",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-61522",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-61522"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-61522#cvss",
+   "titolo": "CVE-2026-61522 - Cohere cohere-terrarium [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-161302",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-29T21:10:31.440Z",
+   "descrizione": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) allows an unauthenticated user to inject arbitrary content into the LDAP directory via the search filter. Fixed in 10.3.1.5.",
+   "titolo_cna": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) LDAP query injection",
+   "cwe": [
+    "CWE-90"
+   ],
+   "assigner": "cisa-cg",
+   "vendor": "Rocket Software",
+   "prodotto": "Rocket Terminal Emulator Web Edition (RTE Web)",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-161302",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-161302"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.1 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-161302#cvss",
+   "titolo": "CVE-2026-161302 - Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-160917",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-28T21:47:02.581Z",
+   "descrizione": "Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted. new_from_xml trusts an element when a Signature anywhere in the Response references its ID and verification of that element succeeds. Verification succeeds when any signature inside the element is valid, so a forged Assertion carrying an IdP-signed element, such as in its Advice, is trusted through a second Signature the IdP never made. The check before decryption rejects that second Signature unless it or the forged Assertion is encrypted. Decryption requires key_file, so calls without key_file are not affected. An attacker holding any element signed by the IdP, such as their own Assertion or the IdP's signed metadata, can authenticate as any user.",
+   "titolo_cna": "Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted",
+   "cwe": [
+    "CWE-347"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160917",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160917"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-160917#cvss",
+   "titolo": "CVE-2026-160917 [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-155611",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-28T21:52:35.907Z",
+   "descrizione": "Template::VMethods versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a use after free in the list sort method. Template::VMethods implements the virtual methods that templates call on variables. list.sort reads items from the caller's live list without holding a reference to them. Sorting a String plugin object runs its output filter, where template code can splice the remaining items out of the list and free them while the sort still uses them. Several other list methods and the List and URL plugins share this pattern. A template author can crash the rendering process, or place the Template::Context in a freed slot and use it to run arbitrary Perl.",
+   "titolo_cna": "Template::VMethods versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a use after free in the list sort method",
+   "cwe": [
+    "CWE-416"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155611",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155611"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-155611#cvss",
+   "titolo": "CVE-2026-155611 [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-155610",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-28T21:52:16.309Z",
+   "descrizione": "Template::Parser versions before 3.107 for Perl allow a template file name containing a line feed to run Perl with EVAL_PERL disabled. Template::Parser compiles template documents into Perl code. location() writes the template's file name unescaped into the #line comment emitted before each directive, which the default FILE_INFO option enables. A line feed in the name ends the comment, so the rest of the name is compiled as Perl. With directive debugging on, _parse() also writes the name unescaped into a single-quoted string, where a quote breaks out the same way. Someone who can name a file that the application later renders as a template can run arbitrary Perl with the permissions of the rendering process.",
+   "titolo_cna": "Template::Parser versions before 3.107 for Perl allow a template file name containing a line feed to run Perl with EVAL_PERL disabled",
+   "cwe": [
+    "CWE-94"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155610",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155610"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-155610#cvss",
+   "titolo": "CVE-2026-155610 [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-155606",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-28T21:51:15.201Z",
+   "descrizione": "Template::Directive versions before 3.107 for Perl leak one request's variables into later requests when LAST or NEXT is used inside a MACRO. Template::Directive generates the Perl code for template directives. A MACRO body is compiled into an eval between calls that localise and restore the variable stash. A LAST, NEXT or BREAK in the body becomes a Perl loop jump that leaves the eval and the macro before the stash is restored. process() then restores only one level, so the context stays on the request's stash. Later requests on the same Template object see the earlier request's variables, such as a signed-in user's name or CSRF token, wherever they do not set them themselves.",
+   "titolo_cna": "Template::Directive versions before 3.107 for Perl leak one request's variables into later requests when LAST or NEXT is used inside a MACRO",
+   "cwe": [
+    "CWE-705"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155606",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155606"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-155606#cvss",
+   "titolo": "CVE-2026-155606 [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-155605",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-28T21:50:51.962Z",
+   "descrizione": "Template::Provider versions before 3.107 for Perl serve a cached template from outside a per-request INCLUDE_PATH when the requested name spells its relative path. Template::Provider loads and compiles templates for Template Toolkit. _fetch() caches each compiled file template under its path, the INCLUDE_PATH directory joined with the name, and _fetch_path() looks a requested name up in that cache before searching the INCLUDE_PATH. With a relative directory such as tenants/alice, that cache key is also a valid template name. Where an application reuses one Template object and picks a relative INCLUDE_PATH per request, such as per tenant, a user who controls the template name can render another tenant's templates once they are cached.",
+   "titolo_cna": "Template::Provider versions before 3.107 for Perl serve a cached template from outside a per-request INCLUDE_PATH when the requested name spells its relative path",
+   "cwe": [
+    "CWE-706"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155605",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155605"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-155605#cvss",
+   "titolo": "CVE-2026-155605 [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-155603",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-28T21:50:37.102Z",
+   "descrizione": "Template::Plugins versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled when a chained plugin provider declines a plugin. Template::Plugins loads plugins for the USE directive. fetch() puts the Template::Context at the front of the caller's argument list before it knows whether it can serve the request, and leaves it there when it declines. When LOAD_PLUGINS chains two providers and the first declines, the second adds the context again. The plugin then receives it in place of the template's first argument, so the template can read the private context back from the plugin. A template author can use that context to run arbitrary Perl with the permissions of the rendering process.",
+   "titolo_cna": "Template::Plugins versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled when a chained plugin provider declines a plugin",
+   "cwe": [
+    "CWE-471"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155603",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155603"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-155603#cvss",
+   "titolo": "CVE-2026-155603 [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-155601",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-28T21:50:09.082Z",
+   "descrizione": "Template::Directive versions before 3.107 for Perl let the string Template::Iterator in FOREACH data make template processing fail. Template::Directive generates the Perl code for template directives. The code generated for FOREACH uses the list value as an existing iterator when UNIVERSAL::isa() reports it as a Template::Iterator. That is also true of the class name as a plain string once the class is loaded, which any earlier FOREACH does, so the string is called as an iterator object and the loop dies. An attacker who stores the string Template::Iterator in a value that a template loops over, such as a form field, makes that page fail for every visitor until the value is removed.",
+   "titolo_cna": "Template::Directive versions before 3.107 for Perl let the string Template::Iterator in FOREACH data make template processing fail",
+   "cwe": [
+    "CWE-843"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155601",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155601"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.1 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-155601#cvss",
+   "titolo": "CVE-2026-155601 [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-155567",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-28T21:48:01.303Z",
+   "descrizione": "Template::Directive versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a double-quoted string with nothing to interpolate. Template::Directive generates the Perl code for template directives. quoted() returns no Perl term for a double-quoted string that yields no items, such as \"$\". The operator and operand that follow are joined onto the preceding generated code, so \"$\" / '...' compiles to a Perl pattern match on the single-quoted text, and a (?{ }) block in it runs as Perl. A template author can run arbitrary Perl with the permissions of the rendering process.",
+   "titolo_cna": "Template::Directive versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a double-quoted string with nothing to interpolate",
+   "cwe": [
+    "CWE-94"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155567",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155567"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-155567#cvss",
+   "titolo": "CVE-2026-155567 [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-155563",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-28T21:47:24.004Z",
+   "descrizione": "Template::Stash versions before 3.107 for Perl leak one request's variables into later requests via a key in imported data that replaces the stash parent link. Template::Stash holds the variables of a template. The stash keeps the link to its parent as the _PARENT member of the same hash that holds the variables, and restores that parent at the end of each process() call. update(), the import virtual method and the short FOREACH form, which imports each item, copy every key of a hash into the stash, _PARENT included. An attacker who supplies a data record with a false _PARENT value keeps that request's stash, with its variables, as the base for later requests on the same Template object. Any other non-stash value makes every later process() call die.",
+   "titolo_cna": "Template::Stash versions before 3.107 for Perl leak one request's variables into later requests via a key in imported data that replaces the stash parent link",
+   "cwe": [
+    "CWE-915"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155563",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155563"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.1 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-155563#cvss",
+   "titolo": "CVE-2026-155563 [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-155561",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-28T21:47:09.146Z",
+   "descrizione": "Template::Namespace::Constants versions before 3.107 for Perl allow a constant value containing a backslash to run Perl with EVAL_PERL disabled. Template::Namespace::Constants folds CONSTANTS values into templates at compile time. ident() writes each folded value into the generated Perl as a single-quoted literal, escaping single quotes but not backslashes. A value containing \\' ends the literal early, and the rest of the value is compiled as Perl. A template can also build such a value from any constant through a folded virtual method, such as replace(). Whoever supplies a CONSTANTS value, and any template author, can run arbitrary Perl with the permissions of the rendering process.",
+   "titolo_cna": "Template::Namespace::Constants versions before 3.107 for Perl allow a constant value containing a backslash to run Perl with EVAL_PERL disabled",
+   "cwe": [
+    "CWE-94"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155561",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155561"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-155561#cvss",
+   "titolo": "CVE-2026-155561 [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-155556",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-28T21:46:17.512Z",
+   "descrizione": "Template::Context versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled by passing a macro reference to INCLUDE. Template::Context is the runtime context in which templates are processed. process() treats any code reference as a compiled template and calls it with the live Template::Context. A template can create a reference to one of its own macros, and INCLUDE of that reference binds the macro's argument to the context. Through the context a template author can turn EVAL_PERL back on and run arbitrary Perl with the permissions of the rendering process.",
+   "titolo_cna": "Template::Context versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled by passing a macro reference to INCLUDE",
+   "cwe": [
+    "CWE-749"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155556",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155556"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-155556#cvss",
+   "titolo": "CVE-2026-155556 [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-155555",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-28T21:46:02.870Z",
+   "descrizione": "Template::Stash::XS versions before 3.107 for Perl read freed memory when a list held in a template variable is used as a variable name. Template::Stash::XS is the default XS implementation of the Template Toolkit variable store. When a template variable holding a list is used as a variable name, do_getset() walks that list as the identifier and passes the argument lists in it to each lookup without holding a reference. A macro called during the lookup can assign to the variable and free arguments still in use, such as the separator list_dot_join() is appending. A template author can print freed heap memory, including heap pointers, into the page.",
+   "titolo_cna": "Template::Stash::XS versions before 3.107 for Perl read freed memory when a list held in a template variable is used as a variable name",
+   "cwe": [
+    "CWE-416"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155555",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155555"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-155555#cvss",
+   "titolo": "CVE-2026-155555 [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-155554",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-28T21:45:46.340Z",
+   "descrizione": "Template::Stash::XS versions before 3.107 for Perl build malformed UTF-8 strings when the list join virtual method joins UTF-8 items with a byte separator. Template::Stash::XS is the default XS implementation of the Template Toolkit variable store. list_dot_join() appends the separator as raw bytes after a UTF-8 item has upgraded the result, so a separator byte above 0x7F leaves the joined value flagged as UTF-8 but malformed. Where request data supplies the items or the separator, substr on the result can copy heap memory from before the string into the page, and the trim and collapse virtual methods never return.",
+   "titolo_cna": "Template::Stash::XS versions before 3.107 for Perl build malformed UTF-8 strings when the list join virtual method joins UTF-8 items with a byte separator",
+   "cwe": [
+    "CWE-176"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155554",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155554"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.1 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-155554#cvss",
+   "titolo": "CVE-2026-155554 [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-155553",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-28T21:45:30.941Z",
+   "descrizione": "Template::Filters versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a PerlIO layer in the redirect filter binmode option. Template::Filters provides the post-processing filters for template blocks. The redirect filter passes its binmode option to binmode() unchecked. A :scalar layer naming a package variable, such as the one holding the prefix the code generator writes before every output statement, sends the redirected text into that variable instead of the file. A template author can plant Perl that runs in every template the process compiles afterwards, including other users' pages.",
+   "titolo_cna": "Template::Filters versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a PerlIO layer in the redirect filter binmode option",
+   "cwe": [
+    "CWE-914"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155553",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155553"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-155553#cvss",
+   "titolo": "CVE-2026-155553 [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-155551",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-28T21:45:00.935Z",
+   "descrizione": "Template::Stash::XS versions before 3.107 for Perl return an object's hash field in place of a method's error when the error quotes Perl's missing-method text. Template::Stash::XS is the default XS implementation of the Template Toolkit variable store. When a method called from a template dies with a string, the stash treats the method as missing if Perl's missing-method text appears anywhere in the error. Nothing checks whether the class defines the method, and the stash falls back to the object's hash entry of the same name. A remote user who passes that text to a method which quotes its argument in an error gets the field the method guards, or undef where there is none, instead of the error.",
+   "titolo_cna": "Template::Stash::XS versions before 3.107 for Perl return an object's hash field in place of a method's error when the error quotes Perl's missing-method text",
+   "cwe": [
+    "CWE-1023"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155551",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155551"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-155551#cvss",
+   "titolo": "CVE-2026-155551 [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-155550",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-28T21:44:44.047Z",
+   "descrizione": "Template::Directive versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a hash with a variable first key in a CALL directive. Template::Directive generates the Perl code for template directives. call() emits the compiled CALL expression as the start of a Perl statement. For a hash such as { $title => 1 }, Perl parses the opening brace as a bare block, so a following / starts a pattern match that swallows the opening quote of the next string literal, and the rest of that literal compiles as Perl. A template author can run arbitrary Perl with the permissions of the rendering process.",
+   "titolo_cna": "Template::Directive versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a hash with a variable first key in a CALL directive",
+   "cwe": [
+    "CWE-94"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155550",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155550"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-155550#cvss",
+   "titolo": "CVE-2026-155550 [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-155549",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-28T21:44:25.812Z",
+   "descrizione": "Template::VMethods versions before 3.107 for Perl expose and delete private members via a key argument to the item, exists, defined, delete and sort virtual methods. Template::VMethods implements the virtual methods of template variables. Template Toolkit hides members whose names start with _ or . from templates. The hash methods item, exists, defined and delete, and the field arguments of the list sort method, do not apply that rule to a key passed as an argument. The check in item compares against a copy of the private-name pattern taken before it is set, so it never matches. Where a template passes a request value as the key, a remote user can read, test for or delete private members of application data, and sort rows by a private field.",
+   "titolo_cna": "Template::VMethods versions before 3.107 for Perl expose and delete private members via a key argument to the item, exists, defined, delete and sort virtual methods",
+   "cwe": [
+    "CWE-862"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155549",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155549"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.1 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-155549#cvss",
+   "titolo": "CVE-2026-155549 [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-155547",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-28T21:42:41.979Z",
+   "descrizione": "Template::Document versions before 3.107 for Perl allow templates to plant blocks in cached templates that run in other users' pages via blocks(). Template::Document is the compiled template object, which the provider caches and shares between requests. blocks() returns the document's own table of named blocks rather than a copy, and a template can call it on a cached document, for example one fetched through a VIEW. Processing the document puts that table ahead of the providers when names are looked up, so an entry a template adds replaces the template of that name. A template author can make every later page that processes the cached document run a block of their choosing, with that request's variables in scope.",
+   "titolo_cna": "Template::Document versions before 3.107 for Perl allow templates to plant blocks in cached templates that run in other users' pages via blocks()",
+   "cwe": [
+    "CWE-375"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155547",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155547"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-155547#cvss",
+   "titolo": "CVE-2026-155547 [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-155117",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "kev"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-18T15:11:59.426Z",
+   "descrizione": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+   "cwe": [
+    "CWE-426"
+   ],
+   "assigner": "mitre",
+   "vendor": "Mitel",
+   "prodotto": "MiCollab",
+   "cvss": {
+    "punteggio": 7.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "kev": {
+    "dateAdded": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "vendorProject": "Mitel",
+    "product": "MiCollab",
+    "vulnerabilityName": "Mitel MiCollab Untrusted Search Path Vulnerability",
+    "knownRansomwareCampaignUse": "Unknown",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "shortDescription": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files."
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155117",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+   ],
+   "motivi": [
+    "Presente nel CISA KEV dal 2026-12-18"
+   ],
+   "guid": "CVE-2026-155117#kev",
+   "titolo": "CVE-2026-155117 - Mitel MiCollab [CVSS 7.8 | KEV]"
+  },
+  {
+   "cve": "CVE-2026-155112",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "kev"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-18T15:21:51.622Z",
+   "descrizione": "A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "mitre",
+   "vendor": "Mitel",
+   "prodotto": "MiCollab",
+   "cvss": {
+    "punteggio": 8.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "kev": {
+    "dateAdded": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "vendorProject": "Mitel",
+    "product": "MiCollab",
+    "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+    "knownRansomwareCampaignUse": "Unknown",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system."
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155112",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+   ],
+   "motivi": [
+    "Presente nel CISA KEV dal 2026-12-18"
+   ],
+   "guid": "CVE-2026-155112#kev",
+   "titolo": "CVE-2026-155112 - Mitel MiCollab [CVSS 8.8 | KEV]"
+  },
+  {
+   "cve": "CVE-2026-155111",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "kev"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-18T15:23:48.595Z",
+   "descrizione": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
+   "cwe": [
+    "CWE-1188"
+   ],
+   "assigner": "mitre",
+   "vendor": "Mitel",
+   "prodotto": "MiCollab",
+   "cvss": {
+    "punteggio": 8.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "kev": {
+    "dateAdded": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "vendorProject": "Mitel",
+    "product": "MiCollab",
+    "vulnerabilityName": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+    "knownRansomwareCampaignUse": "Unknown",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "shortDescription": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services."
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155111",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+   ],
+   "motivi": [
+    "Presente nel CISA KEV dal 2026-12-18"
+   ],
+   "guid": "CVE-2026-155111#kev",
+   "titolo": "CVE-2026-155111 - Mitel MiCollab [CVSS 8.1 | KEV]"
+  },
+  {
+   "cve": "CVE-2026-154397",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-28T12:47:29.377Z",
+   "descrizione": "Arbitrary shell command execution vulnerability in Apache Perl. This issue affects Apache Perl: from 1.99_09 through 2.0.14. Users are recommended to upgrade to version 2.0.15, which fixes the issue.",
+   "titolo_cna": "Apache Perl: Apache2::Status: shell command injection in the dot pipe (noh_b_graph)",
+   "assigner": "apache",
+   "vendor": "Apache Software Foundation",
+   "prodotto": "Apache Perl",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-154397",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-154397"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-154397#cvss",
+   "titolo": "CVE-2026-154397 - Apache Software Foundation Apache Perl [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-146888",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "kev",
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-18T15:19:58.488Z",
+   "descrizione": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "mitre",
+   "vendor": "Mitel",
+   "prodotto": "MiCollab",
+   "cvss": {
+    "punteggio": 9.0,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "kev": {
+    "dateAdded": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "vendorProject": "Mitel",
+    "product": "MiCollab",
+    "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+    "knownRansomwareCampaignUse": "Unknown",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input."
+   },
+   "poc": [
+    {
+     "url": "https://github.com/dinosn/CVE-2026-146888",
+     "descrizione": "CVE-2026-146888 — Mitel MiCollab AWV unauthenticated OS command injection (time-based sleep PoC). Requires a valid active conference call identifier (call_callid). For authorised testing only.",
+     "stelle": 3
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-146888",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146888.json"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.0 (>= 9.0, fonte CNA)",
+    "Presente nel CISA KEV dal 2026-12-18",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-146888#cvss+kev+poc",
+   "titolo": "CVE-2026-146888 - Mitel MiCollab [CVSS 9.0 | KEV | PoC]"
+  },
+  {
+   "cve": "CVE-2026-146879",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "kev"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-18T15:34:25.350Z",
+   "descrizione": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials. A successful exploit could allow an attacker to create and schedule conferences, which may result in unauthorized use of conferencing resources and access to conference metadata. It was exploited in the wild in December 2026.",
+   "cwe": [
+    "CWE-798"
+   ],
+   "assigner": "mitre",
+   "vendor": "Mitel",
+   "prodotto": "MiCollab",
+   "cvss": {
+    "punteggio": 6.5,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+    "severity": "MEDIUM",
+    "fonte": "CNA"
+   },
+   "kev": {
+    "dateAdded": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "vendorProject": "Mitel",
+    "product": "MiCollab",
+    "vulnerabilityName": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+    "knownRansomwareCampaignUse": "Unknown",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "shortDescription": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata."
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-146879",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+   ],
+   "motivi": [
+    "Presente nel CISA KEV dal 2026-12-18"
+   ],
+   "guid": "CVE-2026-146879#kev",
+   "titolo": "CVE-2026-146879 - Mitel MiCollab [CVSS 6.5 | KEV]"
+  },
+  {
+   "cve": "CVE-2026-146868",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "kev",
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-18T15:00:01.958Z",
+   "descrizione": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. This vulnerability affects MiCollab through 10.3 (10.3.0.18) and MiVoice Business Solution Virtual Instance (MiVB SVI) through 2.1 (2.1.0.9). It was exploited in the wild in December 2026.",
+   "cwe": [
+    "CWE-434"
+   ],
+   "assigner": "mitre",
+   "vendor": "Mitel",
+   "prodotto": "MiCollab",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "kev": {
+    "dateAdded": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "vendorProject": "Mitel",
+    "product": "MiCollab and MiVoice",
+    "vulnerabilityName": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+    "knownRansomwareCampaignUse": "Unknown",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "shortDescription": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services."
+   },
+   "poc": [
+    {
+     "url": "https://github.com/foxcornlab/mitel-micollab-scanner",
+     "descrizione": "Detection-only triage for Mitel MiCollab CVE-2026-146868 (MISA-2026-0015, CVSS 9.9, CISA KEV due 2026-12-21) + November MISA-2026-0012 - per-CVE grading of all 20 flaws against 10.3 HF1 (10.3.0.105), MiVB SVI grading, campaign hunts. No payloads, no POSTs.",
+     "stelle": 1
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-146868",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146868.json"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)",
+    "Presente nel CISA KEV dal 2026-12-18",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-146868#cvss+kev+poc",
+   "titolo": "CVE-2026-146868 - Mitel MiCollab [CVSS 9.9 | KEV | PoC]"
+  },
+  {
+   "cve": "CVE-2026-146859",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "kev"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-18T15:29:06.451Z",
+   "descrizione": "A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "mitre",
+   "vendor": "Mitel",
+   "prodotto": "MiCollab",
+   "cvss": {
+    "punteggio": 7.2,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "kev": {
+    "dateAdded": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "vendorProject": "Mitel",
+    "product": "MiCollab",
+    "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+    "knownRansomwareCampaignUse": "Unknown",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system."
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-146859",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+   ],
+   "motivi": [
+    "Presente nel CISA KEV dal 2026-12-18"
+   ],
+   "guid": "CVE-2026-146859#kev",
+   "titolo": "CVE-2026-146859 - Mitel MiCollab [CVSS 7.2 | KEV]"
+  },
+  {
+   "cve": "CVE-2026-146857",
+   "primo_inserimento": "2026-12-29T21:35:02Z",
+   "storico": [
+    {
+     "data": "2026-12-29T21:35:02Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "kev"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T21:35:02Z",
+   "pubblicata": "2026-12-18T15:26:32.633Z",
+   "descrizione": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could let the attacker run arbitrary operating system commands with potential impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+   "cwe": [
+    "CWE-89"
+   ],
+   "assigner": "mitre",
+   "vendor": "Mitel",
+   "prodotto": "MiCollab",
+   "cvss": {
+    "punteggio": 7.2,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "kev": {
+    "dateAdded": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "vendorProject": "Mitel",
+    "product": "MiCollab",
+    "vulnerabilityName": "Mitel MiCollab SQL Injection Vulnerability",
+    "knownRansomwareCampaignUse": "Unknown",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "shortDescription": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system."
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-146857",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+   ],
+   "motivi": [
+    "Presente nel CISA KEV dal 2026-12-18"
+   ],
+   "guid": "CVE-2026-146857#kev",
+   "titolo": "CVE-2026-146857 - Mitel MiCollab [CVSS 7.2 | KEV]"
+  },
   {
    "cve": "CVE-2026-91115",
    "primo_inserimento": "2026-12-29T20:38:10Z",
