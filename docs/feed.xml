@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 29 Dec 2026 03:24:13 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 05:27:34 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156984 - Rapid7 Velociraptor [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156984</link>
+<guid isPermaLink="false">CVE-2026-156984#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 05:27:34 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H</code></p><p>The debug server under /debug/ is limited to root-org SERVER_ADMIN users. The server displays a number of debug "profile"s. The logs profile shows the server’s in-memory log ring. It is possible to inject unsanitized html into the server's log without authenticating, such that when viewed by the user XSS occurs.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156984">https://www.cve.org/CVERecord?id=CVE-2026-156984</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156984">https://nvd.nist.gov/vuln/detail/CVE-2026-156984</a></p>]]></description>
+</item>
 <item>
 <title>AGGIORNAMENTO: CVE-2026-84255 - PrivateContent Free [CVSS 9.8 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-84255</link>
@@ -817,14 +825,6 @@
 <pubDate>Mon, 28 Dec 2026 13:58:18 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: tracing: Fix use-after-free with same-name named triggers When two hist triggers on different events are registered with the same name=, the second one reuses the first as named_data. Both are added to tr-&gt;hist_vars by save_hist_vars() during event_hist_trigger_parse(), because save_hist_vars() is called before event_trigger_register() while the named reuse is only detected later, in hist_register_trigger(). In the named-data branch hist_register_trigger() then frees the second histogram's hist_data via destroy_hist_data(), but never removes its tr-&gt;hist_vars list entry, leaving a dangling pointer and leaking the trace_array reference it holds. A later hist trigger that references a variable makes find_var_file() walk tr-&gt;hist_vars and dereference the freed hist_data. The bug is reproducible from userspace by writing three hist triggers to tracefs: cd /sys/kernel/tracing echo 'hist:keys=common_pid:x=common_pid:name=mh' &gt; events/sched/sched_switch/trigger echo 'hist:keys=common_pid:x=common_pid:name=mh' &gt; events/sched/sched_process_fork/trigger echo 'hist:keys=common_pid:vals=$x' &gt; events/sched/sched_process_exit/trigger The third write panics the kernel: BUG: KASAN: slab-use-after-free in find_var_file.part.0+0x272/0x290 Read of size 8 at addr ffff888001f8a0e0 by task sh/1 CPU: 1 UID: 0 PID: 1 Comm: sh Tainted: G D N Call Trace: find_var_file.part.0 find_event_var parse_atom parse_expr __create_val_field event_hist_trigger_parse trigger_process_regex event_trigger_write vfs_write ksys_write do_syscall_64 entry_SYSCALL_64_after_hwframe Allocated by task 1: event_hist_trigger_parse Freed by task 1: hist_register_trigger+0x618/0xa30 event_hist_trigger_parse The buggy address belongs to freed 2048-byte region Oops: general protection fault ... RIP: find_var_file.part.0 Kernel panic - not syncing: Attempted to kill init! exitcode=0x0000000b Fix by removing the hist_data from tr-&gt;hist_vars and releasing the trace_array reference in the named-data branch of hist_register_trigger() before freeing the hist_data.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/AwesomeHyper/CVE-2026-89746">https://github.com/AwesomeHyper/CVE-2026-89746</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-89746">https://www.cve.org/CVERecord?id=CVE-2026-89746</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-89746">https://nvd.nist.gov/vuln/detail/CVE-2026-89746</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-89746.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-89746.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-72402 - Linux Linux [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-72402</link>
-<guid isPermaLink="false">CVE-2026-72402#poc</guid>
-<pubDate>Mon, 28 Dec 2026 13:58:18 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>In the Linux kernel, the following vulnerability has been resolved: bpf: Mask pseudo pointer values in verifier logs print_bpf_insn() masks ldimm64 immediates for pointer-bearing pseudo sources when pointer leaks are not allowed, but the mask only covers BPF_PSEUDO_MAP_FD and BPF_PSEUDO_MAP_VALUE. BPF_PSEUDO_MAP_IDX, BPF_PSEUDO_MAP_IDX_VALUE, and BPF_PSEUDO_BTF_ID can also be resolved to kernel pointer values before the verifier log prints the instruction. Include them in the existing pointer classification so the log prints 0x0 instead of the rewritten address.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/AwesomeHyper/CVE-2026-72402">https://github.com/AwesomeHyper/CVE-2026-72402</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-72402">https://www.cve.org/CVERecord?id=CVE-2026-72402</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-72402">https://nvd.nist.gov/vuln/detail/CVE-2026-72402</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-72402.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-72402.json</a></p>]]></description>
 </item>
 </channel>
 </rss>

@@ -1,12 +1,54 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-29T03:24:13Z",
+ "generato": "2026-12-29T05:27:34Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-156984",
+   "primo_inserimento": "2026-12-29T05:27:34Z",
+   "storico": [
+    {
+     "data": "2026-12-29T05:27:34Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T05:27:34Z",
+   "pubblicata": "2026-12-29T03:49:09.661Z",
+   "descrizione": "The debug server under /debug/ is limited to root-org SERVER_ADMIN users. The server displays a number of debug \"profile\"s. The logs profile shows the server’s in-memory log ring. It is possible to inject unsanitized html into the server's log without authenticating, such that when viewed by the user XSS occurs.",
+   "titolo_cna": "Unauthenticated stored XSS in the /debug/ log viewer",
+   "cwe": [
+    "CWE-117",
+    "CWE-79"
+   ],
+   "assigner": "rapid7",
+   "vendor": "Rapid7",
+   "prodotto": "Velociraptor",
+   "cvss": {
+    "punteggio": 9.6,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156984",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156984"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.6 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-156984#cvss",
+   "titolo": "CVE-2026-156984 - Rapid7 Velociraptor [CVSS 9.6]"
+  },
   {
    "cve": "CVE-2026-84255",
    "primo_inserimento": "2026-12-28T17:41:09Z",
@@ -22354,62 +22396,6 @@
    ],
    "guid": "CVE-2026-155816#poc",
    "titolo": "CVE-2026-155816 - MladenSU cli-mcp-server [CVSS 8.2 | PoC]"
-  },
-  {
-   "cve": "CVE-2026-155815",
-   "primo_inserimento": "2026-12-21T18:39:52Z",
-   "storico": [
-    {
-     "data": "2026-12-21T18:39:52Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    },
-    {
-     "data": "2026-12-22T02:46:27Z",
-     "evento": "aggiornamento",
-     "dettaglio": "aggiunto criterio PoC"
-    }
-   ],
-   "criteri": [
-    "cvss",
-    "poc"
-   ],
-   "evento": "aggiornamento",
-   "aggiornato": "2026-12-22T02:46:27Z",
-   "pubblicata": "2026-12-21T18:29:59.905Z",
-   "descrizione": "mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentication vulnerability in the streamable-http and sse transports, which bind to 0.0.0.0:8000 by default and expose the run_python_code tool without any authentication. The run_python_code tool passes caller-supplied Python to eval() and exec() in the server process with full builtins. When the HTTP transport is enabled, as it is by default in the project's Dockerfile with DNS rebinding protection disabled, any unauthenticated network client can complete the MCP handshake and call run_python_code to execute arbitrary code with the privileges of the server process.",
-   "titolo_cna": "mcp-python-interpreter through 1.2.5 Unauthenticated Remote Code Execution via HTTP Transport",
-   "cwe": [
-    "CWE-306"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "yzfly",
-   "prodotto": "mcp-python-interpreter",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-155815",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-155815",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-155815.json"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)",
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-155815#cvss+poc",
-   "titolo": "AGGIORNAMENTO: CVE-2026-155815 - yzfly mcp-python-interpreter [CVSS 9.8 | PoC]",
-   "poc": [
-    {
-     "url": "https://github.com/Teycir/mcp-python-interpreter-cve",
-     "descrizione": "CVE-2026-155815: mcp-python-interpreter code injection / RCE via eval()+exec() (CWE-94) — unauthenticated streamable-http/sse transports",
-     "stelle": 0
-    }
-   ]
   }
  ]
 }
