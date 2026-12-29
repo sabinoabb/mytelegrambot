@@ -57,7 +57,7 @@ La cartella `.github` è nascosta e spesso il caricamento la ignora. Creala a ma
 2. A sinistra seleziona **Aggiorna feed CVE** → **Run workflow** → **Run workflow**.
 3. Dopo 1–2 minuti l'esecuzione diventa verde ✅ e nella cartella `docs` compaiono `feed.xml`, `feed.json` e `state.json`.
 
-Da qui in poi parte da solo da impostazione ogni 30 minuti, ma GitHub ritarda le esecuzioni: in media il feed si aggiorna ogni ora.
+Da qui in poi parte da solo. Il timer è impostato ogni 30 minuti, ma GitHub ritarda le esecuzioni: in media il feed si aggiorna ogni ora.
 
 ### 5. Pubblica con GitHub Pages
 
