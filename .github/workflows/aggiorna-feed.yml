@@ -34,6 +34,10 @@ jobs:
         continue-on-error: true   # un problema qui non blocca il feed CVE
         run: python incidenti_feed.py
 
+      - name: Genera l'elenco dei target DDoS
+        continue-on-error: true
+        run: python ddos_feed.py
+
       - name: Salva il feed nel repository
         run: |
           git config user.name "github-actions[bot]"

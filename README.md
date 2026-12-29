@@ -16,7 +16,8 @@ Il tutto gira gratis su GitHub: **GitHub Actions** esegue lo script ogni 30 minu
 cve_feed.py                          lo script (solo Python standard, nessun pacchetto da installare)
 .github/workflows/aggiorna-feed.yml  il "timer" che lo esegue ogni 30 minuti
 incidenti_feed.py                    lo script del feed incidenti (docs/incidenti.json)
-docs/                                cartella pubblicata: feed.xml, feed.json, incidenti.json, index.html
+ddos_feed.py                         lo script dell'elenco dei target DDoS (docs/target_ddos.json)
+docs/                                cartella pubblicata: feed.xml, feed.json, incidenti.json, target_ddos.json, index.html
 esempi/bot_telegram.py               esempio di bot che legge il feed
 ```
 
@@ -177,6 +178,10 @@ A ogni esecuzione lo script:
 5. scrive `feed.xml`, `feed.json` e `state.json` nella cartella `docs`.
 
 Una CVE vecchia entra nel feed solo se viene aggiunta al KEV o se compare la sua prima PoC.
+
+## Target DDoS (`target_ddos.json`)
+
+Lo stesso workflow esegue `ddos_feed.py`, che pubblica i siti dell'ultima lista di target di NoName057(16), presa da [witha.name](https://witha.name/). Il file viene sovrascritto a ogni aggiornamento e contiene solo i nomi dei siti. Un sito in lista è un bersaglio dichiarato: non significa che sia irraggiungibile.
 
 ## Feed incidenti (`incidenti.json`)
 
