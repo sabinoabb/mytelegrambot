@@ -1,12 +1,49 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-29T22:29:32Z",
+ "generato": "2026-12-29T23:05:24Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-155693",
+   "primo_inserimento": "2026-12-29T23:05:24Z",
+   "storico": [
+    {
+     "data": "2026-12-29T23:05:24Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T23:05:24Z",
+   "pubblicata": "2026-12-29T11:20:55.177Z",
+   "descrizione": "In proxygen prior to v2026.12.28.00, a use-after-free vulnerability existed in the coroutine HTTP/3 stream-codec lifecycle. A remote HTTP/3 peer could trigger callback-driven removal of a stream codec while that codec was still processing input or completing header decoding. Subsequent use of the freed codec caused invalid memory access and could terminate the affected application process.",
+   "assigner": "Meta",
+   "vendor": "Facebook",
+   "prodotto": "proxygen",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-155693",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155693"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-155693#cvss",
+   "titolo": "CVE-2026-155693 - Facebook proxygen [CVSS 9.8]"
+  },
   {
    "cve": "CVE-2026-162280",
    "primo_inserimento": "2026-12-29T22:29:32Z",
