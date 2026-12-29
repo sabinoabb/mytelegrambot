@@ -6,8 +6,96 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 29 Dec 2026 16:43:15 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 17:39:20 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-162003 - twobirdsfly Hentai-Park [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162003</link>
+<guid isPermaLink="false">CVE-2026-162003#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>HentaiPark 0.14.5 before 0.17.3 contains an authentication bypass vulnerability in the Web build API server because the onRequest hook in session.ts checks the undecoded request URL for the /api/v1/ prefix. Unauthenticated attackers can percent-encode path characters to reach any /api/v1/* route without a session, skipping app-lock, Origin and Host checks to export backups containing cookies and API keys or change settings.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162003">https://www.cve.org/CVERecord?id=CVE-2026-162003</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162003">https://nvd.nist.gov/vuln/detail/CVE-2026-162003</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162000 - gorolykmaxim upload-server-1 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162000</link>
+<guid isPermaLink="false">CVE-2026-162000#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>upload-server-1 through 3.0.0 contains a missing authentication vulnerability in backend/application.ts that leaves the /api/command-executor and /api/log-watcher REST and WebSocket endpoints unprotected by express-basic-auth. Unauthenticated remote attackers can execute registered commands and read log files, and with --admin enabled can register arbitrary shell commands for remote code execution.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162000">https://www.cve.org/CVERecord?id=CVE-2026-162000</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162000">https://nvd.nist.gov/vuln/detail/CVE-2026-162000</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-161499 - Netis WF2419E [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161499</link>
+<guid isPermaLink="false">CVE-2026-161499#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C</code></p><p>A vulnerability was detected in Netis WF2419E 2.2.40982/3.2.40537. This issue affects the function network_test_sh of the file /bin/cscripts of the component Diagnostic Tools. The manipulation of the argument tools_ip_url results in os command injection. The attack can be launched remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161499">https://www.cve.org/CVERecord?id=CVE-2026-161499</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161499">https://nvd.nist.gov/vuln/detail/CVE-2026-161499</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-158693 [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158693</link>
+<guid isPermaLink="false">CVE-2026-158693#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>URI::Template versions from 0.14_01 before 0.25 for Perl allow checks on template values to be bypassed via NFKC normalization before percent-encoding. URI::Template expands URI templates (RFC 6570). Variable values and list elements are NFKC-normalized before they are percent-encoded. A character with an ASCII compatibility form is emitted as that ASCII text, not as its percent-encoded UTF-8 octets. U+2025 expands to "..", and fullwidth letters expand to ASCII letters. RFC 6570 has no such step. An application that checks a value and then expands it sends a different value from the one it checked. An attacker can get "..", a reserved name or another user's identifier past a check that rejects them.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158693">https://www.cve.org/CVERecord?id=CVE-2026-158693</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158693">https://nvd.nist.gov/vuln/detail/CVE-2026-158693</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156981 [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156981</link>
+<guid isPermaLink="false">CVE-2026-156981#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H</code></p><p>Lemonldap::NG::Portal versions from 2.0.16 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow HTTP response header injection via the host of the url parameter. The portal adds the host of the url parameter to the Content-Security-Policy header. The host is percent-decoded after the trusted domain check, so a host such as `app.example.com%2F%0D%0ARefresh:...` puts a line break in the header value. The default configuration is affected. An attacker can inject headers into the response of the portal with a crafted link. FastCGI deployments write the line break as is, while some web servers refuse the response.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156981">https://www.cve.org/CVERecord?id=CVE-2026-156981</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156981">https://nvd.nist.gov/vuln/detail/CVE-2026-156981</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155619 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155619</link>
+<guid isPermaLink="false">CVE-2026-155619#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Parser versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a quoted BLOCK name containing a newline. Template::Parser compiles template documents into Perl code. The grammar strips the quotes from a quoted BLOCK name with a pattern that does not match across a newline, so a name containing one keeps its quotes. The name is then written unescaped between single quotes in the generated Perl, for a BLOCK inside a VIEW and in compiled template files, so the text after the inner quote runs as Perl code. A template author can run arbitrary Perl with the permissions of the rendering process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155619">https://www.cve.org/CVERecord?id=CVE-2026-155619</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155619">https://nvd.nist.gov/vuln/detail/CVE-2026-155619</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155583 - fabrikar.com Fabrik extension for Joomla [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155583</link>
+<guid isPermaLink="false">CVE-2026-155583#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Joomla Extension - fabrikar.com - Unauthenticated SQL injection in list filter conditions in and not in in Fabrik 1.0.0-4.7.10, 5.0.0-5.6.0 - Values of list filters with the conditions "in" and "not in" were not escaped when they were enclosed in single quotes, allowing unauthenticated users to inject SQL on lists with a filter they may use. The issue is fixed in versions 4.7.11 and 5.6.1.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155583">https://www.cve.org/CVERecord?id=CVE-2026-155583</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155583">https://nvd.nist.gov/vuln/detail/CVE-2026-155583</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155580 - fabrikar.com Fabrik extension for Joomla [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155580</link>
+<guid isPermaLink="false">CVE-2026-155580#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Joomla Extension - fabrikar.com - Unauthenticated SQL injection in list filters in Fabrik 1.0.0-4.7.10, 5.0.0-5.6.0 - Submitted list filter values were used in SQL queries without sufficient escaping, allowing unauthenticated users to inject SQL on lists they can access. The fix for CVE-2026-76571 was incomplete. The issue is fixed in versions 4.7.11 and 5.6.1.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155580">https://www.cve.org/CVERecord?id=CVE-2026-155580</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155580">https://nvd.nist.gov/vuln/detail/CVE-2026-155580</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-149379 [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-149379</link>
+<guid isPermaLink="false">CVE-2026-149379#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>JSON::Schema::Validate versions before 0.9.3 for Perl accept line breaks, comments and display names in values that pass the email format. JSON::Schema::Validate is a JSON Schema validator. JSON Schema defines the email format as an RFC 5321 mailbox, but the email format installed by register_builtin_formats matches the RFC 2822 address grammar. It allows CR, LF and other whitespace around the address and inside comments, quoted local parts and domain literals, as well as a display name with the address in angle brackets. An application that relies on the email format before writing the value into a mail header or SMTP command can be made to add recipients or other headers.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149379">https://www.cve.org/CVERecord?id=CVE-2026-149379</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149379">https://nvd.nist.gov/vuln/detail/CVE-2026-149379</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-149378 [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-149378</link>
+<guid isPermaLink="false">CVE-2026-149378#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:H</code></p><p>JSON::Schema::Validate versions before 0.9.3 for Perl allow JavaScript injection via uniqueKeys key names written unescaped into code generated by compile_js. JSON::Schema::Validate is a JSON Schema validator. With the unique_keys or extensions option set, compile_js writes the key names of each uniqueKeys entry into a single-quoted JavaScript string in the generated error message without escaping them. A key name containing an apostrophe ends the string, and the rest of the name becomes code in the generated validator. An attacker who can supply a schema that an application compiles with compile_js can run script wherever the generated validator is loaded, such as in other users' browsers.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149378">https://www.cve.org/CVERecord?id=CVE-2026-149378</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149378">https://nvd.nist.gov/vuln/detail/CVE-2026-149378</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-149377 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-149377</link>
+<guid isPermaLink="false">CVE-2026-149377#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>JSON::Schema::Validate versions from 0.9.2 before 0.9.3 for Perl allow quadratic CPU use by encoding the full instance path for every scalar value in validate. JSON::Schema::Validate is a JSON Schema validator. Version 0.9.2 extended the recursion guard in validate to scalar values. Each guard key is built by JSON-encoding the instance path, which holds every ancestor property name, so the work grows with the length of a property name times the number of scalars below it. A 512 KB request body, one 256,000-byte property name over an array of 128,000 integers, takes about 95 seconds to validate.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149377">https://www.cve.org/CVERecord?id=CVE-2026-149377</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149377">https://nvd.nist.gov/vuln/detail/CVE-2026-149377</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-161950 - twentyhq twenty [CVSS 9.1]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-161950</link>
@@ -738,94 +826,6 @@
 <pubDate>Mon, 28 Dec 2026 21:32:44 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, Foxx management actions under /_admin/foxx/ lack an authorization check for running service JavaScript in the unrestricted internal context. An authenticated user with database read access can invoke installed service code through the affected actions; installing service code requires database write access. Code invoked in this context can read or write host files with the privileges of the arangod process and make unrestricted outbound requests. This issue is fixed in version 3.12.12.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161268">https://www.cve.org/CVERecord?id=CVE-2026-161268</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161268">https://nvd.nist.gov/vuln/detail/CVE-2026-161268</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-161262 - arangodb arangodb [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-161262</link>
-<guid isPermaLink="false">CVE-2026-161262#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 21:32:44 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>ArangoDB is a native multi-model database for documents, graphs, and key-values. From 3.12.0 until 3.12.10, requests under /_admin/aardvark/ receive an internal superuser context before authorization. An authenticated user can use AQL-capable routes under that prefix to read, modify, or delete data in databases and collections outside the user's granted permissions. ArangoDB also identifies affected releases in the end-of-life 3.10 and 3.11 lines without specifying exact version ranges. Version 3.12.10 fixes the 3.12 release line; the affected 3.10 and 3.11 releases will not receive fixes.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161262">https://www.cve.org/CVERecord?id=CVE-2026-161262</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161262">https://nvd.nist.gov/vuln/detail/CVE-2026-161262</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160778 - Halo Service Solutions HaloPSA [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160778</link>
-<guid isPermaLink="false">CVE-2026-160778#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 21:32:44 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains a missing authorization vulnerability in the anonymous /api/kbarticle/vote endpoint, where the ticket created from negative knowledge base article feedback accepts additional actions supplied in the request and processes them with permission checks skipped. Unauthenticated attackers can exploit this on instances with the required feedback configuration to perform privileged actions without authentication.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160778">https://www.cve.org/CVERecord?id=CVE-2026-160778</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160778">https://nvd.nist.gov/vuln/detail/CVE-2026-160778</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160777 - Halo Service Solutions HaloPSA [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160777</link>
-<guid isPermaLink="false">CVE-2026-160777#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 21:32:44 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160777">https://www.cve.org/CVERecord?id=CVE-2026-160777</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160777">https://nvd.nist.gov/vuln/detail/CVE-2026-160777</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-99730 - Linux Linux [CVSS 7.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-99730</link>
-<guid isPermaLink="false">CVE-2026-99730#poc</guid>
-<pubDate>Mon, 28 Dec 2026 20:34:01 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: mm/filemap: finish fault cleanup before dropping the fault lock On a retried fault, a fatal signal interrupting the folio lock wait makes lock_folio_maybe_drop_mmap() drop the fault lock without pinning the file. However, filemap_fault() may still need to release mapping-&gt;invalidate_lock. A concurrent munmap() can release the last file reference and free the mapping before that unlock. Defer dropping the fault lock to filemap_fault()'s retry cleanup, after releasing invalidate_lock. If the fault lock was already dropped for I/O, release the existing file reference instead. Keep the fault lock held for FAULT_FLAG_RETRY_NOWAIT as before.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/xaocx-poc/le_grind_CVE-2026-99730">https://github.com/xaocx-poc/le_grind_CVE-2026-99730</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-99730">https://www.cve.org/CVERecord?id=CVE-2026-99730</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-99730">https://nvd.nist.gov/vuln/detail/CVE-2026-99730</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-99730.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-99730.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-56286 - Capgo Capgo [CVSS 8.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-56286</link>
-<guid isPermaLink="false">CVE-2026-56286#poc</guid>
-<pubDate>Mon, 28 Dec 2026 20:34:01 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.1 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H</code></p><p>Capgo before 12.128.2 contains an authentication bypass vulnerability in the account deletion endpoint that allows deletion without password re-authentication or secondary verification. Attackers can delete user accounts via session hijacking, CSRF attacks, or parameter tampering, resulting in unauthorized account deletion, data loss, and denial-of-service.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/SaikiranJourney/SaikiranJourney">https://github.com/SaikiranJourney/SaikiranJourney</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-56286">https://www.cve.org/CVERecord?id=CVE-2026-56286</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-56286">https://nvd.nist.gov/vuln/detail/CVE-2026-56286</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-56286.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-56286.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-46227 - Linux Linux [CVSS 7.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-46227</link>
-<guid isPermaLink="false">CVE-2026-46227#poc</guid>
-<pubDate>Mon, 28 Dec 2026 20:34:01 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: sctp: revalidate list cursor after sctp_sendmsg_to_asoc() in SCTP_SENDALL The SCTP_SENDALL path in sctp_sendmsg() iterates ep-&gt;asocs with list_for_each_entry_safe(), which caches the next entry in @tmp before the loop body runs. The body calls sctp_sendmsg_to_asoc(), which may drop the socket lock inside sctp_wait_for_sndbuf(). While the lock is dropped, another thread can SCTP_SOCKOPT_PEELOFF the association cached in @tmp, migrating it to a new endpoint via sctp_sock_migrate() (list_del_init() + list_add_tail() to newep-&gt;asocs), and optionally close the new socket which frees the association via kfree_rcu(). The cached @tmp can also be freed by a network ABORT for that association, processed in softirq while the lock is dropped. sctp_wait_for_sndbuf() revalidates @asoc (the current entry) on re-lock via the "sk != asoc-&gt;base.sk" and "asoc-&gt;base.dead" checks, but nothing revalidates @tmp. After a successful return, the iterator advances to the stale @tmp, yielding either a use-after-free (if the peeled socket was closed) or a list-walk onto the new endpoint's list head (type confusion of &amp;newep-&gt;asocs as a struct sctp_association *). Both are reachable from CapEff=0; the type-confusion path gives controlled indirect call via the outqueue.sched-&gt;init_sid pointer. Fix by re-deriving @tmp from @asoc after sctp_sendmsg_to_asoc() returns. @asoc is known to still be on ep-&gt;asocs at that point: the only callers that list_del an association from ep-&gt;asocs are sctp_association_free() (which sets asoc-&gt;base.dead) and sctp_assoc_migrate() (which changes asoc-&gt;base.sk), and sctp_wait_for_sndbuf() checks both under the lock before any successful return; a tripped check propagates as err &lt; 0 and the loop bails before the re-derive. The SCTP_ABORT path in sctp_sendmsg_check_sflags() returns 0 and the loop hits 'continue' before sctp_sendmsg_to_asoc() is ever called, so the @tmp cached by list_for_each_entry_safe() still covers the lock-held free that ba59fb027307 ("sctp: walk the list of asoc safely") was added for.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/xaocx-poc/le_grind_CVE-2026-46227">https://github.com/xaocx-poc/le_grind_CVE-2026-46227</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-46227">https://www.cve.org/CVERecord?id=CVE-2026-46227</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-46227">https://nvd.nist.gov/vuln/detail/CVE-2026-46227</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-46227.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-46227.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160357 - Hitachi Vantara LLC HCP [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160357</link>
-<guid isPermaLink="false">CVE-2026-160357#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 20:34:01 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>The issue involves the HCP metadata query (MQE Search) interface. The vulnerability results from the combined exploitation of an authentication bypass and the Apache Solr CoreAdmin functionality, which may allow an unauthorized party to place and execute malicious files on the affected system without presenting valid credentials. Product Security has reproduced it in its laboratory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160357">https://www.cve.org/CVERecord?id=CVE-2026-160357</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160357">https://nvd.nist.gov/vuln/detail/CVE-2026-160357</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-153129 - Google Chrome [CVSS 8.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-153129</link>
-<guid isPermaLink="false">CVE-2026-153129#poc</guid>
-<pubDate>Mon, 28 Dec 2026 20:34:01 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H</code></p><p>Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/xaocx-poc/le_grind_CVE-2026-153129">https://github.com/xaocx-poc/le_grind_CVE-2026-153129</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-153129">https://www.cve.org/CVERecord?id=CVE-2026-153129</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153129">https://nvd.nist.gov/vuln/detail/CVE-2026-153129</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-153129.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-153129.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-150638 - dgtlmoon changedetection.io [CVSS 7.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-150638</link>
-<guid isPermaLink="false">CVE-2026-150638#poc</guid>
-<pubDate>Mon, 28 Dec 2026 20:34:01 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 7.1 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N</code></p><p>changedetection.io before 0.60.3 contains a cross-site request forgery vulnerability because state-changing actions such as /delete, /settings/reset-api-key and /tags/delete_all are registered as GET routes without CSRF token or Origin checks. Attackers can lure a logged-in operator to a page navigating to these URLs to delete all watches, pause monitoring, mute notifications, regenerate API tokens, or remove backups.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ashrexon/CVE-2026-150638">https://github.com/ashrexon/CVE-2026-150638</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-150638">https://www.cve.org/CVERecord?id=CVE-2026-150638</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150638">https://nvd.nist.gov/vuln/detail/CVE-2026-150638</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-150638.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-150638.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-143568 - Linux Linux [CVSS 7.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-143568</link>
-<guid isPermaLink="false">CVE-2026-143568#poc</guid>
-<pubDate>Mon, 28 Dec 2026 20:34:01 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: mm/filemap: stop fault-around when the walk steps back filemap_map_pages() can dereference a PTE pointer outside the page table it locked. KASAN has reported this as a use-after-free read [1]. The same path can also write out of bounds. When the stray entry reads as none, the fault-around loop maps a page there with set_pte_range(). Its fault-around loop walks the page cache and moves vmf-&gt;pte by the change in index. A lower index moves it back. xas_find() can step back to a lower index when a multi-index entry is split during the walk. [1] fixes xas_find(), but the loop still relies on the walk never stepping back. Stop the fault-around when the walk steps back. -&gt;fault() maps the faulting page if the loop did not.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/xaocx-poc/le_grind_CVE-2026-143568">https://github.com/xaocx-poc/le_grind_CVE-2026-143568</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-143568">https://www.cve.org/CVERecord?id=CVE-2026-143568</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143568">https://nvd.nist.gov/vuln/detail/CVE-2026-143568</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-143568.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-143568.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-161180 - marcpope borgbackupserver [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-161180</link>
-<guid isPermaLink="false">CVE-2026-161180#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 18:35:46 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Borg Backup Server is a GUI manager for multiple Borg endpoints. Prior to 2.94.1, an authenticated non-admin user with access to an agent and the agent-scoped manage_plans permission can execute operating-system commands on the associated client machine by placing Borg's --content-from-command option in a backup plan's advanced_options field, or as a line in the newline-separated directories field, and placing a command plus its arguments in the directories field. The server stores both fields without a security allowlist, BorgCommandBuilder appends them to the Borg argument list without an end-of-options delimiter, and the agent executes Borg without validating the arguments. The default Linux systemd unit runs the agent as root. This issue is fixed in version 2.94.1.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161180">https://www.cve.org/CVERecord?id=CVE-2026-161180</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161180">https://nvd.nist.gov/vuln/detail/CVE-2026-161180</a></p>]]></description>
 </item>
 </channel>
 </rss>
