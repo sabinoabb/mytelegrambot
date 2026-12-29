@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 29 Dec 2026 08:07:04 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 09:23:00 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-161469 - HAMASTAR Technology MeetingHub [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161469</link>
+<guid isPermaLink="false">CVE-2026-161469#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 09:23:00 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The MeetingHub developed by HAMASTAR Technology has a Use of Hard-coded Cryptographic Key vulnerability. Unauthenticated remote attackers can use this hard-coded key to encrypt the username they intend to query and send requests to the system API to retrieve user sensitive data, such as usernames and plain text passwords.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161469">https://www.cve.org/CVERecord?id=CVE-2026-161469</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161469">https://nvd.nist.gov/vuln/detail/CVE-2026-161469</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-18768 - Beckhoff Automation TcRouter.sys for Windows on x64 3.1.0.2364 [CVSS 8.5 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-18768</link>
@@ -823,14 +831,6 @@
 <pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>ShareOwnerGuard in Pingvin Share through 1.13.0 (backend/src/share/guard/shareOwner.guard.ts) returns owner-level authorization for any share whose creatorId is null. A remote attacker — without authentication for most of the sub-chains — can read owner-only share metadata and the full file list while bypassing the share password, un-complete a share to lock out its recipients, and delete a victim's files.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128529">https://www.cve.org/CVERecord?id=CVE-2026-128529</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128529">https://nvd.nist.gov/vuln/detail/CVE-2026-128529</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-128173 - Microsoft Microsoft Exchange Online [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-128173</link>
-<guid isPermaLink="false">CVE-2026-128173#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128173">https://www.cve.org/CVERecord?id=CVE-2026-128173</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128173">https://nvd.nist.gov/vuln/detail/CVE-2026-128173</a></p>]]></description>
 </item>
 </channel>
 </rss>
