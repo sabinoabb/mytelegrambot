@@ -6,8 +6,80 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 29 Dec 2026 21:35:02 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 22:29:32 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-162280 - ruby debug [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162280</link>
+<guid isPermaLink="false">CVE-2026-162280#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 22:29:32 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>debug provides debugging functionality for Ruby. From 1.6.0 until 1.11.2, debug improperly accepts an rdbg greeting that sends cookie: - or omits the cookie option instead of requiring the configured connection cookie. When the remote debugger is explicitly opened over reachable TCP and the operator relies on --cookie, RUBY_DEBUG_COOKIE, or the cookie: option of DEBUGGER__.open for access control, an unauthenticated client can obtain a full debugger session and execute arbitrary Ruby code in the debuggee process. The default UNIX domain socket, TCP bound only to unreachable localhost, and debugger sessions opened without a cookie are not affected by this bypass. This issue is fixed in version 1.11.2.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162280">https://www.cve.org/CVERecord?id=CVE-2026-162280</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162280">https://nvd.nist.gov/vuln/detail/CVE-2026-162280</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162279 - ruby debug [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162279</link>
+<guid isPermaLink="false">CVE-2026-162279#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 22:29:32 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>debug provides debugging functionality for Ruby. Prior to 1.11.2, debug does not enforce a configured connection cookie for DAP and CDP clients because those protocols cannot carry the cookie. When the remote debugger is explicitly opened over reachable TCP and the operator relies on --cookie, RUBY_DEBUG_COOKIE, or the cookie: option of DEBUGGER__.open for access control, a DAP or CDP client can connect without the cookie, obtain a full debugger session, and execute arbitrary Ruby code in the debuggee process. The default UNIX domain socket, TCP bound only to unreachable localhost, and debugger sessions opened without a cookie are not affected by this bypass. This issue is fixed in version 1.11.2.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162279">https://www.cve.org/CVERecord?id=CVE-2026-162279</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162279">https://nvd.nist.gov/vuln/detail/CVE-2026-162279</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162164 - meteor meteor [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162164</link>
+<guid isPermaLink="false">CVE-2026-162164#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 22:29:32 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Meteor before 3.4.4 and 3.5 before 3.5.5 contains a NoSQL injection vulnerability in the accounts-passwordless requestLoginTokenForUser DDP method that allows unauthenticated attackers to inject MongoDB queries via an object-valued selector.id. Attackers can submit $expr predicates over private account fields and use differing 500 and 403 error responses as a Boolean oracle to recover password-reset tokens and TOTP secrets for account takeover.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162164">https://www.cve.org/CVERecord?id=CVE-2026-162164</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162164">https://nvd.nist.gov/vuln/detail/CVE-2026-162164</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162163 - meteor meteor [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162163</link>
+<guid isPermaLink="false">CVE-2026-162163#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 22:29:32 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Meteor before 3.3.4, 3.4 before 3.4.3, and 3.5 before 3.5.4 contains a prototype pollution vulnerability in the EJSON $escape decoder that bypasses the restricted collection ID selector check. Unauthenticated DDP clients can send __proto__ selectors to /users/updateAsync and use differing responses as a Boolean oracle to recover password-reset tokens and TOTP secrets for account takeover.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162163">https://www.cve.org/CVERecord?id=CVE-2026-162163</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162163">https://nvd.nist.gov/vuln/detail/CVE-2026-162163</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162152 - HasteHealth HasteHealth [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162152</link>
+<guid isPermaLink="false">CVE-2026-162152#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 22:29:32 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>HasteHealth before 0.135.1 contains an improper restriction of excessive authentication attempts vulnerability in totp_verification_post() that lets attackers brute-force TOTP codes. Attackers who know a user's password can repeatedly submit six-digit codes in the same pending session to bypass two-factor authentication and obtain full account access.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162152">https://www.cve.org/CVERecord?id=CVE-2026-162152</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162152">https://nvd.nist.gov/vuln/detail/CVE-2026-162152</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162148 - tomas needle [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162148</link>
+<guid isPermaLink="false">CVE-2026-162148#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 22:29:32 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Needle 3.1.0 before 3.5.3 and 4.0.0 before 4.0.1 contains an improper certificate validation vulnerability in Needle.prototype.setup() that persists request TLS options onto caller-supplied agents. Man-in-the-middle attackers can present untrusted certificates for later hosts requested through the shared agent after rejectUnauthorized was disabled, intercepting traffic or receiving client certificates meant for other hosts.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162148">https://www.cve.org/CVERecord?id=CVE-2026-162148</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162148">https://nvd.nist.gov/vuln/detail/CVE-2026-162148</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-161531 - TRENDnet TEW-673GRU [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161531</link>
+<guid isPermaLink="false">CVE-2026-161531#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 22:29:32 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown function of the component httpd HNAP handler. This manipulation causes missing authorization. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized. TRENDnet confirmed that the TEW-673GRU has been EOL since 2012 and that there is no way for them to check whether such a vulnerability exists or any method for them to patch the potential vulnerability, confirming that no fix is planned for this product. This vulnerability only affects products that are no longer supported by the maintainer.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161531">https://www.cve.org/CVERecord?id=CVE-2026-161531</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161531">https://nvd.nist.gov/vuln/detail/CVE-2026-161531</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155545 [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155545</link>
+<guid isPermaLink="false">CVE-2026-155545#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 22:29:32 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Template::Plugin::Datafile versions before 3.107 for Perl allow templates to read Perl package variables via PerlIO layers in the encoding option. Template::Plugin::Datafile constructs records from a simple data file. new() places the encoding option inside an :encoding() layer of the open() mode without checking it. A value such as UTF-8):scalar( closes that layer early and adds a :scalar layer, which reads the Perl package variable named by the file name instead. A template author can print package variables the application never passed to the template, such as keys or passwords loaded at startup.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155545">https://www.cve.org/CVERecord?id=CVE-2026-155545</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155545">https://nvd.nist.gov/vuln/detail/CVE-2026-155545</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155543 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155543</link>
+<guid isPermaLink="false">CVE-2026-155543#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 22:29:32 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Stash::Context versions before 3.107 for Perl allow request data to call class methods and run Perl by assigning to a member of a string. Template::Stash::Context is an experimental stash, selected with the STASH option, that lets templates choose list or scalar context. _assign() treats any value that is not a hash or a list as an object, a plain string included. An assignment to a member of a string therefore calls that member as a class method of the package the string names, with the assigned value as its argument. Where request data supplies the string, the member name and the assigned value, it chooses the class, the method and the argument. A remote user can call Template::Document-&gt;new() and run arbitrary Perl with EVAL_PERL disabled.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155543">https://www.cve.org/CVERecord?id=CVE-2026-155543</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155543">https://nvd.nist.gov/vuln/detail/CVE-2026-155543</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-89015 - DrayTek Corporation VigorAP 805 [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-89015</link>
@@ -742,78 +814,6 @@
 <pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Joomla Extension - fabrikar.com - Unauthenticated SQL injection in list filters in Fabrik 1.0.0-4.7.10, 5.0.0-5.6.0 - Submitted list filter values were used in SQL queries without sufficient escaping, allowing unauthenticated users to inject SQL on lists they can access. The fix for CVE-2026-76571 was incomplete. The issue is fixed in versions 4.7.11 and 5.6.1.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155580">https://www.cve.org/CVERecord?id=CVE-2026-155580</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155580">https://nvd.nist.gov/vuln/detail/CVE-2026-155580</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-149379 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-149379</link>
-<guid isPermaLink="false">CVE-2026-149379#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>JSON::Schema::Validate versions before 0.9.3 for Perl accept line breaks, comments and display names in values that pass the email format. JSON::Schema::Validate is a JSON Schema validator. JSON Schema defines the email format as an RFC 5321 mailbox, but the email format installed by register_builtin_formats matches the RFC 2822 address grammar. It allows CR, LF and other whitespace around the address and inside comments, quoted local parts and domain literals, as well as a display name with the address in angle brackets. An application that relies on the email format before writing the value into a mail header or SMTP command can be made to add recipients or other headers.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149379">https://www.cve.org/CVERecord?id=CVE-2026-149379</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149379">https://nvd.nist.gov/vuln/detail/CVE-2026-149379</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-149378 [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-149378</link>
-<guid isPermaLink="false">CVE-2026-149378#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:H</code></p><p>JSON::Schema::Validate versions before 0.9.3 for Perl allow JavaScript injection via uniqueKeys key names written unescaped into code generated by compile_js. JSON::Schema::Validate is a JSON Schema validator. With the unique_keys or extensions option set, compile_js writes the key names of each uniqueKeys entry into a single-quoted JavaScript string in the generated error message without escaping them. A key name containing an apostrophe ends the string, and the rest of the name becomes code in the generated validator. An attacker who can supply a schema that an application compiles with compile_js can run script wherever the generated validator is loaded, such as in other users' browsers.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149378">https://www.cve.org/CVERecord?id=CVE-2026-149378</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149378">https://nvd.nist.gov/vuln/detail/CVE-2026-149378</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-149377 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-149377</link>
-<guid isPermaLink="false">CVE-2026-149377#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>JSON::Schema::Validate versions from 0.9.2 before 0.9.3 for Perl allow quadratic CPU use by encoding the full instance path for every scalar value in validate. JSON::Schema::Validate is a JSON Schema validator. Version 0.9.2 extended the recursion guard in validate to scalar values. Each guard key is built by JSON-encoding the instance path, which holds every ancestor property name, so the work grows with the length of a property name times the number of scalars below it. A 512 KB request body, one 256,000-byte property name over an array of 128,000 integers, takes about 95 seconds to validate.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149377">https://www.cve.org/CVERecord?id=CVE-2026-149377</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149377">https://nvd.nist.gov/vuln/detail/CVE-2026-149377</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-161950 - twentyhq twenty [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-161950</link>
-<guid isPermaLink="false">CVE-2026-161950#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 16:43:15 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Twenty before 2.36.0 contains an improper authentication vulnerability in AuthService.checkAccessForSignIn() that grants workspace access to unverified emails matching approved access domains. Unauthenticated attackers knowing a workspace ID can call signUpInWorkspace with an unowned address at the approved domain to join and modify CRM data.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161950">https://www.cve.org/CVERecord?id=CVE-2026-161950</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161950">https://nvd.nist.gov/vuln/detail/CVE-2026-161950</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-161582 - Mercury B360G [CVSS 6.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-161582</link>
-<guid isPermaLink="false">CVE-2026-161582#poc</guid>
-<pubDate>Tue, 29 Dec 2026 16:43:15 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 6.3 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L/E:P/RL:X/RC:C</code></p><p>A security flaw has been discovered in Mercury B360G 1.0.5 Build 20241220. The affected element is an unknown function of the file /bin/dms of the component dms Service. The manipulation of the argument mac results in buffer overflow. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/xiaobai718-ab/CVE-2026-161582">https://github.com/xiaobai718-ab/CVE-2026-161582</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161582">https://www.cve.org/CVERecord?id=CVE-2026-161582</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161582">https://nvd.nist.gov/vuln/detail/CVE-2026-161582</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161582.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161582.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-161321 - eProsima Fast-DDS [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-161321</link>
-<guid isPermaLink="false">CVE-2026-161321#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 16:43:15 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H</code></p><p>eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, crafted RTPS sequence-number values can reach uncapped arithmetic in SequenceNumber_t and trigger assertions. The assertion failure terminates affected reader processes. This issue is fixed in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161321">https://www.cve.org/CVERecord?id=CVE-2026-161321</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161321">https://nvd.nist.gov/vuln/detail/CVE-2026-161321</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156977 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156977</link>
-<guid isPermaLink="false">CVE-2026-156977#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 16:43:15 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Lemonldap::NG::Portal versions from 2.0.4 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow a PKCE bypass via a repeated code_verifier parameter in the token request. The token endpoint passes the code_verifier parameter to validatePKCEChallenge in list context. When the parameter is repeated, its second and third values replace the stored code challenge and challenge method, so a request carrying `code_verifier=x&amp;code_verifier=x&amp;code_verifier=plain` always validates, even when PKCE is required for the client. An attacker who intercepts an authorization code issued to a public client can exchange it for tokens without the code verifier. Confidential clients are still protected by their secret.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156977">https://www.cve.org/CVERecord?id=CVE-2026-156977</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156977">https://nvd.nist.gov/vuln/detail/CVE-2026-156977</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156976 [CVSS 9.6]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156976</link>
-<guid isPermaLink="false">CVE-2026-156976#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 16:43:15 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H</code></p><p>Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow bypass of the Slave authentication shared secret because the received control header is used as a regular expression. The Slave module trusts HTTP headers set by another SSO in front of the portal, and can require a control header carrying a shared secret. The received header value is used as a regular expression matched against the secret, so a value such as `.*` is accepted. An attacker who can send requests directly to the portal and knows the header names can log in as any user. A Slave module restricted to the addresses of the master with slaveMasterIP is not affected.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156976">https://www.cve.org/CVERecord?id=CVE-2026-156976</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156976">https://nvd.nist.gov/vuln/detail/CVE-2026-156976</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156975 [CVSS 9.6]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156975</link>
-<guid isPermaLink="false">CVE-2026-156975#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 16:43:15 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H</code></p><p>Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl generate predictable one-time tokens from a timestamp and 16 random bits. With tokenUseGlobalStorage at its default of 0, a token identifier is a timestamp in seconds followed by a number between 0 and 65535. These tokens hold the state of logins in progress, including second factor logins and registrations. A remote attacker can guess the token of a login in progress. When a second factor is mandatory, guessing the token of a user who is registering one lets the attacker register their own device for that user. Combined with CVE-2026-135672, the token of any second factor login is enough.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156975">https://www.cve.org/CVERecord?id=CVE-2026-156975</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156975">https://nvd.nist.gov/vuln/detail/CVE-2026-156975</a></p>]]></description>
 </item>
 </channel>
 </rss>
