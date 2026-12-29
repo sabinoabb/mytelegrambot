@@ -1,40 +1,220 @@
 {
-"aggiornato": "2026-12-29T11:19:46Z",
+"aggiornato": "2026-12-29T12:11:42Z",
 "fonti": {
 "Google News": {
 "ok": true,
-"ultima_lettura": "2026-12-29T11:19:46Z"
+"ultima_lettura": "2026-12-29T12:11:42Z"
 },
 "Google News (inglese)": {
 "ok": true,
-"ultima_lettura": "2026-12-29T11:19:46Z"
+"ultima_lettura": "2026-12-29T12:11:42Z"
 },
 "Cybersecurity360": {
 "ok": true,
-"ultima_lettura": "2026-12-29T11:19:46Z"
+"ultima_lettura": "2026-12-29T12:11:42Z"
 },
 "Security Affairs": {
 "ok": true,
-"ultima_lettura": "2026-12-29T11:19:46Z"
+"ultima_lettura": "2026-12-29T12:11:42Z"
 },
 "BleepingComputer": {
 "ok": true,
-"ultima_lettura": "2026-12-29T11:19:46Z"
+"ultima_lettura": "2026-12-29T12:11:42Z"
 },
 "DataBreaches.net": {
 "ok": true,
-"ultima_lettura": "2026-12-29T11:19:46Z"
+"ultima_lettura": "2026-12-29T12:11:42Z"
 },
 "The Record": {
 "ok": true,
-"ultima_lettura": "2026-12-29T11:19:46Z"
+"ultima_lettura": "2026-12-29T12:11:42Z"
 },
 "ransomware.live": {
 "ok": true,
-"ultima_lettura": "2026-12-29T11:19:46Z"
+"ultima_lettura": "2026-12-29T12:11:42Z"
 }
 },
 "voci": [
+{
+"id": "e2e07d7f04ed8a8d",
+"titolo": "Japan’s medical specialty board confirms data leak affecting 204,664 doctors",
+"vittima": "",
+"testata": "Howl.Link",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE15NDRaQWwwUEFxVUkzX3JpVVBhcjdURVBYUC14TmVSSk9vRTNGTXhmczlfdHhuSnlCbElr?oc=5",
+"data": "2026-12-29T12:05:55Z"
+},
+{
+"id": "68e3a898a61b078d",
+"titolo": "Action for Aids receives ransom demand threatening to expose illegally accessed client data, Singapore News",
+"vittima": "",
+"testata": "AsiaOne.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObzZGcjhMSTZ2bFZLYm05eEJEVFFJRkVZSzQ1YnBGUWRwSnNQVWV5SEJBRnlMSTR6UzZHNk5vOFd3ejFycWtIVFZtVFNvc0hzM25WRnA5V242VGJaaVRQeHc3ek9MbzRERDM3LVpWOFU1VE5ld2x0ald6Y1R6ODRMRg?oc=5",
+"data": "2026-12-29T12:05:00Z"
+},
+{
+"id": "48ad7d3c4cacdccf",
+"titolo": "Consumer champion shares tip for cyber attack protection",
+"vittima": "",
+"testata": "Bristol Live",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONHg5a3AyVGE1M2l4RjdsbU9SMFFZTktvdUY1bDVXeUJtT0Fla09wdkZ4SzFlZlQ3cjNob281VlFnQ3pUQk92S0s2Qnhsc2E5RjBNdlpLY283YjkzMkoyc1VaaU9PNFVBbFplUWxZdnQ2THFPQV9jd2xqMk4yZVkwVmsxMFRMWUMtUnFncDFlUGx4Mnh3OGdqUnloMDhXdw?oc=5",
+"data": "2026-12-29T12:05:00Z"
+},
+{
+"id": "bed1be9b671df561",
+"titolo": "Vodafone stock reports customer data access after cyberattack",
+"vittima": "",
+"testata": "AD HOC NEWS",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSHNHNDUtTDFITUZFMzRyZ1F3SnNma0FjMGdVNHgxcFZyYjBPNzBxUVFEMy1oNWFoTmgyLWw2VndwRG9OeGFWSFcxWnpKdGpmcXNqdjJTb0t0RlhoXzFIMU9LNGdrX3hfdlVuNmx2d2ZuamdRcFpZcUw3RVNELVlBbGVYQTJ0T2VlaFhmanhOSTRNQkFCZjFkRnAwQnpNS2tIaC1fTmNGRy1MRExrRGE2TlVBbEk2VHZyYl8tamtRZ0dNQQ?oc=5",
+"data": "2026-12-29T12:02:35Z"
+},
+{
+"id": "ae3d6570d0019332",
+"titolo": "Matilda hospital hit by data breach, investigation under way",
+"vittima": "",
+"testata": "South China Morning Post",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeXpIb0U4aDNLMm8tM2ZONVV5MVhKQ1FGVUM1QmVBNkFFbXFJSFZJVXptZV9rdzJ5c0VNbkF1Wm1JSnprZ0dFcHpmT1BNNjJNbVlVR3VXbnVxYzNOQUxITk54M29zV1c2RUFxaVlHcXlPM1A2NlpvamlMc09mUXc2eVU2RWZ6MWZKNWc2TEwwVkczeVZhTUdYbnFsbE94T2ZUVkZBeG9GbnpzdktMd21oNXZaeHRiRkRSZzJXMVFXYnBjVXZJdEHSAcYBQVVfeXFMTi11ZS1aTDg2R3ZzRy1EakEtY1NFaDNQbENXalg5Z1FiQXJ3a0cxZ1IwdUlGalh5OEFXc0tkUnBXbXh2cUxvQUlza2dBTVhaWWxhWG5SQVJidGU5enp5U29yUTV5dXhOdGdsWk8wUWtRdXBQcEtLNkVPWmF1SXNLcGtLRGRjOER5SW85bE9Ob1BLSVVEc21XS202UmIxNGtlM1FVVHcxZGlSTWJkQ1A0R19VWF80Z3EyWU45RS1xUVlaNUZ1NWdR?oc=5",
+"data": "2026-12-29T12:01:32Z"
+},
+{
+"id": "ed44800020e24013",
+"titolo": "Singapore Pools suffers data breach affecting nearly 500,000 people",
+"vittima": "",
+"testata": "Traders Union",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSXMzczA3VGhEb1BZVmR0V0lYMFFScGM0TjBBa1BMZXVPaUQ4YVoySzhHZFZJNUx2aEs4Z191bVZITFV5UVB3bWxpTUtCdWR2cElMaGRaZEtSVWY4WldkVHNwaU5FRVlTRzhzYm1felVXZTF1Vm1UTjktVEw0LVRRc05ybw?oc=5",
+"data": "2026-12-29T11:59:13Z"
+},
+{
+"id": "2a12bd8ea0ab1a18",
+"titolo": "Third-party vendor breach compromises customer data used by FWC",
+"vittima": "",
+"testata": "WFTV",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV3ZSaTlnU0g1WlJ5N1p1LVl4QXlMWEdEU1N3VEFwaFV4aXZfdzB3VVVQOGU2eXRFaHVpX1ZQU3QtT2lYVGV6a2tKNjhZSXBNR2d3Y0k1SXN2RGVwTE5RSVZxOG9XZEFkczdkSkItTlRUMU9hMjRiUDZQRXFWVldXZndrM3BOa3NiMUxaZW9URmhYNFpYQlMwdktxcUZWeDh3MDhRTy1aTVpXLS11YWl4YzY0Z1AzX3VJa08tM0txeHfSAdQBQVVfeXFMTVVjaTc5MzQ3dE1RMS13U3BfYlV0M0hhU0xVWFFCaUN1RTdDdW9Sem50NkRpbmlGMnhmdG5sWXNpc0xDUFAtRXFKb2hMVWw1MG96cHJJR2RrczJaX1NpdHRmVkh0eng0aW1kb05XZDQ4clBIRFNQU2hTWGM0RjVzd1BkZkpVMENYQU5qRy1nbFp0QS1aeWlKWVIxclBRcmp3cUFUeDR2empxR29sNnlyb1QteU5ySWZvN0FORWwxU2VMM1J4R2RuZHY1WXpITlJJVUJ0S1Y?oc=5",
+"data": "2026-12-29T11:54:43Z"
+},
+{
+"id": "4f8ee29811345a5e",
+"titolo": "DH investigate patient data breach at Matilda and War Memorial Hospital",
+"vittima": "",
+"testata": "The Standard (HK)",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUXpiVFVFaUNPZWFGM1A3YjZ3U3hsU0Q3ZVMwR3IxX0J2c2VDYVF5d3VaZnF2RmNIVXUxV2p4Q0pNZEhESDVKWHpQc2Jla293MTgwRWgxV1l0Q0N0YTBlV2hJUkZWd2J3YTZBUkd5bWdxQXRsM2tyNlZtbVBXcVA1Xy1VcEFiOWcwY1IzOGxKTGUwS0w1TXFUYi1RYW0tMGpwYWZDam1ZMFY1MU9oVC1mbUI2SWI0a3NrZFlTNnJEVQ?oc=5",
+"data": "2026-12-29T11:52:47Z"
+},
+{
+"id": "b3040d7323a94717",
+"titolo": "Citrix Cloud Breach Exposes Customer Data and Credentials",
+"vittima": "",
+"testata": "UrduPoint",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUHpXbi1IaVZoXzlzN2lEeGlHRktWcnFWd2tGWGJFc21DNjJmNjBjWFZxOVJNck44N3hEUGJmZG5hVkNhSkd1MGwzMGYxTnN1clFSeV8yV05RSjZlMU9TYTlmQ1JNYi14cmlvcUFwOHlUdWQ1RkdjSWxGdmF0QUpLcGVKSEhPdG9XV0s2cllHQUZ4a3gxeEk5akh4QnY0YzZ5ZGh2UDNxWTlEYnUzT0kzaUhXQmNrSzlaMnpWODAtTFNxMzhZVXJR?oc=5",
+"data": "2026-12-29T11:50:01Z"
+},
+{
+"id": "f7cfac44e7f4e63b",
+"titolo": "Starlink hackerato da due studenti: controllo totale senza smontare l'antenna",
+"vittima": "",
+"testata": "IlSoftware.it",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXRHNMLTA4T0NZbURTX0p2ZGhtNl9QczBURGxNZzVMZW5pVTdTS0tqUW1XTW05QUlYR0dKWnZxME1YV2d4RmFQbzdVYWRwT1BNQ2pyeVd4SS1SQ0tuaXVXbTlNRlFOUENBMWlnNHcxck13dXpB?oc=5",
+"data": "2026-12-29T11:48:45Z"
+},
+{
+"id": "f65750666b8f2e4a",
+"titolo": "L’UE sostiene la Repubblica di Moldova nella valutazione dell’attacco informatico che ha compromesso i dati personali di 450.000 persone",
+"vittima": "",
+"testata": "Informat.ro",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNejVETHhUVGxCTVZLZExucGZSQ25mZzBqTURydU04VkxYTjdGdG5PV2ZSZnkzS2huV3lhUFRJM2hOZ2tnelJuV00tdW13S0tBWFBEbThzdVMycW1CRmtNZ0h6N1QxOXdWUERJX3haa1ZIUTc3aUdoQU1hcU5nMkY4LVBsdHhCSmlMdTBKU3V6cXZkMkJlUi1sTnQzZDgwUQ?oc=5",
+"data": "2026-12-29T11:45:29Z"
+},
+{
+"id": "d29e16e3300aa171",
+"titolo": "The EU is supporting the Republic of Moldova in assessing the cyberattack that compromised the personal data of 450,000 people",
+"vittima": "",
+"testata": "Informat.ro",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkNscjNGWmJ0RzJRY1AwVXZ5eTdxMzhteXlNQ21vdGZvdldEejVFVjFrQTF1Z3ItNWZoVTNwcmJOYVdFajc5SmF4Z0wtajFBU1hQajlCZ1FxVTBENTRxYXNXbTZfVng0b3Vpbk94ejNySUppU0NyNG9ZR3lDZjJxT2tuekE0cVlNNEc2VzB2TlVxdnJqWGtLSmtrd0tiZlV0alNpVFhTM1hpc3c?oc=5",
+"data": "2026-12-29T11:45:29Z"
+},
+{
+"id": "3a1ba1fa38820356",
+"titolo": "At least five Dutch and Belgian banks shut online access over cyberattack fears",
+"vittima": "",
+"testata": "Crypto Briefing",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONEY3cXZXcTk1V0U0UkdiTlJBRFBCdW0yN1lZdEF6YjZ5VGdldm01U2lnZnB2Ul9XZGI1UUdfblB5UXVCdmJIOU9sTy1uZmgtVC0tLVZnWUdBMnl1MUhIQ2VZYTk5bDFYcHNKclNTeGc2Rmt6bFFlajFDM3pSSnF1RUhzUjY?oc=5",
+"data": "2026-12-29T11:45:14Z"
+},
+{
+"id": "352c23314aa6e84d",
+"titolo": "SBI Digital Services Disrupted For Over 5 Hours Amid Cyber Incidents In Indian Banking",
+"vittima": "",
+"testata": "Outlook India",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUTRiLVF4WW9fQ2txenI3bndaRFBrY2Mwc3JuVHJ5UGJsby1PTXZ4LXE0ajdaNDViMTE1cDcydXB3R0pUaTE3UW4yYWNvd2JOcDlOZHdnRmlEbjFYeUNQZUVNYXdXRTdRTjZkTnlNTEFCbndWSENiLXR3MV9mX2hvMVVwTWtYQ1ZuT3hSRGZ2bHJXWFltckMzWldJOWNUb3FrdmhJQ05vMjlRLTI2TWVDNzUwSkV5UUROaUxWRmUzM0hnUdIBzwFBVV95cUxQZ2VlQ0xhZEVNdk80cjJteUpNbHRQMU5OWjBfRHNqSm92aTM0YkZpSEw3VW1mamN6TUFvcmw3NllUa045WTJBZENHNUhkTDJ6a3ctbnd0MWhPZ3lCQ3pBZUJZdjM4dDhWQjhNdFdqN3BmNEl1S0txTUNrY1pzMnZ0YzlmZmlUdDNXUzVnN3FuMXBCQWxOamNlMWNlbmxoWFpyUEZjcl9FT0lnUWFmOUM4cktnVFJQcDczQkU1VTNfS3hKMUxxUjItR2pvRG5ybE0?oc=5",
+"data": "2026-12-29T11:41:50Z"
+},
+{
+"id": "7344980a19b9eb20",
+"titolo": "IHH Healthcare Restricts Online Access at Four Singapore Hospitals Amid Cyberattack Surge",
+"vittima": "",
+"testata": "The 420.in",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU1FORUp6aGdtazNlWGlFUXREam1DY2t5eTB2bDBOdU9nM1gwYnFyQi1tY0RTemItOVR0NzIxOHFkQlMwdUdGRG5md3hPLXRzb05rcWpxSVhqQ2RIcmpMUExfVkp3TmVFQlNVYzBsamxiRFl5RE5OSWNwejFSLVc3bVNTb252QlU3RFZNbGpfc1h6dk9rcWdGeTczS2VZTWEydWYxQkR0a0FvUWxL?oc=5",
+"data": "2026-12-29T11:41:37Z"
+},
+{
+"id": "da7889e2a85ee00a",
+"titolo": "Bandhan Bank Reports Cyber Incident, Services Unaffected",
+"vittima": "",
+"testata": "varindia",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS0l1QUJIUG0ycmN4UEt2WWZzRHVjR1FRdW15S1NMTzNEclNtcmN0bURVczg0MDNhalFEUkhtcjhFNlFGYkhFRF9tWXNWd1lOdS1haTg4RWs0ZGZxR1c4UnN5b1lrRUhuSE54cU5EUl80YXgzNVVBeHhaZHRzTW5TVkNub1NUWDRKNlBwbjBB?oc=5",
+"data": "2026-12-29T11:38:20Z"
+},
+{
+"id": "69130faa69651e7c",
+"titolo": "Singapore Pools breach exposes ID numbers of about 494,000 customers",
+"vittima": "",
+"testata": "Startup Fortune",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQlVqeFhPSW5RZ2lmblNOa3F5cUJwNTMwdEQtUzdmNVdwQ0tZWXk5MEhVLUFTM29pSDJhQUs5UDJWdF9CUzRNcXZMTTA4LXI1R2x1aFZFVmtuYUF1ZHBKc29jZVBHVW9uMW9UNnpsWjlxOUp6cXE4NmZXalZ0SDMzblhoTUFvaGRGbE52MlpJMGR6RVlpUW9OeUo1MA?oc=5",
+"data": "2026-12-29T11:37:26Z"
+},
+{
+"id": "183fbe8505278f07",
+"titolo": "Action for AIDS Singapore receives ransom demand threatening to expose data of HIV testing clients",
+"vittima": "",
+"testata": "Mothership",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wODk5SG13cmhlbkViUFRYYUJ6ZTVCU010ckNQSnN4NndubUExSkpzQ2ZDUmNfOThGSWN4bEl6SS1MLTk4ZmFEaVNLakgzWjMwYnA3Zk9WVVR5SnZrcTA4anpYb1pLa25BSU9UN1FMOEFPdVFtWktiOER1Njd5YmM?oc=5",
+"data": "2026-12-29T11:34:56Z"
+},
+{
+"id": "ebeeb8ef6c417178",
+"titolo": "Over 30 cyberattacks recorded in Cyprus in six months",
+"vittima": "",
+"testata": "Cyprus Mail",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbXBGWVQ1cUlLSzRkdjNlOGFUM2FHTWF1ZGczVVNQYTh5bWJ6cHBaY3FjeWFZZ00wT2wxUTVlOEE0aEdud3VKdEdmNmZtRW5UcmhrelQ2d1d2WVRDWXprT2pyTzNEQXV1MmVtWWpISC1LcnBYemZKYlVsWjFaU3JaTjU4X1pnMzhDaEZBdkNXZ0p0UQ?oc=5",
+"data": "2026-12-29T11:24:56Z"
+},
+{
+"id": "8e18b276a253c7c0",
+"titolo": "Customer info ‘compromised’ during security incident with FWC vendor",
+"vittima": "",
+"testata": "WKMG",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVHd6OFRPMDNGekNtWlZnenR2T1dDNEw2UFZjRVBYbWxsQ0ZWWW1qMmlxdDRkMWotdkg0Ri0zWW9yTmdtUEVNOXNkWF9yUWZETkVBVzNFOXdxbHR4ZTA0d2NCRXlHU0N0OWtjTzRuZXNiUFluenU5MGhWN1FadGdqQmJ2OGR5eHd6X0FLaE1WQjdZS2dJOXFpdTBSSkpWRDY2ZVEyV3NEcmgzM0NKOS1IWUtfUDZnQXFWM0E?oc=5",
+"data": "2026-12-29T11:17:02Z"
+},
 {
 "id": "21ab1f63ba8b1f15",
 "titolo": "Citrix Says Hackers Stole Customer Data From Cloud Endpoint Management Service, Urges Credential Resets",
@@ -52,6 +232,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVTM0MzBrb1l5WmZMYndJTUdwbElZcXNjUm8zRUtwbVY2ZTFpMVdqV1FSNnB3dzFHbldGMURVUGNVWVJON2MxVlNqQU1OWm9fVDZ4b2ZEOWJ3ZEtOZ1RZUG5rVG5VYTVYUGZTMGh0WTBzZEYwckhnck41amxuRjJPbVl3SUdFSGs4U2xGSmQ1ckJTY2hqTFdGbHhaODZDaXNueWRxM0tPbEh1WEhXbmpaLWEzWG9HRVlsZWQ0S2VVNmpjb0pTcE85a2c5WjZWOGlibzJhZGUtSzdVU2JjdE1rV1ZpTk5mQ3g1QXdwTnhtRG5DdXBCa3VZVkc2MlRRdHhsancwStIBigJBVV95cUxPUXQ4YUx0RjZkUEdKb1oxNUdwTTBETXpiSTNGb0R2Z1A1ZWQ1dTNoeWlnVEE5ejdvcmsyMHVtcFJZRnc5dGpPNXpTTHJsU080VUhTSG13X1ZLQWxxYW9TY1ZtenU1MzZZR3lFNEtWR0RqY3RreHNCUkRMYkZDTTdzMFlYZE51amJWaUdWajVBV3liUXYwMVZyNlRzaElYSjNGdFRKOWp6YVVqS3FOZlB2R2RNZERDMXktMVpwV1NhNC1CSGhrbmxhdzFmZGg3YWl5ZkVSU0RuYTFXQzBhbVB1YXB2UVBRaU9kd1NpbUlubEtQcGhGSlV2SmNkLU5rMDh1ckRJU3VHWEZoZw?oc=5",
 "data": "2026-12-29T11:12:16Z"
+},
+{
+"id": "4125fc4fb2e9e6c4",
+"titolo": "French Police Estimate Crédit Mutuel Arkéa Hack Losses Near €100 Million",
+"vittima": "",
+"testata": "TOKENPOST",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81WnBhYU83QWZXUHItbFQyRzRvSWl6VUw2dnB3SEhFOW04bWRLb2JQRDRFZ2l1UDZwRXJldVQxbmNISWJhTDBYWmM0NVlrQUh5dTAwQ2pYRHdlaTA?oc=5",
+"data": "2026-12-29T11:08:11Z"
 },
 {
 "id": "89d23964d7f6a949",
@@ -189,6 +378,15 @@
 "data": "2026-12-29T10:48:00Z"
 },
 {
+"id": "cdf475873c0ee270",
+"titolo": "Singapore Pools becomes latest victim of data breach; almost 500,000 customers' data compromised",
+"vittima": "",
+"testata": "The Business Times",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUl9HQ2YteWxIbUxnaVdqWlFjTUJoNFFjdGxoSjdGWXhVM1luNHpfOWdkaW9ZNGNYZDhsbVMwNklhOXVvWlBhOEhVcDB6dGlMcHgxU0tLWTFpN2pFQ29XWHpBSmE5VExlNmQ5aDdXTFJiWW0zbENCX2lRV3BHcnk2U19WZ3ZHUHJWaDFQOC1aLUdUTTZwYXRYUjJiOXR1Q2I1U2pQMFh1X0JMREJaS3ZiRmhKNHRtQzA3d0oyQzVJajRsSjB4MjRjTnUycmR6UQ?oc=5",
+"data": "2026-12-29T10:47:00Z"
+},
+{
 "id": "63e420741a087ae3",
 "titolo": "Gleneagles, Mount Elizabeth hospital websites taken offline as a precaution, not because of cyberattack: IHH",
 "vittima": "",
@@ -241,6 +439,24 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY3RHR2RsdHdwOERsNk1DRmI2MVJTNWUyNEs3aHJleHFQbFB3VnpoM0hBT1NhYVNGbkRfOTVvb3B4dFdYSWU0ZE5JSmt0b0Fwbk1IZUJocnpvRlZrSW9SWUkwaXNXTDdwdm1NbFQzQUVTQUxZX2gwWnRNVndmOHFGUmpQWmRGLXlnNlBDcTlKNNIBlAFBVV95cUxOQ0VRcWhJVThnNWtSTzhwcWd3dG9HVTkwYXl0NmMzV3EwVTJwdWxmU2Y0SWt1WTZZNk10c2daWTlnMEVib3Jxc1UzOUxob0FiN2xscTBBMFZ1SWFhSHU3UFBNNXVYZm9fRUZsZ2t6dElkM3BYMWxKYjZUZzlQUl9vOFZ5NHBCQXkzb25yYmZ5bnAxQ2Zj?oc=5",
 "data": "2026-12-29T10:42:00Z"
+},
+{
+"id": "c93927bb8af666b5",
+"titolo": "Springer Nature Cyber Incident: Phased Return Planned, but Still No Date",
+"vittima": "",
+"testata": "Technology Org",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVFpKVzZ6Y1dkR3hZdXZQOWFWWTl5emw1SG5lSDRPckNjNjlRWGhEN2ppQzVBQnVrWlNaejBvVzZRdnF3Ti1LcVc4ajBPX2tNbDV2X2J4RUJfcXA0d1YySVM0bmw3RmlHd19GVWgtWTRGS1JQNnY3UHN4OTRjd2NLemRqUFBDanVpWWtrNDhUMEVvYXZRRFVKT1pvWjdKbk9oQlVvQUpvUzdtVTBoMU92d1pqaw?oc=5",
+"data": "2026-12-29T10:41:00Z"
+},
+{
+"id": "d50be6d9967a76a0",
+"titolo": "N0N Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+"vittima": "",
+"testata": "SOCRadar",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxU3p6Tmw4bkRxX3FTY0I0VzN3RjRVelJtXy1RMFppTVFIaWpzUUJuOTZ4M3BQeVlBRVc2OEtWY19KWndoVFI5Z29iV2l3SkJNZmRNRG5pV2tPTzhIRzk2dnZhUG40RGQ5LWwteWNVaFN6QTQ?oc=5",
+"data": "2026-12-29T10:34:01Z"
 },
 {
 "id": "8f9a1a93fa7491bb",
@@ -421,6 +637,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObmZqdFBnMVA2eG1kUFZFTVlqc2JFN2ozZ3FkektsZzRoM21WQ09yd0M2R2IySy1nOHZNU3JLM0NKWEJoTkJCN1NRc1ZpRFVUbk43VXJHZmQyYjVPWTluSi1GOFNDZDl4UXdWU09GaVBzaFVsbDVXS0tiX1dCMEVqbUt2Szh4ZjY0?oc=5",
 "data": "2026-12-29T10:03:34Z"
+},
+{
+"id": "5c5a0be327c05824",
+"titolo": "Quest Diagnostics Data Breach Hits 2.45 Million Patients",
+"vittima": "",
+"testata": "Digital Boom",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGdWI3SHBFNVQ5UFc4Y3lVa3pGdUdOWWI0c3k3RXJ6TnJkS2V4elQxM2hLcFpfUjdXSlFBTTNwcjhjOURuTWJXaUJPa2FHbTVLOWZObEJsTU1kWWtrVjB3bnhjQm1fSTV3WEpjTg?oc=5",
+"data": "2026-12-29T10:00:56Z"
 },
 {
 "id": "988162cad4006a62",
@@ -655,6 +880,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmpBdUxFRTRRcTVaVF80OE90V3IwOC1xXzFYQ2EwVk9FQTIxMG5ZOHVsMGhXM2JvMXJXX1FEOEZORVFfa1JyNFVXeEsxMHdENUZIQ1FuWDcxdUV4S0xfRDdDbVFiRGVjaEtnMnNkR1NaUmZ6Qk5hZmJXSk5RdF9LazN6RG9UeUxjYk9QSF8xLXIwTXVEQW14SndxZlVuN2dyc2NuNXYxb053OC1kWWc?oc=5",
 "data": "2026-12-29T09:11:00Z"
+},
+{
+"id": "fbfb4a392e7c7dc8",
+"titolo": "Citrix Endpoint Management: Cloud Breach with Data Theft",
+"vittima": "",
+"testata": "SecNews.gr",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU0pJUlZJcndFMUZPR0p0S09nYWd3OEFONU9TUjA1dDNEUHo0WmNFRnh5NzBtRUFObmgxV2ttZGpJUlBnYVVwdXBzNERrOGsxZ3NjdHN1NUNubFpyZUowZWVWaVVnUVBJaE9sYmtYRHB3eWZac21PYmQycEdrb3Z3N0l3?oc=5",
+"data": "2026-12-29T09:09:27Z"
 },
 {
 "id": "71c6ad91a79b955c",
@@ -1170,6 +1404,15 @@
 "data": "2026-12-29T07:59:22Z"
 },
 {
+"id": "3518c50bef76c1e7",
+"titolo": "Xerox Stocks Surge 221.8% Since 16 December and Jump 35.11% in a Day as Cyberattack Concerns Boost Interest",
+"vittima": "",
+"testata": "Kotak Neo",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSVRGbzg0eFFUSy1TanRsRGFva0dCSGZ6YTVoZXhqNHZaU1czMmVvS1FSWFdMMFFYNUxJdDVtVmlhMGhTTjhhMUVqTFQ5OXM3RllSMWxNbDVsZXpGejRiR2E1OHhYOTBRbVJ0UVBFSFc2U0hOUjNKdWp2UkpJdXJraF8yek5vNDFOTDB3dXdGMVdQOE1mRVd5eGtvNEhfWk92end5eUNlUjN2WURGdkpWREhzUlIyd0VVMWFmU2g1aDBLbV8ybWE2bzFlem85VXJzN0VjZWJjU0dGVVNoZVBmYUs5WTJqdVB1OF9KSHUxQi01V00?oc=5",
+"data": "2026-12-29T07:59:22Z"
+},
+{
 "id": "d5ce460fc184d030",
 "titolo": "Britain’s Vodafone hit by cyberattack",
 "vittima": "",
@@ -1208,6 +1451,15 @@
 {
 "id": "2cd61fd69715d356",
 "titolo": "Endowus hit by data breach amid Singapore cyberattacks",
+"vittima": "",
+"testata": "https://www.tabla.com.sg/",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbHV4Yld3cG1jU1ZjZ2paTGdVaFJFdkJpdFF3UVZ1MEFOaElpYU43X2lrLUhKck9XUGFEajVGbm95RmpjaS1MNy1IcWFDVUNhemlobUpWa2ZQX1p4RlpoUGRjanloZG16RHNLLVVCVXl5QVpvX1RzYVljWmZwbVJEQU5KakJPMENP?oc=5",
+"data": "2026-12-29T07:39:38Z"
+},
+{
+"id": "7d9be01816f0cd88",
+"titolo": "Endowus Hit by Breach Amid Wave of Cyberattacks",
 "vittima": "",
 "testata": "https://www.tabla.com.sg/",
 "fonte": "Google News (inglese)",
@@ -1773,6 +2025,15 @@
 "data": "2026-12-29T06:09:03Z"
 },
 {
+"id": "b5e003e5861358dc",
+"titolo": "Data breach at third-party site affects Coop Norway customers",
+"vittima": "",
+"testata": "Co-operative News",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbzFXbG9zZ0F1WGpLT3pPeW5yeG5xMmV3N0V1MmR5WXJydWlGOS00bnJJa3dfNUFxSFhfSEpVbUV3UGtxYzJrcmk1ems4NlFKdEdSNnNfcnhTMGxZSWdSd1FFbHJrR2V5Vkp5VWdzaUl2YXRkYkFUdktDR2FEeWZSZkhDbXlUNVpxb0oyUXZ0M20?oc=5",
+"data": "2026-12-29T06:03:31Z"
+},
+{
 "id": "cea21fa492759a53",
 "titolo": "Woolworths Cyberattack: Online Services Not Expected Back Until 2027",
 "vittima": "",
@@ -1870,6 +2131,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRmlCb1E1ZjMtWU1kcUxmam5lcW5GSGNEeW1tWmF6SzJmQ1FoZFFYMGFUb1ZoU2MyOGtyX3FlTHM0UF9TSzNkLVNmTmJWdkV0NHZINmc2ekhDWjNfemh2aGVqcjNCZDhoeWZ6QUh4OWtGZVBndzBkeTBObUszNm9Gbmd5OG9nWTlpWmhqdmRwZ1IycXhKQ1VrNFNRN1cwblNORFE?oc=5",
 "data": "2026-12-29T05:45:57Z"
+},
+{
+"id": "3399402c867a3f6b",
+"titolo": "South Korea fines Dell International KRW 634 million for data breach",
+"vittima": "",
+"testata": "Digital Watch Observatory",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE45X3dKbW9Xb1BlX09zSEdXVEZSVGxuVndwUGIzZDVSOW1uZDBJalNMbk1TVkFua1RiMFZvMkJnOVJjb29xOFk1cU9CdWRxLVRGMkxjNEFUQmRvdGYxWmg2ZlM2VDctU2ZjejVuZEdPQ3A4QQ?oc=5",
+"data": "2026-12-29T05:44:18Z"
 },
 {
 "id": "1fd8155a01afec50",

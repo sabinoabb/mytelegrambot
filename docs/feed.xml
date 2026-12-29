@@ -6,8 +6,48 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 29 Dec 2026 11:19:45 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 12:11:40 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-161571 - intri-in manage-my-damn-life-nextjs [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161571</link>
+<guid isPermaLink="false">CVE-2026-161571#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 12:11:40 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Manage My Damn Life 0.10.5 before 0.11.1 contains a weak password recovery vulnerability in otpIsValid() that validates reset codes against stored submission attempts instead of emailed codes. Unauthenticated attackers knowing a username can submit a chosen code's hash to /api/users/modifypassword, then the code itself, to reset any account password including administrators.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161571">https://www.cve.org/CVERecord?id=CVE-2026-161571</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161571">https://nvd.nist.gov/vuln/detail/CVE-2026-161571</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-161567 - polterguy magic [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161567</link>
+<guid isPermaLink="false">CVE-2026-161567#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 12:11:40 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Magic before 24.5.10 contains an incorrect authorization vulnerability in the Hyperlambda whitelist sandbox because the io.file.execute and execute-file slots do not require pinned grants. Unauthenticated attackers can call sandbox endpoints granting un-pinned io.file.execute to run any server Hyperlambda file with full trust, exfiltrating the JWT secret to forge root tokens.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161567">https://www.cve.org/CVERecord?id=CVE-2026-161567</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161567">https://nvd.nist.gov/vuln/detail/CVE-2026-161567</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-161556 - multica-ai multica [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161556</link>
+<guid isPermaLink="false">CVE-2026-161556#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 12:11:40 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Multica Desktop through 0.19.0 contains an origin validation vulnerability in createRendererWebPreferences() that disables webSecurity for file:// renderer windows, allowing authenticated workspace guests to read local files. Attackers can post a comment with an HTML code block whose script runs in the CodeBlockIframe preview when a victim opens the issue, stealing the plaintext personal access token from config.json to take over the account and run the victim's agents.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161556">https://www.cve.org/CVERecord?id=CVE-2026-161556</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161556">https://nvd.nist.gov/vuln/detail/CVE-2026-161556</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-161548 - martian56 redcell [CVSS 9.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161548</link>
+<guid isPermaLink="false">CVE-2026-161548#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 12:11:40 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>REDCELL before 0.23.0 contains a default credentials vulnerability in its production docker-compose.yml that sets the PostgreSQL password to redcell unless POSTGRES_PASSWORD is overridden. Code in a host-networked tool container can log in to the database, replace the admin password_hash, create a code session mounting / at /src, and use the host Docker socket to run a privileged container as root.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161548">https://www.cve.org/CVERecord?id=CVE-2026-161548</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161548">https://nvd.nist.gov/vuln/detail/CVE-2026-161548</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-161543 - qchateau cbitstruct [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161543</link>
+<guid isPermaLink="false">CVE-2026-161543#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 12:11:40 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>cbitstruct before 1.2.2 contains an out-of-bounds read and write vulnerability in the unpack_from(), pack_into() and byteswap() bounds checks in _cbitstruct.c, triggered by large or negative bit offsets that are not properly validated. Attackers who control the bit offset passed by an application can trigger integer overflow or bypass offset checks to read memory, overwrite adjacent memory, or crash Python.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161543">https://www.cve.org/CVERecord?id=CVE-2026-161543</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161543">https://nvd.nist.gov/vuln/detail/CVE-2026-161543</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-161469 - HAMASTAR Technology MeetingHub [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-161469</link>
@@ -791,46 +831,6 @@
 <pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N/E:U/RL:O/RC:C</code></p><p>Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-132573">https://www.cve.org/CVERecord?id=CVE-2026-132573</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132573">https://nvd.nist.gov/vuln/detail/CVE-2026-132573</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-131664 - Microsoft Microsoft Exchange Online [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-131664</link>
-<guid isPermaLink="false">CVE-2026-131664#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-131664">https://www.cve.org/CVERecord?id=CVE-2026-131664</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-131664">https://nvd.nist.gov/vuln/detail/CVE-2026-131664</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-130196 - Microsoft Microsoft SharePoint Server Subscription Edition [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-130196</link>
-<guid isPermaLink="false">CVE-2026-130196#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-130196">https://www.cve.org/CVERecord?id=CVE-2026-130196</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-130196">https://nvd.nist.gov/vuln/detail/CVE-2026-130196</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-130098 - Microsoft Microsoft 365 Apps for Enterprise [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-130098</link>
-<guid isPermaLink="false">CVE-2026-130098#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-130098">https://www.cve.org/CVERecord?id=CVE-2026-130098</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-130098">https://nvd.nist.gov/vuln/detail/CVE-2026-130098</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-130095 - Microsoft Microsoft 365 Apps for Enterprise [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-130095</link>
-<guid isPermaLink="false">CVE-2026-130095#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-130095">https://www.cve.org/CVERecord?id=CVE-2026-130095</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-130095">https://nvd.nist.gov/vuln/detail/CVE-2026-130095</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-128529 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-128529</link>
-<guid isPermaLink="false">CVE-2026-128529#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>ShareOwnerGuard in Pingvin Share through 1.13.0 (backend/src/share/guard/shareOwner.guard.ts) returns owner-level authorization for any share whose creatorId is null. A remote attacker — without authentication for most of the sub-chains — can read owner-only share metadata and the full file list while bypassing the share password, un-complete a share to lock out its recipients, and delete a victim's files.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128529">https://www.cve.org/CVERecord?id=CVE-2026-128529</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128529">https://nvd.nist.gov/vuln/detail/CVE-2026-128529</a></p>]]></description>
 </item>
 </channel>
 </rss>
