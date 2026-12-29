@@ -1,12 +1,505 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-29T15:42:47Z",
+ "generato": "2026-12-29T16:43:15Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-161950",
+   "primo_inserimento": "2026-12-29T16:43:15Z",
+   "storico": [
+    {
+     "data": "2026-12-29T16:43:15Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T16:43:15Z",
+   "pubblicata": "2026-12-29T15:53:01.909Z",
+   "descrizione": "Twenty before 2.36.0 contains an improper authentication vulnerability in AuthService.checkAccessForSignIn() that grants workspace access to unverified emails matching approved access domains. Unauthenticated attackers knowing a workspace ID can call signUpInWorkspace with an unowned address at the approved domain to join and modify CRM data.",
+   "titolo_cna": "Twenty before 2.36.0 Improper Authentication via Approved Access Domain Sign-Up",
+   "cwe": [
+    "CWE-287"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "twentyhq",
+   "prodotto": "twenty",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-161950",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-161950"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.1 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-161950#cvss",
+   "titolo": "CVE-2026-161950 - twentyhq twenty [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-161582",
+   "primo_inserimento": "2026-12-29T16:43:15Z",
+   "storico": [
+    {
+     "data": "2026-12-29T16:43:15Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T16:43:15Z",
+   "pubblicata": "2026-12-29T15:52:59.842Z",
+   "descrizione": "A security flaw has been discovered in Mercury B360G 1.0.5 Build 20241220. The affected element is an unknown function of the file /bin/dms of the component dms Service. The manipulation of the argument mac results in buffer overflow. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
+   "titolo_cna": "Mercury B360G dms Service buffer overflow",
+   "cwe": [
+    "CWE-119",
+    "CWE-120"
+   ],
+   "assigner": "VulDB",
+   "vendor": "Mercury",
+   "prodotto": "B360G",
+   "cvss": {
+    "punteggio": 6.3,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L/E:P/RL:X/RC:C",
+    "severity": "MEDIUM",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/xiaobai718-ab/CVE-2026-161582",
+     "descrizione": "",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-161582",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-161582",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161582.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-161582#poc",
+   "titolo": "CVE-2026-161582 - Mercury B360G [CVSS 6.3 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-161321",
+   "primo_inserimento": "2026-12-29T16:43:15Z",
+   "storico": [
+    {
+     "data": "2026-12-29T16:43:15Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T16:43:15Z",
+   "pubblicata": "2026-12-29T15:55:05.373Z",
+   "descrizione": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, crafted RTPS sequence-number values can reach uncapped arithmetic in SequenceNumber_t and trigger assertions. The assertion failure terminates affected reader processes. This issue is fixed in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3.",
+   "titolo_cna": "eProsima Fast DDS: assertion failure in `SequenceNumber_t::operator+` when processing HEARTBEAT with `lastSN.high = INT32_MAX` — all readers crash simultaneously",
+   "cwe": [
+    "CWE-617"
+   ],
+   "assigner": "GitHub_M",
+   "vendor": "eProsima",
+   "prodotto": "Fast-DDS",
+   "cvss": {
+    "punteggio": 9.2,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-161321",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-161321"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.2 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-161321#cvss",
+   "titolo": "CVE-2026-161321 - eProsima Fast-DDS [CVSS 9.2]"
+  },
+  {
+   "cve": "CVE-2026-156977",
+   "primo_inserimento": "2026-12-29T16:43:15Z",
+   "storico": [
+    {
+     "data": "2026-12-29T16:43:15Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T16:43:15Z",
+   "pubblicata": "2026-12-23T19:47:21.436Z",
+   "descrizione": "Lemonldap::NG::Portal versions from 2.0.4 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow a PKCE bypass via a repeated code_verifier parameter in the token request. The token endpoint passes the code_verifier parameter to validatePKCEChallenge in list context. When the parameter is repeated, its second and third values replace the stored code challenge and challenge method, so a request carrying `code_verifier=x&code_verifier=x&code_verifier=plain` always validates, even when PKCE is required for the client. An attacker who intercepts an authorization code issued to a public client can exchange it for tokens without the code verifier. Confidential clients are still protected by their secret.",
+   "titolo_cna": "Lemonldap::NG::Portal versions from 2.0.4 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow a PKCE bypass via a repeated code_verifier parameter in the token request",
+   "cwe": [
+    "CWE-235"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156977",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156977"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.1 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-156977#cvss",
+   "titolo": "CVE-2026-156977 [CVSS 9.1]"
+  },
+  {
+   "cve": "CVE-2026-156976",
+   "primo_inserimento": "2026-12-29T16:43:15Z",
+   "storico": [
+    {
+     "data": "2026-12-29T16:43:15Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T16:43:15Z",
+   "pubblicata": "2026-12-23T19:44:23.419Z",
+   "descrizione": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow bypass of the Slave authentication shared secret because the received control header is used as a regular expression. The Slave module trusts HTTP headers set by another SSO in front of the portal, and can require a control header carrying a shared secret. The received header value is used as a regular expression matched against the secret, so a value such as `.*` is accepted. An attacker who can send requests directly to the portal and knows the header names can log in as any user. A Slave module restricted to the addresses of the master with slaveMasterIP is not affected.",
+   "titolo_cna": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow bypass of the Slave authentication shared secret because the received control header is used as a regular expression",
+   "cwe": [
+    "CWE-303",
+    "CWE-625"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.6,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156976",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156976"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.6 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-156976#cvss",
+   "titolo": "CVE-2026-156976 [CVSS 9.6]"
+  },
+  {
+   "cve": "CVE-2026-156975",
+   "primo_inserimento": "2026-12-29T16:43:15Z",
+   "storico": [
+    {
+     "data": "2026-12-29T16:43:15Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T16:43:15Z",
+   "pubblicata": "2026-12-23T19:41:52.757Z",
+   "descrizione": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl generate predictable one-time tokens from a timestamp and 16 random bits. With tokenUseGlobalStorage at its default of 0, a token identifier is a timestamp in seconds followed by a number between 0 and 65535. These tokens hold the state of logins in progress, including second factor logins and registrations. A remote attacker can guess the token of a login in progress. When a second factor is mandatory, guessing the token of a user who is registering one lets the attacker register their own device for that user. Combined with CVE-2026-135672, the token of any second factor login is enough.",
+   "titolo_cna": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl generate predictable one-time tokens from a timestamp and 16 random bits",
+   "cwe": [
+    "CWE-331"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.6,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156975",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156975"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.6 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-156975#cvss",
+   "titolo": "CVE-2026-156975 [CVSS 9.6]"
+  },
+  {
+   "cve": "CVE-2026-156973",
+   "primo_inserimento": "2026-12-29T16:43:15Z",
+   "storico": [
+    {
+     "data": "2026-12-29T16:43:15Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T16:43:15Z",
+   "pubblicata": "2026-12-23T19:34:51.880Z",
+   "descrizione": "Lemonldap::NG::Common versions from 2.0.7 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow bypass of access rules that use varIsInUri because the expected path is matched anywhere in the request URI. varIsInUri is meant for rules such as \"each user can only access a path that contains their login\". It searches for the expected path anywhere in the request URI, query string included, so a request for another user's path that carries the caller's own path in the query string satisfies the rule. Example: # user dwho reaches the path reserved for rtyler GET /check-auth/rtyler/?x=/check-auth/dwho An authenticated user can access the resources of other users.",
+   "titolo_cna": "Lemonldap::NG::Common versions from 2.0.7 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow bypass of access rules that use varIsInUri because the expected path is matched anywhere in the request URI",
+   "cwe": [
+    "CWE-625"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.6,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156973",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156973"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.6 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-156973#cvss",
+   "titolo": "CVE-2026-156973 [CVSS 9.6]"
+  },
+  {
+   "cve": "CVE-2026-156972",
+   "primo_inserimento": "2026-12-29T16:43:15Z",
+   "storico": [
+    {
+     "data": "2026-12-29T16:43:15Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T16:43:15Z",
+   "pubblicata": "2026-12-23T19:31:59.278Z",
+   "descrizione": "Lemonldap::NG::Portal versions from 2.0.2 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow unauthenticated LDAP and Active Directory password changes via the login form when portalRequireOldPassword is disabled. The login form can renew an expired password: an anonymous user submits a username, an old password and a new one. The LDAP and AD password modules skip the old password check when portalRequireOldPassword evaluates to false, so any old password is accepted and the new one is written. The password form of the authenticated menu is not affected. An unauthenticated attacker can set the password of any user with a single POST request. portalRequireOldPassword defaults to 1.",
+   "titolo_cna": "Lemonldap::NG::Portal versions from 2.0.2 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow unauthenticated LDAP and Active Directory password changes via the login form when portalRequireOldPassword is disabled",
+   "cwe": [
+    "CWE-620"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156972",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156972"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-156972#cvss",
+   "titolo": "CVE-2026-156972 [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-156971",
+   "primo_inserimento": "2026-12-29T16:43:15Z",
+   "storico": [
+    {
+     "data": "2026-12-29T16:43:15Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T16:43:15Z",
+   "pubblicata": "2026-12-23T19:28:41.339Z",
+   "descrizione": "Lemonldap::NG::Portal versions from 2.0.16 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl accept unsigned SAML responses from Identity Providers loaded from federation metadata without a matching template. An Identity Provider found in a federation metadata file takes its options from the template of that federation. When no template matches, the options are empty, and a missing samlIDPMetaDataOptionsCheckSSOMessageSignature is read as \"do not check the signature\". The same applies to an Identity Provider declared without this option in a configuration that was not written by the Manager. An unauthenticated attacker can post a forged, unsigned response and log in as any user.",
+   "titolo_cna": "Lemonldap::NG::Portal versions from 2.0.16 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl accept unsigned SAML responses from Identity Providers loaded from federation metadata without a matching template",
+   "cwe": [
+    "CWE-347"
+   ],
+   "assigner": "CPANSec",
+   "cvss": {
+    "punteggio": 9.6,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CISA-ADP"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156971",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156971"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.6 (>= 9.0, fonte CISA-ADP)"
+   ],
+   "guid": "CVE-2026-156971#cvss",
+   "titolo": "CVE-2026-156971 [CVSS 9.6]"
+  },
+  {
+   "cve": "CVE-2026-140042",
+   "primo_inserimento": "2026-12-29T16:43:15Z",
+   "storico": [
+    {
+     "data": "2026-12-29T16:43:15Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T16:43:15Z",
+   "pubblicata": "2026-12-01T04:00:17.365Z",
+   "descrizione": "A vulnerability has been found in WAVLINK WL-WN530BE1-A M30BE1_V251117. This affects the function FUN_0001f94c of the file /protocol.csp of the component ioos. The manipulation of the argument device_name leads to stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+   "titolo_cna": "WAVLINK WL-WN530BE1-A ioos protocol.csp FUN_0001f94c stack-based overflow",
+   "cwe": [
+    "CWE-119",
+    "CWE-121"
+   ],
+   "assigner": "VulDB",
+   "vendor": "WAVLINK",
+   "prodotto": "WL-WN530BE1-A",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-140042",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-140042"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-140042#cvss",
+   "titolo": "CVE-2026-140042 - WAVLINK WL-WN530BE1-A [CVSS 9.9]"
+  },
+  {
+   "cve": "CVE-2026-140041",
+   "primo_inserimento": "2026-12-29T16:43:15Z",
+   "storico": [
+    {
+     "data": "2026-12-29T16:43:15Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T16:43:15Z",
+   "pubblicata": "2026-12-01T03:45:11.846Z",
+   "descrizione": "A flaw has been found in WAVLINK WL-WN530BE1-A M30BE1_V251117. The impacted element is the function FUN_0001f94c of the file /protocol.csp of the component ioos. Executing a manipulation of the argument mac can lead to os command injection. It is possible to launch the attack on the local host. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+   "titolo_cna": "WAVLINK WL-WN530BE1-A ioos protocol.csp FUN_0001f94c os command injection",
+   "cwe": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "assigner": "VulDB",
+   "vendor": "WAVLINK",
+   "prodotto": "WL-WN530BE1-A",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-140041",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-140041"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.3 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-140041#cvss",
+   "titolo": "CVE-2026-140041 - WAVLINK WL-WN530BE1-A [CVSS 9.3]"
+  },
+  {
+   "cve": "CVE-2026-140040",
+   "primo_inserimento": "2026-12-29T16:43:15Z",
+   "storico": [
+    {
+     "data": "2026-12-29T16:43:15Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-29T16:43:15Z",
+   "pubblicata": "2026-12-01T03:30:26.640Z",
+   "descrizione": "A vulnerability was detected in WAVLINK WL-WN530BE1-A M30BE1_V251117. The affected element is the function port_forward of the file /protocol.csp of the component ioos. Performing a manipulation of the argument Name results in os command injection. Remote exploitation of the attack is possible. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+   "titolo_cna": "WAVLINK WL-WN530BE1-A ioos protocol.csp port_forward os command injection",
+   "cwe": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "assigner": "VulDB",
+   "vendor": "WAVLINK",
+   "prodotto": "WL-WN530BE1-A",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-140040",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-140040"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-140040#cvss",
+   "titolo": "CVE-2026-140040 - WAVLINK WL-WN530BE1-A [CVSS 9.9]"
+  },
   {
    "cve": "CVE-2026-158426",
    "primo_inserimento": "2026-12-29T15:42:47Z",
