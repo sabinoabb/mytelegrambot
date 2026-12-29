@@ -1,40 +1,157 @@
 {
-"aggiornato": "2026-12-29T12:11:42Z",
+"aggiornato": "2026-12-29T13:33:49Z",
 "fonti": {
 "Google News": {
 "ok": true,
-"ultima_lettura": "2026-12-29T12:11:42Z"
+"ultima_lettura": "2026-12-29T13:33:49Z"
 },
 "Google News (inglese)": {
-"ok": true,
+"ok": false,
 "ultima_lettura": "2026-12-29T12:11:42Z"
 },
 "Cybersecurity360": {
 "ok": true,
-"ultima_lettura": "2026-12-29T12:11:42Z"
+"ultima_lettura": "2026-12-29T13:33:49Z"
 },
 "Security Affairs": {
 "ok": true,
-"ultima_lettura": "2026-12-29T12:11:42Z"
+"ultima_lettura": "2026-12-29T13:33:49Z"
 },
 "BleepingComputer": {
 "ok": true,
-"ultima_lettura": "2026-12-29T12:11:42Z"
+"ultima_lettura": "2026-12-29T13:33:49Z"
 },
 "DataBreaches.net": {
 "ok": true,
-"ultima_lettura": "2026-12-29T12:11:42Z"
+"ultima_lettura": "2026-12-29T13:33:49Z"
 },
 "The Record": {
 "ok": true,
-"ultima_lettura": "2026-12-29T12:11:42Z"
+"ultima_lettura": "2026-12-29T13:33:49Z"
 },
 "ransomware.live": {
 "ok": true,
-"ultima_lettura": "2026-12-29T12:11:42Z"
+"ultima_lettura": "2026-12-29T13:33:49Z"
 }
 },
 "voci": [
+{
+"id": "4258d2c4e6167576",
+"titolo": "Citrix says breach exposed customers’ device management credentials",
+"vittima": "",
+"testata": "The Record",
+"fonte": "The Record",
+"link": "https://therecord.media/citrix-cyberattack-breach-cloud",
+"data": "2026-12-29T13:30:00Z"
+},
+{
+"id": "d19b122b3d37b5d3",
+"titolo": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+"vittima": "",
+"testata": "The Record",
+"fonte": "The Record",
+"link": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+"data": "2026-12-29T13:27:00Z"
+},
+{
+"id": "05544e89f9e4292a",
+"titolo": "Violazione dei dati di Endowus: esposte informazioni sui clienti",
+"vittima": "",
+"testata": "remio",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU0pCV3pHcVJvTnFBQy1JZFBRWFdHS1plRXRZVFhtMTJDbUJiWjRRbFdhSVBlQUtNSUdVeW40RFNLRE8tZ01wNzlhS2hvUWNQMlBqY1dUZWFLTllCS1ZXS0ZQQ216czJCdnJhLWpOY0swY0tlQ3FJVGhDaFB6c0M0YWZXUTB0dw?oc=5",
+"data": "2026-12-29T13:14:47Z"
+},
+{
+"id": "2e5f668d51755527",
+"titolo": "University of Arizona rinvia le lezioni dopo un attacco informatico",
+"vittima": "",
+"testata": "remio",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU0RmLVFkVWVSLUU4X3N2aWpvLWlaZmZHa2lBdVpFS1dwa09RZGxJbHhPV0hjNk8xYzRMaGpnbEdSVThobG5uaU1Zc3BzVUNrOUpoOV8yaTBoWl9iQllVVHBsMzlIUEhlNGtXZ0Y0NHA0eGppZ19ub1dQakl3VmN3bm5sU21aLTRNa3pwZ1FsVUI?oc=5",
+"data": "2026-12-29T13:14:20Z"
+},
+{
+"id": "dba5fd6a3ccae1f6",
+"titolo": "Attacco informatico a Springer Nature, interrotto l’accesso alle riviste",
+"vittima": "",
+"testata": "remio",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeGpHNFdNdVZGWlA2aGxPb3lqNWFCcnlGVEtsd3hWZmdOckY3VnB4NDJzUkgyd1dJZUVTYUNHUWIxbHpJcmJrUGxGUm5mbmhreGhFOEpnQnNJZTFsdXM1Zm02TWNqa3hMTWlqc2ZyRmdGTUtjMDg3NmJwUndEU3RsNmphSkdQcDQ2RFpTMQ?oc=5",
+"data": "2026-12-29T13:14:12Z"
+},
+{
+"id": "5b0fe6d50f787c0d",
+"titolo": "Attacco informatico a Darrois, sotto pressione la riservatezza dei clienti",
+"vittima": "",
+"testata": "remio",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQczNEWGdnT2ZsNDFkZC1pSFRXM3d4a2pvM3hvNlVVSEhpSFk0YmtFdDVhLUt2X3lSLUsyY2VoZ2ZCVzlkX25PVEw1bnVseURuTzhsOEhtRzZMZ3lMUTVzNWhYc2dLZlBScG9tampQT0xCQTJKMzBzN2JVTjRuY2NZSC1HSnBLbXpsWjZmaHhWdkY5QQ?oc=5",
+"data": "2026-12-29T13:13:30Z"
+},
+{
+"id": "c12459c2e52109a5",
+"titolo": "Red Hat blocca Ansible Galaxy dopo un cyberattacco",
+"vittima": "",
+"testata": "Tom's Hardware",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWnhDTGtqcjNCREhCczNOUlpEeWlqM1JuWGkwQWlPcHBSMnp4LWxlQnRLRUlsYWhUU09SYnpHX243bmx3clRla0xsenVjX09oVGxTLW5WVG9lT3AybXl3RGV5QWo4bE5SUDd6SDBhWlRhQXZIM1hxTEZOS0lOTUlZNEllcFFqLTB4SU1GdklnRnpuWXJv?oc=5",
+"data": "2026-12-29T12:49:10Z"
+},
+{
+"id": "e8efeedeba8167cb",
+"titolo": "Wyoming Governor Gordon declares state of emergency in response to cyberattacks",
+"vittima": "",
+"testata": "DataBreaches.net",
+"fonte": "DataBreaches.net",
+"link": "https://databreaches.net/2026/12/29/wyoming-governor-gordon-declares-state-of-emergency-in-response-to-cyberattacks/",
+"data": "2026-12-29T12:40:12Z"
+},
+{
+"id": "026c48ecbaa47dfb",
+"titolo": "HK: Matilda hospital hit by data breach, investigation under way",
+"vittima": "",
+"testata": "DataBreaches.net",
+"fonte": "DataBreaches.net",
+"link": "https://databreaches.net/2026/12/29/hk-matilda-hospital-hit-by-data-breach-investigation-under-way/",
+"data": "2026-12-29T12:39:59Z"
+},
+{
+"id": "7dedbe608eb7d345",
+"titolo": "Attacco hacker a Coinbase: BitOK stima 87,6 milioni dopo 19 mesi di preparativi",
+"vittima": "",
+"testata": "The Cryptonomist",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ORmRLemk5dWc3ZDQxNndpaGM3YTgtV1pyT0E3cjJ5TmpoMTVqNTBPNzNBY29XQlVBZlpJYWNQTWE5OTVDSWJPeDVaMzY5WUh3YmpGd05oWUNtWkRqTXFtQklrbE5mUmVFUjZJ?oc=5",
+"data": "2026-12-29T12:39:09Z"
+},
+{
+"id": "2a71911e053ab644",
+"titolo": "Action for AIDS Singapore warns of data breach; Test results, sexual history offered for sale online",
+"vittima": "",
+"testata": "DataBreaches.net",
+"fonte": "DataBreaches.net",
+"link": "https://databreaches.net/2026/12/29/action-for-aids-singapore-warns-of-data-breach-test-results-sexual-history-offered-for-sale-online/",
+"data": "2026-12-29T12:37:45Z"
+},
+{
+"id": "05073281d3387ac7",
+"titolo": "SG: About 494,000 Singapore Pools users’ data compromised in cybersecurity incident",
+"vittima": "",
+"testata": "DataBreaches.net",
+"fonte": "DataBreaches.net",
+"link": "https://databreaches.net/2026/12/29/sg-about-494000-singapore-pools-users-data-compromised-in-cybersecurity-incident/",
+"data": "2026-12-29T12:37:33Z"
+},
+{
+"id": "dee98fcc95fd62ac",
+"titolo": "Red Hat takes Ansible Galaxy offline following security breach",
+"vittima": "",
+"testata": "BleepingComputer",
+"fonte": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+"data": "2026-12-29T12:28:42Z"
+},
 {
 "id": "e2e07d7f04ed8a8d",
 "titolo": "Japan’s medical specialty board confirms data leak affecting 204,664 doctors",
@@ -87,6 +204,15 @@
 "testata": "Traders Union",
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSXMzczA3VGhEb1BZVmR0V0lYMFFScGM0TjBBa1BMZXVPaUQ4YVoySzhHZFZJNUx2aEs4Z191bVZITFV5UVB3bWxpTUtCdWR2cElMaGRaZEtSVWY4WldkVHNwaU5FRVlTRzhzYm1felVXZTF1Vm1UTjktVEw0LVRRc05ybw?oc=5",
+"data": "2026-12-29T11:59:13Z"
+},
+{
+"id": "7029268f6691d653",
+"titolo": "Singapore Pools, violazione dei dati per quasi 500.000 persone",
+"vittima": "",
+"testata": "Traders Union",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSTJNR3FmYzJlYzRZcWdJSDJ4bkRrOFRLcnpTZGYtMXRBQ1Y1OW5IRVhmbWwwOUhiaU9xRTBWa04wTzItLXJGTkdvbnNYM005VlpqNGlJTkFoR2tWaXQ2VHZrWnFwdk5KbVVkZXJvMHBVRk9FZkdhdENIclJQZjNIcWZUVWhBZ2c?oc=5",
 "data": "2026-12-29T11:59:13Z"
 },
 {
@@ -1897,6 +2023,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSFM0VVh6ZmpkNWtsanBrX1VQb0VCZnRIX3N0SDQ4YlF1WExWdmhSeU1HWnBnQmx0Tmw2TTd5LXlmYk0zUG1rV1dRZWRrWUtmdkY5ckpJX3dsNzgteGZUbkpwcm90bldqeDNmS0tQOHh3ZFlUdzBDZ21lT3ozVXZwN0c2SHFuTnUySnlLNmdmWXg3eWM?oc=5",
 "data": "2026-12-29T06:19:00Z"
+},
+{
+"id": "dc35e56712206dee",
+"titolo": "Durante il periodo di fine anno, fate attenzione alle truffe e al furto di dati delle carte di credito.",
+"vittima": "",
+"testata": "Vietnam.vn",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUlFScHZsOFVFbzhjaFYxMmJpNHdKM1B4STI2WE00eWdydlltOTRjVTkteDEyV25vZVdseTNBZ0pyNnM5ME1JWTBPajRxMUZnSDlJcHV0TV9HLXRHUGM2bzdSMG45YzVoaFNhYUJjVzhyNVBrTFZHZjRlRXZlMHU4Q21MdUJGcmc4TlNzVmFlU1hoQQ?oc=5",
+"data": "2026-12-29T06:18:13Z"
 },
 {
 "id": "3cabecc5e3ef7755",
@@ -7918,6 +8053,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVTWU4VC13OVo4b19DMGc3aTlyQnZJOU1aekhtQnJuODlwN25fUmJoUWlIQkc2RzJ1QWtBUUJFZm9BeW5IUkR3ZTVvRERoeTc3VjhTV0lQN0tJTnN2TFl3WDFZVkxsWGNYbmdYbUNsdzFoazNiU3Nwc0RJUDJFQQ?oc=5",
 "data": "2026-12-28T08:01:04Z"
+},
+{
+"id": "8e13c1ebb1b09ac9",
+"titolo": "Vodafone UK contatta 25.000 clienti dopo un attacco informatico",
+"vittima": "",
+"testata": "remio",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZXZiZEUzSkYtYW14S1Bnc3ZrVlhMMlFVbEl2ZlJwZHR1YU5FZG5mTVRVNTk5TGJLMk5iT1JDb2xTVWhNZXVnZlFMSnRVcDh5d19DYnViTXc5cW9FaVJwcmRfd3pfZlZ2MndncExxRUQ3bHZFejZaazNULU5HWnhGMkdRU3U?oc=5",
+"data": "2026-12-28T08:00:00Z"
 },
 {
 "id": "aee3b9585276e5c3",

@@ -6,8 +6,40 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 29 Dec 2026 12:11:40 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 13:33:47 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-82515 - Pulumi Pulumi MCP Server [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-82515</link>
+<guid isPermaLink="false">CVE-2026-82515#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 13:33:47 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Pulumi MCP Server (@pulumi/mcp-server) from 0.1.6 and prior to 0.3.0 contains a missing authentication vulnerability in its HTTP transport, which binds to all interfaces by default and mints MCP sessions without any credential, combined with registry tools that pass a caller-supplied provider value to 'pulumi package get-schema', which fetches and runs the named provider. Unauthenticated remote attackers can make the server load and execute a provider of their choosing, achieving code execution as the server process with access to the operator's Pulumi access token and cloud credentials.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-82515">https://www.cve.org/CVERecord?id=CVE-2026-82515</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-82515">https://nvd.nist.gov/vuln/detail/CVE-2026-82515</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-161884 - wintermeyer vutuv [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161884</link>
+<guid isPermaLink="false">CVE-2026-161884#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 13:33:47 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>vutuv 7.76.0 before commit e85a67df contains an authentication bypass vulnerability that allows unauthenticated attackers to brute-force authenticator codes because verify_totp() in lib/vutuv/login_codes.ex lacks per-account attempt limits. Attackers can spoof the X-Real-IP, X-Client-IP or Forwarded headers trusted by the RemoteIp plug to evade per-IP limits, guess six-digit codes, and log in as members.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161884">https://www.cve.org/CVERecord?id=CVE-2026-161884</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161884">https://nvd.nist.gov/vuln/detail/CVE-2026-161884</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-133670 - JCD Windu CMS [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-133670</link>
+<guid isPermaLink="false">CVE-2026-133670#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 13:33:47 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Windu CMS generates security-sensitive values using a predictable pseudo-random number generator. The generation function seeds PHP's rand() generator with the current time in whole seconds, so an unauthenticated remote attacker who knows the approximate time a value was generated can reproduce it by testing a small window of candidate seeds. This lets the attacker predict password reset tokens and take over accounts, including the administrator account, and hijack live sessions This issue was fixed in version 5.0.12.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-133670">https://www.cve.org/CVERecord?id=CVE-2026-133670</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133670">https://nvd.nist.gov/vuln/detail/CVE-2026-133670</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-113588 - Vanderbilt University REDCap [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-113588</link>
+<guid isPermaLink="false">CVE-2026-113588#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 13:33:47 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>REDCap enables Authentication Bypass in the super-user privilege check. An undefined SUPER_USER constant is treated as if the user were a super user and application grants full super-user privileges. Because SUPER_USER is only defined during normal authentication and the authentication routine returns early when NOAUTH is defined, any project context bootstrapped via the no-auth/survey path never defines SUPER_USER, so the check fails open. An unauthenticated remote attacker who can reach a NOAUTH-bootstrapped context is treated as an administrator and granted effectively administrator-level rights, including project design, user rights management, data export, record deletion, API import/export and data access group management. This issue was fixed in version 17.5.1.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-113588">https://www.cve.org/CVERecord?id=CVE-2026-113588</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-113588">https://nvd.nist.gov/vuln/detail/CVE-2026-113588</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-161571 - intri-in manage-my-damn-life-nextjs [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-161571</link>
@@ -799,38 +831,6 @@
 <category>CVSS</category>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Fland0ru/CVE-2026-135352-Exploit">https://github.com/Fland0ru/CVE-2026-135352-Exploit</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-135352">https://www.cve.org/CVERecord?id=CVE-2026-135352</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-135352">https://nvd.nist.gov/vuln/detail/CVE-2026-135352</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-135352.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-135352.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-135332 - Microsoft Windows Defender [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-135332</link>
-<guid isPermaLink="false">CVE-2026-135332#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Heap-based buffer overflow in Microsoft Defender allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-135332">https://www.cve.org/CVERecord?id=CVE-2026-135332</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-135332">https://nvd.nist.gov/vuln/detail/CVE-2026-135332</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-133300 - Microsoft Azure Center for SAP Solutions [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-133300</link>
-<guid isPermaLink="false">CVE-2026-133300#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 10.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-133300">https://www.cve.org/CVERecord?id=CVE-2026-133300</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133300">https://nvd.nist.gov/vuln/detail/CVE-2026-133300</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-132575 - Microsoft Microsoft Exchange Server Subscription Edition CU1 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-132575</link>
-<guid isPermaLink="false">CVE-2026-132575#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-132575">https://www.cve.org/CVERecord?id=CVE-2026-132575</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132575">https://nvd.nist.gov/vuln/detail/CVE-2026-132575</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-132573 - Microsoft Microsoft Exchange Server Subscription Edition CU1 [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-132573</link>
-<guid isPermaLink="false">CVE-2026-132573#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N/E:U/RL:O/RC:C</code></p><p>Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-132573">https://www.cve.org/CVERecord?id=CVE-2026-132573</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132573">https://nvd.nist.gov/vuln/detail/CVE-2026-132573</a></p>]]></description>
 </item>
 </channel>
 </rss>
