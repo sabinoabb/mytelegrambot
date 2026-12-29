@@ -1,4 +1,12 @@
-# Early Warning – feed CVE
+# Early Warning – feed CVE, incidenti e target DDoS
+
+Questo repository pubblica tre elenchi, letti dal bot Telegram:
+
+- **CVE** (`feed.json` e `feed.xml`), descritte qui sotto;
+- **incidenti riportati dalla stampa** (`incidenti.json`), vedi [Feed incidenti](#feed-incidenti-incidentijson);
+- **target DDoS di NoName057(16)** (`target_ddos.json`), vedi [Target DDoS](#target-ddos-target_ddosjson).
+
+## Feed CVE
 
 Feed RSS e JSON, aggiornato in media ogni ora, con le vulnerabilità che soddisfano **almeno uno** di questi criteri:
 
@@ -37,7 +45,7 @@ Servono solo un account GitHub e il browser. Tempo: circa 10 minuti.
 ### 2. Carica i file
 
 1. Nel repository clicca **Add file** → **Upload files**.
-2. Trascina nella pagina `cve_feed.py`, `README.md` e le cartelle `docs` ed `esempi`.
+2. Trascina nella pagina `cve_feed.py`, `incidenti_feed.py`, `ddos_feed.py`, `README.md` e le cartelle `docs` ed `esempi`.
 3. Clicca **Commit changes**.
 
 La cartella `.github` è nascosta e spesso il caricamento la ignora. Creala a mano:
@@ -55,7 +63,7 @@ La cartella `.github` è nascosta e spesso il caricamento la ignora. Creala a ma
 
 1. Apri il tab **Actions**. Se compare un pulsante verde tipo *"I understand my workflows, go ahead and enable them"*, cliccalo.
 2. A sinistra seleziona **Aggiorna feed CVE** → **Run workflow** → **Run workflow**.
-3. Dopo 1–2 minuti l'esecuzione diventa verde ✅ e nella cartella `docs` compaiono `feed.xml`, `feed.json` e `state.json`.
+3. Dopo 1–2 minuti l'esecuzione diventa verde ✅ e nella cartella `docs` compaiono `feed.xml`, `feed.json`, `state.json`, `incidenti.json` e `target_ddos.json`.
 
 Da qui in poi parte da solo. Il timer è impostato ogni 30 minuti, ma GitHub ritarda le esecuzioni: in media il feed si aggiorna ogni ora.
 
@@ -68,6 +76,8 @@ Da qui in poi parte da solo. Il timer è impostato ogni 30 minuti, ma GitHub rit
 ```
 https://<utente>.github.io/<repository>/feed.xml    (RSS)
 https://<utente>.github.io/<repository>/feed.json   (JSON)
+https://<utente>.github.io/<repository>/incidenti.json
+https://<utente>.github.io/<repository>/target_ddos.json
 ```
 
 ---
