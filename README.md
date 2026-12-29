@@ -1,6 +1,6 @@
 # Early Warning – feed CVE
 
-Feed RSS e JSON, aggiornato ogni 30 minuti, con le vulnerabilità che soddisfano **almeno uno** di questi criteri:
+Feed RSS e JSON, aggiornato in media ogni ora, con le vulnerabilità che soddisfano **almeno uno** di questi criteri:
 
 | Criterio | Fonte |
 |---|---|
@@ -10,11 +10,11 @@ Feed RSS e JSON, aggiornato ogni 30 minuti, con le vulnerabilità che soddisfano
 
 Ogni voce indica il **motivo** per cui è nel feed. Se una CVE già pubblicata guadagna un nuovo criterio (per esempio entra nel KEV o compare una PoC), la voce viene aggiornata e ripubblicata con il prefisso `AGGIORNAMENTO:`, così il bot la notifica di nuovo.
 
-Il tutto gira gratis su GitHub: **GitHub Actions** esegue lo script ogni 30 minuti e **GitHub Pages** pubblica i file.
+Il tutto gira gratis su GitHub: **GitHub Actions** esegue lo script in media ogni ora e **GitHub Pages** pubblica i file.
 
 ```
 cve_feed.py                          lo script (solo Python standard, nessun pacchetto da installare)
-.github/workflows/aggiorna-feed.yml  il "timer" che lo esegue ogni 30 minuti
+.github/workflows/aggiorna-feed.yml  il "timer" che lo esegue in media ogni ora
 incidenti_feed.py                    lo script del feed incidenti (docs/incidenti.json)
 ddos_feed.py                         lo script dell'elenco dei target DDoS (docs/target_ddos.json)
 docs/                                cartella pubblicata: feed.xml, feed.json, incidenti.json, target_ddos.json, index.html
@@ -57,7 +57,7 @@ La cartella `.github` è nascosta e spesso il caricamento la ignora. Creala a ma
 2. A sinistra seleziona **Aggiorna feed CVE** → **Run workflow** → **Run workflow**.
 3. Dopo 1–2 minuti l'esecuzione diventa verde ✅ e nella cartella `docs` compaiono `feed.xml`, `feed.json` e `state.json`.
 
-Da qui in poi parte da solo ogni 30 minuti.
+Da qui in poi parte da solo da impostazione ogni 30 minuti, ma GitHub ritarda le esecuzioni: in media il feed si aggiorna ogni ora.
 
 ### 5. Pubblica con GitHub Pages
 
@@ -157,7 +157,7 @@ Si cambiano aggiungendo righe sotto `env:` nel passo **Genera il feed** del work
 |---|---|---|
 | `FEED_CVSS_MIN` | `9.0` | soglia CVSS |
 | `FEED_RETENTION_DAYS` | `60` | giorni dopo i quali una voce esce dal feed |
-| `FEED_MAX_ITEMS` | `500` | voci massime in `feed.json` |
+| `FEED_MAX_ITEMS` | `2000` | voci massime in `feed.json` (circa 3 settimane) |
 | `FEED_RSS_ITEMS` | `100` | voci massime in `feed.xml` |
 | `FEED_BOOTSTRAP_HOURS` | `24` | al primo avvio: CVE e PoC delle ultime N ore |
 | `FEED_KEV_BOOTSTRAP_DAYS` | `7` | al primo avvio: KEV aggiunte negli ultimi N giorni |
@@ -196,7 +196,7 @@ Lo stesso workflow esegue `incidenti_feed.py`, che raccoglie i titoli di notizie
 - **PoC**: PoC-in-GitHub indicizza in automatico i repository che citano una CVE. Alcuni non sono PoC vere (patch, scanner, note) e alcuni possono essere **malevoli**. Verificarle prima di citarle in un bollettino e non eseguirle mai fuori da un ambiente isolato.
 - **CVSS**: viene preso dal record CVE ufficiale (CNA o CISA-ADP), non da NVD. Se il CNA non pubblica un punteggio, la CVE entra solo se arriva il punteggio CISA-ADP o un altro criterio.
 - **Descrizioni** in inglese, così come pubblicate nel record CVE.
-- **Tempi**: GitHub può ritardare le esecuzioni programmate di qualche minuto nei momenti di traffico, e Pages può impiegare qualche minuto a pubblicare.
+- **Tempi**: il workflow è impostato ogni 30 minuti, ma GitHub ritarda le esecuzioni programmate: in media il feed si aggiorna ogni ora, con pause fino a circa 3 ore, e Pages può impiegare qualche minuto a pubblicare.
 - **Inattività**: GitHub sospende i workflow programmati dei repository pubblici senza attività per 60 giorni. I commit automatici del feed di solito bastano a evitarlo; se succede, nel tab **Actions** compare un pulsante per riattivarlo.
 
 ## Risoluzione problemi

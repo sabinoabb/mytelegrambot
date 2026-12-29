@@ -2,7 +2,7 @@ name: Aggiorna feed CVE
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # ogni 30 minuti (orario UTC; GitHub può ritardare di qualche minuto)
+    - cron: "*/30 * * * *"   # richiesto ogni 30 minuti; con i ritardi di GitHub parte in media ogni ora
   workflow_dispatch:          # permette di avviarlo a mano dal tab "Actions"
 
 permissions:
@@ -18,10 +18,10 @@ jobs:
     timeout-minutes: 20
     steps:
       - name: Scarica il repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Installa Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
