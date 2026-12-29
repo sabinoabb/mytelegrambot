@@ -6,8 +6,82 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 29 Dec 2026 13:33:47 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 14:44:14 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-161908 - xwiki xwiki-platform [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161908</link>
+<guid isPermaLink="false">CVE-2026-161908#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 14:44:14 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>XWiki Platform is a generic wiki platform. It's possible for an attacker to exploit XWikiUserNotificationsSheet to inject a script that is executed with the rights of a privileged user, by relying on bad escaping of a document reference. This vulnerability impacts any instance of XWiki since 13.2-rc-1 and can be exploited without an account on the wiki. It allows the attacker to execute arbitrary code, which could compromise the affected system completely. The vulnerability has been patched in XWiki 16.10.18, 17.10.9 and 18.4.0. It's possible to work around the vulnerability by editing the document XWiki.Notifications.Code.XWikiUserNotificationsSheet in object mode and replacing $doc.documentReference with $services.rendering.escape($doc.documentReference, 'xwiki/2.1') everywhere it is passed as the user parameter of a notifications macro, as done in commit 83407dc22ea47d94248a1a07a169c3d0a5ebe27b.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161908">https://www.cve.org/CVERecord?id=CVE-2026-161908</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161908">https://nvd.nist.gov/vuln/detail/CVE-2026-161908</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-161903 - xwiki xwiki-platform [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161903</link>
+<guid isPermaLink="false">CVE-2026-161903#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 14:44:14 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>XWiki Platform is a generic wiki platform. The XWiki dashboard template injects the title of an XWiki document in a translation that is then evaluated with the rights of a privileged user (the author of the template), leading to remote code execution. This vulnerability can be exploited by a guest user and impacts all XWiki Standard versions since 3.0-milestone-1. The vulnerability has been patched in XWiki 18.4.0, 17.10.9 and 16.10.18 by disabling the support of XWiki syntax in dashboard gadget titles. There is no known workaround except upgrading.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161903">https://www.cve.org/CVERecord?id=CVE-2026-161903</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161903">https://nvd.nist.gov/vuln/detail/CVE-2026-161903</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-160887 - fosrl pangolin [CVSS 9.6 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160887</link>
+<guid isPermaLink="false">CVE-2026-160887#cvss+poc</guid>
+<pubDate>Tue, 29 Dec 2026 14:44:14 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N</code></p><p>Pangolin 1.0.0-beta.9 before 1.26.0 contains an authentication bypass vulnerability in verifyResourceSession() that caches validated sessions by token alone, skipping resource binding checks on cache hits. Attackers holding a password, PIN, or email-whitelist session for any resource can reuse it within 5 seconds to access another organization's protected resource.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-160887">https://github.com/googlesky/CVE-2026-160887</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160887">https://www.cve.org/CVERecord?id=CVE-2026-160887</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160887">https://nvd.nist.gov/vuln/detail/CVE-2026-160887</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160887.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160887.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-160850 - gggeek phpxmlrpc [CVSS 9.2 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160850</link>
+<guid isPermaLink="false">CVE-2026-160850#cvss+poc</guid>
+<pubDate>Tue, 29 Dec 2026 14:44:14 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>phpxmlrpc before 4.11.8 contains a PHP code injection vulnerability in Wrapper::buildWrapMethodSource() that allows malicious XML-RPC servers to inject code via unescaped method signature types. Attackers can return system.methodSignature type strings containing the */ sequence to close generated doc comments, executing PHP in the client when return_source wrapper code is loaded.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/im0xfay/CVE-2026-160850">https://github.com/im0xfay/CVE-2026-160850</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160850">https://www.cve.org/CVERecord?id=CVE-2026-160850</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160850">https://nvd.nist.gov/vuln/detail/CVE-2026-160850</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160850.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160850.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160370 - joomboost.com JoomVideos extension for Joomla [CVSS 9.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160370</link>
+<guid isPermaLink="false">CVE-2026-160370#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 14:44:14 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Joomla Extension - joomboost.com - Unrestricted file upload in uploads and imports in JoomVideos extension 1.0.0-6.1.8 - Uploads and imports did not consistently check the form token, the rights of the member, the allowed file types, the file size and the quotas, allowing the upload of files of unintended types. The issue is fixed in version 6.1.9.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160370">https://www.cve.org/CVERecord?id=CVE-2026-160370</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160370">https://nvd.nist.gov/vuln/detail/CVE-2026-160370</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160368 - joomboost.com JoomVideos extension for Joomla [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160368</link>
+<guid isPermaLink="false">CVE-2026-160368#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 14:44:14 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Joomla Extension - joomboost.com - SQL injection in list sorting in JoomVideos extension 1.0.0-6.1.7 - The sort column of lists on the site and in the administrator was used in database queries without being limited to known columns, allowing the execution of arbitrary SQL statements. The issue is fixed in version 6.1.8.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160368">https://www.cve.org/CVERecord?id=CVE-2026-160368</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160368">https://nvd.nist.gov/vuln/detail/CVE-2026-160368</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-155119 - Mitel MiCollab [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-155119</link>
+<guid isPermaLink="false">CVE-2026-155119#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 14:44:14 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in a user-directory search function. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155119">https://www.cve.org/CVERecord?id=CVE-2026-155119</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155119">https://nvd.nist.gov/vuln/detail/CVE-2026-155119</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-154142 - HAVELSAN A.Ş. Liman MYS [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-154142</link>
+<guid isPermaLink="false">CVE-2026-154142#cvss</guid>
+<pubDate>Tue, 29 Dec 2026 14:44:14 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Incorrect Authorization vulnerability in HAVELSAN A.Ş. Liman MYS allows Accessing Functionality Not Properly Constrained by ACLs. This issue affects Liman MYS: from 2.3.5-1136 before 2.4.1.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154142">https://www.cve.org/CVERecord?id=CVE-2026-154142</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154142">https://nvd.nist.gov/vuln/detail/CVE-2026-154142</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-143222 - Linux Linux [CVSS 7.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-143222</link>
+<guid isPermaLink="false">CVE-2026-143222#poc</guid>
+<pubDate>Tue, 29 Dec 2026 14:44:14 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: af_unix: Remove gc_in_progress check in unix_peek_fpl(). unix_vertex_dead() and unix_peek_fpl() are synchronised with unix_peek_seq to prevent GC from purging a live socket's recvq. unix_peek_fpl() skips the synchronisation if gc_in_progress is false. However, on weakly ordered arch, GC might have already started working while the write to gc_in_progress is buffered. This does not occur on x86. This is an unlikely path that happens only when AF_UNIX fd is peeked so not worth complicating. Instead of adding memory barriers in unix_gc() and unix_peek_fpl(), let's simply remove the broken short-circuit.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/AwesomeHyper/CVE-2026-143222">https://github.com/AwesomeHyper/CVE-2026-143222</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-143222">https://www.cve.org/CVERecord?id=CVE-2026-143222</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143222">https://nvd.nist.gov/vuln/detail/CVE-2026-143222</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-143222.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-143222.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-82515 - Pulumi Pulumi MCP Server [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-82515</link>
@@ -755,82 +829,6 @@
 <pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Use after free in Windows Hyper-V allows an unauthorized attacker to elevate privileges over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-144371">https://www.cve.org/CVERecord?id=CVE-2026-144371</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144371">https://nvd.nist.gov/vuln/detail/CVE-2026-144371</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-142748 - Microsoft Microsoft .NET Framework 3.5 [CVSS 9.8 | KEV | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-142748</link>
-<guid isPermaLink="false">CVE-2026-142748#cvss+kev+poc</guid>
-<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
-<category>CVSS</category>
-<category>KEV</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-09, uso noto in campagne ransomware; PoC pubblica su GitHub (5 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C</code></p><p>Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/IroncladSec/NemesIIS-Mitigation">https://github.com/IroncladSec/NemesIIS-Mitigation</a><br/><a href="https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening">https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening</a><br/><a href="https://github.com/owencherry/CVE-2026-142748-Defender">https://github.com/owencherry/CVE-2026-142748-Defender</a><br/><a href="https://github.com/owencherry/NemesIIS-Shield">https://github.com/owencherry/NemesIIS-Shield</a><br/><a href="https://github.com/AabyssZG/NemesIIS-CVE-2026-142748">https://github.com/AabyssZG/NemesIIS-CVE-2026-142748</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-142748">https://www.cve.org/CVERecord?id=CVE-2026-142748</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-142748">https://nvd.nist.gov/vuln/detail/CVE-2026-142748</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-142748.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-142748.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-141666 - Microsoft Microsoft Office for Android [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-141666</link>
-<guid isPermaLink="false">CVE-2026-141666#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Heap-based buffer overflow in Windows Imaging Component allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-141666">https://www.cve.org/CVERecord?id=CVE-2026-141666</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-141666">https://nvd.nist.gov/vuln/detail/CVE-2026-141666</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-139934 - Microsoft Azure API Management (APIM) [CVSS 9.8 | KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-139934</link>
-<guid isPermaLink="false">CVE-2026-139934#cvss+kev</guid>
-<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
-<category>CVSS</category>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-04</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C</code></p><p>Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-139934">https://www.cve.org/CVERecord?id=CVE-2026-139934</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139934">https://nvd.nist.gov/vuln/detail/CVE-2026-139934</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-139933 - Microsoft Microsoft Teams SDK [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-139933</link>
-<guid isPermaLink="false">CVE-2026-139933#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:U/RL:O/RC:C</code></p><p>Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-139933">https://www.cve.org/CVERecord?id=CVE-2026-139933</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139933">https://nvd.nist.gov/vuln/detail/CVE-2026-139933</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-136562 - Microsoft Microsoft SharePoint Server Subscription Edition [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-136562</link>
-<guid isPermaLink="false">CVE-2026-136562#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-136562">https://www.cve.org/CVERecord?id=CVE-2026-136562</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136562">https://nvd.nist.gov/vuln/detail/CVE-2026-136562</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-136561 - Microsoft Microsoft SharePoint Online [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-136561</link>
-<guid isPermaLink="false">CVE-2026-136561#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-136561">https://www.cve.org/CVERecord?id=CVE-2026-136561</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136561">https://nvd.nist.gov/vuln/detail/CVE-2026-136561</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-136558 - Microsoft Azure Kubernetes Service [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-136558</link>
-<guid isPermaLink="false">CVE-2026-136558#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C</code></p><p>Incorrect authorization in Microsoft Azure Kubernetes Service allows an authorized attacker to elevate privileges over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-136558">https://www.cve.org/CVERecord?id=CVE-2026-136558</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136558">https://nvd.nist.gov/vuln/detail/CVE-2026-136558</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-135353 - Microsoft Windows 10 Version 1607 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-135353</link>
-<guid isPermaLink="false">CVE-2026-135353#cvss</guid>
-<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-135353">https://www.cve.org/CVERecord?id=CVE-2026-135353</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-135353">https://nvd.nist.gov/vuln/detail/CVE-2026-135353</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-135352 - Microsoft .NET 10.0 installed on Windows [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-135352</link>
-<guid isPermaLink="false">CVE-2026-135352#cvss+poc</guid>
-<pubDate>Mon, 28 Dec 2026 17:41:09 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C</code></p><p>Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Fland0ru/CVE-2026-135352-Exploit">https://github.com/Fland0ru/CVE-2026-135352-Exploit</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-135352">https://www.cve.org/CVERecord?id=CVE-2026-135352</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-135352">https://nvd.nist.gov/vuln/detail/CVE-2026-135352</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-135352.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-135352.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
