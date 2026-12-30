@@ -1,12 +1,52 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-30T05:47:10Z",
+ "generato": "2026-12-30T06:55:38Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-160458",
+   "primo_inserimento": "2026-12-30T06:55:38Z",
+   "storico": [
+    {
+     "data": "2026-12-30T06:55:38Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T06:55:38Z",
+   "pubblicata": "2026-12-30T06:18:09.347Z",
+   "descrizione": "oc-id, the account-management web service in Cinc Server 14.14.1 through 15.x before 15.10.136, signs the password-reset links it emails with a fixed default key that ships in its public source code, instead of the secret generated for each server. The public server installer code does not override that default. A remote, unauthenticated attacker who knows a user's username and email address and can reach the server's /id/ pages can produce a valid reset link without access to the user's mailbox, and use it to set that user's password. The built-in superuser account appears to be exposed in the same way, which would give the attacker control of the whole server; this was found by reading the source and has not been tested. The email-change links added in 12.9.0 are also signed with the default key that leads to this vulnerability. NOTE: products announced elsewhere as EOL are reportedly also affected.",
+   "cwe": [
+    "CWE-1394"
+   ],
+   "assigner": "mitre",
+   "vendor": "Cinc",
+   "prodotto": "Cinc Server",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160458",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160458"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160458#cvss",
+   "titolo": "CVE-2026-160458 - Cinc Cinc Server [CVSS 9.8]"
+  },
   {
    "cve": "CVE-2026-80325",
    "primo_inserimento": "2026-12-30T02:45:30Z",
