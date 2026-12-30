@@ -6,8 +6,79 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 30 Dec 2026 21:12:26 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 22:10:33 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-94182 - PaperCut PaperCut NG/MF [CVSS 9.3 | KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-94182</link>
+<guid isPermaLink="false">CVE-2026-94182#cvss+kev+poc</guid>
+<pubDate>Wed, 30 Dec 2026 22:10:33 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-30; PoC pubblica su GitHub (2 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:L/SI:N/SA:N</code></p><p>A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/hashgraph-online/cve-2026-94182-papercut-release-station-token">https://github.com/hashgraph-online/cve-2026-94182-papercut-release-station-token</a><br/><a href="https://github.com/safebyte-sbc/papercut-cve-2026-94182">https://github.com/safebyte-sbc/papercut-cve-2026-94182</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-94182">https://www.cve.org/CVERecord?id=CVE-2026-94182</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-94182">https://nvd.nist.gov/vuln/detail/CVE-2026-94182</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-94182.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-94182.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-160619 - PaperCut NG, MF [CVSS 9.2 | KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160619</link>
+<guid isPermaLink="false">CVE-2026-160619#cvss+kev+poc</guid>
+<pubDate>Wed, 30 Dec 2026 22:10:33 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-30; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/foxcornlab/papercut-scanner">https://github.com/foxcornlab/papercut-scanner</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160619">https://www.cve.org/CVERecord?id=CVE-2026-160619</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160619">https://nvd.nist.gov/vuln/detail/CVE-2026-160619</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160619.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160619.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160618 - PaperCut NG, MF [CVSS 5.9 | KEV]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160618</link>
+<guid isPermaLink="false">CVE-2026-160618#kev</guid>
+<pubDate>Wed, 30 Dec 2026 22:10:33 +0000</pubDate>
+<category>KEV</category>
+<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-30</p><p><b>CVSS 4.0:</b> 5.9 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API. On servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content to any folder writable by the Application Server account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160618">https://www.cve.org/CVERecord?id=CVE-2026-160618</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160618">https://nvd.nist.gov/vuln/detail/CVE-2026-160618</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160616 - PaperCut NG, MF [CVSS 7.1 | KEV]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160616</link>
+<guid isPermaLink="false">CVE-2026-160616#kev</guid>
+<pubDate>Wed, 30 Dec 2026 22:10:33 +0000</pubDate>
+<category>KEV</category>
+<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-30</p><p><b>CVSS 4.0:</b> 7.1 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>An external API in PaperCut MF/NG doesn’t enforce all permission checks. This can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160616">https://www.cve.org/CVERecord?id=CVE-2026-160616</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160616">https://nvd.nist.gov/vuln/detail/CVE-2026-160616</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-149566 - VMware VMware vCenter [CVSS 7.2 | KEV]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-149566</link>
+<guid isPermaLink="false">CVE-2026-149566#kev</guid>
+<pubDate>Wed, 30 Dec 2026 22:10:33 +0000</pubDate>
+<category>KEV</category>
+<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-30</p><p><b>CVSS 3.1:</b> 7.2 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H</code></p><p>VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter. VMware vCenter 9.1.x.x: fixed in 9.1.2.0100 VMware vCenter 9.0.x.x: affected (see advisory for remediation) VMware vCenter 8.0: fixed in 8.0 U3n VMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 4.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 5.0.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 5.1.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 5.2: affected (see advisory for remediation) VMware Telco Cloud Infrastructure (vCenter) 3.0: affected (see advisory for remediation)</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149566">https://www.cve.org/CVERecord?id=CVE-2026-149566</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149566">https://nvd.nist.gov/vuln/detail/CVE-2026-149566</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-13403 - Trellix Trellix HX Console [CVSS 10.0 | KEV]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-13403</link>
+<guid isPermaLink="false">CVE-2026-13403#cvss+kev</guid>
+<pubDate>Wed, 30 Dec 2026 22:10:33 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-30</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-13403">https://www.cve.org/CVERecord?id=CVE-2026-13403</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-13403">https://nvd.nist.gov/vuln/detail/CVE-2026-13403</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-107105 - Trellix Trellix HX Console [CVSS 9.2 | KEV]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-107105</link>
+<guid isPermaLink="false">CVE-2026-107105#cvss+kev</guid>
+<pubDate>Wed, 30 Dec 2026 22:10:33 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-30</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N</code></p><p>An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-107105">https://www.cve.org/CVERecord?id=CVE-2026-107105</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107105">https://nvd.nist.gov/vuln/detail/CVE-2026-107105</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-107101 - Trellix Trellix HX Console [CVSS 9.2 | KEV]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-107101</link>
+<guid isPermaLink="false">CVE-2026-107101#cvss+kev</guid>
+<pubDate>Wed, 30 Dec 2026 22:10:33 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-30</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N</code></p><p>An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-107101">https://www.cve.org/CVERecord?id=CVE-2026-107101</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107101">https://nvd.nist.gov/vuln/detail/CVE-2026-107101</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-68774 - Siemens RUGGEDCOM RMC8388 V5.X [CVSS 9.1]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-68774</link>
@@ -284,15 +355,6 @@
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Mojo::Message::Request versions from 9.51 before 9.56 for Perl remove the SCRIPT_NAME prefix twice from some request paths under CGI and PSGI. Mojo::Message::Request represents an HTTP request. The prefix is removed from PATH_INFO unless REQUEST_URI starts with SCRIPT_NAME followed by PATH_INFO. A path with additional slashes or dot segments does not pass this comparison. With an application mounted at /app, a request for /app//app/admin is dispatched to the route for /admin. A remote client can bypass a path rule for /app/admin in the web server or a reverse proxy.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160433">https://www.cve.org/CVERecord?id=CVE-2026-160433</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160433">https://nvd.nist.gov/vuln/detail/CVE-2026-160433</a></p>]]></description>
 </item>
 <item>
-<title>CVE-2026-94182 - PaperCut PaperCut NG/MF [CVSS 9.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-94182</link>
-<guid isPermaLink="false">CVE-2026-94182#cvss+poc</guid>
-<pubDate>Wed, 30 Dec 2026 17:14:39 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (2 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:L/SI:N/SA:N</code></p><p>A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/hashgraph-online/cve-2026-94182-papercut-release-station-token">https://github.com/hashgraph-online/cve-2026-94182-papercut-release-station-token</a><br/><a href="https://github.com/safebyte-sbc/papercut-cve-2026-94182">https://github.com/safebyte-sbc/papercut-cve-2026-94182</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-94182">https://www.cve.org/CVERecord?id=CVE-2026-94182</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-94182">https://nvd.nist.gov/vuln/detail/CVE-2026-94182</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-94182.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-94182.json</a></p>]]></description>
-</item>
-<item>
 <title>CVE-2026-71999 - Robustel M1200 [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-71999</link>
 <guid isPermaLink="false">CVE-2026-71999#cvss</guid>
@@ -307,30 +369,6 @@
 <pubDate>Wed, 30 Dec 2026 17:14:39 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>An issue has been discovered in Langfuse that, under certain conditions, could allow an authenticated user with dataset-editing permissions to execute arbitrary code on the Langfuse worker. A user can provide a specially crafted field mapping and dataset schema that lead to arbitrary code execution within the shared worker process, exposing data belonging to other projects and organizations in the same deployment.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160460">https://www.cve.org/CVERecord?id=CVE-2026-160460</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160460">https://nvd.nist.gov/vuln/detail/CVE-2026-160460</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-13403 - Trellix Trellix HX Console [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-13403</link>
-<guid isPermaLink="false">CVE-2026-13403#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 17:14:39 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-13403">https://www.cve.org/CVERecord?id=CVE-2026-13403</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-13403">https://nvd.nist.gov/vuln/detail/CVE-2026-13403</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-107105 - Trellix Trellix HX Console [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-107105</link>
-<guid isPermaLink="false">CVE-2026-107105#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 17:14:39 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N</code></p><p>An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-107105">https://www.cve.org/CVERecord?id=CVE-2026-107105</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107105">https://nvd.nist.gov/vuln/detail/CVE-2026-107105</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-107101 - Trellix Trellix HX Console [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-107101</link>
-<guid isPermaLink="false">CVE-2026-107101#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 17:14:39 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N</code></p><p>An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-107101">https://www.cve.org/CVERecord?id=CVE-2026-107101</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107101">https://nvd.nist.gov/vuln/detail/CVE-2026-107101</a></p>]]></description>
 </item>
 <item>
 <title>CVE-2026-103161 - HCL Software BigFix Server Automation [CVSS 9.1]</title>
@@ -787,41 +825,6 @@
 <pubDate>Wed, 30 Dec 2026 06:55:38 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>oc-id, the account-management web service in Cinc Server 14.14.1 through 15.x before 15.10.136, signs the password-reset links it emails with a fixed default key that ships in its public source code, instead of the secret generated for each server. The public server installer code does not override that default. A remote, unauthenticated attacker who knows a user's username and email address and can reach the server's /id/ pages can produce a valid reset link without access to the user's mailbox, and use it to set that user's password. The built-in superuser account appears to be exposed in the same way, which would give the attacker control of the whole server; this was found by reading the source and has not been tested. The email-change links added in 12.9.0 are also signed with the default key that leads to this vulnerability. NOTE: products announced elsewhere as EOL are reportedly also affected.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160458">https://www.cve.org/CVERecord?id=CVE-2026-160458</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160458">https://nvd.nist.gov/vuln/detail/CVE-2026-160458</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-80325 - Ping Identity PingIDM [CVSS 9.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-80325</link>
-<guid isPermaLink="false">CVE-2026-80325#cvss+poc</guid>
-<pubDate>Wed, 30 Dec 2026 02:45:30 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N</code></p><p>Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/mayur-esh/PingIDM">https://github.com/mayur-esh/PingIDM</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-80325">https://www.cve.org/CVERecord?id=CVE-2026-80325</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-80325">https://nvd.nist.gov/vuln/detail/CVE-2026-80325</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-80325.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-80325.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-161950 - twentyhq twenty [CVSS 9.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-161950</link>
-<guid isPermaLink="false">CVE-2026-161950#cvss+poc</guid>
-<pubDate>Wed, 30 Dec 2026 02:45:30 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Twenty before 2.36.0 contains an improper authentication vulnerability in AuthService.checkAccessForSignIn() that grants workspace access to unverified emails matching approved access domains. Unauthenticated attackers knowing a workspace ID can call signUpInWorkspace with an unowned address at the approved domain to join and modify CRM data.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-161950">https://github.com/googlesky/CVE-2026-161950</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161950">https://www.cve.org/CVERecord?id=CVE-2026-161950</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161950">https://nvd.nist.gov/vuln/detail/CVE-2026-161950</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161950.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161950.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-158040 - Amazon djl [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158040</link>
-<guid isPermaLink="false">CVE-2026-158040#cvss+poc</guid>
-<pubDate>Wed, 30 Dec 2026 02:45:30 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Inclusion of functionality from an untrusted control sphere in the model loading component in Amazon Deep Java Library before 0.39.0 might allow a context-dependent actor to execute arbitrary code in the process that loads the model via a model package that bundles precompiled Java classes or JAR files. To remediate this issue, users should upgrade to version 0.39.0 or later. In 0.39.0 and later, classes bundled in a model package are loaded only when DJL_LOAD_BUNDLED_CLASSES or -Dai.djl.load_bundled_classes is set, which should be enabled only for models from trusted sources.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/xnamishx/djl-serving-customoplibrary-rce">https://github.com/xnamishx/djl-serving-customoplibrary-rce</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158040">https://www.cve.org/CVERecord?id=CVE-2026-158040</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158040">https://nvd.nist.gov/vuln/detail/CVE-2026-158040</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158040.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158040.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154017 [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154017</link>
-<guid isPermaLink="false">CVE-2026-154017#poc</guid>
-<pubDate>Wed, 30 Dec 2026 02:45:30 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/roman-sv-sec/CVE-2026-154017">https://github.com/roman-sv-sec/CVE-2026-154017</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154017">https://www.cve.org/CVERecord?id=CVE-2026-154017</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154017">https://nvd.nist.gov/vuln/detail/CVE-2026-154017</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154017.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154017.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
