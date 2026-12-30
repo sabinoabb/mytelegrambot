@@ -6,8 +6,72 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 30 Dec 2026 15:18:13 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 16:18:10 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-162585 - ycode ycode [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162585</link>
+<guid isPermaLink="false">CVE-2026-162585#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 16:18:10 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Ycode before 1.45.11 contains a missing authorization vulnerability that allows unauthenticated attackers to gain designer access because resolveRole() in lib/roles.ts assigns roleless Supabase accounts a default role. Attackers can self-register using the public Supabase anon key to read form submissions, modify and publish site custom code, and create API keys and MCP tokens.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162585">https://www.cve.org/CVERecord?id=CVE-2026-162585</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162585">https://nvd.nist.gov/vuln/detail/CVE-2026-162585</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162579 - dograh-hq dograh [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162579</link>
+<guid isPermaLink="false">CVE-2026-162579#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 16:18:10 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.4 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:H</code></p><p>Dograh before 1.56.0 contains an incorrect permission assignment vulnerability in its MinIO storage backend that grants anonymous users write, delete and list access on the voice-audio bucket. Unauthenticated attackers can send requests to the proxied /voice-audio/ path to list, upload, overwrite and delete call recordings, transcripts and knowledge base files.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162579">https://www.cve.org/CVERecord?id=CVE-2026-162579</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162579">https://nvd.nist.gov/vuln/detail/CVE-2026-162579</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162577 - develon2015 Youtube-dl-REST [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162577</link>
+<guid isPermaLink="false">CVE-2026-162577#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 16:18:10 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Youtube-dl-REST through commit 77078080f2f8cfdcc046f172b6c5e40329b6d773 contains an OS command injection vulnerability in the POST /y2b/subtitle handler because locale validation is commented out. Unauthenticated remote attackers can submit a locale value with a single quote and shell metacharacters, interpolated into a yt-dlp command run via execSync, to execute commands as the service user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162577">https://www.cve.org/CVERecord?id=CVE-2026-162577</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162577">https://nvd.nist.gov/vuln/detail/CVE-2026-162577</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162574 - puemos Craftplan [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162574</link>
+<guid isPermaLink="false">CVE-2026-162574#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 16:18:10 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Craftplan before 0.6.2 contains an incorrect privilege assignment vulnerability that allows unauthenticated attackers to create administrator accounts by supplying an unconstrained role argument during registration. Attackers can submit user[role]=admin in a POST to /auth/user/password/register, sign in without email confirmation, and read or modify users, settings and business records.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162574">https://www.cve.org/CVERecord?id=CVE-2026-162574</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162574">https://nvd.nist.gov/vuln/detail/CVE-2026-162574</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162566 - openDCIM openDCIM [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162566</link>
+<guid isPermaLink="false">CVE-2026-162566#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 16:18:10 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>openDCIM 20.01 before 26.02 contains an authentication bypass vulnerability in login_ldap.php that accepts the default LDAP_Debug_Password emergency credential regardless of configured authentication mode. Unauthenticated attackers can POST username dcim and password dcimadmin on SAML or OIDC installations to obtain site administrator sessions without the identity provider.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162566">https://www.cve.org/CVERecord?id=CVE-2026-162566</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162566">https://nvd.nist.gov/vuln/detail/CVE-2026-162566</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162564 - UPC Ravada [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162564</link>
+<guid isPermaLink="false">CVE-2026-162564#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 16:18:10 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>UPC Ravada contains an unauthenticated remote code execution vulnerability in the rvd_front web frontend. The /login_openid endpoint trusts client-supplied OIDC_CLAIM_preferred_username and OIDC_CLAIM_at_hash HTTP request headers without validating an OpenID Connect token, allowing a remote attacker to obtain a session as an arbitrary existing user or, when automatic user creation is enabled (the default), as a newly created user. The /user_settings endpoint then stores the language parameter without validation and passes it to the languages() helper of Mojolicious::Plugin::I18N, which interpolates the value into a Perl string eval. By supplying a crafted language value containing a double quote, an attacker can execute arbitrary Perl code and operating system commands with the privileges of the rvd_front process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162564">https://www.cve.org/CVERecord?id=CVE-2026-162564</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162564">https://nvd.nist.gov/vuln/detail/CVE-2026-162564</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162178 - TOTOLINK A3700R [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162178</link>
+<guid isPermaLink="false">CVE-2026-162178#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 16:18:10 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function getVpnAccountCfg of the file /www/cgi-bin/cstecgi.cgi of the component VPN Lease Parser. This manipulation causes stack-based buffer overflow. The attack can be initiated remotely. The exploit has been published and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162178">https://www.cve.org/CVERecord?id=CVE-2026-162178</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162178">https://nvd.nist.gov/vuln/detail/CVE-2026-162178</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160789 - dibi dibi [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160789</link>
+<guid isPermaLink="false">CVE-2026-160789#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 16:18:10 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>dibi from 2.3.0 before 4.2.9 and 5.x before 5.1.3 contains an SQL injection vulnerability in Translator::cb() that allows attackers to execute arbitrary SQL by supplying crafted values for the %lmt or %ofs modifiers inside a disabled %if block. When a conditional block is disabled, the translator writes the raw limit or offset argument into the SQL comment it emits for that block, so a value containing */ closes the comment and the remaining text is executed as part of the query. Applications are affected when they pass untrusted input to %lmt or %ofs and the surrounding %if block is disabled for a reason other than that value.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160789">https://www.cve.org/CVERecord?id=CVE-2026-160789</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160789">https://nvd.nist.gov/vuln/detail/CVE-2026-160789</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-162177 - Mercury MNVR816 [CVSS 9.9]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-162177</link>
@@ -757,74 +821,6 @@
 <pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
 <category>KEV</category>
 <description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-18</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155117">https://www.cve.org/CVERecord?id=CVE-2026-155117</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155117">https://nvd.nist.gov/vuln/detail/CVE-2026-155117</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155112 - Mitel MiCollab [CVSS 8.8 | KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155112</link>
-<guid isPermaLink="false">CVE-2026-155112#kev</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-18</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155112">https://www.cve.org/CVERecord?id=CVE-2026-155112</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155112">https://nvd.nist.gov/vuln/detail/CVE-2026-155112</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155111 - Mitel MiCollab [CVSS 8.1 | KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155111</link>
-<guid isPermaLink="false">CVE-2026-155111#kev</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-18</p><p><b>CVSS 3.1:</b> 8.1 HIGH<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155111">https://www.cve.org/CVERecord?id=CVE-2026-155111</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155111">https://nvd.nist.gov/vuln/detail/CVE-2026-155111</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-154397 - Apache Software Foundation Apache Perl [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154397</link>
-<guid isPermaLink="false">CVE-2026-154397#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Arbitrary shell command execution vulnerability in Apache Perl. This issue affects Apache Perl: from 1.99_09 through 2.0.14. Users are recommended to upgrade to version 2.0.15, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154397">https://www.cve.org/CVERecord?id=CVE-2026-154397</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154397">https://nvd.nist.gov/vuln/detail/CVE-2026-154397</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-146888 - Mitel MiCollab [CVSS 9.0 | KEV | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-146888</link>
-<guid isPermaLink="false">CVE-2026-146888#cvss+kev+poc</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>CVSS</category>
-<category>KEV</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.0 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-18; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/dinosn/CVE-2026-146888">https://github.com/dinosn/CVE-2026-146888</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146888">https://www.cve.org/CVERecord?id=CVE-2026-146888</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146888">https://nvd.nist.gov/vuln/detail/CVE-2026-146888</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146888.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146888.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-146879 - Mitel MiCollab [CVSS 6.5 | KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-146879</link>
-<guid isPermaLink="false">CVE-2026-146879#kev</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-18</p><p><b>CVSS 3.1:</b> 6.5 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N</code></p><p>A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials. A successful exploit could allow an attacker to create and schedule conferences, which may result in unauthorized use of conferencing resources and access to conference metadata. It was exploited in the wild in December 2026.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146879">https://www.cve.org/CVERecord?id=CVE-2026-146879</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146879">https://nvd.nist.gov/vuln/detail/CVE-2026-146879</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-146868 - Mitel MiCollab [CVSS 9.9 | KEV | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-146868</link>
-<guid isPermaLink="false">CVE-2026-146868#cvss+kev+poc</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>CVSS</category>
-<category>KEV</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-18; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. This vulnerability affects MiCollab through 10.3 (10.3.0.18) and MiVoice Business Solution Virtual Instance (MiVB SVI) through 2.1 (2.1.0.9). It was exploited in the wild in December 2026.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/foxcornlab/mitel-micollab-scanner">https://github.com/foxcornlab/mitel-micollab-scanner</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146868">https://www.cve.org/CVERecord?id=CVE-2026-146868</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146868">https://nvd.nist.gov/vuln/detail/CVE-2026-146868</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146868.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146868.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-146859 - Mitel MiCollab [CVSS 7.2 | KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-146859</link>
-<guid isPermaLink="false">CVE-2026-146859#kev</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-18</p><p><b>CVSS 3.1:</b> 7.2 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H</code></p><p>A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146859">https://www.cve.org/CVERecord?id=CVE-2026-146859</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146859">https://nvd.nist.gov/vuln/detail/CVE-2026-146859</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-146857 - Mitel MiCollab [CVSS 7.2 | KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-146857</link>
-<guid isPermaLink="false">CVE-2026-146857#kev</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-18</p><p><b>CVSS 3.1:</b> 7.2 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H</code></p><p>A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could let the attacker run arbitrary operating system commands with potential impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146857">https://www.cve.org/CVERecord?id=CVE-2026-146857</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146857">https://nvd.nist.gov/vuln/detail/CVE-2026-146857</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
 </item>
 </channel>
 </rss>
