@@ -1,12 +1,702 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-30T13:29:54Z",
+ "generato": "2026-12-30T14:26:24Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-20305",
+   "primo_inserimento": "2026-12-30T14:26:24Z",
+   "storico": [
+    {
+     "data": "2026-12-30T14:26:24Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T14:26:24Z",
+   "pubblicata": "2026-09-16T16:55:18.172Z",
+   "descrizione": "A vulnerability in the diagnostic tools of Cisco ISE and ISE-PIC could allow an authenticated, remote attacker to perform command injection attacks on the underlying operating system and elevate privileges to&nbsp;root. To exploit this vulnerability, the attacker must have valid administrative credentials. This vulnerability is due to improper validation of user-supplied input. An attacker could exploit this vulnerability by sending crafted commands to the web-based management interface of an affected device. A successful exploit could allow the attacker to execute arbitrary code on the device and elevate privileges to root. In single-node deployments, successful exploitation of this vulnerability could cause the affected ISE node to become unavailable, resulting in a denial of service (DoS) condition. In that condition, endpoints that have not already authenticated would be unable to access the network until the node is restored.",
+   "titolo_cna": "Cisco Identity Services Engine Command Injection Vulnerability",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "cisco",
+   "vendor": "Cisco",
+   "prodotto": "Cisco Identity Services Engine Software",
+   "cvss": {
+    "punteggio": 9.1,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/mister-utka/CVE-2026-20305-PoC-Reverse-Shell",
+     "descrizione": "",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-20305",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-20305",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-20305.json"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.1 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-20305#cvss+poc",
+   "titolo": "CVE-2026-20305 - Cisco Cisco Identity Services Engine Software [CVSS 9.1 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-162442",
+   "primo_inserimento": "2026-12-30T14:26:24Z",
+   "storico": [
+    {
+     "data": "2026-12-30T14:26:24Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T14:26:24Z",
+   "pubblicata": "2026-12-30T11:38:11.645Z",
+   "descrizione": "SQLite 3.55.0 contains an uncontrolled recursion vulnerability in sqlite3ExprCodeGeneratedColumn() in src/expr.c that allows attackers to exhaust the stack by bypassing expression depth limits. Attackers can supply a database file or SQL defining chained VIRTUAL generated columns wrapping deeply nested function calls to crash the host process.",
+   "titolo_cna": "SQLite 3.55.0 Stack Exhaustion via Nested Generated Column Expressions",
+   "cwe": [
+    "CWE-674"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "SQLite",
+   "prodotto": "SQLite",
+   "cvss": {
+    "punteggio": 6.8,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+    "severity": "MEDIUM",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/MohamedXploit/CVE-2026-162442",
+     "descrizione": "PoC for CVE-2026-162442 — stack exhaustion in SQLite 3.55.0 via nested generated column expressions",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-162442",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-162442",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162442.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-162442#poc",
+   "titolo": "CVE-2026-162442 - SQLite SQLite [CVSS 6.8 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-162357",
+   "primo_inserimento": "2026-12-30T09:16:33Z",
+   "storico": [
+    {
+     "data": "2026-12-30T09:16:33Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    },
+    {
+     "data": "2026-12-30T14:26:24Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "aggiornamento",
+   "aggiornato": "2026-12-30T14:26:24Z",
+   "pubblicata": "2026-12-30T08:18:30.247Z",
+   "descrizione": "A malicious actor with access to the network could, under certain conditions, exploit a Session Isolation vulnerability found in UniFi OS to bypass authentication and gain unauthorized access to the host device.",
+   "cwe": [
+    "CWE-488"
+   ],
+   "assigner": "Ubiquiti",
+   "vendor": "Ubiquiti Inc",
+   "prodotto": "Cloud Keys",
+   "cvss": {
+    "punteggio": 9.0,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-162357",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-162357",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162357.json"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.0 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-162357#cvss+poc",
+   "titolo": "AGGIORNAMENTO: CVE-2026-162357 - Ubiquiti Inc Cloud Keys [CVSS 9.0 | PoC]",
+   "poc": [
+    {
+     "url": "https://github.com/ashrafzaryouh/CVE-2026-162357",
+     "descrizione": "CVE-2026-162357",
+     "stelle": 0
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-162164",
+   "primo_inserimento": "2026-12-29T22:29:32Z",
+   "storico": [
+    {
+     "data": "2026-12-29T22:29:32Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    },
+    {
+     "data": "2026-12-30T14:26:24Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "aggiornamento",
+   "aggiornato": "2026-12-30T14:26:24Z",
+   "pubblicata": "2026-12-29T21:41:07.652Z",
+   "descrizione": "Meteor before 3.4.4 and 3.5 before 3.5.5 contains a NoSQL injection vulnerability in the accounts-passwordless requestLoginTokenForUser DDP method that allows unauthenticated attackers to inject MongoDB queries via an object-valued selector.id. Attackers can submit $expr predicates over private account fields and use differing 500 and 403 error responses as a Boolean oracle to recover password-reset tokens and TOTP secrets for account takeover.",
+   "titolo_cna": "Meteor before 3.4.4 and 3.5.5 NoSQL Injection via requestLoginTokenForUser selector.id",
+   "cwe": [
+    "CWE-943"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "meteor",
+   "prodotto": "meteor",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-162164",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-162164",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162164.json"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.3 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-162164#cvss+poc",
+   "titolo": "AGGIORNAMENTO: CVE-2026-162164 - meteor meteor [CVSS 9.3 | PoC]",
+   "poc": [
+    {
+     "url": "https://github.com/googlesky/CVE-2026-162164",
+     "descrizione": "Meteor before 3.4.4/3.5.5: NoSQL injection in requestLoginTokenForUser enables unauthenticated account takeover (CWE-943); differential lab proves injection on vulnerable build and block on fixed build.",
+     "stelle": 0
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-160199",
+   "primo_inserimento": "2026-12-30T14:26:24Z",
+   "storico": [
+    {
+     "data": "2026-12-30T14:26:24Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T14:26:24Z",
+   "pubblicata": "2026-12-30T05:02:50.463Z",
+   "descrizione": "iTerm2 from 3.5.0beta6 before 3.7.11 accepts SSH Integration connection arguments from terminal output without verifying their origin, and reuses them in a local command without proper quoting. An attacker who can get text printed in the terminal, or who controls an SSH server, can run a command on the user's Mac when the user then chooses Split Pane, Duplicate Session, or Clone Session. The issue is fixed in 3.7.11 and 3.7.11beta2.",
+   "titolo_cna": "iTerm2 command injection via forged SSH Integration arguments on Split Pane or Duplicate Session",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "Anthropic",
+   "vendor": "iTerm2",
+   "prodotto": "iTerm2",
+   "cvss": {
+    "punteggio": 8.6,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/superslop/CVE-2026-160199",
+     "descrizione": "CVE-2026-160199 (CVSS 8.6, CWE-78) — iTerm2 command injection via forged SSH Integration arguments on Split Pane or Duplicate Session",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160199",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160199",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160199.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-160199#poc",
+   "titolo": "CVE-2026-160199 - iTerm2 iTerm2 [CVSS 8.6 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-159389",
+   "primo_inserimento": "2026-12-30T10:15:13Z",
+   "storico": [
+    {
+     "data": "2026-12-30T10:15:13Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    },
+    {
+     "data": "2026-12-30T14:26:24Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "aggiornamento",
+   "aggiornato": "2026-12-30T14:26:24Z",
+   "pubblicata": "2026-12-30T09:09:57.533Z",
+   "descrizione": "Improper Control of Generation of Code ('Code Injection') vulnerability in ShortPixel ShortPixel Image Optimizer shortpixel-image-optimiser allows Remote Code Inclusion.This issue affects ShortPixel Image Optimizer: from n/a through 6.6.3.",
+   "titolo_cna": "WordPress ShortPixel Image Optimizer plugin <= 6.6.3 - Remote Code Execution (RCE) vulnerability",
+   "cwe": [
+    "CWE-94"
+   ],
+   "assigner": "Patchstack",
+   "vendor": "ShortPixel",
+   "prodotto": "ShortPixel Image Optimizer",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-159389",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-159389",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159389.json"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-159389#cvss+poc",
+   "titolo": "AGGIORNAMENTO: CVE-2026-159389 - ShortPixel ShortPixel Image Optimizer [CVSS 9.9 | PoC]",
+   "poc": [
+    {
+     "url": "https://github.com/im0xfay/CVE-2026-159389",
+     "descrizione": "CVE-2026-159389 — ShortPixel Image Optimizer <= 6.6.3 Author+ rename -> .php -> RCE (CVSS 9.9): lab-verified PoC + docker lab + analysis",
+     "stelle": 0
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-157840",
+   "primo_inserimento": "2026-12-30T02:45:30Z",
+   "storico": [
+    {
+     "data": "2026-12-30T02:45:30Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    },
+    {
+     "data": "2026-12-30T14:26:24Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio CVSS"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "aggiornamento",
+   "aggiornato": "2026-12-30T14:26:24Z",
+   "pubblicata": "2026-12-29T11:53:21.738Z",
+   "descrizione": "In the Linux kernel, the following vulnerability has been resolved: ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4 tcp_v4_err() and udp_err() look up the socket that sent the quoted packet by its IPv4 address fields, and can find an IPv6 socket that never sends IPv4. Such a socket holds the LOOPBACK4_IPV6 placeholder (127.0.0.6) in those fields, which a remote sender can write in the quoted header, and a UDP socket bound to :: is found by port alone. The IPv4 handler then acts on the IPv6 socket. A Fragmentation Needed caches an IPv4 route in it, which the next IPv6 transmit reads as an rt6_info, 32 bytes past the end of the rtable: BUG: KASAN: slab-out-of-bounds in ip6_xmit+0x141/0x1020 Read of size 8 at addr ff110000110c19d0 by task v4mapped_rtable/239 A destination unreachable aborts a pending IPv6 handshake, and ipv4_sk_update_pmtu() reads a cached rt6_info as an rtable. This is remotely reachable in at least three ways. A TCP child that cookie_v6_check() creates from an ACK with a v4-mapped source address is hashed by the placeholder (2^29 guesses for the cookie). An ordinary IPv6 connection is found the same way if its hash equals the hash of the placeholder tuple (2^32 attempts, as long as nothing leaks the keys). The third way is an L2TP tunnel socket over UDP/IPv6 bound to ::, which is found by port alone. Fix this where the handlers act on the socket: - tcp_v4_err() ignores the error if the socket sends IPv6: its icsk_af_ops build an IPv6 header, or it is a request made from an IPv6 SYN. The address alone is not enough, as an IPv6 connection can have a v4-mapped local address. - udp_err() and __udp4_lib_err_encap() ignore an IPv6 socket whose local address is neither :: nor v4-mapped, and ipv4_sk_update_pmtu() leaves a cached route of another family alone. The latter covers an unconnected kernel L2TP socket bound to ::, which sends IPv6. Also, make mptcpv6_handle_mapped() and mptcp_subflow_tcp_fallback() use WRITE_ONCE() so this can't introduce a data race with tcp_v4_err(), which now reads icsk_af_ops even while the user owns the socket. Tested on v7.4-rc7 and on stable 7.3, 6.18, 6.12, 6.6 and 6.1 with KASAN. Without the patch, a forged ICMPv4 error triggers the report above through each of the three routes; with it, none do. v4-mapped sockets and dual-stack sockets that send IPv4 still get their ICMP errors. I found the second and third remote routes during an LLM-based variant analysis of netdev patches that had KASAN reports. Hyunwoo Kim found the first route.",
+   "titolo_cna": "ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4",
+   "assigner": "Linux",
+   "vendor": "Linux",
+   "prodotto": "Linux",
+   "poc": [
+    {
+     "url": "https://github.com/re4/ConfusedTCP-CVE-2026-157840-POC",
+     "descrizione": "CVE-2026-157840 ConfusedTCP POC",
+     "stelle": 1
+    },
+    {
+     "url": "https://github.com/topway-ai/confusedtcp-guard",
+     "descrizione": "One-command stopgap for the Linux kernel bug ConfusedTCP (CVE-2026-157840) 一键临时防护",
+     "stelle": 1
+    },
+    {
+     "url": "https://github.com/mahdi-salmanzade/CVE-2026-157840",
+     "descrizione": "CVE-2026-157840 (ConfusedTCP): what it is and how to protect your Linux server, short and easy",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-157840",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-157840",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157840.json"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (3 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-157840#cvss+poc",
+   "titolo": "AGGIORNAMENTO: CVE-2026-157840 - Linux Linux [CVSS 9.8 | PoC]",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   }
+  },
+  {
+   "cve": "CVE-2026-157741",
+   "primo_inserimento": "2026-12-30T14:26:24Z",
+   "storico": [
+    {
+     "data": "2026-12-30T14:26:24Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T14:26:24Z",
+   "pubblicata": "2026-12-29T11:52:27.324Z",
+   "descrizione": "In the Linux kernel, the following vulnerability has been resolved: xdp: Size zero-copy skbs from the data, not the frame size xdp_build_skb_from_zc() gives the skb head the frame size of the XSk buffer, with the skb shared info at its end. Only multi-buffer pools reserve tailroom, so a device may fill a single-buffer XSk frame to its end. Packet data then overwrites the whole shared info of the new skb, 320 bytes on x86_64, its flags, frag list and destructor_arg included. With 2K chunks, no UMEM headroom and the default MTU, a 1514 byte frame that XDP passes on ice, idpf or gve needs 256 + 1514 + 320 = 2090 bytes and gets 2048, and the sender controls the first 48 bytes. The copies of the head and the fragments also round the length up to 16 bytes, and read and write past the data, with 4K chunks past the end of the page. Size the head from the data, and copy the exact length. Heads larger than a page come from kmalloc, not the page pool. Found again by an AI code review agent, and the 2K case by reading the code. Reproduced out of tree, with a test module and the AF_XDP page-pool RFC on fbnic in QEMU.",
+   "titolo_cna": "xdp: Size zero-copy skbs from the data, not the frame size",
+   "assigner": "Linux",
+   "vendor": "Linux",
+   "prodotto": "Linux",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-157741",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-157741"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-157741#cvss",
+   "titolo": "CVE-2026-157741 - Linux Linux [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-147502",
+   "primo_inserimento": "2026-12-30T14:26:24Z",
+   "storico": [
+    {
+     "data": "2026-12-30T14:26:24Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T14:26:24Z",
+   "pubblicata": "2026-12-08T16:50:54.812Z",
+   "descrizione": "NFS-Ganesha V4.0 through V15.14 contains a heap buffer overflow vulnerability in xdr_setaclargs that allows unauthenticated remote clients to corrupt heap memory via mismatched ACL entry counts. Attackers can send a single AUTH_NONE NFSACL v3 SETACL request with acl_access_count zero and 4096 entries to crash ganesha.nfsd or potentially execute code.",
+   "titolo_cna": "NFS-Ganesha V4.0 through V15.14 Heap Buffer Overflow via NFSACL SETACL xdr_setaclargs",
+   "cwe": [
+    "CWE-1284"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "nfs-ganesha",
+   "prodotto": "NFS-Ganesha",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-147502",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-147502"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-147502#cvss",
+   "titolo": "CVE-2026-147502 - nfs-ganesha NFS-Ganesha [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-144337",
+   "primo_inserimento": "2026-12-30T14:26:24Z",
+   "storico": [
+    {
+     "data": "2026-12-30T14:26:24Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T14:26:24Z",
+   "pubblicata": "2026-12-04T17:27:29.167Z",
+   "descrizione": "osTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated stored cross-site scripting vulnerability in email-derived collaborator display names. User::fromVars() applies Format::htmldecode() after Format::sanitize(), so a double-encoded HTML payload in a To or Cc display name survives sanitization and is stored as active markup. The staff ticket preview (ticket-preview.tmpl.php) then renders the name via getName() without escaping. Attackers can send a crafted inbound email to execute arbitrary JavaScript in an administrator's session when the administrator previews the ticket, allowing them to read the CSRF token and create a persistent, attacker-controlled administrator account.",
+   "titolo_cna": "osTicket before 1.17.9 and 1.18.0 before 1.18.5 Unauthenticated Stored XSS via Email Collaborator Names",
+   "cwe": [
+    "CWE-79"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "osTicket",
+   "prodotto": "osTicket",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/rahulreddykarne/CVE-2026-144337-osticket",
+     "descrizione": "Unauthenticated stored XSS in osTicket via email collaborator names, leading to admin account takeover (CVE-2026-144337)",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-144337",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-144337",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-144337.json"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.3 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-144337#cvss+poc",
+   "titolo": "CVE-2026-144337 - osTicket osTicket [CVSS 9.3 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-143980",
+   "primo_inserimento": "2026-12-30T14:26:24Z",
+   "storico": [
+    {
+     "data": "2026-12-30T14:26:24Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T14:26:24Z",
+   "pubblicata": "2026-12-15T19:50:07.725Z",
+   "descrizione": "MistServer before 3.13.1 contains a server-side request forgery vulnerability in the RTMP output handler that allows unauthenticated viewers to make the server issue HEAD and GET requests to attacker-chosen URLs by supplying the audio parameter in the play stream name, which is passed directly to HTTP::URIReader::open without validation. Attackers can target the local controller API on port 4242, which trusts requests lacking X-Forwarded-For or X-Real-IP headers as local and authorized, to add a stream with a ts-exec source and achieve remote code execution as the MistServer process user (root in the official image).",
+   "titolo_cna": "MistServer before 3.13.1 SSRF via RTMP Play audio Parameter",
+   "cwe": [
+    "CWE-918"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "DDVTECH",
+   "prodotto": "mistserver",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-143980",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-143980"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-143980#cvss",
+   "titolo": "CVE-2026-143980 - DDVTECH mistserver [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-141591",
+   "primo_inserimento": "2026-12-30T14:26:24Z",
+   "storico": [
+    {
+     "data": "2026-12-30T14:26:24Z",
+     "evento": "nuova",
+     "dettaglio": "record aggiornato"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T14:26:24Z",
+   "pubblicata": "2026-12-02T01:08:29.353Z",
+   "descrizione": "mcp-fetch-server 1.1.0 before 1.2.0 contains a server-side request forgery vulnerability in validateUrl and validateResolvedIp that fails to block IPv4-mapped IPv6 addresses. Attackers controlling URLs passed to fetch tools can use hex-form IPv6 literals, trailing-dot localhost, or *.localhost names to reach loopback services, internal hosts, and cloud metadata endpoints.",
+   "titolo_cna": "mcp-fetch-server 1.1.0 before 1.2.0 SSRF Protection Bypass via IPv4-Mapped IPv6",
+   "cwe": [
+    "CWE-918"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "zcaceres",
+   "prodotto": "mcp-fetch-server",
+   "cvss": {
+    "punteggio": 9.2,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-141591",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-141591"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.2 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-141591#cvss",
+   "titolo": "CVE-2026-141591 - zcaceres mcp-fetch-server [CVSS 9.2]"
+  },
+  {
+   "cve": "CVE-2026-138348",
+   "primo_inserimento": "2026-12-30T14:26:24Z",
+   "storico": [
+    {
+     "data": "2026-12-30T14:26:24Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T14:26:24Z",
+   "pubblicata": "2026-12-17T09:40:26.823Z",
+   "descrizione": "Apache Pinot 1.3.0 through 1.6.0 accepts unregistered plan-node types during time-series worker plan deserialization and allows Groovy script functions in time-series leaf expressions. A caller who can submit plans to a worker configured to execute those expressions could run code with the privileges of the Pinot server process. Code execution was reported on version 1.6.0. Restrict inbound access to each server’s query-worker port to trusted Pinot workloads. Where both multi-stage SQL and time-series execution can be disabled, set pinot.multistage.engine.enabled=false on every server and restart the servers. Disabling time-series queries on the broker alone leaves the worker decoder reachable. Apache Pinot 1.6.1, released on December 16, 2026, is the first release containing the fix. Users running Apache Pinot 1.3.0 through 1.6.0 should upgrade to 1.6.1.",
+   "titolo_cna": "Apache Pinot: Unsafe handling of time-series query plans in the server worker",
+   "cwe": [
+    "CWE-502",
+    "CWE-95"
+   ],
+   "assigner": "apache",
+   "vendor": "Apache Software Foundation",
+   "prodotto": "Apache Pinot",
+   "cvss": {
+    "punteggio": 8.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "HIGH",
+    "fonte": "CISA-ADP"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/YounesHfa/CVE-2026-138348",
+     "descrizione": "CVE-2026-138348 exploit/POC",
+     "stelle": 1
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-138348",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-138348",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138348.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-138348#poc",
+   "titolo": "CVE-2026-138348 - Apache Software Foundation Apache Pinot [CVSS 8.8 | PoC]"
+  },
+  {
+   "cve": "CVE-2026-137688",
+   "primo_inserimento": "2026-12-30T14:26:24Z",
+   "storico": [
+    {
+     "data": "2026-12-30T14:26:24Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T14:26:24Z",
+   "pubblicata": "2026-12-22T09:29:46.198Z",
+   "descrizione": "A flaw was found in QEMU's vhost-net implementation. A guest with a virtio-net device on the vhost-net data path can re-arm a virtqueue whose rings QEMU has already freed, causing the host kernel's vhost worker to write used-ring entries into freed QEMU heap memory, including a guest-chosen buffer index and length. This could lead to a denial of service or host code execution.",
+   "titolo_cna": "Qemu-kvm: vhost-net: use-after-free via re-arming a vring on a freed bounce buffer",
+   "cwe": [
+    "CWE-416"
+   ],
+   "assigner": "redhat",
+   "vendor": "Red Hat",
+   "prodotto": "Red Hat Enterprise Linux 10",
+   "cvss": {
+    "punteggio": 8.2,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "HIGH",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/afdulfauzan/cve-2026-137688-poc",
+     "descrizione": "CVE-2026-137688 (QEMU vhost-net use-after-free) guest trigger + host observer harness",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-137688",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-137688",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-137688.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-137688#poc",
+   "titolo": "CVE-2026-137688 - Red Hat Red Hat Enterprise Linux 10 [CVSS 8.2 | PoC]"
+  },
   {
    "cve": "CVE-2026-160019",
    "primo_inserimento": "2026-12-30T13:29:54Z",
@@ -807,47 +1497,6 @@
    "titolo": "CVE-2026-159678 - Podlove org Podlove Podcast Publisher [CVSS 9.3]"
   },
   {
-   "cve": "CVE-2026-159389",
-   "primo_inserimento": "2026-12-30T10:15:13Z",
-   "storico": [
-    {
-     "data": "2026-12-30T10:15:13Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-30T10:15:13Z",
-   "pubblicata": "2026-12-30T09:09:57.533Z",
-   "descrizione": "Improper Control of Generation of Code ('Code Injection') vulnerability in ShortPixel ShortPixel Image Optimizer shortpixel-image-optimiser allows Remote Code Inclusion.This issue affects ShortPixel Image Optimizer: from n/a through 6.6.3.",
-   "titolo_cna": "WordPress ShortPixel Image Optimizer plugin <= 6.6.3 - Remote Code Execution (RCE) vulnerability",
-   "cwe": [
-    "CWE-94"
-   ],
-   "assigner": "Patchstack",
-   "vendor": "ShortPixel",
-   "prodotto": "ShortPixel Image Optimizer",
-   "cvss": {
-    "punteggio": 9.9,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-159389",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-159389"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-159389#cvss",
-   "titolo": "CVE-2026-159389 - ShortPixel ShortPixel Image Optimizer [CVSS 9.9]"
-  },
-  {
    "cve": "CVE-2026-159305",
    "primo_inserimento": "2026-12-30T10:15:13Z",
    "storico": [
@@ -1043,46 +1692,6 @@
    ],
    "guid": "CVE-2026-79381#poc",
    "titolo": "CVE-2026-79381 [PoC]"
-  },
-  {
-   "cve": "CVE-2026-162357",
-   "primo_inserimento": "2026-12-30T09:16:33Z",
-   "storico": [
-    {
-     "data": "2026-12-30T09:16:33Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-30T09:16:33Z",
-   "pubblicata": "2026-12-30T08:18:30.247Z",
-   "descrizione": "A malicious actor with access to the network could, under certain conditions, exploit a Session Isolation vulnerability found in UniFi OS to bypass authentication and gain unauthorized access to the host device.",
-   "cwe": [
-    "CWE-488"
-   ],
-   "assigner": "Ubiquiti",
-   "vendor": "Ubiquiti Inc",
-   "prodotto": "Cloud Keys",
-   "cvss": {
-    "punteggio": 9.0,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-162357",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-162357"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.0 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-162357#cvss",
-   "titolo": "CVE-2026-162357 - Ubiquiti Inc Cloud Keys [CVSS 9.0]"
   },
   {
    "cve": "CVE-2026-162356",
@@ -1671,45 +2280,6 @@
    ]
   },
   {
-   "cve": "CVE-2026-157840",
-   "primo_inserimento": "2026-12-30T02:45:30Z",
-   "storico": [
-    {
-     "data": "2026-12-30T02:45:30Z",
-     "evento": "nuova",
-     "dettaglio": "nuova PoC"
-    }
-   ],
-   "criteri": [
-    "poc"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-30T02:45:30Z",
-   "pubblicata": "2026-12-29T11:53:21.738Z",
-   "descrizione": "In the Linux kernel, the following vulnerability has been resolved: ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4 tcp_v4_err() and udp_err() look up the socket that sent the quoted packet by its IPv4 address fields, and can find an IPv6 socket that never sends IPv4. Such a socket holds the LOOPBACK4_IPV6 placeholder (127.0.0.6) in those fields, which a remote sender can write in the quoted header, and a UDP socket bound to :: is found by port alone. The IPv4 handler then acts on the IPv6 socket. A Fragmentation Needed caches an IPv4 route in it, which the next IPv6 transmit reads as an rt6_info, 32 bytes past the end of the rtable: BUG: KASAN: slab-out-of-bounds in ip6_xmit+0x141/0x1020 Read of size 8 at addr ff110000110c19d0 by task v4mapped_rtable/239 A destination unreachable aborts a pending IPv6 handshake, and ipv4_sk_update_pmtu() reads a cached rt6_info as an rtable. This is remotely reachable in at least three ways. A TCP child that cookie_v6_check() creates from an ACK with a v4-mapped source address is hashed by the placeholder (2^29 guesses for the cookie). An ordinary IPv6 connection is found the same way if its hash equals the hash of the placeholder tuple (2^32 attempts, as long as nothing leaks the keys). The third way is an L2TP tunnel socket over UDP/IPv6 bound to ::, which is found by port alone. Fix this where the handlers act on the socket: - tcp_v4_err() ignores the error if the socket sends IPv6: its icsk_af_ops build an IPv6 header, or it is a request made from an IPv6 SYN. The address alone is not enough, as an IPv6 connection can have a v4-mapped local address. - udp_err() and __udp4_lib_err_encap() ignore an IPv6 socket whose local address is neither :: nor v4-mapped, and ipv4_sk_update_pmtu() leaves a cached route of another family alone. The latter covers an unconnected kernel L2TP socket bound to ::, which sends IPv6. Also, make mptcpv6_handle_mapped() and mptcp_subflow_tcp_fallback() use WRITE_ONCE() so this can't introduce a data race with tcp_v4_err(), which now reads icsk_af_ops even while the user owns the socket. Tested on v7.4-rc7 and on stable 7.3, 6.18, 6.12, 6.6 and 6.1 with KASAN. Without the patch, a forged ICMPv4 error triggers the report above through each of the three routes; with it, none do. v4-mapped sockets and dual-stack sockets that send IPv4 still get their ICMP errors. I found the second and third remote routes during an LLM-based variant analysis of netdev patches that had KASAN reports. Hyunwoo Kim found the first route.",
-   "titolo_cna": "ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4",
-   "assigner": "Linux",
-   "vendor": "Linux",
-   "prodotto": "Linux",
-   "poc": [
-    {
-     "url": "https://github.com/re4/ConfusedTCP-CVE-2026-157840-POC",
-     "descrizione": "CVE-2026-157840 ConfusedTCP POC",
-     "stelle": 0
-    }
-   ],
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-157840",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-157840",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157840.json"
-   ],
-   "motivi": [
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-157840#poc",
-   "titolo": "CVE-2026-157840 - Linux Linux [PoC]"
-  },
-  {
    "cve": "CVE-2026-154017",
    "primo_inserimento": "2026-12-30T02:45:30Z",
    "storico": [
@@ -2139,47 +2709,6 @@
    ],
    "guid": "CVE-2026-162279#cvss",
    "titolo": "CVE-2026-162279 - ruby debug [CVSS 9.2]"
-  },
-  {
-   "cve": "CVE-2026-162164",
-   "primo_inserimento": "2026-12-29T22:29:32Z",
-   "storico": [
-    {
-     "data": "2026-12-29T22:29:32Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-29T22:29:32Z",
-   "pubblicata": "2026-12-29T21:41:07.652Z",
-   "descrizione": "Meteor before 3.4.4 and 3.5 before 3.5.5 contains a NoSQL injection vulnerability in the accounts-passwordless requestLoginTokenForUser DDP method that allows unauthenticated attackers to inject MongoDB queries via an object-valued selector.id. Attackers can submit $expr predicates over private account fields and use differing 500 and 403 error responses as a Boolean oracle to recover password-reset tokens and TOTP secrets for account takeover.",
-   "titolo_cna": "Meteor before 3.4.4 and 3.5.5 NoSQL Injection via requestLoginTokenForUser selector.id",
-   "cwe": [
-    "CWE-943"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "meteor",
-   "prodotto": "meteor",
-   "cvss": {
-    "punteggio": 9.3,
-    "versione": "4.0",
-    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-162164",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-162164"
-   ],
-   "motivi": [
-    "CVSS 4.0 9.3 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-162164#cvss",
-   "titolo": "CVE-2026-162164 - meteor meteor [CVSS 9.3]"
   },
   {
    "cve": "CVE-2026-162163",
