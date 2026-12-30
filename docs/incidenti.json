@@ -1,40 +1,418 @@
 {
-"aggiornato": "2026-12-30T09:16:34Z",
+"aggiornato": "2026-12-30T10:15:14Z",
 "fonti": {
 "Google News": {
 "ok": true,
-"ultima_lettura": "2026-12-30T09:16:34Z"
+"ultima_lettura": "2026-12-30T10:15:14Z"
 },
 "Google News (inglese)": {
 "ok": true,
-"ultima_lettura": "2026-12-30T09:16:34Z"
+"ultima_lettura": "2026-12-30T10:15:14Z"
 },
 "Cybersecurity360": {
 "ok": true,
-"ultima_lettura": "2026-12-30T09:16:34Z"
+"ultima_lettura": "2026-12-30T10:15:14Z"
 },
 "Security Affairs": {
 "ok": true,
-"ultima_lettura": "2026-12-30T09:16:34Z"
+"ultima_lettura": "2026-12-30T10:15:14Z"
 },
 "BleepingComputer": {
 "ok": true,
-"ultima_lettura": "2026-12-30T09:16:34Z"
+"ultima_lettura": "2026-12-30T10:15:14Z"
 },
 "DataBreaches.net": {
 "ok": true,
-"ultima_lettura": "2026-12-30T09:16:34Z"
+"ultima_lettura": "2026-12-30T10:15:14Z"
 },
 "The Record": {
 "ok": true,
-"ultima_lettura": "2026-12-30T09:16:34Z"
+"ultima_lettura": "2026-12-30T10:15:14Z"
 },
 "ransomware.live": {
 "ok": true,
-"ultima_lettura": "2026-12-30T09:16:34Z"
+"ultima_lettura": "2026-12-30T10:15:14Z"
 }
 },
 "voci": [
+{
+"id": "af1a3a777009c070",
+"titolo": "Mobiliar: Cyberattack Affects 700,000 Customers",
+"vittima": "",
+"testata": "blue News",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNVJVVFRpOWZ1TVFVNlp5V0MzYTdjTGZ4SlplY1hja1MwQmZDN2VkZDN1ZEh4Rnc0clBlSDZSRXY5LW40T0UwaDZuNFRDald3YnNSQ0JOZnpGbEpkVkdSdDIwZUNaVFZqNXVDTGxhbWdDREJ4SUNZMnU3bmxidTRHSW1sV1dHdE81TGxtYTc4aWNxUQ?oc=5",
+"data": "2026-12-30T10:12:31Z"
+},
+{
+"id": "a5a3a50fe123678d",
+"titolo": "Google’s cutting-edge AI code STOLEN in Xmas cyber attack - FBI launches probe",
+"vittima": "",
+"testata": "The Sun",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX0dVaWhqTFN4a0tmU0hoZy01empIdm9jTEZqeWlaTXhaSVVnc1FWVlFxS3M0cG1jR0ZSajU2U0lsMWp2SnVZWXZlSFA0TFpGWUs2SmpWRjl6ekVsdmtGenpjbHJpVnFGQ2NYci1nUTdTZmt2TnBDUjJDYkFuRDZQNk1JWEg?oc=5",
+"data": "2026-12-30T10:11:00Z"
+},
+{
+"id": "9b2377c0d14d7ab5",
+"titolo": "Google Reports Theft of Gemini AI Model Code in Cyberattack",
+"vittima": "",
+"testata": "Tempo.co English",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbXJmZDROY1JOVXdET3dSMHAyQ25zNGdSNmVFX1NueDlJdXdpa056THc0YjdXbW83YU1rV3p6YlEzUWdtaVRYWXhhemxqS1d6UlA5MjZsZlZodU5LRjNEYUJ1dWVyeUFtRG14RHk3OEczR3FVX01JOFc0WFdESzN5QmpONkFPXzJDQVh5OVF6Q1F6bDlwb1VN?oc=5",
+"data": "2026-12-30T10:07:42Z"
+},
+{
+"id": "1ae438159db50a08",
+"titolo": "Travel agents association flags potential millions in losses from cyberattack",
+"vittima": "",
+"testata": "The Edge Malaysia",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11MzB4Zy1QN2ZGbklyLUNiSjJMSEVTS3hxdzNmQTBSMlFRd09SSS1ySE56MFdNOEJrNlgxSzZNNS14cVd0ZC1oQXhwOWJJTGRS?oc=5",
+"data": "2026-12-30T10:05:58Z"
+},
+{
+"id": "69119981fd2a5908",
+"titolo": "New Caledonia: government confirms cyberattack",
+"vittima": "",
+"testata": "FrenchBreaches",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcHNBUFJadjZURC1BTzc1MTZUSFJZYzFTdWVjTG9iNjJIdUNkcDA5Z1FVcFZ2c3hzc2xkSk14TjdUcjNzMHgtdWRyTUltNFlXOElrSk1xcW1UWU40OW0yeXFBLW9CUk45MlhsTk5FQS1CamhQVU01NkdoZXJRQ1FZZTY5dVF0ZzE3QVFTQUV1X3VZd0U2ZUdELXZBQnZVSUxxTnpQQTlJS0NTZw?oc=5",
+"data": "2026-12-30T10:04:00Z"
+},
+{
+"id": "2bc065a2fbbe6002",
+"titolo": "Springer Nature Restores Research Access After Cyber Incident",
+"vittima": "",
+"testata": "SSBCrack",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeXNDOE5NVWZWeWl5TW1qUWdDaVM5ZERJZ2xvNnhCM1BhV3cxbmNSX3kxTXowQi1WNTFxc1lJdnQ0eXdlZVlGWUV4aWRBMk42VXVFN3J5b0hzSDVCZ2FpU212R2Jtbm5iZnFHX2cwekZzdXRaTVNHOEJLb1VxV2E5RVJnajBTV1hyMnkyY1duMVNsaFhC?oc=5",
+"data": "2026-12-30T10:03:26Z"
+},
+{
+"id": "bf7e2cb53fb6b043",
+"titolo": "About 246,000 individuals' Healthier SG data accessed in NHG Health cyber breach, Singapore News",
+"vittima": "",
+"testata": "AsiaOne.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJWG9vemdRTlNnc0Q5RHdsWW10TWR6UEppWWQ1VjFtdS1nMzkzUkdQV29SNVg2dktncTNvNlRldnloRVpoZHhZMXlBUFd5bE9oTlQ2UThlV0gxWm5ZZzF1eGJBU1A2bWNEdWV6MFNjaw?oc=5",
+"data": "2026-12-30T10:01:00Z"
+},
+{
+"id": "2e7e6ef5e4b184f4",
+"titolo": "Jio Financial Services shares drop 4%, hit lifetime low after confirming cyber incident at Jio Payments Ba",
+"vittima": "",
+"testata": "The Economic Times",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPSFJYV0ZLM1JKLWJmei0zaVF6X01UcFVXMlZqejN1bXBiTkU3U2lpbm4tWXZ6OGJ2WXVLbWE2ZUVvakFMWUhZOHNTeTFXVThObXhmRWpOSk9aX1M2RGdTN194UEZzbU9mWU9wVHlGLVZMM29MOUN1SGNTTEJ2Z0N0U0ZLQUpVSnNtNV9KVDlESl9UZ0RMMnFoOVY4TGJpVFEwX1Ezb1FPcUp4TEhVX1p3M25TV1BBaVBkd3FtU2pxdE4ycXhSOXBXNUdYa0wyRk5jZFhGcW9Td3VuNXYxMUc5VnpJRGZDUEhaSG16dlNQS1VNUm16ZmxXakZiYm1HaHJpWlExMHBsa3gwU2Vl0gGSAkFVX3lxTE96SXhtbWxyalkyVGVpZDZwQWdWSnZ4Tk9xb3ZZcmg3RnhMSURXeHhrMExXdlBKV1VNcDF6YjRZTHlyT01kVlVMblZDcXJxcTFlLXJ6VGlhXzBpa3hhVlVHZF9fWkJSOGhDcnJidXI0N3c4Snloby1sd0p2cC1YXzVYdVFQcWl2RDIwNkFYMkhzaklQWWVRLXNxOFl2cW1fbUVYTFdTU2dEdEVaOFluSTh4bTFyamthbGpRT3VkQXZKZThkT3dtZTIyamdheUhQMVhKdnA3dVpOVTNpMC0ydjR3TTF5WnFxNW5EUWc1RzBSTUNPdXFieGphRnVZOW1uRVk2UHNKdGRfczBRaW8zRGljVVE?oc=5",
+"data": "2026-12-30T10:00:53Z"
+},
+{
+"id": "48d23d95388ebeaa",
+"titolo": "Banks restore digital services in phases after cyberattacks",
+"vittima": "",
+"testata": "Daily Voice Of Asia",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdHpHMHhreGNiUS02X0RUTkN0NjNma3BucmI2cjFGbUVONEtFNWdUcERYd28yUUEwOWo3RTdqM2lkYXJjbFVqbmZqQ0JRQ2lqSURTQ3RSekJuU0hGVmlBekMzVWtfM1FjbVEyVFE1eXFXbVFBZ0dWZGtOdV94cVduRkgtMTBtdnUwaFBYYzV3aFBDT0lobWpRU3hsZw?oc=5",
+"data": "2026-12-30T09:57:25Z"
+},
+{
+"id": "1f498edbb0fa9be3",
+"titolo": "Spagna, un arresto per l'attacco informatico con l'IA alla Direzione generale del traffico",
+"vittima": "",
+"testata": "la Repubblica",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPS3pyNUR6Ml83Y0loTElIaW42eTRNVTlxLWRJNnpndW15QzVvblI5MGtMWVo4cl9DMlZMaXhQMTVLOVJTZ3FXa2tocWxCYjZHbzZ6eGZDTU1yc1N5aHB0Mm5RT3BEa3E3X1lqV1JQcmx3MkpGNWkzLXhHVHBvbGp3UWRGT18zU0NtaUdVdk5mLV9CNEJYTVhBWExMSmd5YmUzVVZoN3NYZVB6SDFHVGNQb1A3UUtDdTJiTGxkbnF2dUVEVXZnSk9pZEQ3ZGs5VEhpQ3JQQjQ1bTcxVWpaTWprZ18zNUNIcjg?oc=5",
+"data": "2026-12-30T09:55:00Z"
+},
+{
+"id": "e4a3ac0d0ae8a04c",
+"titolo": "Pakistan's central bank says deposits safe after cyberattacks disrupt digital banking services",
+"vittima": "",
+"testata": "CNBC TV18",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT3BaS29BNE8zUjFvdjgzQU13cTJ6ZDNVeGhtOVpVc1BXLTFwWU92WHFSVExkdE5XRWE0Nk5JbktUWmJRdWU4Nk4yU1NMbURpTnZhQ2Vsd21PY25LOVN4VGpGNkZDbDVrZ0RIbFlMTjRraGhFdXB1cTNYejZ1VURSRzE0WW5IRF9DQjUxMHlCODA3aWZrMFZlUkplVkpZSTZ4dlRrTVd6ZEppdUgtTDFyUHlhV1pxYkg0eTFiRzA2Wjd6dHhXRlExVzc5NVVyNkZ2WWpB0gHYAUFVX3lxTE8tNmpBellPMEdGdGtvRkpkM0tfb3pJQlZVWTBtNU54MllLUFhoUUhjOTV0elZ6UVFvZld1NG94LXJsU1p2cmhUcUc2SU1FcldFMkp1VDFGWk9PZjdaM1J4RGtyYzA4dkFlbk5jcF81MXF2dFdDSDk0aXNYU0U1SWpDTDJKcHFLakxLaVBoREp1Q2I3SXBZNDlOaDlCYllPcXQzaDFPbHlrd1liRmJPakw0VmR2UnR4TERrWEtkMy1RTl9VWFFVWGhBemlfSXhES2FlV1lHN19PdQ?oc=5",
+"data": "2026-12-30T09:53:26Z"
+},
+{
+"id": "e6e6d20356a8cc6a",
+"titolo": "Un cyberattacco rende inaccessibili i siti dell’Assemblea nazionale e le elezioni legislative francesi",
+"vittima": "",
+"testata": "Demócrata",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWkliQ0VlSzZsVFhMVndGaDdZR0UxaDVSRDhRWHFzWU5FQWRPOF81Vlc5Tm1sNlVESG5mRFpfSUx3VWloZ2paWGJLalNIRWVRbVdUZHN2Q2FMVGExNWtqdGVxMjUzWnNMUjhnaFBqdTQ1a1RXSU9neEszR04zMXB1WU9OZnc3bThRY1h3VzBMUmdjSlRDQUtfSm0wbkJoMjNkYWc2WGFXeVVDekxGQ0hVV21ydmI1eTRrODhzU0d6OTBFaDhkOWxwZGFsVEJuaDg5Q204VjdzZ21kMjRXSDdB0gHkAUFVX3lxTE5aZzROSkdQNmphbTl0RVhHdGdwS096eWJzTldIdTcxSWgyUFBQWklzbC1GZUxYeWNQdmJzS1hzRkpvakdtSXRod3dDUXJQMXJyWlVsSzgtM0FsY2xheG1jYUo1ejJMTlFZXzRrWlpCOXBwc2lIZ250Yk9DXzBGX0Vsa0pwSE1HYWl2aldySWRQVkRWYW04bnFxUFQtMW9SNFpQYkN0Ry1GcnpFTjVrcW5pN2VrRGUzTGJwYXRrNGZwWkFZSHFUcUhpR2JQSk1uRnp6LW95S3pQUGFQMjJGc0NhVEZGWQ?oc=5",
+"data": "2026-12-30T09:52:36Z"
+},
+{
+"id": "1b5c582ee4559433",
+"titolo": "A cyberattack makes the websites of the French National Assembly and the legislative bodies inaccessible",
+"vittima": "",
+"testata": "Demócrata",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRUc3TkNTWGlOXzdmQVZ2NnNZN0hmUFZtRDBJaDI2eGYwYi1EcUtkWnZtdlZHYzVrc1VrNVhSU09KN3hJdExwdHZXX05lN2NqdThHdW9UcU9Ic1Q4eWR2QWhsdS1uWUEtRk5Dd09xVE5jTlVfZ3ExcEl5Si03S2ZpSDR4bXNGdHFzZDNwb1dhNV9xSktDbnYzemMzWmpBMzdKTW91b2tmS2RYQVNTaFRHRG53Yi1ZbGJuM0dEWGtZcXdnWVNUZ01rRDdCV1pYdlctbnFQLV9YQVlnNEtwQ1JyZNIB5gFBVV95cUxNVWxUak9GSGFXOXo5UmEtb1ZTLTBkV0xkUWJaeWlGVWp0X28wajBaQXl5czBjNXZ6WDlRNEh1eTIwUE9JbjVselRtcUxfV1g3VEpMMU9EZnRwWGJVcEtXZnRIU04xcE9ERkF3a1FJNHpncTdmQl9PZkpsMTJBbEJLajltcDdUZkh4aGJXVXBRSlJqV0hBZ2trb3hXQ01EUnNMRUFNaVZJMFJWT0J2RXE0NVd6SUc3UVNqZjA2WkhPd3N6RnBjemZvWDgzQnNRYnFpTzlCTU8xcUFkd2t6bmE0UFZIMENqdw?oc=5",
+"data": "2026-12-30T09:52:36Z"
+},
+{
+"id": "9e92c91b2555d1bb",
+"titolo": "Losanna, rubati dati personali: sito e Vélobox ancora fuori uso",
+"vittima": "",
+"testata": "Ticinonews",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWkpabTZLcVE5NTZWVThnOEEweV9CMVVZbWg2a3UteXR0bk8yMTdDaFZhVS1WZ0t2UVV6MUs3QWtvRzBJTFlBeXlZdGVja0xna2RGRF83RE1UNjBZMHBQZGNWY19WUHh4a2Y2QnJ1QWhsS2RiNGVfemJaZHJpcHZadVl0X1BNcFlUUzd0T1lzcURoV25NQXRqTW51dWlqTUpGdGNnMnRB?oc=5",
+"data": "2026-12-30T09:50:00Z"
+},
+{
+"id": "7f8cd07f0330c081",
+"titolo": "Attacco hacker a Losanna, sottratti dati personali",
+"vittima": "",
+"testata": "Corriere del Ticino",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUl8zd1lOaUR4ZnZHbEJ6XzFTSnV1ZkJBT0hiR21rOGhoMnZvWjNXbzVJUlJhVzVhUFFMWGwtR3ZXRy1hVXZjSGdobWk1dkR4RzBZNlpLcHN0eFpJa09HT0JyaXcwU3JVRFhKNkMyR1VsbWg0T1dqVVhIQWdzam0ySWhnaGpfZWZaNS1TekZscFBHdUk?oc=5",
+"data": "2026-12-30T09:50:00Z"
+},
+{
+"id": "9057e5ec7a1bfc0a",
+"titolo": "Jio Payments Bank reports vendor cyber incident, confirms no major operational",
+"vittima": "",
+"testata": "FlipItMoney",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWlkteWpzYkJONGNWa1g3dXlLclRPOEZOdWRERmVydm9MZkV5czZoUFlTa3JBQ0RacE1yNkJMVWpfY25QQXp0NndOejlXT0g1bFhYWmg4d1RpTEFpSGMwMnBNV1NtekYwTTRkT1B3VW1jUUV2dFIzZmNTOVhBWjZzTWZfSXBudUU1c2p3VWp0d09vM1dPTmRaRWZFTU5mcjc1aGJpYWt0QQ?oc=5",
+"data": "2026-12-30T09:47:51Z"
+},
+{
+"id": "83e45b49d98c60f5",
+"titolo": "Not Even Google is Safe from Cyberattacks: Hackers Steal Code Linked to Two Gemini AI Models",
+"vittima": "",
+"testata": "Convergence Now",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQV1lPRFdQSmNNd0dYMVRjS1Q0blV5c3hGd05xWFc0V0Uxel9VSVVlWkY2czFTOUhCVWluOWh4czdBamNjb19iMzVUdDZwRmN4clZBRmthMTdTM3FpckhlZGJTMzgwWUFMS2Vkd25iVVFuOVJNVU5uaUtTRlBvNlFocXl3SElTVXVTdGltaWdwa2NtdFNEdzhNTDZ4b2xGVlF1U3VrT1RETU9TcDlLQjI1QVdZNG0wb3lsOWV6b2YyLWZQdkF5THA5bHg4Z0ZpV3lYVWFCTVZEOHhYODZJWTNPVURR?oc=5",
+"data": "2026-12-30T09:47:15Z"
+},
+{
+"id": "7f0390ad7c9db168",
+"titolo": "Security Incident Forces Three Dutch Banks Offline, Signaling More Frequent Disruptions",
+"vittima": "",
+"testata": "JournalArta",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcHprVmpIc2hxVS1aY015QkxTV3JYemdzUlJBaV8zQ1I2NEpwQXMyNUZpaFBZTEZDS0NpTm96RjUxY3BHVktVeEE4VHZPeDJ1N2hDWDdrN0dCNFFTcDRZb25HakE2UFkxSURSNzBHZ2M2VXNGVzl4aUc3bVEwMzM2S1FiN0I5Vk9MbTk2UHNVUFpxeEtkdk4yM2NxNUYxcnM5VTZaLWZfQkZLZkRSU0FBa3VXNzg0d1QyTktzbE52ZDJkdVE?oc=5",
+"data": "2026-12-30T09:43:53Z"
+},
+{
+"id": "984bf32e32d533cf",
+"titolo": "Attacco informatico al Comune, sottratti dati personali",
+"vittima": "",
+"testata": "Ticinonline",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVjRBcEVBMjJJaDFkcmRWVlJmWmpzS1dhTFRwcTdORFZkRVdnYkxZb3lwMEhrVDJzX3VsLV9hZlVzdTJtd05fVWxGR0JpM1dKeFdxdW1RLTNsT0RjRGVya0JqWnBaZFBMVnpjTmRsZDZkbHhGRjhnMG5WVXo2d1NULVJnaVhKQVU?oc=5",
+"data": "2026-12-30T09:42:34Z"
+},
+{
+"id": "9be51a846444bb8f",
+"titolo": "Wave of Cyberattacks Hits France: National Assembly and General Election Info Websites Targeted",
+"vittima": "",
+"testata": "news.sbs.co.kr",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nQXVkODZMWFZZc3FDaXJldDJVVnlSQnEtay1GbnlWNTB4NnFpbnd1b21EamliNGRaQWxyTFRfaW4wcTA0NGEwVE9xZ0dSR2lOMHF3NzMxTXkwSHZZMFlYZmRfaDNnbUVJdFBQYS1R?oc=5",
+"data": "2026-12-30T09:41:18Z"
+},
+{
+"id": "11ba9b0007454e9e",
+"titolo": "RS Group slides in London, cyberattack bill could be steep",
+"vittima": "",
+"testata": "www.marketscreener.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSVZzM3pKTnFLSTFEUjBOU1lJXzJWaVltbl9kUUZqZHBmMjhpRHh0VzFLWnRmVFRRV21vYTZjdEpPaTQ2MDlTVGF5cVY3NVBJNURNQTdzbFdBN3k4VlJPRWJoQjZMUGVsTGVxVjRQRUE0UldRRUQ4LWVyd0RTN2ZmcTVHbUdTUENQOVg0R2ZTb21aYkdkTVVydzZmczJzMC1LVFBWQ0NQY3VvRlgzU3k4?oc=5",
+"data": "2026-12-30T09:41:12Z"
+},
+{
+"id": "39801249b89f7f63",
+"titolo": "Francia, nuovo attacco hacker dopo il furto dei dati del catasto: colpito il Parlamento",
+"vittima": "",
+"testata": "alanews",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNmZBaHowNkFaZ0wwbXFFYW1qUWRLelBIMDY3VU1uelZfdFc0S1JYZG84LXFlNGpReGRCZzh1UklObzhTeXJjT01YN2JFRnhfczJGanpUVDF5M1FscjVkbmFsTHA4WmFIaGlNdHl5WVh2Z1JiS0dFOURwSmZ5aENGQ3VKYmRNU1RJbWM4aEJvYzExNlZSX25v?oc=5",
+"data": "2026-12-30T09:40:09Z"
+},
+{
+"id": "ce5c405441210cda",
+"titolo": "Google says hackers stole code behind two advanced AI models in Christmas cyberattack",
+"vittima": "",
+"testata": "The Journal",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12S09pOTU0Qm1xSUxuZFBSTUNqNER2Sk1IczZLMVZXMGpPdUVIR0NPQzdqQkM5V0h3TXEzbjFTb3huUnpYdFNQelByQm94RTlYaVRWa205NWxDYTBmYzBaWXNLcmk1ai1tcFZ1SllfZw?oc=5",
+"data": "2026-12-30T09:39:00Z"
+},
+{
+"id": "6445cd0dfc755ce4",
+"titolo": "BOV ‘making progress’ in processing of payments after cyber attack",
+"vittima": "",
+"testata": "The Malta Independent Online",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYW1PeUM1UVY3eUVjM2toYnJNUFRsUEh2UUtXTExPWTg2aHlqdm5URGNuVVRHRUZ4WF9HZDY3NEQ2Z2VNbjFwVGprZ1NlSFFKTXlVM3VFLTAtRXh0dFVycFVDcDdYY09QNEtrekhxLUdfRXJ0V05SUUI0TW1tREd1MzZYc0JtUjdYNnoxOEthRGM4QmlTSF8wVDRwaWI5TkJtanF1Q09QdmFIaC1MaWVnVmNkRUpjRUtmaFRjQkw4ellOZHFLMHE5dk9sQnBIemRJYk1n?oc=5",
+"data": "2026-12-30T09:39:00Z"
+},
+{
+"id": "8d4c2d6a8edbcf37",
+"titolo": "WINNERS & LOSERS: Reckitt settles claims, RS warns of cyber attack hit",
+"vittima": "",
+"testata": "London South East",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUXQ3TTltS0F4N2ZXQU5YN0I2cUduTFZwOG1vRWhYY20tQVBMTktDZHJhR1VLeWRocm54XzlXUFV2dnpYb0xlaXl3RkVYWDROTml3cW5wVHJ2TXRLQTEtYURUbjc3dEtnd0xiTkk4RDJ5X0t6NUdYdG9TZVRPX2xodWxZbWhGOE1QZlRKWXpZWVlGM21PNl9JVmE5WFliT2ZEOUJaMEJJb2ItelB1ZVB3emxCcDQ?oc=5",
+"data": "2026-12-30T09:39:00Z"
+},
+{
+"id": "8bafdae61902cb45",
+"titolo": "Jio Payments Bank reports cyber incident at vendor system, Rs 3.63 crore fraud alleged",
+"vittima": "",
+"testata": "The Pioneer",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWXdxeTdIcjUxbFZLQmdZSlk5OGpCSnZXMTFfRmpPZUpiclZkeURSdUVNc2RVTGJMWl9uOFNSZ1JEQlVvR2VTZDRDLThOd2dRMjZuaDZjTGdGb3MxQ3QzOGM2N3F3MTRhajZSUXgwSFUwZ2tibnR4RXE2a2IwcHpHNzYyUFYtRXVaZjB1X3o4RC0xbnc3SDllb2hSa2N4eUdqNVU4cjBLTVNFaENTMmE2a2lHdzlqLWkzUGdna9IBygFBVV95cUxPWFZJa00xRGFZc1h4eFZwaTBMWC1aM2l5U2p5T09XQWMzTHUwQkg3UDJkVFNhRXBfUlNORENpc2hMdFZBS2lGMUVFbkJGWWNLWko0RWVQZ1k1SS02R095ODhvOFFocGw3azJpNnpwSlVnUlVJU2l5TThDN0R3RlVhekswdGpMTWtXVW5ualFEb3BGU0RmMG8xeWtMeHFESmEzalhiT0c4WnRPX29lMzNfVWNBRjFFM2ZSeERQbzZwMnJFekJicXAtWlB3?oc=5",
+"data": "2026-12-30T09:37:03Z"
+},
+{
+"id": "0f8b937cb5924f10",
+"titolo": "Canadian Blood Services ‘flying blind’ after cyber incident, hopes people will donate blood",
+"vittima": "",
+"testata": "CBC",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1czVHZ4ZlFHS21RUDRjdXJYQWxwa1RETWN0MzJ3cEp0d1M0emdpNmhWTk40UkZ0VFdqaFdvV3VDeTFKdGhPeGU3d2ZFczE0aEZ2TlJOWGYtYnVfdFB1Wk5iQUV5M3BwNXBGQ1pNRG55SEhrM2JTbHppci1WTnU0REgyYmNfbHlURkx1dGd0cVlJQmFmak8wSw?oc=5",
+"data": "2026-12-30T09:32:40Z"
+},
+{
+"id": "45460cad80c15a35",
+"titolo": "OPINION | Cyberattack wave exposes cracks in India’s banking infrastructure",
+"vittima": "",
+"testata": "The Week",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOUhkZmFkYlZ4YWpjTXdza3VtdGR6SHFRSkJTN3BfeTE5cjFlRHJBOHRvYkg1S3VDUndmdm1Ya2tWYm1sWHY3YkVleTk2UmxQb1ZkZzFUQnZhVW9lZGtMWi1wWmRWbUtHZ0U5OUEtcWc2YTJIZDZVSWNMYl9KZXdMVlJ0bzVPZTZqYzNUMlRtdjJncUlJV3JKblZScFJORGZwNnBuaDM0Xy1IYXNZaTdtYnl5VkwzaHhLQnRGNWo1aEZoT3PSAcgBQVVfeXFMTzlkMnlDcFBGNXo3d1huYl9nSkl5VFZ4YUtUQTkyMzNyaDFGRHRudXNYYWZKNU9UR2lHRXlIT2ZMR1pMT1MzWUVXMklTZFc2UFd0MWQwaU9oLUowVUFSelNPUHNoWjlIaUYtYy1fLTMzcVNHS0dLa1VvSU1xcGlIUG43MGcxUDZZZURzd1RubXVHQlp5bWk3MWY1XzVjWS1TSTZHX0Q2UWdfTVZucjRqZUZKV05zZmQzZW1JUV9rUTFnZUVyR3pWMGU?oc=5",
+"data": "2026-12-30T09:32:29Z"
+},
+{
+"id": "7f271ad5acc4b597",
+"titolo": "Jio Payments Bank reports cyber incident involving vendor system; no material impact on company",
+"vittima": "",
+"testata": "bfsi.economictimes.indiatimes.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPU1pNZ1dSWnNfZmhRR1ctUHFZSnJBQ3FjaGpGU01faU5EUEJqalhuMkVBOTJPakx1cmw2emV4cm5JM1Q1T3hTd1d5TE96d0huckswSEg3ZVpORVZoOFFSRERONFFPaDltWV9fUVUwa0JsajFaZkJteXpXMExMVzg2N1hVZ1BFN3oxR1RzMGQxb2ZQNmdhOTU1OG1PanFBUXFEeWdiNWRIWnRCOFhfU0c2YXlmSXhYOTlZR1VKYmp0SUpOMmhJQ1gwdUxsRFZ5MUlLN2xFMXBKbmg3aE1Sek1LSUZCMV9pbXNfeURv0gHwAUFVX3lxTE5ndXA5NDZ0VWJkeFdobzdLb1djOFhfcGZkbjhtSXhDbDBNTlJqVHoyNDY1ZTBfVmMxM0h4Q3VnNUREZ3g1ZHhSWnd0c2Mwb2hiNkh6a2xsV2ktNGFjWm84S3o2RU1vaWtEMENQbGNOVEJMeGVtOVNPaVp2dnJZWlFHSmhPWlZoWjBEbDZ2MWVxSlZnTHJ3TlU3ODlLWElQUUU4T3JVMlVNV0Z6QTlqS1VwTTFHMGp2REtSVDJGakk5NmotTFJUczZPV2pjM29uREhDajZyWHkzd1A4OWt6VUFWSFhrV2Q1cGo0UTJpSHNGMQ?oc=5",
+"data": "2026-12-30T09:30:45Z"
+},
+{
+"id": "8d62b0b275017727",
+"titolo": "Jio Payments Bank detects cyber incident at vendor system, says no material impact on operations",
+"vittima": "",
+"testata": "Moneycontrol.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPc1lFcDNCX0pQS0ZTV1dwYXFWT1pVbHhrMnRSbkpHSFNuVDFiRWtMZXVmVXJiWHZ5R1R6RlA0V1otc2pvSmtjMEpBTGJGSHhMeDZ5TmZWUE96VXprbWVzNk9PQXZld0lfZlhCU3NZNEZVN3UyYTlQRXBDV1M5Z0FMaGdnNEkyeG5Bcmc4eDlWSWg0aUlqWGN3MEsxQVNzUDc1NHlyc0RfMWtOQ3o2UXlzRnM4cmQ4MXNQQ1QwVUMxaUNmVERsenBqRzd6R1ZfVXM2VGc3V0J6OFRIWjUwQnpMNDZOczR6V0JSNWNrUU1qdkM4QXFv0gH6AUFVX3lxTFBGeFBBVDNKYWxKeVdiNWlhWW9QWS1OM2lmSTBlNlJTaFRub0FUN21JZFRGaG91ekRWU3hMX3o3dWI0T0F1V19QOFFVZ2tXOVlqSDZZMzZsMzkybXJmSVNXOXlLMkJieDhQQkcwVWNwbHN1bDh3TlBWemFId3ZpemU4TnI2MUZ1Z2NfYzhXY0o3dXRCcXB4b1FIRHpFR0d4U2FON3NTQVloN1NSUGRhSVNYZkJFb3RxMHhUV1lZMEYxN1VsT2xOT3AwRzY3ajBSSndycjZRR0hwX0xvNlV3ZGRhSVhSaU5MamlCeUJvakd4b0E5SE5sUnN6Z3c?oc=5",
+"data": "2026-12-30T09:30:23Z"
+},
+{
+"id": "609ba2c83bacbb15",
+"titolo": "Attacco hacker a Google, rubato il codice di due IA di Gemini: cosa significa e cosa rischiano gli utenti",
+"vittima": "",
+"testata": "Fanpage",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONzdMckx1XzNmSWFLN0JBM3lwcGhBT3BNWi1wUV9oOWtYUmpBdTNZaGFHbjhIYklHOVVBejRDbWFrZFB1ZHBpQTNQSVdqbjNxYzlSVm5ZNmxRelZXU1RQR21PYmp2Rjcta1MtYjlKREJDaThqVEZtYzRCWE9Jd3dCNjhQc2wwTWlQckZWVHl3Y2x0RC1ybVVVdjdRWndBTXpTZ2U1MXU0aGJUSHJRampzN29LNnlTTUlTTDhENVR3azlHNjZCVS02TTNKNVE5ejZnY0FmcWpFZy1fV3R6cWQtaDhlSjA?oc=5",
+"data": "2026-12-30T09:26:13Z"
+},
+{
+"id": "096663e975b87465",
+"titolo": "Dukcapil Under Ransomware Attack, Early Detection System Criticized as Ineffective",
+"vittima": "",
+"testata": "Kompas.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbTJkVmtORkR1Q3VCOUpBZ2xOcDA0aXJCR0pNaFFaSExFY0ZaWGhXM0Nfd1J5dzBHYUlqWWRjNUZIYlVzZE10TTVCSHoxV1hNbFVEVkF6eFdFRUpoQ19xZzc2UW9xSzJIMVZmLWpKZFZWUGlIT0RWMnlmZmpjZmdPQXR6Z1NBbHVZbkd5RnpxRWVuS2diZTE2MmtKa1lNdkhqUjNyRjBmbHBWTEFYNjBtNWxLYVhlTnIzSzlzUEdQRlNMbGsxRzJz?oc=5",
+"data": "2026-12-30T09:25:25Z"
+},
+{
+"id": "d3ecfe5e31ba38dd",
+"titolo": "Google confirms Gemini 4 code stolen in Christmas cyberattack",
+"vittima": "",
+"testata": "Bitdefender",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTGIxOHR0WjNxS1ZDUHMzbjM2ZXBqVllBakt5NHJZRy1OS0ZST2Y0U2dSVFRtcXowWk1WVXJ6cnJTaWFndlh0ZjdBSHZHTzBiUlR0djY3RllfbjFtYzRaMXJjaFA4cnlZVzdhS2pRa3RCSFRfRHlxT2RwNEVEVTFreUx3SDhBdWlSc2pSWEpwSkRMaG1wVlY0NHFhYk1RSUxhaWhBZzB3?oc=5",
+"data": "2026-12-30T09:25:22Z"
+},
+{
+"id": "8d66ca0cf8c0bb91",
+"titolo": "Travel agents risks millions of ringgit losses from cyberattack – MATTA",
+"vittima": "",
+"testata": "KLSE Screener",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbGF0VGE2VFRPd2Z0TGdFVEZSc2QyTU9lV2tRWXdrX2VnLS1WU2tINDBpc3Z3d1JneHBCWFBaWmtuTTZXVjJub0VQSzY2Z1pScE1CN3VHRllrYVZvYThHNnNETXItRVNGWHU3Rk9NclE0R2w5R3R2bUtwT3pRbUtiVG52TVYzTk5YcHB2c3oyNGQ3NlV6d1NFaXVQQzNpRVQtbjBKUWhaalF0TEoxcERaTW9YZk9obkNzVnh3?oc=5",
+"data": "2026-12-30T09:24:11Z"
+},
+{
+"id": "529cf5824838f089",
+"titolo": "Pakistan Central Bank Reassures Public Amid Digital Banking Cyberattacks",
+"vittima": "",
+"testata": "Rediff.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY0NreFVGSmwwX3RsZm9uWjUwcm1ld1VmMWtPZmFJVkVoNGpPWThVYmdhSkRxVi15QlhQMTJaaVpZSVBocFVUQXdMYzZKMlZlUU9Fd3o0Q1d0WmZvRjdnYTdUMk5QeWIzeUxBb2NYWVd5c0FrR3dCVnFLZDR1Q2VNa0VfcGktemZVVHpXWTlMMFI1ZlNOaV9BOFNCeW9vN3RlRHZGblRPNU5KQnl20gGvAUFVX3lxTE1sbmxIMWUzS0xWc1B4Q0sySHdzNmhERUdhd0F0YzZsUnJEMTk5MmFXMzdoV2paZ2dXNE9OV1dWSFNUdEhyZW9oWHgwRkxVVzRfSkprU2lRUVkzazl5ckl3WUZ6V2RDYzRDUUp0TDJPa015aEZja0lvWjdLMHpzck8wVVRSQVo2NEJWT0VCRGZybFB5eGJJeWdUM2pnR2ZtS1RPWGhVaFktNmZDeGZrNG8?oc=5",
+"data": "2026-12-30T09:24:03Z"
+},
+{
+"id": "cbf0d8988f2d9095",
+"titolo": "How hackers stole vital code from Gemini’s AI models",
+"vittima": "",
+"testata": "The Independent",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdk1ZVnA2OHhaZzVsRjJ2NmtvRE5xQWNjd2pYR1FJV21kME5xZE4wZ3dPa2ZqclZ3NG1vM0o1SWZGdmlIZWprek5JQ2Q3WnZfOWdNSEtyckVNTUVaRmZvVUM1X2d5TDJDR3hfQjlkX2t4SUM0YVUxWmZtaVlweWNzOF85SExzVzA0NVJtSjA4Rkw2SjVHb2c?oc=5",
+"data": "2026-12-30T09:23:00Z"
+},
+{
+"id": "73b301fe0621986b",
+"titolo": "Reserve Bank of India reportedly orders banks to simulate more than 24 cyberattack scenarios",
+"vittima": "",
+"testata": "Crypto Briefing",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nMEYtU3pJVlZ3SUlUR2pyOHd0X2dyTjJZd25RYjY5Um9ndWlMV2RvdGRhZkRINW5RVlYyaGNhWUNQQ2QtSnEyN2FNeWxoakxjZDc4SXJJbWwwNFdQVEFiUC1mYWhtNUVZX0FtRTQteTA1OWZPMjdv?oc=5",
+"data": "2026-12-30T09:22:13Z"
+},
+{
+"id": "77df2c6695249221",
+"titolo": "RS Group warns of £100m revenue impact following cyber security incident",
+"vittima": "",
+"testata": "New Electronics",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbHNTSWdvSXBNaVVIQTI4aURzU09IQXh4NEdxaFBtR01BT3U0VUtJZFpFRlNwd3Y0OS1EWTNvRXBTNEFpdkZOa2VuZkVhYjN5b3RNcWJoNTVEOVNkajFlaWd1MnZ0YmVDRGI2bUlPMVJ2bl9wTzU3RTh5U0JRUk1uWUxSbVZMbjl0dVE3aFhmS0E2aFQ4MzJJcVJfTVpaV2ZKNU5pdXVHR0NoTy1iQkh3T3NReVhPR1NU?oc=5",
+"data": "2026-12-30T09:21:28Z"
+},
+{
+"id": "fd8860a247e2078e",
+"titolo": "FTSE 100 Rises Towards Record High as Reckitt Gains, RS Group Falls 6% on Cyberattack Warning",
+"vittima": "",
+"testata": "Share Talk",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQajdnb0ZEaTdkYUxvb1RDSlhjbjZxMVJ1b3FoSHJWX2VUMzlKeE42TjVvZlZPbWdCQUhtMHNVWWdiTWExX0VkRUhWMzd4Mi0tVm10S2p6TVplTWNQUXNnYkxHTDVuVHNEWGlHQ0U1aVdnbmdGZ2xsSDlIOVFHa0xOWjhVSGxMMG8wRlQ3QzhaanQ1cUs3TkRxTTIyeWxzT2RJQnh4RTdHTGtFLVJQVG9Lc2VUNFVZMUtmRUZv?oc=5",
+"data": "2026-12-30T09:17:29Z"
+},
+{
+"id": "60d458b4cd74874b",
+"titolo": "Jio Payments Bank Cyber Incident: No Material Impact",
+"vittima": "",
+"testata": "Rediff MoneyWiz",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdlVCT080SHdUZjVxMXRIdnRLWFlRNGtqanp4RGpfbjZfbnlOOVV4RWJZT0hFX1FraUFhT1BSZkRzeVN5cGI1TWVPRmJRcWd5S2F2OHlXRTVVbEp5THVzUzFEYnRmcGVOSlc0XzY5SWZqSzV1SmEyR1JjWlc1c0taMWFmWkd0blFXX1kwbWlnQU1pbEFuSFV2NVFTSHZBajhQWnFwZW5n0gGrAUFVX3lxTFBpRDBqbDBLS0VfOEFIZ2pUR0h5aGNCQm04VmZlWGdBX2N2a045dkZyMEFOZER4N25yUEF3VWtBbXJCaXJWWFcwakZfTUc1N1M5dHZxSGExeFNqSjFuVHE4cWJienJfYUREdVhmRTBpQ2QyZU1ZTW1QNHJKOEctWFF2VGRoRWRNNUlkcWdiUER1d2lRYjlEQkZ6VUFBTFRjVUpNYWp0cFI2VkxIOA?oc=5",
+"data": "2026-12-30T09:17:24Z"
+},
+{
+"id": "e7ee0eeef7723ee6",
+"titolo": "Coinbase says Christmas Day hack didn't affect customer funds",
+"vittima": "",
+"testata": "BleepingComputer",
+"fonte": "BleepingComputer",
+"link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+"data": "2026-12-30T09:16:32Z"
+},
+{
+"id": "6e66732e1d33d727",
+"titolo": "NTUC Health says about 4,000 profiles may have been exposed after breach of nursing homes' visitor system",
+"vittima": "",
+"testata": "The Online Citizen",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcDJoZGluVGdIdUFVSmIzTFpHOXBRQWd0MFlJanlheG96ZkdrRXdncU5DTnl6TTFKNjlObC1WeEZLSGJKaTR4UUNtd3N1MlEzSmFabGpiQmdUeTdULTAtdWp3dG1Ndm5HYVRwSEs3OG1CYTRSajlKVEZUdUx3TG15Q3A4ODhiamItRHRSaW1BUG56SWhfZFRJQ28yYm02NG5xQnpSMmMyUDFPdlI1N3h3WWhidFhUb3ExdzZoYkh3TG9GZ2xiNDdXTVF0QnhpY0V5LXh0bndCaHRjR2tvdkpSQlhIYw?oc=5",
+"data": "2026-12-30T09:16:18Z"
+},
 {
 "id": "f3e9694b9fe1820c",
 "titolo": "Jio Financial Services shares hit 52-week low on confirming cyber incident at Jio Payments Bank",
@@ -52,6 +430,33 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU2xMOGhpTWx6YlhMd3FSY0p2MlRkZ2tLa2NadVJyZ3VwaVlFVjM3MTFXTTZLd1ZUdldlWjVTVEZDYk12QjJpdkFwUDR4cVhweTZ1QjZnX1VUWmM3aFZTdkZ5ZFhfSGNlRjZBT3MwNWdmZzByWGd3Z25BMWpDT3VKaXExZC1RUWZPbjJNTENzb01wa204ZXVNc0lvWk1aMUxsRUZXVEZJU01QejlrTVJhUXVFaGhpSjRhT0tKQUdB?oc=5",
 "data": "2026-12-30T09:11:48Z"
+},
+{
+"id": "058a57ee0436e87a",
+"titolo": "NIST Releases New Guide to Help Manufacturers Restore Operations After Cyberattacks",
+"vittima": "",
+"testata": "Homeland Security Today",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdG5Jc3BvMUZpR3FzTFlpWHFuOXBmZGpUcHh0QkEwLWZfRlFVQnFlVWhDWm9McThjYWVxdTA5RVZ3S0xRR1JYRV9CV0NzbnhucS1LX2R5cktRYUN6N3FRVndValYtelVuR1NKVzR5cXk3ZHF4NHA1UHdsNERvckRmNVN0RjZ5VEEyVnVzZjdLMXBMcGViSXpQSWtQOW5sUmxVdzNWb1hWUDhCZVdKVm9feXhMdlBJSFcwTTY1eUdweEpVSmZUYjBZSmZOYzlURE9XeEtjMmZoUmhTdw?oc=5",
+"data": "2026-12-30T09:10:58Z"
+},
+{
+"id": "243dc411ff0abc7d",
+"titolo": "RS Group crolla a Londra: il costo del cyberattacco potrebbe essere salato",
+"vittima": "",
+"testata": "MarketScreener Italia",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOakljcHRQQTlGSnJMaW9DSWY3SGZVUWZkOV9aQ2VZeEQ5S0hPdDAzMTZWM1lHdVNnYURyZnNfdDF5NzNMT3pmY1BER1ZieGV6TXZheWxWSVBZWDdTakMxR0FqZDJwRDZ5d1pmN0ZBS0hLeUZKaGNvS29WcUVOaElBclZ3LTFfdUMyYnY4cndmdzZ6c0pOZXhwR0JpVEY3QlVwVmdsYUtESGwwT3R2eEhVLUlJU1dSS0lwdW9UaHoyaUFyR0pYOWNn?oc=5",
+"data": "2026-12-30T09:09:26Z"
+},
+{
+"id": "636b1083a546f5c6",
+"titolo": "After Axis, Bandhan and BOI, Jio Payments Bank reports cyber incident, here's what happened",
+"vittima": "",
+"testata": "News24Online",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdU9QRGJYMmt6SkRpd295YmY5YzEzYmxmYTNVUVJoMGJ3V1JuT09XUVRhMGk2SVA5ZDl3RnV4R3ZaUXlLankybVJGTjdvem9RZ2VBbFIybmdScURWV2JHWHFpel9CUFFiOHM5UlJJazhqYm5yclh0LTBmT25KSWJxYWo0dTBwdUszZHQxdkhjUFRkUURId1FCcWRubE5ZTDZYRHBnNHo0V3J6dGNmeWtqeVJpY1Z4TG12NEtsaVlyTjc2NWNLcVAyWdIBzAFBVV95cUxNWmY1YU80aVR3VFBBUE5QZWJ1a2d1Qy1SQ2ttYVEtSWRoTEpfblZydjJmQWI5UFNURzNoZmowcktaSVpIR2RXSi13MG5wbDB5cTlMQWhLT0cxU05iVFVfdGFYRXM4dllmZGJNMnR2aGRYWXNYbG1wT21tYUl0bWppMmhLQWN4NV9qUkE3ZnFMWUo0N3M3cUhKUXdrN3NtVXNuMXZtekxQbXQ3QXktXzFwSWVpemtUOTBDOHpRR05fd1MxZVlkWVliOU5GUmc?oc=5",
+"data": "2026-12-30T09:09:19Z"
 },
 {
 "id": "3820a52d5d13865e",
@@ -252,6 +657,24 @@
 "data": "2026-12-30T08:38:07Z"
 },
 {
+"id": "7f167e34e5c1a6ea",
+"titolo": "Google confirms Gemini AI code theft in cyberattack",
+"vittima": "",
+"testata": "ET CIO SEA",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS2tsWmV3QnRvdmQ2M2R5S0lTVWRmMTVVWFRlYnhxbFJpbEwxMVdYbWxiOU4tTk5VOWJzYmpFSWx4VlNpc0hNelhMcUpfNHJ2VFdEZXJmTjVVdHVtbjNnZ2V5c3U2UXpVcWpZcVFHSmJrZkJiZU5aS0VOWVB5QndEQy1FZ0Znd2xHSTNfeW5ra0kwQnpkZDh0VHJBYjVucTBJZV9lTFc2U095QTNxbTM2YkVDSnl3WUY2M0FR?oc=5",
+"data": "2026-12-30T08:37:35Z"
+},
+{
+"id": "5e2b073af07c804a",
+"titolo": "RBI reportedly wants banks to rehearse cyberattacks as AI threats grow",
+"vittima": "",
+"testata": "Startup Fortune",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdThUcnpSMl8ycVhYTy1mQkxrQzlobHUzektMR25jWjR0WHRxc3pEWHhqTEYyUGRMVWNJdzEybE0zdjBPRXhhejlWVVljdmFCVV9FakVKcUw2NU51ZVBnYUhEY2tiWlNyV0ZNSkpZenduaGltVmxzRW4tamZUeFN4d3FCa29mMjhXQjIwejhKVWE0dzl3c2Y3Y2ROSmFMdUE?oc=5",
+"data": "2026-12-30T08:36:56Z"
+},
+{
 "id": "31182c5c1740c3cf",
 "titolo": "Gli hacker di nuovo in azione: attacco informatico al sito dell’Assemblea nazionale della Francia",
 "vittima": "",
@@ -259,6 +682,24 @@
 "fonte": "Google News",
 "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSDExNlNUZExjMjVsZm5vU1hJcExFRUp5VmJES3F4S1FicmJmV2NDeGNwQlhUTUgyQXp2TUFhT0dhOGhWVmlJSk1ickhUal9EaDRYTmpLY3luclRUX3FYWmwycFI2U21XRVNYTXhYQ2JxMXl2YThydlNaM044SEFzNEZjbGFIWFZzdFN4ajRhU2ZVYkhmcU5fY0ZibTRQYWp1Vng5QmJMSFh3aFpqVWx5T28tbk1lcDZ6Q1hUR1NTb0p2Tzh3aEJmSTdEZkZNOFNCcTlySjJJT1ZkdTZiRlBCbThTaw?oc=5",
 "data": "2026-12-30T08:36:00Z"
+},
+{
+"id": "7fc7809575638df7",
+"titolo": "BSEC alerts CDBL, bourses over cyberattack threats",
+"vittima": "",
+"testata": "The Business Standard",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdVYwblM2QWlSTTBELWgxMWh2OU5RT21lekV6ekU1YzN2VDNuNWxwSXZXX0taaFlwY0R5dlVybW5CNlZTS0dqMVF4MnFUU2EweVZzWWpETjdRXzFIeHlpcEJCVDFvSVJvel9RaFM5MG12TXRGRWVmMGZCRUhtUTNyQ1dENXp6WkpEczRBTk1Va3cwczN1MlVYSmRjQ2s?oc=5",
+"data": "2026-12-30T08:35:22Z"
+},
+{
+"id": "2141df6f0ee5b9e4",
+"titolo": "Penang government data breach confined to test server, says Exco Zairil",
+"vittima": "",
+"testata": "联合早报",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNkxiZ0E3UldUVGk3R25vQS1Wb0dSLW9RSjNXcEVuaWZwTEdEaDhmc2N5aDlOTUVzYy01ZENSV1pYWHZZWW1qUERjZGlUdmowME1NQ21qZ0xpSFlyWGd6ejY1Mnl3YVg1UmxYaVBQdVdiSGd2WFQ4VzVpWWNYWEQtVmFkbV8yM3ItM3FCc1RxSkdtU0tFZm9DR3poSk5sNl9HRG1kbGRfNy1CX3JLdzdWSEZkWUdtN0NPVUwyTEp4YWE1aWRD?oc=5",
+"data": "2026-12-30T08:33:32Z"
 },
 {
 "id": "8f74be613d485406",
@@ -459,6 +900,15 @@
 "data": "2026-12-30T08:15:09Z"
 },
 {
+"id": "324bbe34d3193cbf",
+"titolo": "Cyberattack disables French National Assembly and election websites — Anadolu",
+"vittima": "",
+"testata": "UA.NEWS",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRU5hOUFsWWdrbHJQNlF3LUVZV3ZUSWJJSlF4UWUzSUxWdFpra29Mem9oNWdROGc0UTMxVHRNRFV1cGVmQVIwa1phWkVHcXdXMllMYjUtaEx6SFk2THV5dDhYbTAxMWtQWi1uMHAzMF9HTG81czZvc2xaSkt1RGtIak55WmJoVWI0dlYtXzEtZ1FtOHZMZ3A1aGlLOEx6Qm96MFVtUmlDcTV3aWo4MkFoZDd3?oc=5",
+"data": "2026-12-30T08:14:47Z"
+},
+{
 "id": "417be3c14488edd0",
 "titolo": "Personal data exposed: Luxembourg customers potentially affected by Monoprix data breach",
 "vittima": "",
@@ -501,6 +951,15 @@
 "testata": "The Standard (HK)",
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNamQwMjFjcHlseHVQVUJtMENVa00xbmIwWmRKOW9MUEhsUkotZUoxcjVDamNmRDFlb3RCSzBBX0lwOG9CVlp6TU5wV1ZvcE9kUlN0QkRFM2VZWUtySHJlZFlfZHpBQlZoSG1PeW1hM0pHWS1mZHZGOGZOSGVhM3hzcjlxUHQxUzg0SlNVYW5ZZzVLbUFJZWhnRGFUbzhQV1EyN2IxVnMzZ1RQWmlHWHpmTnZPa05LUTgwMWc?oc=5",
+"data": "2026-12-30T08:07:36Z"
+},
+{
+"id": "e44b165ba60eea01",
+"titolo": "Singapore banks to compensate customers for cyberattack losses",
+"vittima": "",
+"testata": "China Labour Bulletin",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVmVacmE1bk5KS2htdzBfNUQ1c1ZIVFdwNGJ5eEJRNHRZZjBpdDRKNi1yTzE1VXM3b0dTT1NpLXFBam5RVkNRU1dEbUhZcFdCU2pHaTZYRE1RczlKbjZhMlMxVnJIZE51R3hlc3RDc3p1elBHWWM1Z2ZUU2ZOODJVYXZ6cE03NGppdkIwLU81ZVJBWTQzZ09UbGU0cFBSU3M?oc=5",
 "data": "2026-12-30T08:07:36Z"
 },
 {
@@ -547,6 +1006,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb2lyVzF6UXU3bjdBTVhLdkdjQ2xLMkRWZ3NlMFhvU1FpNVBzcjBSRXZQUXIzRldYVlFZNlo0VGRUbFVGRTNwZF9fRWw5OVduZkItNzNqWVFJVWEzOFpMRnloaFZVdVZOVVlCYll3bzk0MDJoUjJiUzF5WFJ2WWtlOG9rZFhEZzBNSk92eEkxekxVcEJpUXp0M1BOeEpqUzNKMTM5blRoUWFKOWhfYmVsaExaNjNqQQ?oc=5",
 "data": "2026-12-30T08:03:55Z"
+},
+{
+"id": "175726ebc1cda4c6",
+"titolo": "Data of millions of property-owners in France stolen in cyberattack",
+"vittima": "",
+"testata": "The Local France",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVEh4YkE3LWVqTDJaU21YZVktNUxmU3hySlM1aW4tellWR29vdDItNXFJVGl0X3ByTDRJVkdIR1NpcGdIcUxsZWZXUUppMDc0elFZQlRHS0o0Q0RGZ253T3FBbllITFNCOW1aOHlJR0JjSTk0OGJibDNEUW45ZkJhNUN6SVpMZF92S2wxRWMwYTBRQmdQSk5YX2wycFVSQQ?oc=5",
+"data": "2026-12-30T08:03:54Z"
 },
 {
 "id": "f390cf303464e6bf",
@@ -627,6 +1095,15 @@
 "testata": "The Times of India",
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQclZ5NFpkXzJHYkZGQWt0R0NNZENybU1KQ1pVUnQ3ZnEwN3RkRnFYV2hsOWZub1l5bHUyRlNoc051RDVZbE9VNV9FcGZ2bThuVE1uOVcyZEFSMzB3X0VuNEJaUkNETWZJc1Q5TGZpN1ZrbjlNSVhrTzhPZk5sZWxqcHN2d2g4dmpBdUJzZXRjdjZacmZ4OVRCTWdJclJBalBkSEc1aFFneW0zbm9wNmZVM2dQSkVpUEUtS09IMmtkcWdZTkFyTVROd3dmaXFrYndMaS1ta1ZFRUo3NWdZUUR4b0FOS0lRamUzOEtDS3V2TDZaRGp4REdxZEtqSC1yanN1LV9B0gGIAkFVX3lxTFBod0F2NVlYZFZzN3k1WEZHNzZyT2RYNVpBYlNFMjdPZ18wUHBNdVUtaUxtbkFHUDVCOU8yUXVUYTRNbzd3TGJ2dkdBV202bVNpeE5RT0ludXVQZExJN3dMMy1MM0VONWRfb0h3WmQxanJMUEtMdWFBMG1OLUUyRF9SUE1aYnE0Qml1RGM1anpDRl9maDRBSDQtTTFmNVZVRzNPWUFTZFdRWi1SM1FZTjQzamlaZzU2NGJzd0dSMHk3WVR2R0xuNzRWYlphME9fa1hKYkp0Wk5ac19hUUVIVWZYWUEyOWRPaXBmTG1jTkU2WFFmZnBVaFZVeEUzQ2d6ZndQV09Qa1R6Qg?oc=5",
+"data": "2026-12-30T07:59:00Z"
+},
+{
+"id": "275136f299be54b2",
+"titolo": "Francia: attacco hacker paralizza il sito dell'Assemblea nazionale",
+"vittima": "",
+"testata": "Euroborsa",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kWFNOaXVqTVRzc0J5a3RpZVY4QXBJYlEwV0lMdENNNklrU2FRRzdXZXlVTWFoVmRMeDBmZEptajhqUVRfdjZCTXpXOVE1M0hRS24yLTZlU0FUdGE4bWJNSEt1MEhDZjVFZDdlSg?oc=5",
 "data": "2026-12-30T07:59:00Z"
 },
 {
@@ -1656,6 +2133,15 @@
 "data": "2026-12-30T05:33:00Z"
 },
 {
+"id": "cd1cf2123bf5b62d",
+"titolo": "Culture Kings warns customers personal information exposed in Yotpo cyberattack",
+"vittima": "",
+"testata": "7NEWS",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTF9KQWVvaVg4VWItRjZSRDU5MVRuNXM4MnR1ZGRDMUlXYWtWV1NuUGJMZldGbEFHY2t1UTg2S19ESEt4em43TmpxRUlGN0lRdjhobmFLZGwyQ1RxNkRiQXFkUWhiQm9BdkZ6c3ZPVHZWejN4bGpyTlRidHc3RUVpbS1pajgyd0ZFWjhYUHBhOHE3VU5Bbm5RVUtvVnpuY0V6d3ZWUjdaTVkyUzBsQTNMRER3ZTAzM3dtbGVmTzk3SWdPeTZjQlFaMtIBzgFBVV95cUxQZ2MxcGtwNWx5OGtEc3lRbVgwZldUOThTRjBwTVR5d0M0UFB6YlFRV0l3ZkJRU0w2V24tTHV4M0FpbFpnUVNXRWxSa3RIX3JFWXZjaVlDckRlMHp2dWt5S3JFNDhnYTdMU2FjRTdYR1FrVGpYTHJwN3BkeGZtaDRjZHQ5UFJ3QmplTmh0WlBZMTZscXJCcXVJVnN1WnVMNmNrOEgyM1NxaXB3OWNfanBlcEZ3OHlVd3BTRjVjd0ZCbDhabi1oMUItbWh2VkpKdw?oc=5",
+"data": "2026-12-30T05:31:00Z"
+},
+{
 "id": "8b890046926fcf89",
 "titolo": "Singapore wealth manager Endowus reports hack of client data",
 "vittima": "",
@@ -2106,6 +2592,15 @@
 "data": "2026-12-30T03:55:00Z"
 },
 {
+"id": "257b5d74775b94f0",
+"titolo": "South Korea's Yellow Umbrella Mutual Aid Data Breach Widens to Include Resident Registration Numbers, Passport Numbers, and Consultation Records",
+"vittima": "",
+"testata": "BigGo Finance",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5td3l5eS1yVTJYUFRhSWd6aWI5N1NIX3d3Q0ROVXExb1pvbWhMX1RqRkt1ODJ4dWVLZWdOYWFxQURVNWEzajVCUllaVjVwUXkyRjQtTEtlWEpCQkFHWTdGUTNxMjdJN2UteTFTUlNodG5yUkx3UHc?oc=5",
+"data": "2026-12-30T03:55:00Z"
+},
+{
 "id": "490ac001b59f427c",
 "titolo": "Google AI breach stokes fears of stolen code used as cyberattacks",
 "vittima": "",
@@ -2283,6 +2778,15 @@
 "testata": "The Business Times",
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRk5hNTV2cGJzQ1pwbEd5WXE1bUR4d0phNzB1TDBheHdQa1ZyOUtrMTZqQ0F2QXFGeTc1ZGhtSzM4dkI5VXA5NWtFeXZPRDBMQ1J0VHdwTXhjamNXd3dIR2U0bGpJdVRDZDRIZkZ0RzZOTHdZbnB5eXFKbTVBb0FqNWVnc1lyaFhVMXhrdDJBSTRCdklXdWQ1THlvMlM4YmRyN2oyNE9famNCTTloa2VZN1BPUmt4dnozNmt5NzkzdFBkUmhKZ3puTkFGcmY3Zw?oc=5",
+"data": "2026-12-30T02:37:00Z"
+},
+{
+"id": "17b30f7dd3ca468b",
+"titolo": "From Maybank to Singapore Pools: What you need to know about the cyberattacks hitting the city-state",
+"vittima": "",
+"testata": "The Business Times",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ0tsS1o1ZG4ySjhTZkZVQ2tPMW5kb1dWSER6T1hxRVBBOURDLUtmdzNwRzV0cmlBbWQ2eU1uQWRDVndqRklLR1ZHXzdvalppYnUtX1RNSkNjVmp4cDdyV1N4NW94YWx0Y0c1Y3MxZ1VOVDFqV0FDZExOR19XbjF3czdFVGlfOVpGY0ZmMEZVNFZrcThqNm8zWERsNWxQSEVXWWpWcmlHOGRqTHhWOEFnVDgxSUJKVU8tQVZmZlZvV3EzX0VZSjZOc3N2SWNNNG9scE9VdA?oc=5",
 "data": "2026-12-30T02:37:00Z"
 },
 {
@@ -6766,6 +7270,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wVUdxbDVUM0VQQXJCaWxRZnl4cWJDVFh0QkZGMEhtc19GY3dRRWVPdHZfRUozZkM3QW96VjJya1RyTkVlLXhkNGd1YnVMdzYyekx4eEY3RXlGZ0d0akdxN2JraWFMYVlMT0pNUjlTRFlKN3FyUzdj?oc=5",
 "data": "2026-12-29T14:46:53Z"
+},
+{
+"id": "5f94c2a9761854c8",
+"titolo": "Google afferma che un hacker ha sottratto il codice di due modelli Gemini in una violazione dei dati",
+"vittima": "",
+"testata": "MarketScreener Italia",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcHhEakkxMDhfeDhpUFpIODk1MHgzU2dZUVdmNnVDeG5ocWxJZDRjT3J1R3pyLVNBWW1fZG4zN2FKR1BveTBkMFI3QUd3LW9jV3FsTkVjVkdGR3JfSDRZZkRvRnZDNXZIcHhQbFZueUFaUFp3T09DV3RVRXRKQk5BLVQyVVctSGl3MlFDODZ6Unhoc1hjMWVsQWpfMGhtVGlPclk0clN3MHBRYllpQnlfWnJscFdnb3NJRG8tR1QxUW0wcklvcFRrV0xZYzd4MjlXXzlQdWlnZ3hybWNQcjBkMkZrYmxjUVVhM3c?oc=5",
+"data": "2026-12-29T14:45:01Z"
 },
 {
 "id": "cd74f4eb46085f47",

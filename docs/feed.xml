@@ -6,8 +6,96 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 30 Dec 2026 09:16:33 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 10:15:13 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-162399 - Red Hat Red Hat Enterprise Linux 10 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162399</link>
+<guid isPermaLink="false">CVE-2026-162399#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 10:15:13 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters. The agent processes the managed server's INFO response in an unsafe way, allowing a client of the managed server to execute arbitrary commands as root on the cluster node. An attacker needs client access to the managed server with permission to run a small set of database commands; on servers without authentication configured, any client that can reach the server port can exploit this flaw to gain root privileges on the cluster node.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162399">https://www.cve.org/CVERecord?id=CVE-2026-162399</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162399">https://nvd.nist.gov/vuln/detail/CVE-2026-162399</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162122 - Universidad de Chile SUCHAI Flight Software [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162122</link>
+<guid isPermaLink="false">CVE-2026-162122#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 10:15:13 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. This affects the function obc_system of the file src/system/cmdOBC.c of the component OBC Command Handler. Such manipulation leads to os command injection. The attack can be launched remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162122">https://www.cve.org/CVERecord?id=CVE-2026-162122</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162122">https://nvd.nist.gov/vuln/detail/CVE-2026-162122</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162121 - Mercury MAC1200R [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162121</link>
+<guid isPermaLink="false">CVE-2026-162121#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 10:15:13 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in Mercury MAC1200R 2.0_150228/2.0_161124. The impacted element is an unknown function of the file /bin/ated. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162121">https://www.cve.org/CVERecord?id=CVE-2026-162121</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162121">https://nvd.nist.gov/vuln/detail/CVE-2026-162121</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159748 - plainware Locatoraid Store Locator [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159748</link>
+<guid isPermaLink="false">CVE-2026-159748#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 10:15:13 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in plainware Locatoraid Store Locator locatoraid allows SQL Injection.This issue affects Locatoraid Store Locator: from n/a through 3.9.77.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159748">https://www.cve.org/CVERecord?id=CVE-2026-159748</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159748">https://nvd.nist.gov/vuln/detail/CVE-2026-159748</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159725 - Groundhogg Groundhogg [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159725</link>
+<guid isPermaLink="false">CVE-2026-159725#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 10:15:13 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Groundhogg Groundhogg groundhogg allows SQL Injection.This issue affects Groundhogg: from n/a through 4.14.3.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159725">https://www.cve.org/CVERecord?id=CVE-2026-159725</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159725">https://nvd.nist.gov/vuln/detail/CVE-2026-159725</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159678 - Podlove org Podlove Podcast Publisher [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159678</link>
+<guid isPermaLink="false">CVE-2026-159678#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 10:15:13 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Podlove org Podlove Podcast Publisher podlove-podcasting-plugin-for-wordpress allows SQL Injection.This issue affects Podlove Podcast Publisher: from n/a through 4.5.10.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159678">https://www.cve.org/CVERecord?id=CVE-2026-159678</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159678">https://nvd.nist.gov/vuln/detail/CVE-2026-159678</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159389 - ShortPixel ShortPixel Image Optimizer [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159389</link>
+<guid isPermaLink="false">CVE-2026-159389#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 10:15:13 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Improper Control of Generation of Code ('Code Injection') vulnerability in ShortPixel ShortPixel Image Optimizer shortpixel-image-optimiser allows Remote Code Inclusion.This issue affects ShortPixel Image Optimizer: from n/a through 6.6.3.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159389">https://www.cve.org/CVERecord?id=CVE-2026-159389</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159389">https://nvd.nist.gov/vuln/detail/CVE-2026-159389</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159305 - Ultimate Member JobBoardWP – Job Board Listings and Submissions [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159305</link>
+<guid isPermaLink="false">CVE-2026-159305#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 10:15:13 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Ultimate Member JobBoardWP – Job Board Listings and Submissions jobboardwp allows Blind SQL Injection.This issue affects JobBoardWP – Job Board Listings and Submissions: from n/a through 1.3.7.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159305">https://www.cve.org/CVERecord?id=CVE-2026-159305</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159305">https://nvd.nist.gov/vuln/detail/CVE-2026-159305</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-158972 - WordLift Srl WordLift [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158972</link>
+<guid isPermaLink="false">CVE-2026-158972#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 10:15:13 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Incorrect Privilege Assignment vulnerability in WordLift Srl WordLift wordlift allows Privilege Escalation.This issue affects WordLift: from n/a through 3.54.20.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158972">https://www.cve.org/CVERecord?id=CVE-2026-158972</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158972">https://nvd.nist.gov/vuln/detail/CVE-2026-158972</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-158502 - Pepro Dev. Group PeproDev Ultimate Invoice [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158502</link>
+<guid isPermaLink="false">CVE-2026-158502#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 10:15:13 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Deserialization of Untrusted Data vulnerability in Pepro Dev. Group PeproDev Ultimate Invoice pepro-ultimate-invoice allows Object Injection.This issue affects PeproDev Ultimate Invoice: from n/a through 3.2.56.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158502">https://www.cve.org/CVERecord?id=CVE-2026-158502</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158502">https://nvd.nist.gov/vuln/detail/CVE-2026-158502</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157155 - KaizenCoders Update URLs &amp; Quick and Easy way to search old links and replace them with new links in WordPress [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157155</link>
+<guid isPermaLink="false">CVE-2026-157155#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 10:15:13 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Deserialization of Untrusted Data vulnerability in KaizenCoders Update URLs &amp; Quick and Easy way to search old links and replace them with new links in WordPress update-urls allows Object Injection.This issue affects Update URLs &amp; Quick and Easy way to search old links and replace them with new links in WordPress: from n/a before 1.5.6.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157155">https://www.cve.org/CVERecord?id=CVE-2026-157155</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157155">https://nvd.nist.gov/vuln/detail/CVE-2026-157155</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-79381 [PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-79381</link>
@@ -730,94 +818,6 @@
 <pubDate>Tue, 29 Dec 2026 19:44:59 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Improper neutralization of internal special elements vulnerability in Apache Commons Lang. An attacker that could influence the exception message of an exception formatted with ExceptionUtils.getRootCauseStackTrace could trick it into showing invalid frames and dropping valid frames. This issue affects Apache Commons Lang: before 3.22.0. Users are recommended to upgrade to version 3.22.0 or later, which fix the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159126">https://www.cve.org/CVERecord?id=CVE-2026-159126</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159126">https://nvd.nist.gov/vuln/detail/CVE-2026-159126</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-158688 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-158688</link>
-<guid isPermaLink="false">CVE-2026-158688#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 19:44:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>Net::Netmask versions before 3.000 for Perl create 0.0.0.0/0 from a malformed hexadecimal netmask. Net::Netmask parses, manipulates and looks up IP network blocks. A netmask passed as a separate argument is treated as hexadecimal when "0x" and a hexadecimal digit appear anywhere in it. The whole string is then converted, and a string that does not start with a hexadecimal number converts to 0, the netmask of 0.0.0.0/0. safe_new('10.1.2.3', 'x0xffffff00') returns 0.0.0.0/0 without an error. A rule built from such a netmask covers every IPv4 address.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158688">https://www.cve.org/CVERecord?id=CVE-2026-158688</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158688">https://nvd.nist.gov/vuln/detail/CVE-2026-158688</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-149386 - Apache Software Foundation Apache Airflow Snowflake provider [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-149386</link>
-<guid isPermaLink="false">CVE-2026-149386#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 19:44:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The fix for CVE-2025-50213 in the Snowflake provider's CopyFromExternalStageToSnowflakeOperator quoted each entry of `files` but did not escape backslashes, so a file name containing a backslash could end the quoted string early in the generated COPY INTO statement. Someone who controls the file names passed to the operator, for example through run configuration templated into `files`, could inject SQL that runs with the Snowflake connection's privileges. Users who already upgraded for CVE-2025-50213 should also upgrade to apache-airflow-providers-snowflake 6.22.1 or later.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149386">https://www.cve.org/CVERecord?id=CVE-2026-149386</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149386">https://nvd.nist.gov/vuln/detail/CVE-2026-149386</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-149385 - Apache Software Foundation Apache Airflow Microsoft Azure provider [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-149385</link>
-<guid isPermaLink="false">CVE-2026-149385#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 19:44:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>The Microsoft Azure provider's GCSToAzureBlobStorageOperator and S3ToAzureBlobStorageOperator built destination blob names from source object names without rejecting `..` segments. Someone able to create objects in the source GCS or S3 bucket could make the operator write blobs outside the configured blob prefix, including into other containers the Azure connection can write to, when the operator ran. Users are advised to upgrade to apache-airflow-providers-microsoft-azure 15.6.0 or later.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149385">https://www.cve.org/CVERecord?id=CVE-2026-149385</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149385">https://nvd.nist.gov/vuln/detail/CVE-2026-149385</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-149384 - Apache Software Foundation Apache Airflow Samba provider [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-149384</link>
-<guid isPermaLink="false">CVE-2026-149384#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 19:44:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The fix for CVE-2026-49818 in the Samba provider's GCSToSambaOperator rejected `..` path segments in GCS object names, but not segments written with backslashes, which the SMB client also treats as path separators. Someone able to create objects in the source GCS bucket could name an object with `..\` segments and make the operator write files outside the configured `destination_path` on the Samba share when the operator ran. Users who already upgraded to apache-airflow-providers-samba 4.12.6 for CVE-2026-49818 should also upgrade to apache-airflow-providers-samba 4.15.0 or later.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149384">https://www.cve.org/CVERecord?id=CVE-2026-149384</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149384">https://nvd.nist.gov/vuln/detail/CVE-2026-149384</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-149383 - Apache Software Foundation Apache Airflow Teradata provider [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-149383</link>
-<guid isPermaLink="false">CVE-2026-149383#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 19:44:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The Teradata provider's TdLoadOperator ran tdload on a remote host over SSH by joining `tdload_options` and the job name into one shell command without quoting them. A user who can trigger a Dag and pass run configuration that is templated into these fields could run arbitrary commands on the remote host as the SSH connection user. This affects Dags that use TdLoadOperator with an SSH connection to a remote host. Users are advised to upgrade to apache-airflow-providers-teradata 3.7.3 or later.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149383">https://www.cve.org/CVERecord?id=CVE-2026-149383</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149383">https://nvd.nist.gov/vuln/detail/CVE-2026-149383</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-148989 - Apache Software Foundation Apache ActiveMQ Client [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-148989</link>
-<guid isPermaLink="false">CVE-2026-148989#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 19:44:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>Apache ActiveMQ contains a startup-ordering and error-handling flaw in its blocking SSL transport. The transport can start processing protocol commands before the initial TLS handshake completes. If the handshake subsequently fails with a Java Error, such as an OutOfMemoryError, cleanup may not stop command processing. A remote attacker able to trigger this condition could bypass TLS client-certificate authentication on connectors configured with needClientAuth=true, potentially accessing or consuming messages subject to the broker’s additional authentication and authorization controls. This issue affects Apache ActiveMQ Client: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ Broker: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.3, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.3, from 6.0.0 before 6.4.1. Users are recommended to upgrade to version 5.19.13 or 6.4.1, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-148989">https://www.cve.org/CVERecord?id=CVE-2026-148989</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-148989">https://nvd.nist.gov/vuln/detail/CVE-2026-148989</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-148953 - Apache Software Foundation Apache ActiveMQ Client [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-148953</link>
-<guid isPermaLink="false">CVE-2026-148953#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 19:44:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A deserialization allowlist bypass in the activemq-client component of Apache ActiveMQ Classic allows an attacker able to supply a crafted serialized messageto bypass trusted-package restrictions on dynamic proxy interfaces. ClassLoadingAwareObjectInputStream.resolveProxyClass() validates only the generated proxy class, without validating each declared interface. By combining a non-public interface from a trusted package with an otherwise disallowed public interface, an attacker can cause the generated proxy to pass the trusted-package check. When an application deserializes the payload through ObjectMessage or ObjectStreamWireFormat, this can introduce proxies implementing disallowed interfaces and trigger interface initialization. Impact depends on the interfaces and initialization code present on the receiving application's classpath. This issue affects Apache ActiveMQ Client: before 5.19.13, from 6..0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.13, from 6.0.0 before 6.4.1. Users are recommended to upgrade to version 6.4.1, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-148953">https://www.cve.org/CVERecord?id=CVE-2026-148953</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-148953">https://nvd.nist.gov/vuln/detail/CVE-2026-148953</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-146890 - Apache Software Foundation Apache Airflow Apache Kafka provider [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-146890</link>
-<guid isPermaLink="false">CVE-2026-146890#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 19:44:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The Apache Kafka provider decided that a broker was Google Managed Kafka whenever the bootstrap.servers setting merely contained the strings "managedkafka" and "cloud.goog", without checking that the host belongs to Google. A user allowed to edit a Kafka connection but not to read the google_cloud_default connection could set the broker to a host they own with a name containing those strings (with SASL_SSL and OAUTHBEARER enabled). The hook then sent the current Google OAuth access token from google_cloud_default to that broker. The token could be used against Google Cloud APIs with the service account's permissions until it expired. Users are advised to upgrade apache-airflow-providers-apache-kafka to 3.2.0 or later.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146890">https://www.cve.org/CVERecord?id=CVE-2026-146890</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146890">https://nvd.nist.gov/vuln/detail/CVE-2026-146890</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-146871 - Apache Software Foundation Apache Airflow Celery provider [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-146871</link>
-<guid isPermaLink="false">CVE-2026-146871#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 19:44:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>With [celery] ssl_active enabled and a RabbitMQ (AMQP) broker, the Celery provider checked that the broker's TLS certificate chained to a trusted CA but not that it was issued for the broker's host name. A network attacker able to answer connections meant for the broker could impersonate it and receive the broker user name and password from the scheduler and Celery workers. The attacker only needed any certificate from a trusted CA, or any publicly trusted certificate when ssl_cacert was empty. The fixed version checks the host name by default, can be turned off with the new [celery] ssl_check_hostname option, and does not apply the check to semicolon-separated broker failover lists. Users are advised to upgrade apache-airflow-providers-celery to 4.1.0 or later.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146871">https://www.cve.org/CVERecord?id=CVE-2026-146871</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146871">https://nvd.nist.gov/vuln/detail/CVE-2026-146871</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-146869 - Apache Software Foundation Apache Airflow Celery provider [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-146869</link>
-<guid isPermaLink="false">CVE-2026-146869#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 19:44:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>With CeleryExecutor, the scheduler decoded whole Celery result-backend entries written by workers instead of reading only the task state. A task running on a Celery worker, such as a Dag author's code, could overwrite its own result entry so that the scheduler ran attacker-controlled code. With a database result backend the scheduler unpickled the data. With a Redis or file result backend, Celery's exception rebuilding made the scheduler import installed modules, and in some deployments run the Dag file's code. This exposed the scheduler's JWT signing key and metadata database credentials in deployments that keep these away from workers. Users are advised to upgrade apache-airflow-providers-celery to 4.1.0 or later.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146869">https://www.cve.org/CVERecord?id=CVE-2026-146869</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146869">https://nvd.nist.gov/vuln/detail/CVE-2026-146869</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-137445 - Apache Software Foundation Apache Airflow Keycloak provider [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-137445</link>
-<guid isPermaLink="false">CVE-2026-137445#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 19:44:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Apache Airflow Keycloak provider 0.7.2 through 0.14.0, the default permissions created by `airflow keycloak-auth-manager create-all` and `create-permissions` in single-team mode gave the Viewer, User and Op roles an unrestricted read-only permission, and admin-only views were limited to administrators only when multi-team mode was enabled. A user with the Viewer role could therefore read the audit log, Variable values and Connection details. Deployments are affected when they use the Keycloak auth manager without multi-team mode, provisioned the Keycloak permissions with the provider's CLI, and use the AFFIRMATIVE decision strategy. This is the single-team counterpart of CVE-2026-92228, whose fix covered only team provisioning. Users are recommended to upgrade apache-airflow-providers-keycloak to 0.15.0 or later, which also includes the fix for CVE-2026-92228, and to re-run `airflow keycloak-auth-manager create-permissions` so existing realms get the narrowed permissions.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-137445">https://www.cve.org/CVERecord?id=CVE-2026-137445</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-137445">https://nvd.nist.gov/vuln/detail/CVE-2026-137445</a></p>]]></description>
 </item>
 </channel>
 </rss>
