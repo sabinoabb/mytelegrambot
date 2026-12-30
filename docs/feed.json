@@ -1,12 +1,217 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-30T12:07:59Z",
+ "generato": "2026-12-30T13:29:54Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-160019",
+   "primo_inserimento": "2026-12-30T13:29:54Z",
+   "storico": [
+    {
+     "data": "2026-12-30T13:29:54Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T13:29:54Z",
+   "pubblicata": "2026-12-30T12:09:55.681Z",
+   "descrizione": "Deserialization of Untrusted Data vulnerability in Bas Elbers Invoices for WooCommerce woocommerce-pdf-invoices allows Object Injection.This issue affects Invoices for WooCommerce: from n/a through 3.2.1.",
+   "titolo_cna": "WordPress Invoices for WooCommerce plugin <= 3.2.1 - PHP Object Injection vulnerability",
+   "cwe": [
+    "CWE-502"
+   ],
+   "assigner": "Patchstack",
+   "vendor": "Bas Elbers",
+   "prodotto": "Invoices for WooCommerce",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160019",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160019"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-160019#cvss",
+   "titolo": "CVE-2026-160019 - Bas Elbers Invoices for WooCommerce [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-159755",
+   "primo_inserimento": "2026-12-30T13:29:54Z",
+   "storico": [
+    {
+     "data": "2026-12-30T13:29:54Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T13:29:54Z",
+   "pubblicata": "2026-12-30T12:09:53.007Z",
+   "descrizione": "Incorrect Privilege Assignment vulnerability in Dimitri Grassi Salon booking system salon-booking-system allows Privilege Escalation.This issue affects Salon booking system: from n/a through 10.33.2.",
+   "titolo_cna": "WordPress Salon booking system plugin <= 10.33.2 - Privilege Escalation vulnerability",
+   "cwe": [
+    "CWE-266"
+   ],
+   "assigner": "Patchstack",
+   "vendor": "Dimitri Grassi",
+   "prodotto": "Salon booking system",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-159755",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-159755"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-159755#cvss",
+   "titolo": "CVE-2026-159755 - Dimitri Grassi Salon booking system [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-159746",
+   "primo_inserimento": "2026-12-30T13:29:54Z",
+   "storico": [
+    {
+     "data": "2026-12-30T13:29:54Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T13:29:54Z",
+   "pubblicata": "2026-12-30T12:09:54.305Z",
+   "descrizione": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in WP Mailster WP Mailster wp-mailster allows SQL Injection.This issue affects WP Mailster: from n/a through 1.9.2.0.",
+   "titolo_cna": "WordPress WP Mailster plugin <= 1.9.2.0 - SQL Injection vulnerability",
+   "cwe": [
+    "CWE-89"
+   ],
+   "assigner": "Patchstack",
+   "vendor": "WP Mailster",
+   "prodotto": "WP Mailster",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-159746",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-159746"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.3 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-159746#cvss",
+   "titolo": "CVE-2026-159746 - WP Mailster WP Mailster [CVSS 9.3]"
+  },
+  {
+   "cve": "CVE-2026-159730",
+   "primo_inserimento": "2026-12-30T13:29:54Z",
+   "storico": [
+    {
+     "data": "2026-12-30T13:29:54Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T13:29:54Z",
+   "pubblicata": "2026-12-30T12:09:54.255Z",
+   "descrizione": "Deserialization of Untrusted Data vulnerability in Ruben Garcia AutomatorWP automatorwp allows Object Injection.This issue affects AutomatorWP: from n/a through 6.1.7.",
+   "titolo_cna": "WordPress AutomatorWP plugin <= 6.1.7 - PHP Object Injection vulnerability",
+   "cwe": [
+    "CWE-502"
+   ],
+   "assigner": "Patchstack",
+   "vendor": "Ruben Garcia",
+   "prodotto": "AutomatorWP",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-159730",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-159730"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-159730#cvss",
+   "titolo": "CVE-2026-159730 - Ruben Garcia AutomatorWP [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-147485",
+   "primo_inserimento": "2026-12-30T13:29:54Z",
+   "storico": [
+    {
+     "data": "2026-12-30T13:29:54Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T13:29:54Z",
+   "pubblicata": "2026-12-30T12:36:59.986Z",
+   "descrizione": "Path traversal in Alchemy Phraseanet 4.1.20 and lower allowing an authenticated remote attacker to write arbitrary file outside the intended directory and execute arbitrary code as app user by overwriting www/api.php file.",
+   "titolo_cna": "Alchemy Phraseanet subdefs_service_callback Arbitrary File Write Vulnerability",
+   "cwe": [
+    "CWE-23"
+   ],
+   "assigner": "OCD",
+   "vendor": "Alchemy",
+   "prodotto": "Phraseanet",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-147485",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-147485"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-147485#cvss",
+   "titolo": "CVE-2026-147485 - Alchemy Phraseanet [CVSS 9.8]"
+  },
   {
    "cve": "CVE-2026-162487",
    "primo_inserimento": "2026-12-30T12:07:59Z",
