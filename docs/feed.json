@@ -1,12 +1,64 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-30T00:01:50Z",
+ "generato": "2026-12-30T01:38:18Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-161581",
+   "primo_inserimento": "2026-12-30T01:38:18Z",
+   "storico": [
+    {
+     "data": "2026-12-30T01:38:18Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T01:38:18Z",
+   "pubblicata": "2026-12-30T00:00:16.747Z",
+   "descrizione": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads to incorrect authorization. Remote exploitation of the attack is possible. The vendor was contacted early about this disclosure but did not respond in any way.",
+   "titolo_cna": "Mercury B360G Dms Web Management uhttpdSetPassword authorization",
+   "cwe": [
+    "CWE-285",
+    "CWE-863"
+   ],
+   "assigner": "VulDB",
+   "vendor": "Mercury",
+   "prodotto": "B360G",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "poc": [
+    {
+     "url": "https://github.com/xiaobai718-ab/CVE-2026-161581",
+     "descrizione": "",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-161581",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-161581",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161581.json"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-161581#cvss+poc",
+   "titolo": "CVE-2026-161581 - Mercury B360G [CVSS 10.0 | PoC]"
+  },
   {
    "cve": "CVE-2026-63468",
    "primo_inserimento": "2026-12-30T00:01:50Z",
