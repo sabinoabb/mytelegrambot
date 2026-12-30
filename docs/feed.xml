@@ -6,8 +6,57 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 30 Dec 2026 11:10:56 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 12:07:59 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-162487 - COPA-DATA zenon [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162487</link>
+<guid isPermaLink="false">CVE-2026-162487#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 12:07:59 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>COPA-DATA zenon uses default credentials for the built-in zenOnSrv account of the ZENON_2022 SQL Server instance. An unauthenticated remote attacker with network access to the instance can use these credentials to access the product databases it hosts. This issue affects zenon before 16 build 714421.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162487">https://www.cve.org/CVERecord?id=CVE-2026-162487</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162487">https://nvd.nist.gov/vuln/detail/CVE-2026-162487</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162484 - COPA-DATA zenon [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162484</link>
+<guid isPermaLink="false">CVE-2026-162484#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 12:07:59 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In COPA-DATA zenon, STRATONRT.EXE, which listens on TCP port 1200, does not properly validate file names supplied in file operation requests. An unauthenticated remote attacker can use directory traversal sequences to read and delete arbitrary files on the drive used by STRATONRT.EXE, and to create or overwrite files, including executables, anywhere within the top-level directory of its working path. These operations are performed in the security context of the user running STRATONRT.EXE. This issue affects zenon before 16 build 714421.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162484">https://www.cve.org/CVERecord?id=CVE-2026-162484</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162484">https://nvd.nist.gov/vuln/detail/CVE-2026-162484</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162435 - fosrl pangolin [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162435</link>
+<guid isPermaLink="false">CVE-2026-162435#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 12:07:59 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N</code></p><p>Pangolin before 1.29.0 contains an authentication bypass vulnerability in isPathAllowed() path rule matching that allows unauthenticated attackers to evade resource authentication by using ..; path segments. Attackers can request paths like /public/..;/admin/ that match a Bypass Auth rule while servlet containers such as Tomcat route them to protected backend resources.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162435">https://www.cve.org/CVERecord?id=CVE-2026-162435</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162435">https://nvd.nist.gov/vuln/detail/CVE-2026-162435</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162432 - projectnessie nessie [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162432</link>
+<guid isPermaLink="false">CVE-2026-162432#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 12:07:59 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Nessie before 0.110.2 contains an authentication bypass vulnerability in NessieAuthMechanism.authenticate() because checkPath() matches anonymous paths against the raw request path instead of the normalized path. Unauthenticated remote attackers can send requests starting with an anonymous prefix like /nessie-openapi containing dot segments to reach protected Nessie REST API endpoints.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162432">https://www.cve.org/CVERecord?id=CVE-2026-162432</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162432">https://nvd.nist.gov/vuln/detail/CVE-2026-162432</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162131 - Achal Dhir Open DHCP Server [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162131</link>
+<guid isPermaLink="false">CVE-2026-162131#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 12:07:59 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security vulnerability has been detected in Achal Dhir Open DHCP Server 2.01. The affected element is the function openSection of the file OpenDHCPServer.cpp. The manipulation leads to out-of-bounds write. The attack needs to be performed locally. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162131">https://www.cve.org/CVERecord?id=CVE-2026-162131</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162131">https://nvd.nist.gov/vuln/detail/CVE-2026-162131</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-162129 - Vantiva SBG10 [CVSS 10.0 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162129</link>
+<guid isPermaLink="false">CVE-2026-162129#cvss+poc</guid>
+<pubDate>Wed, 30 Dec 2026 12:07:59 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security flaw has been discovered in Vantiva SBG10 9.1.103AA72. This issue affects the function cmWEB_ValidCredential in the library libarris_web.so of the component CM Web UI credential handler. Performing a manipulation of the argument credential results in stack-based buffer overflow. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor explains: "The cited SURFboard device is no longer supported or in production and is not sold through our authorized retail channels. Units may still be available through third-party sellers; however, such sales do not change the device's support status or extend its product lifecycle. Because the device is out of support, we do not provide ongoing maintenance, security updates, or firmware updates for it. We recommend replacing it with a currently supported product." This vulnerability only affects products that are no longer supported by the maintainer.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/yerodin/CVE-2026-162129">https://github.com/yerodin/CVE-2026-162129</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162129">https://www.cve.org/CVERecord?id=CVE-2026-162129</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162129">https://nvd.nist.gov/vuln/detail/CVE-2026-162129</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162129.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162129.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-162124 - Universidad de Chile SUCHAI Flight Software [CVSS 10.0]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-162124</link>
@@ -217,14 +266,6 @@
 <category>CVSS</category>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N</code></p><p>Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/mayur-esh/PingIDM">https://github.com/mayur-esh/PingIDM</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-80325">https://www.cve.org/CVERecord?id=CVE-2026-80325</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-80325">https://nvd.nist.gov/vuln/detail/CVE-2026-80325</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-80325.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-80325.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162129 [PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162129</link>
-<guid isPermaLink="false">CVE-2026-162129#poc</guid>
-<pubDate>Wed, 30 Dec 2026 02:45:30 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/yerodin/CVE-2026-162129">https://github.com/yerodin/CVE-2026-162129</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162129">https://www.cve.org/CVERecord?id=CVE-2026-162129</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162129">https://nvd.nist.gov/vuln/detail/CVE-2026-162129</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162129.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162129.json</a></p>]]></description>
 </item>
 <item>
 <title>AGGIORNAMENTO: CVE-2026-161950 - twentyhq twenty [CVSS 9.1 | PoC]</title>
@@ -778,46 +819,6 @@
 <pubDate>Tue, 29 Dec 2026 20:38:10 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Server-Side request forgery (SSRF) vulnerability in Apache Answer. This issue affects Apache Answer: through 2.0.3. An authenticated user could configure an official notification integration to send a server-side request to an unintended destination. Users are recommended to upgrade to version 2.0.4, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128840">https://www.cve.org/CVERecord?id=CVE-2026-128840</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128840">https://nvd.nist.gov/vuln/detail/CVE-2026-128840</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-126502 - TP-Link Systems Inc. Omada Software Controller [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-126502</link>
-<guid isPermaLink="false">CVE-2026-126502#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 20:38:10 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L</code></p><p>The Omada Controller contains an arbitrary code execution vulnerability in its internal cluster-coordination service due to insufficient validation of class and method names during reflective method invocation. Successful exploitation may allow an attacker with access to the affected service to execute arbitrary code on the Controller.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-126502">https://www.cve.org/CVERecord?id=CVE-2026-126502</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-126502">https://nvd.nist.gov/vuln/detail/CVE-2026-126502</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-110271 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-110271</link>
-<guid isPermaLink="false">CVE-2026-110271#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 20:38:10 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>Mojo::Server::Daemon versions before 9.51 for Perl do not emit the finish event of WebSockets when data is sent together with the handshake. Mojo::Server::Daemon is a non-blocking HTTP and WebSocket server. Data that arrives with the handshake request is parsed as a new HTTP request, which replaces the WebSocket as the transaction of the connection. The WebSocket is then not closed when the connection ends. A remote client can make an application that frees resources in a finish handler keep them for every such connection.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-110271">https://www.cve.org/CVERecord?id=CVE-2026-110271</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-110271">https://nvd.nist.gov/vuln/detail/CVE-2026-110271</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-97684 - Apache Software Foundation Apache ActiveMQ [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-97684</link>
-<guid isPermaLink="false">CVE-2026-97684#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 19:44:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>When a broker has automatic address creation enabled (the default) it is supposed to require the createAddress permission any time a client action would cause a new address to be created, or an existing address to be updated to support an additional routing type. However, this check is not applied when a client creates a shared queue. This is the mechanism used for JMS 2.0 shared and shared-durable subscriptions, and for the equivalent shared-queue features in the Core and AMQP protocols. A user who has the createDurableQueue or createNonDurableQueue permission but not createAddress permission can use this path to implicitly create a brand-new address or add a routing type to an existing address. This issue affects Apache ActiveMQ: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 1.0.0 through 2.44.0. Users are recommended to upgrade to version 2.58.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-97684">https://www.cve.org/CVERecord?id=CVE-2026-97684</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-97684">https://nvd.nist.gov/vuln/detail/CVE-2026-97684</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-161295 - Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-161295</link>
-<guid isPermaLink="false">CVE-2026-161295#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 19:44:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) store a hard-coded secret service token in plaintext or in an easily recoverable format. The same token is shared across installations. An attacker can use this token (possibly with other access provided by CVE-2026-161293 or CVE-2026-161294) to gain access to administrative API routes. Fixed in 10.3.1.5.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161295">https://www.cve.org/CVERecord?id=CVE-2026-161295</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161295">https://nvd.nist.gov/vuln/detail/CVE-2026-161295</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160350 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160350</link>
-<guid isPermaLink="false">CVE-2026-160350#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 19:44:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>MooX::Cmd versions before 0.009 for Perl allow argument injection via white space in a command line argument. MooX::Cmd is an easy Moo way to build command organized CLI apps. new_with_cmd joins @ARGV with spaces, without quoting, and splits the result on white space before it looks for a subcommand and the command classes parse their options. A single argument that contains white space becomes several. With `report --owner 'bob --admin'`, the owner option is set to "bob" and the admin flag is set. An attacker who can supply an argument value to an application that runs such a command can add options or select a different subcommand, even when the application passes the arguments as a list without a shell.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160350">https://www.cve.org/CVERecord?id=CVE-2026-160350</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160350">https://nvd.nist.gov/vuln/detail/CVE-2026-160350</a></p>]]></description>
 </item>
 </channel>
 </rss>
