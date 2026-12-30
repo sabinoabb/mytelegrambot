@@ -6,8 +6,77 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 30 Dec 2026 01:38:18 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 02:45:30 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-80325 - Ping Identity PingIDM [CVSS 9.3 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-80325</link>
+<guid isPermaLink="false">CVE-2026-80325#cvss+poc</guid>
+<pubDate>Wed, 30 Dec 2026 02:45:30 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N</code></p><p>Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/mayur-esh/PingIDM">https://github.com/mayur-esh/PingIDM</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-80325">https://www.cve.org/CVERecord?id=CVE-2026-80325</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-80325">https://nvd.nist.gov/vuln/detail/CVE-2026-80325</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-80325.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-80325.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162129 [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162129</link>
+<guid isPermaLink="false">CVE-2026-162129#poc</guid>
+<pubDate>Wed, 30 Dec 2026 02:45:30 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/yerodin/CVE-2026-162129">https://github.com/yerodin/CVE-2026-162129</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162129">https://www.cve.org/CVERecord?id=CVE-2026-162129</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162129">https://nvd.nist.gov/vuln/detail/CVE-2026-162129</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162129.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162129.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-161950 - twentyhq twenty [CVSS 9.1 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161950</link>
+<guid isPermaLink="false">CVE-2026-161950#cvss+poc</guid>
+<pubDate>Wed, 30 Dec 2026 02:45:30 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Twenty before 2.36.0 contains an improper authentication vulnerability in AuthService.checkAccessForSignIn() that grants workspace access to unverified emails matching approved access domains. Unauthenticated attackers knowing a workspace ID can call signUpInWorkspace with an unowned address at the approved domain to join and modify CRM data.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-161950">https://github.com/googlesky/CVE-2026-161950</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161950">https://www.cve.org/CVERecord?id=CVE-2026-161950</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161950">https://nvd.nist.gov/vuln/detail/CVE-2026-161950</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161950.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161950.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-158040 - Amazon djl [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158040</link>
+<guid isPermaLink="false">CVE-2026-158040#cvss+poc</guid>
+<pubDate>Wed, 30 Dec 2026 02:45:30 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Inclusion of functionality from an untrusted control sphere in the model loading component in Amazon Deep Java Library before 0.39.0 might allow a context-dependent actor to execute arbitrary code in the process that loads the model via a model package that bundles precompiled Java classes or JAR files. To remediate this issue, users should upgrade to version 0.39.0 or later. In 0.39.0 and later, classes bundled in a model package are loaded only when DJL_LOAD_BUNDLED_CLASSES or -Dai.djl.load_bundled_classes is set, which should be enabled only for models from trusted sources.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/xnamishx/djl-serving-customoplibrary-rce">https://github.com/xnamishx/djl-serving-customoplibrary-rce</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158040">https://www.cve.org/CVERecord?id=CVE-2026-158040</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158040">https://nvd.nist.gov/vuln/detail/CVE-2026-158040</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158040.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158040.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157840 - Linux Linux [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157840</link>
+<guid isPermaLink="false">CVE-2026-157840#poc</guid>
+<pubDate>Wed, 30 Dec 2026 02:45:30 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>In the Linux kernel, the following vulnerability has been resolved: ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4 tcp_v4_err() and udp_err() look up the socket that sent the quoted packet by its IPv4 address fields, and can find an IPv6 socket that never sends IPv4. Such a socket holds the LOOPBACK4_IPV6 placeholder (127.0.0.6) in those fields, which a remote sender can write in the quoted header, and a UDP socket bound to :: is found by port alone. The IPv4 handler then acts on the IPv6 socket. A Fragmentation Needed caches an IPv4 route in it, which the next IPv6 transmit reads as an rt6_info, 32 bytes past the end of the rtable: BUG: KASAN: slab-out-of-bounds in ip6_xmit+0x141/0x1020 Read of size 8 at addr ff110000110c19d0 by task v4mapped_rtable/239 A destination unreachable aborts a pending IPv6 handshake, and ipv4_sk_update_pmtu() reads a cached rt6_info as an rtable. This is remotely reachable in at least three ways. A TCP child that cookie_v6_check() creates from an ACK with a v4-mapped source address is hashed by the placeholder (2^29 guesses for the cookie). An ordinary IPv6 connection is found the same way if its hash equals the hash of the placeholder tuple (2^32 attempts, as long as nothing leaks the keys). The third way is an L2TP tunnel socket over UDP/IPv6 bound to ::, which is found by port alone. Fix this where the handlers act on the socket: - tcp_v4_err() ignores the error if the socket sends IPv6: its icsk_af_ops build an IPv6 header, or it is a request made from an IPv6 SYN. The address alone is not enough, as an IPv6 connection can have a v4-mapped local address. - udp_err() and __udp4_lib_err_encap() ignore an IPv6 socket whose local address is neither :: nor v4-mapped, and ipv4_sk_update_pmtu() leaves a cached route of another family alone. The latter covers an unconnected kernel L2TP socket bound to ::, which sends IPv6. Also, make mptcpv6_handle_mapped() and mptcp_subflow_tcp_fallback() use WRITE_ONCE() so this can't introduce a data race with tcp_v4_err(), which now reads icsk_af_ops even while the user owns the socket. Tested on v7.4-rc7 and on stable 7.3, 6.18, 6.12, 6.6 and 6.1 with KASAN. Without the patch, a forged ICMPv4 error triggers the report above through each of the three routes; with it, none do. v4-mapped sockets and dual-stack sockets that send IPv4 still get their ICMP errors. I found the second and third remote routes during an LLM-based variant analysis of netdev patches that had KASAN reports. Hyunwoo Kim found the first route.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/re4/ConfusedTCP-CVE-2026-157840-POC">https://github.com/re4/ConfusedTCP-CVE-2026-157840-POC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157840">https://www.cve.org/CVERecord?id=CVE-2026-157840</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157840">https://nvd.nist.gov/vuln/detail/CVE-2026-157840</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157840.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157840.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-154017 [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-154017</link>
+<guid isPermaLink="false">CVE-2026-154017#poc</guid>
+<pubDate>Wed, 30 Dec 2026 02:45:30 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/roman-sv-sec/CVE-2026-154017">https://github.com/roman-sv-sec/CVE-2026-154017</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154017">https://www.cve.org/CVERecord?id=CVE-2026-154017</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154017">https://nvd.nist.gov/vuln/detail/CVE-2026-154017</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154017.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154017.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-130001 - mustache mustache [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-130001</link>
+<guid isPermaLink="false">CVE-2026-130001#cvss+poc</guid>
+<pubDate>Wed, 30 Dec 2026 02:45:30 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (2 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Mustache for Ruby is a logic-less template library for Ruby. Prior to 1.1.3, an attacker who controls a template string can chain built-in reflection and metaprogramming methods, including class, superclass and subclasses, to reach objects and functions not explicitly passed to the template. The advisory demonstrates arbitrary code execution in the Ruby application's context on Ruby 3.3 and later without additional dependencies or configuration, as well as file access and resource exhaustion. Additional methods provided by the application or installed gems can expand the attack surface. The advisory reports this issue fixed in version 1.1.3.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/LLCForge/CVE-2026-130001">https://github.com/LLCForge/CVE-2026-130001</a><br/><a href="https://github.com/cveForge/CVE-2026-130001">https://github.com/cveForge/CVE-2026-130001</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-130001">https://www.cve.org/CVERecord?id=CVE-2026-130001</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-130001">https://nvd.nist.gov/vuln/detail/CVE-2026-130001</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-130001.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-130001.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-127506 - Oracle Corporation Oracle Text [CVSS 9.9 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-127506</link>
+<guid isPermaLink="false">CVE-2026-127506#cvss+poc</guid>
+<pubDate>Wed, 30 Dec 2026 02:45:30 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Vulnerability in the Oracle Text component of Oracle Database Server. Supported versions that are affected are 19.3-19.33, 21.3-21.24 and 23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to compromise Oracle Text. While the vulnerability is in Oracle Text, attacks may significantly impact additional products (scope change). Successful attacks of this vulnerability can result in takeover of Oracle Text. CVSS 3.1 Base Score 9.9 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H).</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/arrowv14342492abdoul-ship-it/syzygy-oracle-hardening">https://github.com/arrowv14342492abdoul-ship-it/syzygy-oracle-hardening</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-127506">https://www.cve.org/CVERecord?id=CVE-2026-127506</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-127506">https://nvd.nist.gov/vuln/detail/CVE-2026-127506</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-127506.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-127506.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-161581 - Mercury B360G [CVSS 10.0 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-161581</link>
@@ -750,71 +819,6 @@
 <pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>JSON::Schema::Validate versions before 0.9.3 for Perl accept non-ASCII digits in the ipv4 format and out-of-range octets in IPv6 addresses with an embedded IPv4 address. JSON::Schema::Validate is a JSON Schema validator. The ipv4 format installed by register_builtin_formats matches octets with \d, which matches any Unicode decimal digit in a decoded JSON string, so an address written in Arabic-Indic digits passes. The ipv6 format checks an embedded IPv4 address only for one to three digits per octet, so ::ffff:999.999.999.999 passes. An application that relies on these formats before using the value in an allow-list or address lookup receives a value that converts to a different address or to none.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149380">https://www.cve.org/CVERecord?id=CVE-2026-149380</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149380">https://nvd.nist.gov/vuln/detail/CVE-2026-149380</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-149358 - CAREL boss Supervisors [KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-149358</link>
-<guid isPermaLink="false">CVE-2026-149358#kev</guid>
-<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-29</p><p>CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149358">https://www.cve.org/CVERecord?id=CVE-2026-149358</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149358">https://nvd.nist.gov/vuln/detail/CVE-2026-149358</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-146782 - Apache Software Foundation Apache Beam ElasticsearchIO [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-146782</link>
-<guid isPermaLink="false">CVE-2026-146782#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Improper neutralization of CRLF sequences ('CRLF injection') vulnerability in Apache Beam Java SDK ElasticsearchIO (org.apache.beam:beam-sdks-java-io-elasticsearch). This issue affects Apache Beam Java SDK ElasticsearchIO: from 0.5.0 before 2.79.0. In affected versions, `ElasticsearchIO.write()` and `ElasticsearchIO.docToBulk()` interpolate input elements directly into Elasticsearch newline-delimited `_bulk` API requests and JSON action wrappers without validating that each element is a single JSON object or neutralizing raw line breaks. In pipelines that forward untrusted, unvalidated strings (for example, from messaging queues or external inputs) and without compact JSON re-serialization or line splitting to `ElasticsearchIO`, an attacker who controls input elements can inject arbitrary `_bulk` actions (such as cross-index `delete`, `index`, or `update` requests, including inline Painless scripts if enabled on the cluster) or break out of JSON wrappers on partial-update and scripted-upsert paths, within the permissions of the Elasticsearch credentials configured for the pipeline. This vulnerability affects only the write transforms (`ElasticsearchIO.write()` and `ElasticsearchIO.docToBulk()`) in the Java SDK ElasticsearchIO connector artifact (`org.apache.beam:beam-sdks-java-io-elasticsearch`). Pipelines that only use `ElasticsearchIO.read()` are not affected. Apache Beam pipelines and deployments that do not use `org.apache.beam:beam-sdks-java-io-elasticsearch` — including other Beam Java SDK modules and I/O connectors, as well as the other SDKs — are not affected. Users are recommended to upgrade `org.apache.beam:beam-sdks-java-io-elasticsearch` to Apache Beam version 2.79.0, which validates every input element as a single JSON object with no trailing tokens, compacts valid multi-line JSON objects onto a single line, and adds `ErrorHandler` support via `withErrorHandler(...)`. Mitigation: Upgrade `org.apache.beam:beam-sdks-java-io-elasticsearch` to version 2.79.0 or later. If an immediate upgrade is not possible, validate and serialize each input element as a compact (single-line) RFC 8259 JSON object with no trailing tokens before passing it to `ElasticsearchIO.write()` or `ElasticsearchIO.docToBulk()`, and restrict the Elasticsearch credentials used by the pipeline to least-privilege index permissions.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146782">https://www.cve.org/CVERecord?id=CVE-2026-146782</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146782">https://nvd.nist.gov/vuln/detail/CVE-2026-146782</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-118033 - Apache Software Foundation Apache Artemis [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-118033</link>
-<guid isPermaLink="false">CVE-2026-118033#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>An unauthenticated MQTT client can cause the broker to buffer up to 256 MB of heap per connection before authentication occurs. This issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 1.1.0 through 2.44.0. Users are recommended to upgrade to version 2.58.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-118033">https://www.cve.org/CVERecord?id=CVE-2026-118033</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-118033">https://nvd.nist.gov/vuln/detail/CVE-2026-118033</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-110722 - Apache Software Foundation Apache Artemis [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-110722</link>
-<guid isPermaLink="false">CVE-2026-110722#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>When an unauthenticated attacker sends an MQTT CONNECT packet with a known subscriber's client ID and fails authentication, the broker inadvertently removes the subscriber's persistent subscription state, forcing the subscriber to re-subscribe when it reconnects. This issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 2.24.0 through 2.44.0. Users are recommended to upgrade to version 2.58.0, which fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-110722">https://www.cve.org/CVERecord?id=CVE-2026-110722</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-110722">https://nvd.nist.gov/vuln/detail/CVE-2026-110722</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2020-15175 - glpi-project glpi [CVSS 7.4 | KEV | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2020-15175</link>
-<guid isPermaLink="false">CVE-2020-15175#kev+poc</guid>
-<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
-<category>KEV</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-29; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.4 HIGH<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>In GLPI before version 9.5.2, the `​pluginimage.send.php​` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in “/files/”. Some of the sensitive information that is compromised are the user sessions, logs, and more. An attacker would be able to get the Administrators session token and use that to authenticate. The issue is patched in version 9.5.2.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Xn2/GLPwn">https://github.com/Xn2/GLPwn</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2020-15175">https://www.cve.org/CVERecord?id=CVE-2020-15175</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2020-15175">https://nvd.nist.gov/vuln/detail/CVE-2020-15175</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2020/CVE-2020-15175.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2020/CVE-2020-15175.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162003 - twobirdsfly Hentai-Park [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162003</link>
-<guid isPermaLink="false">CVE-2026-162003#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>HentaiPark 0.14.5 before 0.17.3 contains an authentication bypass vulnerability in the Web build API server because the onRequest hook in session.ts checks the undecoded request URL for the /api/v1/ prefix. Unauthenticated attackers can percent-encode path characters to reach any /api/v1/* route without a session, skipping app-lock, Origin and Host checks to export backups containing cookies and API keys or change settings.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162003">https://www.cve.org/CVERecord?id=CVE-2026-162003</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162003">https://nvd.nist.gov/vuln/detail/CVE-2026-162003</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162000 - gorolykmaxim upload-server-1 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162000</link>
-<guid isPermaLink="false">CVE-2026-162000#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>upload-server-1 through 3.0.0 contains a missing authentication vulnerability in backend/application.ts that leaves the /api/command-executor and /api/log-watcher REST and WebSocket endpoints unprotected by express-basic-auth. Unauthenticated remote attackers can execute registered commands and read log files, and with --admin enabled can register arbitrary shell commands for remote code execution.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162000">https://www.cve.org/CVERecord?id=CVE-2026-162000</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162000">https://nvd.nist.gov/vuln/detail/CVE-2026-162000</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-161499 - Netis WF2419E [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-161499</link>
-<guid isPermaLink="false">CVE-2026-161499#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C</code></p><p>A vulnerability was detected in Netis WF2419E 2.2.40982/3.2.40537. This issue affects the function network_test_sh of the file /bin/cscripts of the component Diagnostic Tools. The manipulation of the argument tools_ip_url results in os command injection. The attack can be launched remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161499">https://www.cve.org/CVERecord?id=CVE-2026-161499</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161499">https://nvd.nist.gov/vuln/detail/CVE-2026-161499</a></p>]]></description>
 </item>
 </channel>
 </rss>
