@@ -6,8 +6,80 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 30 Dec 2026 17:14:39 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 18:07:53 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-82030 - invoiceninja invoiceninja [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-82030</link>
+<guid isPermaLink="false">CVE-2026-82030#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Invoice Ninja through 5.14.3 contains a two-factor authentication bypass vulnerability in the OAuth login endpoint POST /api/v1/oauth_login. The password login calls verifyTwoFactor() before returning an API token, but the Google, Microsoft, and Apple sign-in paths in existingOauthUser(), handleGoogleOauth(), and loginOrCreateFromSocialite() log the user in and return an API token without checking whether the account has two-factor authentication enabled. Attackers who obtain a valid sign-in token for the victim's linked Google, Microsoft, or Apple identity can log in without the one-time password and gain full access to the victim's Invoice Ninja account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-82030">https://www.cve.org/CVERecord?id=CVE-2026-82030</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-82030">https://nvd.nist.gov/vuln/detail/CVE-2026-82030</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162644 - eProsima Fast-DDS [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162644</link>
+<guid isPermaLink="false">CVE-2026-162644#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, an unauthenticated sender can provide a one-to-three-byte DATA_FRAG single-fragment sample. CacheChange_t::calculate_required_fragmented_payload_size allocates only the payload length, while setFragmentSize unconditionally writes a four-byte fragment index into that buffer, causing an out-of-bounds heap write and possible process termination. This issue is fixed in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162644">https://www.cve.org/CVERecord?id=CVE-2026-162644</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162644">https://nvd.nist.gov/vuln/detail/CVE-2026-162644</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162631 - eProsima Fast-DDS [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162631</link>
+<guid isPermaLink="false">CVE-2026-162631#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, a remote unauthenticated sender can include a malformed EDS_* static endpoint property in an SPDP DATA(p) participant announcement when Static Endpoint Discovery is enabled. EDPStaticProperty::fromProperty parses an unbounded number of dot-separated integer segments into a four-byte entity ID, and an unsigned index underflow permits attacker-controlled writes beyond that stack buffer, causing a crash and potentially code execution. This issue is fixed in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162631">https://www.cve.org/CVERecord?id=CVE-2026-162631</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162631">https://nvd.nist.gov/vuln/detail/CVE-2026-162631</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162192 - Tenda AC6 [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162192</link>
+<guid isPermaLink="false">CVE-2026-162192#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in Tenda AC6 15.03.05.19/15.03.05.20. This affects the function GetUrlValue in the library /lib/libCfm.so. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been made available to the public and could be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162192">https://www.cve.org/CVERecord?id=CVE-2026-162192</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162192">https://nvd.nist.gov/vuln/detail/CVE-2026-162192</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160443 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160443</link>
+<guid isPermaLink="false">CVE-2026-160443#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl buffer whole backend responses in memory for HEAD requests in the proxy helpers. Mojolicious::Plugin::DefaultHelpers provides the default helpers of Mojolicious, including proxy-&gt;get_p, proxy-&gt;post_p and proxy-&gt;start_p, which forward a request to a backend server. The helpers copy the data they receive from the backend to the response for the client. The body of a response to a HEAD request is never sent, so the data stays in memory. A remote client can exhaust the memory of an application that forwards large resources by sending HEAD requests.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160443">https://www.cve.org/CVERecord?id=CVE-2026-160443</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160443">https://nvd.nist.gov/vuln/detail/CVE-2026-160443</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160437 [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160437</link>
+<guid isPermaLink="false">CVE-2026-160437#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>Mojo::UserAgent versions before 9.56 for Perl send cookies to the wrong host for URLs with a null character in the host name. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. The host name is not checked for null characters. The cookie jar compares the whole name, while the connection is made to the part before the null character. For "192.0.2.1%00.example.com" the cookies for example.com are sent to 192.0.2.1. An attacker who controls a URL or a redirect that the user agent follows can read cookies stored for another domain.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160437">https://www.cve.org/CVERecord?id=CVE-2026-160437</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160437">https://nvd.nist.gov/vuln/detail/CVE-2026-160437</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160435 [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160435</link>
+<guid isPermaLink="false">CVE-2026-160435#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>Mojo::Date versions before 9.56 for Perl accept years with more than four digits, causing later dates to be parsed incorrectly. Mojo::Date parses and generates HTTP dates. parse passes the year to Time::Local, which caches a value for each month and does not distinguish years that are 65536 apart. After a date in the year 67562 has been parsed, dates in the same month of 2026 are 65536 years off until the process is restarted. A remote client can use a header such as If-Modified-Since to make date comparisons in a server process give wrong results.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160435">https://www.cve.org/CVERecord?id=CVE-2026-160435</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160435">https://nvd.nist.gov/vuln/detail/CVE-2026-160435</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160434 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160434</link>
+<guid isPermaLink="false">CVE-2026-160434#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Mojolicious::Routes::Pattern versions before 9.56 for Perl do not escape placeholder values in generated paths. Mojolicious::Routes::Pattern renders the paths that url_for generates from routes. Values are inserted into the path unchanged, including slashes and dot segments. For a route /user/:id, the value "../admin" gives the path /user/../admin, which clients resolve to /admin. An attacker who controls a placeholder value can make links and redirects of an application point to a different resource.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160434">https://www.cve.org/CVERecord?id=CVE-2026-160434</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160434">https://nvd.nist.gov/vuln/detail/CVE-2026-160434</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160433 [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160433</link>
+<guid isPermaLink="false">CVE-2026-160433#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Mojo::Message::Request versions from 9.51 before 9.56 for Perl remove the SCRIPT_NAME prefix twice from some request paths under CGI and PSGI. Mojo::Message::Request represents an HTTP request. The prefix is removed from PATH_INFO unless REQUEST_URI starts with SCRIPT_NAME followed by PATH_INFO. A path with additional slashes or dot segments does not pass this comparison. With an application mounted at /app, a request for /app//app/admin is dispatched to the route for /admin. A remote client can bypass a path rule for /app/admin in the web server or a reverse proxy.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160433">https://www.cve.org/CVERecord?id=CVE-2026-160433</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160433">https://nvd.nist.gov/vuln/detail/CVE-2026-160433</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-94182 - PaperCut PaperCut NG/MF [CVSS 9.3 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-94182</link>
@@ -750,78 +822,6 @@
 <pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Parser versions before 3.107 for Perl allow a template file name containing a line feed to run Perl with EVAL_PERL disabled. Template::Parser compiles template documents into Perl code. location() writes the template's file name unescaped into the #line comment emitted before each directive, which the default FILE_INFO option enables. A line feed in the name ends the comment, so the rest of the name is compiled as Perl. With directive debugging on, _parse() also writes the name unescaped into a single-quoted string, where a quote breaks out the same way. Someone who can name a file that the application later renders as a template can run arbitrary Perl with the permissions of the rendering process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155610">https://www.cve.org/CVERecord?id=CVE-2026-155610</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155610">https://nvd.nist.gov/vuln/detail/CVE-2026-155610</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155606 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155606</link>
-<guid isPermaLink="false">CVE-2026-155606#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Directive versions before 3.107 for Perl leak one request's variables into later requests when LAST or NEXT is used inside a MACRO. Template::Directive generates the Perl code for template directives. A MACRO body is compiled into an eval between calls that localise and restore the variable stash. A LAST, NEXT or BREAK in the body becomes a Perl loop jump that leaves the eval and the macro before the stash is restored. process() then restores only one level, so the context stays on the request's stash. Later requests on the same Template object see the earlier request's variables, such as a signed-in user's name or CSRF token, wherever they do not set them themselves.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155606">https://www.cve.org/CVERecord?id=CVE-2026-155606</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155606">https://nvd.nist.gov/vuln/detail/CVE-2026-155606</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155605 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155605</link>
-<guid isPermaLink="false">CVE-2026-155605#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Provider versions before 3.107 for Perl serve a cached template from outside a per-request INCLUDE_PATH when the requested name spells its relative path. Template::Provider loads and compiles templates for Template Toolkit. _fetch() caches each compiled file template under its path, the INCLUDE_PATH directory joined with the name, and _fetch_path() looks a requested name up in that cache before searching the INCLUDE_PATH. With a relative directory such as tenants/alice, that cache key is also a valid template name. Where an application reuses one Template object and picks a relative INCLUDE_PATH per request, such as per tenant, a user who controls the template name can render another tenant's templates once they are cached.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155605">https://www.cve.org/CVERecord?id=CVE-2026-155605</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155605">https://nvd.nist.gov/vuln/detail/CVE-2026-155605</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155603 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155603</link>
-<guid isPermaLink="false">CVE-2026-155603#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Plugins versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled when a chained plugin provider declines a plugin. Template::Plugins loads plugins for the USE directive. fetch() puts the Template::Context at the front of the caller's argument list before it knows whether it can serve the request, and leaves it there when it declines. When LOAD_PLUGINS chains two providers and the first declines, the second adds the context again. The plugin then receives it in place of the template's first argument, so the template can read the private context back from the plugin. A template author can use that context to run arbitrary Perl with the permissions of the rendering process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155603">https://www.cve.org/CVERecord?id=CVE-2026-155603</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155603">https://nvd.nist.gov/vuln/detail/CVE-2026-155603</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155601 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155601</link>
-<guid isPermaLink="false">CVE-2026-155601#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>Template::Directive versions before 3.107 for Perl let the string Template::Iterator in FOREACH data make template processing fail. Template::Directive generates the Perl code for template directives. The code generated for FOREACH uses the list value as an existing iterator when UNIVERSAL::isa() reports it as a Template::Iterator. That is also true of the class name as a plain string once the class is loaded, which any earlier FOREACH does, so the string is called as an iterator object and the loop dies. An attacker who stores the string Template::Iterator in a value that a template loops over, such as a form field, makes that page fail for every visitor until the value is removed.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155601">https://www.cve.org/CVERecord?id=CVE-2026-155601</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155601">https://nvd.nist.gov/vuln/detail/CVE-2026-155601</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155567 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155567</link>
-<guid isPermaLink="false">CVE-2026-155567#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Directive versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a double-quoted string with nothing to interpolate. Template::Directive generates the Perl code for template directives. quoted() returns no Perl term for a double-quoted string that yields no items, such as "$". The operator and operand that follow are joined onto the preceding generated code, so "$" / '...' compiles to a Perl pattern match on the single-quoted text, and a (?{ }) block in it runs as Perl. A template author can run arbitrary Perl with the permissions of the rendering process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155567">https://www.cve.org/CVERecord?id=CVE-2026-155567</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155567">https://nvd.nist.gov/vuln/detail/CVE-2026-155567</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155563 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155563</link>
-<guid isPermaLink="false">CVE-2026-155563#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>Template::Stash versions before 3.107 for Perl leak one request's variables into later requests via a key in imported data that replaces the stash parent link. Template::Stash holds the variables of a template. The stash keeps the link to its parent as the _PARENT member of the same hash that holds the variables, and restores that parent at the end of each process() call. update(), the import virtual method and the short FOREACH form, which imports each item, copy every key of a hash into the stash, _PARENT included. An attacker who supplies a data record with a false _PARENT value keeps that request's stash, with its variables, as the base for later requests on the same Template object. Any other non-stash value makes every later process() call die.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155563">https://www.cve.org/CVERecord?id=CVE-2026-155563</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155563">https://nvd.nist.gov/vuln/detail/CVE-2026-155563</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155561 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155561</link>
-<guid isPermaLink="false">CVE-2026-155561#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Namespace::Constants versions before 3.107 for Perl allow a constant value containing a backslash to run Perl with EVAL_PERL disabled. Template::Namespace::Constants folds CONSTANTS values into templates at compile time. ident() writes each folded value into the generated Perl as a single-quoted literal, escaping single quotes but not backslashes. A value containing \' ends the literal early, and the rest of the value is compiled as Perl. A template can also build such a value from any constant through a folded virtual method, such as replace(). Whoever supplies a CONSTANTS value, and any template author, can run arbitrary Perl with the permissions of the rendering process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155561">https://www.cve.org/CVERecord?id=CVE-2026-155561</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155561">https://nvd.nist.gov/vuln/detail/CVE-2026-155561</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155556 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155556</link>
-<guid isPermaLink="false">CVE-2026-155556#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Context versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled by passing a macro reference to INCLUDE. Template::Context is the runtime context in which templates are processed. process() treats any code reference as a compiled template and calls it with the live Template::Context. A template can create a reference to one of its own macros, and INCLUDE of that reference binds the macro's argument to the context. Through the context a template author can turn EVAL_PERL back on and run arbitrary Perl with the permissions of the rendering process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155556">https://www.cve.org/CVERecord?id=CVE-2026-155556</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155556">https://nvd.nist.gov/vuln/detail/CVE-2026-155556</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155555 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155555</link>
-<guid isPermaLink="false">CVE-2026-155555#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Stash::XS versions before 3.107 for Perl read freed memory when a list held in a template variable is used as a variable name. Template::Stash::XS is the default XS implementation of the Template Toolkit variable store. When a template variable holding a list is used as a variable name, do_getset() walks that list as the identifier and passes the argument lists in it to each lookup without holding a reference. A macro called during the lookup can assign to the variable and free arguments still in use, such as the separator list_dot_join() is appending. A template author can print freed heap memory, including heap pointers, into the page.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155555">https://www.cve.org/CVERecord?id=CVE-2026-155555</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155555">https://nvd.nist.gov/vuln/detail/CVE-2026-155555</a></p>]]></description>
 </item>
 </channel>
 </rss>
