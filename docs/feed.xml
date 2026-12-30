@@ -6,8 +6,24 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 30 Dec 2026 10:15:13 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:10:56 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-162124 - Universidad de Chile SUCHAI Flight Software [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162124</link>
+<guid isPermaLink="false">CVE-2026-162124#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 11:10:56 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A flaw has been found in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. Affected is the function tm_merge_file of the file src/system/cmdTM.c. Executing a manipulation of the argument file_name can lead to os command injection. The attack may be launched remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162124">https://www.cve.org/CVERecord?id=CVE-2026-162124</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162124">https://nvd.nist.gov/vuln/detail/CVE-2026-162124</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156502 - ZKTeco DL-852Q28B-LP [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156502</link>
+<guid isPermaLink="false">CVE-2026-156502#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 11:10:56 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N</code></p><p>ZKTeco DL-852Q28B-LP camera is vulnerable to Path Traversal in the file-read function. An unauthenticated attacker can use traversal sequences to bypass authentication and read arbitrary files on the server. This issue was fixed in version 5.0.2.1 20261216.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156502">https://www.cve.org/CVERecord?id=CVE-2026-156502</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156502">https://nvd.nist.gov/vuln/detail/CVE-2026-156502</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-162399 - Red Hat Red Hat Enterprise Linux 10 [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-162399</link>
@@ -802,22 +818,6 @@
 <pubDate>Tue, 29 Dec 2026 19:44:59 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>MooX::Cmd versions before 0.009 for Perl allow argument injection via white space in a command line argument. MooX::Cmd is an easy Moo way to build command organized CLI apps. new_with_cmd joins @ARGV with spaces, without quoting, and splits the result on white space before it looks for a subcommand and the command classes parse their options. A single argument that contains white space becomes several. With `report --owner 'bob --admin'`, the owner option is set to "bob" and the admin flag is set. An attacker who can supply an argument value to an application that runs such a command can add options or select a different subcommand, even when the application passes the arguments as a list without a shell.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160350">https://www.cve.org/CVERecord?id=CVE-2026-160350</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160350">https://nvd.nist.gov/vuln/detail/CVE-2026-160350</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160349 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160349</link>
-<guid isPermaLink="false">CVE-2026-160349#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 19:44:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>MooX::Cmd versions before 1.002 for Perl drop empty command line arguments, so an option given an empty value takes the next argument as its value. MooX::Cmd is an easy Moo way to build command organized CLI apps. new_with_cmd joins @ARGV with spaces and splits the result on white space before the command classes parse their options. An empty string leaves only an extra space, so it disappears and the arguments after it move up one place. With `report --owner '' --dry_run`, the owner option is set to "--dry_run" and the dry_run flag is not set. An attacker who can supply an empty value to an application that passes it to such a command can change the value of that option and suppress the argument that follows it.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160349">https://www.cve.org/CVERecord?id=CVE-2026-160349</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160349">https://nvd.nist.gov/vuln/detail/CVE-2026-160349</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159126 - Apache Software Foundation Apache Commons Lang [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159126</link>
-<guid isPermaLink="false">CVE-2026-159126#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 19:44:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Improper neutralization of internal special elements vulnerability in Apache Commons Lang. An attacker that could influence the exception message of an exception formatted with ExceptionUtils.getRootCauseStackTrace could trick it into showing invalid frames and dropping valid frames. This issue affects Apache Commons Lang: before 3.22.0. Users are recommended to upgrade to version 3.22.0 or later, which fix the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159126">https://www.cve.org/CVERecord?id=CVE-2026-159126</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159126">https://nvd.nist.gov/vuln/detail/CVE-2026-159126</a></p>]]></description>
 </item>
 </channel>
 </rss>
