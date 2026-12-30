@@ -6,8 +6,32 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Tue, 29 Dec 2026 23:05:24 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 00:01:50 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-63468 - OpenIdentityPlatform OpenAM [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-63468</link>
+<guid isPermaLink="false">CVE-2026-63468#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 00:01:50 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H</code></p><p>Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, the /xacml/policies import endpoint allows a realm administrator to select Java classes through the DataType attribute of AttributeValue elements in an imported XACML policy. XACMLPrivilegeUtils.createDefaultObject() invokes Class.forName(className).newInstance() before checking the entitlement type, so static initializers and no-argument constructors execute before a later instanceof check can reject the class. The ResourceAttributeUtil resource-attribute path exposes a related sink through the same import. A class must be present on the OpenAM classpath with a no-argument constructor, and importing a crafted policy can escalate policy-administration privileges to code execution on the OpenAM host. This issue is fixed in version 16.1.2.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-63468">https://www.cve.org/CVERecord?id=CVE-2026-63468</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-63468">https://nvd.nist.gov/vuln/detail/CVE-2026-63468</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-161538 - Star Micronics TSP100 [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161538</link>
+<guid isPermaLink="false">CVE-2026-161538#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 00:01:50 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the component Telnet Service/Web Management Interface. This manipulation causes hard-coded credentials. The attack can be initiated remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161538">https://www.cve.org/CVERecord?id=CVE-2026-161538</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161538">https://nvd.nist.gov/vuln/detail/CVE-2026-161538</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2023-54432 - PGYER codefever [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2023-54432</link>
+<guid isPermaLink="false">CVE-2023-54432#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 00:01:50 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated attackers to reset account passwords by predicting TOTP-based reset codes derived from a default salt. Attackers can compute a valid code offline from an account e-mail such as root@codefever.cn and submit it to resetPassword() to take over administrator accounts.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2023-54432">https://www.cve.org/CVERecord?id=CVE-2023-54432</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2023-54432">https://nvd.nist.gov/vuln/detail/CVE-2023-54432</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-155693 - Facebook proxygen [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-155693</link>
@@ -790,30 +814,6 @@
 <pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>URI::Template versions from 0.14_01 before 0.25 for Perl allow checks on template values to be bypassed via NFKC normalization before percent-encoding. URI::Template expands URI templates (RFC 6570). Variable values and list elements are NFKC-normalized before they are percent-encoded. A character with an ASCII compatibility form is emitted as that ASCII text, not as its percent-encoded UTF-8 octets. U+2025 expands to "..", and fullwidth letters expand to ASCII letters. RFC 6570 has no such step. An application that checks a value and then expands it sends a different value from the one it checked. An attacker can get "..", a reserved name or another user's identifier past a check that rejects them.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158693">https://www.cve.org/CVERecord?id=CVE-2026-158693</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158693">https://nvd.nist.gov/vuln/detail/CVE-2026-158693</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-156981 [CVSS 9.6]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-156981</link>
-<guid isPermaLink="false">CVE-2026-156981#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H</code></p><p>Lemonldap::NG::Portal versions from 2.0.16 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow HTTP response header injection via the host of the url parameter. The portal adds the host of the url parameter to the Content-Security-Policy header. The host is percent-decoded after the trusted domain check, so a host such as `app.example.com%2F%0D%0ARefresh:...` puts a line break in the header value. The default configuration is affected. An attacker can inject headers into the response of the portal with a crafted link. FastCGI deployments write the line break as is, while some web servers refuse the response.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156981">https://www.cve.org/CVERecord?id=CVE-2026-156981</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156981">https://nvd.nist.gov/vuln/detail/CVE-2026-156981</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155619 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155619</link>
-<guid isPermaLink="false">CVE-2026-155619#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Parser versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a quoted BLOCK name containing a newline. Template::Parser compiles template documents into Perl code. The grammar strips the quotes from a quoted BLOCK name with a pattern that does not match across a newline, so a name containing one keeps its quotes. The name is then written unescaped between single quotes in the generated Perl, for a BLOCK inside a VIEW and in compiled template files, so the text after the inner quote runs as Perl code. A template author can run arbitrary Perl with the permissions of the rendering process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155619">https://www.cve.org/CVERecord?id=CVE-2026-155619</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155619">https://nvd.nist.gov/vuln/detail/CVE-2026-155619</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155583 - fabrikar.com Fabrik extension for Joomla [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155583</link>
-<guid isPermaLink="false">CVE-2026-155583#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 17:39:20 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Joomla Extension - fabrikar.com - Unauthenticated SQL injection in list filter conditions in and not in in Fabrik 1.0.0-4.7.10, 5.0.0-5.6.0 - Values of list filters with the conditions "in" and "not in" were not escaped when they were enclosed in single quotes, allowing unauthenticated users to inject SQL on lists with a filter they may use. The issue is fixed in versions 4.7.11 and 5.6.1.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155583">https://www.cve.org/CVERecord?id=CVE-2026-155583</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155583">https://nvd.nist.gov/vuln/detail/CVE-2026-155583</a></p>]]></description>
 </item>
 </channel>
 </rss>
