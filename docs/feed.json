@@ -1,12 +1,467 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-30T08:00:21Z",
+ "generato": "2026-12-30T09:16:33Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-79381",
+   "primo_inserimento": "2026-12-30T09:16:33Z",
+   "storico": [
+    {
+     "data": "2026-12-30T09:16:33Z",
+     "evento": "nuova",
+     "dettaglio": "nuova PoC"
+    }
+   ],
+   "criteri": [
+    "poc"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T09:16:33Z",
+   "poc": [
+    {
+     "url": "https://github.com/orca0xeaa5a/CVE-2026-79381",
+     "descrizione": "",
+     "stelle": 0
+    }
+   ],
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-79381",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-79381",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-79381.json"
+   ],
+   "motivi": [
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-79381#poc",
+   "titolo": "CVE-2026-79381 [PoC]"
+  },
+  {
+   "cve": "CVE-2026-162357",
+   "primo_inserimento": "2026-12-30T09:16:33Z",
+   "storico": [
+    {
+     "data": "2026-12-30T09:16:33Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T09:16:33Z",
+   "pubblicata": "2026-12-30T08:18:30.247Z",
+   "descrizione": "A malicious actor with access to the network could, under certain conditions, exploit a Session Isolation vulnerability found in UniFi OS to bypass authentication and gain unauthorized access to the host device.",
+   "cwe": [
+    "CWE-488"
+   ],
+   "assigner": "Ubiquiti",
+   "vendor": "Ubiquiti Inc",
+   "prodotto": "Cloud Keys",
+   "cvss": {
+    "punteggio": 9.0,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-162357",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-162357"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-162357#cvss",
+   "titolo": "CVE-2026-162357 - Ubiquiti Inc Cloud Keys [CVSS 9.0]"
+  },
+  {
+   "cve": "CVE-2026-162356",
+   "primo_inserimento": "2026-12-30T09:16:33Z",
+   "storico": [
+    {
+     "data": "2026-12-30T09:16:33Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T09:16:33Z",
+   "pubblicata": "2026-12-30T08:18:29.634Z",
+   "descrizione": "A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to obtain sensitive information that could be used to make unauthorized changes to user accounts in an external directory.",
+   "cwe": [
+    "CWE-862"
+   ],
+   "assigner": "Ubiquiti",
+   "vendor": "Ubiquiti Inc",
+   "prodotto": "Cloud Keys",
+   "cvss": {
+    "punteggio": 9.6,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-162356",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-162356"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.6 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-162356#cvss",
+   "titolo": "CVE-2026-162356 - Ubiquiti Inc Cloud Keys [CVSS 9.6]"
+  },
+  {
+   "cve": "CVE-2026-162355",
+   "primo_inserimento": "2026-12-30T09:16:33Z",
+   "storico": [
+    {
+     "data": "2026-12-30T09:16:33Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T09:16:33Z",
+   "pubblicata": "2026-12-30T08:18:28.712Z",
+   "descrizione": "A malicious actor with access to the network and low privileges could exploit an External Control of File Name or Path vulnerability found in UniFi OS to obtain sensitive information that could be used to make unauthorized changes to user accounts in an external directory.",
+   "cwe": [
+    "CWE-73"
+   ],
+   "assigner": "Ubiquiti",
+   "vendor": "Ubiquiti Inc",
+   "prodotto": "Cloud Keys",
+   "cvss": {
+    "punteggio": 9.6,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-162355",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-162355"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.6 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-162355#cvss",
+   "titolo": "CVE-2026-162355 - Ubiquiti Inc Cloud Keys [CVSS 9.6]"
+  },
+  {
+   "cve": "CVE-2026-160777",
+   "primo_inserimento": "2026-12-28T21:32:44Z",
+   "storico": [
+    {
+     "data": "2026-12-28T21:32:44Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    },
+    {
+     "data": "2026-12-30T09:16:33Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio PoC"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "poc"
+   ],
+   "evento": "aggiornamento",
+   "aggiornato": "2026-12-30T09:16:33Z",
+   "pubblicata": "2026-12-28T21:24:52.319Z",
+   "descrizione": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
+   "titolo_cna": "HaloPSA < 2.250.115 and Beta < 2.264.9 Unauthenticated Authentication Bypass via Slack Import in /api/Tickets",
+   "cwe": [
+    "CWE-288"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "Halo Service Solutions",
+   "prodotto": "HaloPSA",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-160777",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160777.json"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-160777#cvss+poc",
+   "titolo": "AGGIORNAMENTO: CVE-2026-160777 - Halo Service Solutions HaloPSA [CVSS 9.8 | PoC]",
+   "poc": [
+    {
+     "url": "https://github.com/foxcornlab/halopsa-scanner",
+     "descrizione": "Detection-only triage for HaloPSA Halo2Shell: CVE-2026-160777 (9.8 auth bypass, exploited) and CVE-2026-160778, per-CVE per-channel grading (stable 2.250.115 / beta 2.264.9) plus IIS log sequence hunt. Never sends a ticket.",
+     "stelle": 0
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-159752",
+   "primo_inserimento": "2026-12-30T09:16:33Z",
+   "storico": [
+    {
+     "data": "2026-12-30T09:16:33Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T09:16:33Z",
+   "pubblicata": "2026-12-30T08:00:33.703Z",
+   "descrizione": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Cryout Creations Parabola parabola allows Blind SQL Injection.This issue affects Parabola: from n/a through 2.4.3.",
+   "titolo_cna": "WordPress Parabola theme <= 2.4.3 - SQL Injection vulnerability",
+   "cwe": [
+    "CWE-89"
+   ],
+   "assigner": "Patchstack",
+   "vendor": "Cryout Creations",
+   "prodotto": "Parabola",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-159752",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-159752"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.3 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-159752#cvss",
+   "titolo": "CVE-2026-159752 - Cryout Creations Parabola [CVSS 9.3]"
+  },
+  {
+   "cve": "CVE-2026-159735",
+   "primo_inserimento": "2026-12-30T09:16:33Z",
+   "storico": [
+    {
+     "data": "2026-12-30T09:16:33Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T09:16:33Z",
+   "pubblicata": "2026-12-30T08:00:34.766Z",
+   "descrizione": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Designinvento DirectoryPress directorypress allows Blind SQL Injection.This issue affects DirectoryPress: from n/a through 3.7.1.",
+   "titolo_cna": "WordPress DirectoryPress plugin <= 3.7.1 - SQL Injection vulnerability",
+   "cwe": [
+    "CWE-89"
+   ],
+   "assigner": "Patchstack",
+   "vendor": "Designinvento",
+   "prodotto": "DirectoryPress",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-159735",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-159735"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.3 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-159735#cvss",
+   "titolo": "CVE-2026-159735 - Designinvento DirectoryPress [CVSS 9.3]"
+  },
+  {
+   "cve": "CVE-2026-159722",
+   "primo_inserimento": "2026-12-30T09:16:33Z",
+   "storico": [
+    {
+     "data": "2026-12-30T09:16:33Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T09:16:33Z",
+   "pubblicata": "2026-12-30T08:00:34.669Z",
+   "descrizione": "Deserialization of Untrusted Data vulnerability in Viszt Péter Csomagpontok és szállítási címkék WooCommerce-hez hungarian-pickup-points-for-woocommerce allows Object Injection.This issue affects Csomagpontok és szállítási címkék WooCommerce-hez: from n/a through 4.3.5.",
+   "titolo_cna": "WordPress Csomagpontok és szállítási címkék WooCommerce-hez plugin <= 4.3.5 - PHP Object Injection vulnerability",
+   "cwe": [
+    "CWE-502"
+   ],
+   "assigner": "Patchstack",
+   "vendor": "Viszt Péter",
+   "prodotto": "Csomagpontok és szállítási címkék WooCommerce-hez",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-159722",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-159722"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-159722#cvss",
+   "titolo": "CVE-2026-159722 - Viszt Péter Csomagpontok és szállítási címkék WooCommerce-hez [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-159675",
+   "primo_inserimento": "2026-12-30T09:16:33Z",
+   "storico": [
+    {
+     "data": "2026-12-30T09:16:33Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T09:16:33Z",
+   "pubblicata": "2026-12-30T08:00:32.641Z",
+   "descrizione": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Cyberchimps Responsive responsive allows Blind SQL Injection.This issue affects Responsive: from n/a through 6.5.5.",
+   "titolo_cna": "WordPress Responsive theme <= 6.5.5 - SQL Injection vulnerability",
+   "cwe": [
+    "CWE-89"
+   ],
+   "assigner": "Patchstack",
+   "vendor": "Cyberchimps",
+   "prodotto": "Responsive",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-159675",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-159675"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.3 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-159675#cvss",
+   "titolo": "CVE-2026-159675 - Cyberchimps Responsive [CVSS 9.3]"
+  },
+  {
+   "cve": "CVE-2026-159673",
+   "primo_inserimento": "2026-12-30T09:16:33Z",
+   "storico": [
+    {
+     "data": "2026-12-30T09:16:33Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T09:16:33Z",
+   "pubblicata": "2026-12-30T08:00:32.590Z",
+   "descrizione": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Cryout Creations Tempera tempera allows Blind SQL Injection.This issue affects Tempera: from n/a through 1.8.4.",
+   "titolo_cna": "WordPress Tempera theme <= 1.8.4 - SQL Injection vulnerability",
+   "cwe": [
+    "CWE-89"
+   ],
+   "assigner": "Patchstack",
+   "vendor": "Cryout Creations",
+   "prodotto": "Tempera",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-159673",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-159673"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.3 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-159673#cvss",
+   "titolo": "CVE-2026-159673 - Cryout Creations Tempera [CVSS 9.3]"
+  },
+  {
+   "cve": "CVE-2026-157129",
+   "primo_inserimento": "2026-12-30T09:16:33Z",
+   "storico": [
+    {
+     "data": "2026-12-30T09:16:33Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-30T09:16:33Z",
+   "pubblicata": "2026-12-30T08:00:34.041Z",
+   "descrizione": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Jegstudio Gutenverse gutenverse allows Blind SQL Injection.This issue affects Gutenverse: from n/a through 4.2.6.",
+   "titolo_cna": "WordPress Gutenverse plugin <= 4.2.6 - SQL Injection vulnerability",
+   "cwe": [
+    "CWE-89"
+   ],
+   "assigner": "Patchstack",
+   "vendor": "Jegstudio",
+   "prodotto": "Gutenverse",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-157129",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-157129"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.3 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-157129#cvss",
+   "titolo": "CVE-2026-157129 - Jegstudio Gutenverse [CVSS 9.3]"
+  },
   {
    "cve": "CVE-2026-160458",
    "primo_inserimento": "2026-12-30T06:55:38Z",
@@ -9081,47 +9536,6 @@
    ],
    "guid": "CVE-2026-160778#cvss",
    "titolo": "CVE-2026-160778 - Halo Service Solutions HaloPSA [CVSS 9.2]"
-  },
-  {
-   "cve": "CVE-2026-160777",
-   "primo_inserimento": "2026-12-28T21:32:44Z",
-   "storico": [
-    {
-     "data": "2026-12-28T21:32:44Z",
-     "evento": "nuova",
-     "dettaglio": "nuova CVE"
-    }
-   ],
-   "criteri": [
-    "cvss"
-   ],
-   "evento": "nuova",
-   "aggiornato": "2026-12-28T21:32:44Z",
-   "pubblicata": "2026-12-28T21:24:52.319Z",
-   "descrizione": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
-   "titolo_cna": "HaloPSA < 2.250.115 and Beta < 2.264.9 Unauthenticated Authentication Bypass via Slack Import in /api/Tickets",
-   "cwe": [
-    "CWE-288"
-   ],
-   "assigner": "VulnCheck",
-   "vendor": "Halo Service Solutions",
-   "prodotto": "HaloPSA",
-   "cvss": {
-    "punteggio": 9.8,
-    "versione": "3.1",
-    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-    "severity": "CRITICAL",
-    "fonte": "CNA"
-   },
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-160777",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
-   ],
-   "motivi": [
-    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
-   ],
-   "guid": "CVE-2026-160777#cvss",
-   "titolo": "CVE-2026-160777 - Halo Service Solutions HaloPSA [CVSS 9.8]"
   },
   {
    "cve": "CVE-2026-99730",

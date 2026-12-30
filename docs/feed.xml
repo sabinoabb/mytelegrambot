@@ -6,8 +6,97 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 30 Dec 2026 08:00:21 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 09:16:33 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-79381 [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-79381</link>
+<guid isPermaLink="false">CVE-2026-79381#poc</guid>
+<pubDate>Wed, 30 Dec 2026 09:16:33 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/orca0xeaa5a/CVE-2026-79381">https://github.com/orca0xeaa5a/CVE-2026-79381</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-79381">https://www.cve.org/CVERecord?id=CVE-2026-79381</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-79381">https://nvd.nist.gov/vuln/detail/CVE-2026-79381</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-79381.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-79381.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162357 - Ubiquiti Inc Cloud Keys [CVSS 9.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162357</link>
+<guid isPermaLink="false">CVE-2026-162357#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 09:16:33 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>A malicious actor with access to the network could, under certain conditions, exploit a Session Isolation vulnerability found in UniFi OS to bypass authentication and gain unauthorized access to the host device.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162357">https://www.cve.org/CVERecord?id=CVE-2026-162357</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162357">https://nvd.nist.gov/vuln/detail/CVE-2026-162357</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162356 - Ubiquiti Inc Cloud Keys [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162356</link>
+<guid isPermaLink="false">CVE-2026-162356#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 09:16:33 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N</code></p><p>A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to obtain sensitive information that could be used to make unauthorized changes to user accounts in an external directory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162356">https://www.cve.org/CVERecord?id=CVE-2026-162356</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162356">https://nvd.nist.gov/vuln/detail/CVE-2026-162356</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162355 - Ubiquiti Inc Cloud Keys [CVSS 9.6]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162355</link>
+<guid isPermaLink="false">CVE-2026-162355#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 09:16:33 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N</code></p><p>A malicious actor with access to the network and low privileges could exploit an External Control of File Name or Path vulnerability found in UniFi OS to obtain sensitive information that could be used to make unauthorized changes to user accounts in an external directory.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162355">https://www.cve.org/CVERecord?id=CVE-2026-162355</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162355">https://nvd.nist.gov/vuln/detail/CVE-2026-162355</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-160777 - Halo Service Solutions HaloPSA [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160777</link>
+<guid isPermaLink="false">CVE-2026-160777#cvss+poc</guid>
+<pubDate>Wed, 30 Dec 2026 09:16:33 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/foxcornlab/halopsa-scanner">https://github.com/foxcornlab/halopsa-scanner</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160777">https://www.cve.org/CVERecord?id=CVE-2026-160777</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160777">https://nvd.nist.gov/vuln/detail/CVE-2026-160777</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160777.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160777.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159752 - Cryout Creations Parabola [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159752</link>
+<guid isPermaLink="false">CVE-2026-159752#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 09:16:33 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Cryout Creations Parabola parabola allows Blind SQL Injection.This issue affects Parabola: from n/a through 2.4.3.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159752">https://www.cve.org/CVERecord?id=CVE-2026-159752</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159752">https://nvd.nist.gov/vuln/detail/CVE-2026-159752</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159735 - Designinvento DirectoryPress [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159735</link>
+<guid isPermaLink="false">CVE-2026-159735#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 09:16:33 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Designinvento DirectoryPress directorypress allows Blind SQL Injection.This issue affects DirectoryPress: from n/a through 3.7.1.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159735">https://www.cve.org/CVERecord?id=CVE-2026-159735</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159735">https://nvd.nist.gov/vuln/detail/CVE-2026-159735</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159722 - Viszt Péter Csomagpontok és szállítási címkék WooCommerce-hez [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159722</link>
+<guid isPermaLink="false">CVE-2026-159722#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 09:16:33 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Deserialization of Untrusted Data vulnerability in Viszt Péter Csomagpontok és szállítási címkék WooCommerce-hez hungarian-pickup-points-for-woocommerce allows Object Injection.This issue affects Csomagpontok és szállítási címkék WooCommerce-hez: from n/a through 4.3.5.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159722">https://www.cve.org/CVERecord?id=CVE-2026-159722</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159722">https://nvd.nist.gov/vuln/detail/CVE-2026-159722</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159675 - Cyberchimps Responsive [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159675</link>
+<guid isPermaLink="false">CVE-2026-159675#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 09:16:33 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Cyberchimps Responsive responsive allows Blind SQL Injection.This issue affects Responsive: from n/a through 6.5.5.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159675">https://www.cve.org/CVERecord?id=CVE-2026-159675</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159675">https://nvd.nist.gov/vuln/detail/CVE-2026-159675</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159673 - Cryout Creations Tempera [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159673</link>
+<guid isPermaLink="false">CVE-2026-159673#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 09:16:33 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Cryout Creations Tempera tempera allows Blind SQL Injection.This issue affects Tempera: from n/a through 1.8.4.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159673">https://www.cve.org/CVERecord?id=CVE-2026-159673</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159673">https://nvd.nist.gov/vuln/detail/CVE-2026-159673</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-157129 - Jegstudio Gutenverse [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-157129</link>
+<guid isPermaLink="false">CVE-2026-157129#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 09:16:33 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Jegstudio Gutenverse gutenverse allows Blind SQL Injection.This issue affects Gutenverse: from n/a through 4.2.6.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157129">https://www.cve.org/CVERecord?id=CVE-2026-157129</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157129">https://nvd.nist.gov/vuln/detail/CVE-2026-157129</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-160458 - Cinc Cinc Server [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-160458</link>
@@ -729,96 +818,6 @@
 <pubDate>Tue, 29 Dec 2026 19:44:59 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Apache Airflow Keycloak provider 0.7.2 through 0.14.0, the default permissions created by `airflow keycloak-auth-manager create-all` and `create-permissions` in single-team mode gave the Viewer, User and Op roles an unrestricted read-only permission, and admin-only views were limited to administrators only when multi-team mode was enabled. A user with the Viewer role could therefore read the audit log, Variable values and Connection details. Deployments are affected when they use the Keycloak auth manager without multi-team mode, provisioned the Keycloak permissions with the provider's CLI, and use the AFFIRMATIVE decision strategy. This is the single-team counterpart of CVE-2026-92228, whose fix covered only team provisioning. Users are recommended to upgrade apache-airflow-providers-keycloak to 0.15.0 or later, which also includes the fix for CVE-2026-92228, and to re-run `airflow keycloak-auth-manager create-permissions` so existing realms get the narrowed permissions.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-137445">https://www.cve.org/CVERecord?id=CVE-2026-137445</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-137445">https://nvd.nist.gov/vuln/detail/CVE-2026-137445</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-118506 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-118506</link>
-<guid isPermaLink="false">CVE-2026-118506#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 19:44:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>MIME::Lite versions before 3.039 for Perl allow text in a message part to add MIME parts via a predictable multipart boundary. MIME::Lite is a low-calorie MIME generator. gen_boundary builds the boundary from the time in seconds, the process id and a counter, so each message from a process that sends several reveals the boundaries of the next ones. A text/plain part with no Encoding is written unencoded, and nothing checks its content for the boundary. An attacker who supplies the text of a part, such as through a contact form, and has seen an earlier message from the application can end that part and add parts of their own, such as an HTML body or an attachment.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-118506">https://www.cve.org/CVERecord?id=CVE-2026-118506</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-118506">https://nvd.nist.gov/vuln/detail/CVE-2026-118506</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-61395 - Nokia Cloud Mobility Manager (CMM) [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-61395</link>
-<guid isPermaLink="false">CVE-2026-61395#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A Key management weakness vulnerability discovered in CMM versions prior to CMM25.7.0.15/ CMM26.7.0.4. Successful exploitation may result in disclosure or modification of administrative session content.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-61395">https://www.cve.org/CVERecord?id=CVE-2026-61395</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-61395">https://nvd.nist.gov/vuln/detail/CVE-2026-61395</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-52728 - pluginsGLPI genericobject [CVSS 8.9 | KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-52728</link>
-<guid isPermaLink="false">CVE-2026-52728#kev</guid>
-<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-29</p><p><b>CVSS 4.0:</b> 8.9 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. The injection occurs during locale-file generation after a custom type is renamed. Version 2.14.15 fixes the issue.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-52728">https://www.cve.org/CVERecord?id=CVE-2026-52728</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-52728">https://nvd.nist.gov/vuln/detail/CVE-2026-52728</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162081 - coaidev CoAI [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162081</link>
-<guid isPermaLink="false">CVE-2026-162081#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in utils/net.go that disables TLS verification by setting InsecureSkipVerify to true for all outbound provider HTTP clients and http.DefaultTransport. Man-in-the-middle attackers between CoAI and AI providers can present any certificate to read provider API keys and prompts and return forged model responses.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162081">https://www.cve.org/CVERecord?id=CVE-2026-162081</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162081">https://nvd.nist.gov/vuln/detail/CVE-2026-162081</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162078 - uvdesk core-framework [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162078</link>
-<guid isPermaLink="false">CVE-2026-162078#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>UVdesk core-framework through 1.1.7 contains a path traversal vulnerability in TicketService::saveThreadEmailAttachments() that allows unauthenticated attackers to write files using unsanitized Microsoft 365 attachment names. Attackers can email a helpdesk mailbox with an attachment filename containing ../ sequences to write a PHP file into the web root for remote code execution.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162078">https://www.cve.org/CVERecord?id=CVE-2026-162078</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162078">https://nvd.nist.gov/vuln/detail/CVE-2026-162078</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162076 - RasaHQ rasa [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162076</link>
-<guid isPermaLink="false">CVE-2026-162076#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Rasa through 3.6.21 contains a path traversal vulnerability in _pull_model_and_fingerprint() in rasa/core/agent.py that allows arbitrary file writes via unsanitized model server filename headers. Attackers controlling or intercepting model server responses can supply absolute paths or ../ sequences to overwrite cron or startup files, leading to code execution.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162076">https://www.cve.org/CVERecord?id=CVE-2026-162076</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162076">https://nvd.nist.gov/vuln/detail/CVE-2026-162076</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162065 - openJiuwen-ai jiuwenswarm [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162065</link>
-<guid isPermaLink="false">CVE-2026-162065#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBox sandbox server, which listens on all interfaces and skips token checks when JIUWENBOX_API_TOKEN is unset. Unauthenticated attackers can call the /api/v1/sandboxes routes to manage sandboxes, transfer files, and execute arbitrary commands via the exec endpoint.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162065">https://www.cve.org/CVERecord?id=CVE-2026-162065</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162065">https://nvd.nist.gov/vuln/detail/CVE-2026-162065</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162058 - sapientorius Nebulynk [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162058</link>
-<guid isPermaLink="false">CVE-2026-162058#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Nebulynk before 0.8.6 contains an authentication bypass vulnerability in backend/src/authentication.js that exposes the Feathers local strategy without the second-factor challenge enforced by POST /auth/login. Attackers knowing an account password can send credentials with strategy local to POST /authentication over REST or Socket.IO to obtain access tokens and change the account password.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162058">https://www.cve.org/CVERecord?id=CVE-2026-162058</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162058">https://nvd.nist.gov/vuln/detail/CVE-2026-162058</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162051 - NocoBase NocoBase [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162051</link>
-<guid isPermaLink="false">CVE-2026-162051#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>NocoBase @nocobase/plugin-ai 2.1.0 before 2.2.66 contains a missing authorization vulnerability that allows logged-in users to escalate privileges via the aiWorkflowTasks resource. Attackers with the default member role can call aiWorkflowTasks:create with updateAssociationValues set to users and users.roles to grant themselves admin, or read and modify other users' AI workflow tasks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162051">https://www.cve.org/CVERecord?id=CVE-2026-162051</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162051">https://nvd.nist.gov/vuln/detail/CVE-2026-162051</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162050 - iMerica dj-rest-auth [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162050</link>
-<guid isPermaLink="false">CVE-2026-162050#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>dj-rest-auth 7.2.0 before 7.3.2 contains an authentication bypass by capture-replay vulnerability in TOTP.validate_code() that lets attackers reuse previously used TOTP codes. Attackers knowing the victim's password can replay an observed code in parallel requests or after a newer code is used to obtain an authenticated session.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162050">https://www.cve.org/CVERecord?id=CVE-2026-162050</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162050">https://nvd.nist.gov/vuln/detail/CVE-2026-162050</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-161211 - validator validator [CVSS 9.8 | KEV | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-161211</link>
-<guid isPermaLink="false">CVE-2026-161211#cvss+kev+poc</guid>
-<pubDate>Tue, 29 Dec 2026 18:43:46 +0000</pubDate>
-<category>CVSS</category>
-<category>KEV</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-29; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account’s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared Saxon-HE dependency blocks command execution through Java extensions but remains affected by local-file disclosure. Standalone command-line use is not affected when only a trusted operator selects schemas, but services that pass untrusted schema locations to the command-line checker or SimpleDocumentValidator are affected. This issue is fixed in version 26.12.22.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-161211">https://github.com/googlesky/CVE-2026-161211</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161211">https://www.cve.org/CVERecord?id=CVE-2026-161211</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161211">https://nvd.nist.gov/vuln/detail/CVE-2026-161211</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161211.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161211.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
