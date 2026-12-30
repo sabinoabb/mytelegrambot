@@ -6,8 +6,65 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 30 Dec 2026 16:18:10 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 17:14:39 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-94182 - PaperCut PaperCut NG/MF [CVSS 9.3 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-94182</link>
+<guid isPermaLink="false">CVE-2026-94182#cvss+poc</guid>
+<pubDate>Wed, 30 Dec 2026 17:14:39 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (2 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:L/SI:N/SA:N</code></p><p>A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/hashgraph-online/cve-2026-94182-papercut-release-station-token">https://github.com/hashgraph-online/cve-2026-94182-papercut-release-station-token</a><br/><a href="https://github.com/safebyte-sbc/papercut-cve-2026-94182">https://github.com/safebyte-sbc/papercut-cve-2026-94182</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-94182">https://www.cve.org/CVERecord?id=CVE-2026-94182</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-94182">https://nvd.nist.gov/vuln/detail/CVE-2026-94182</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-94182.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-94182.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-71999 - Robustel M1200 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-71999</link>
+<guid isPermaLink="false">CVE-2026-71999#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 17:14:39 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the /weblogin endpoint that allows unauthenticated remote attackers to execute arbitrary commands as root. When username validation or authentication fails, weblogin.lua concatenates the original, unvalidated username parameter into a double-quoted argument of a /usr/bin/black_box command run through os.execute, where shell command substitution remains active. Attackers can send a login request with a username containing $(...) command substitution to execute commands in the root nginx process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-71999">https://www.cve.org/CVERecord?id=CVE-2026-71999</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-71999">https://nvd.nist.gov/vuln/detail/CVE-2026-71999</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160460 - ClickHouse Langfuse [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160460</link>
+<guid isPermaLink="false">CVE-2026-160460#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 17:14:39 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>An issue has been discovered in Langfuse that, under certain conditions, could allow an authenticated user with dataset-editing permissions to execute arbitrary code on the Langfuse worker. A user can provide a specially crafted field mapping and dataset schema that lead to arbitrary code execution within the shared worker process, exposing data belonging to other projects and organizations in the same deployment.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160460">https://www.cve.org/CVERecord?id=CVE-2026-160460</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160460">https://nvd.nist.gov/vuln/detail/CVE-2026-160460</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-13403 - Trellix Trellix HX Console [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-13403</link>
+<guid isPermaLink="false">CVE-2026-13403#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 17:14:39 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-13403">https://www.cve.org/CVERecord?id=CVE-2026-13403</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-13403">https://nvd.nist.gov/vuln/detail/CVE-2026-13403</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-107105 - Trellix Trellix HX Console [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-107105</link>
+<guid isPermaLink="false">CVE-2026-107105#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 17:14:39 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N</code></p><p>An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-107105">https://www.cve.org/CVERecord?id=CVE-2026-107105</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107105">https://nvd.nist.gov/vuln/detail/CVE-2026-107105</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-107101 - Trellix Trellix HX Console [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-107101</link>
+<guid isPermaLink="false">CVE-2026-107101#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 17:14:39 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N</code></p><p>An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-107101">https://www.cve.org/CVERecord?id=CVE-2026-107101</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107101">https://nvd.nist.gov/vuln/detail/CVE-2026-107101</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-103161 - HCL Software BigFix Server Automation [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-103161</link>
+<guid isPermaLink="false">CVE-2026-103161#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 17:14:39 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>HCL BigFix Server Automation is affected by a Cleartext Transmission of Sensitive Information vulnerability in its SA REST API, which could allow an attacker capable of monitoring network traffic to intercept data over an unencrypted communication channel, enabling the unauthorized capture of credentials, authentication tokens, or other confidential data. CVSS v3.1 Base Score: 9.1 (Critical)</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-103161">https://www.cve.org/CVERecord?id=CVE-2026-103161</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-103161">https://nvd.nist.gov/vuln/detail/CVE-2026-103161</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-162585 - ycode ycode [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-162585</link>
@@ -765,62 +822,6 @@
 <pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Stash::XS versions before 3.107 for Perl read freed memory when a list held in a template variable is used as a variable name. Template::Stash::XS is the default XS implementation of the Template Toolkit variable store. When a template variable holding a list is used as a variable name, do_getset() walks that list as the identifier and passes the argument lists in it to each lookup without holding a reference. A macro called during the lookup can assign to the variable and free arguments still in use, such as the separator list_dot_join() is appending. A template author can print freed heap memory, including heap pointers, into the page.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155555">https://www.cve.org/CVERecord?id=CVE-2026-155555</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155555">https://nvd.nist.gov/vuln/detail/CVE-2026-155555</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155554 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155554</link>
-<guid isPermaLink="false">CVE-2026-155554#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>Template::Stash::XS versions before 3.107 for Perl build malformed UTF-8 strings when the list join virtual method joins UTF-8 items with a byte separator. Template::Stash::XS is the default XS implementation of the Template Toolkit variable store. list_dot_join() appends the separator as raw bytes after a UTF-8 item has upgraded the result, so a separator byte above 0x7F leaves the joined value flagged as UTF-8 but malformed. Where request data supplies the items or the separator, substr on the result can copy heap memory from before the string into the page, and the trim and collapse virtual methods never return.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155554">https://www.cve.org/CVERecord?id=CVE-2026-155554</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155554">https://nvd.nist.gov/vuln/detail/CVE-2026-155554</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155553 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155553</link>
-<guid isPermaLink="false">CVE-2026-155553#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Filters versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a PerlIO layer in the redirect filter binmode option. Template::Filters provides the post-processing filters for template blocks. The redirect filter passes its binmode option to binmode() unchecked. A :scalar layer naming a package variable, such as the one holding the prefix the code generator writes before every output statement, sends the redirected text into that variable instead of the file. A template author can plant Perl that runs in every template the process compiles afterwards, including other users' pages.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155553">https://www.cve.org/CVERecord?id=CVE-2026-155553</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155553">https://nvd.nist.gov/vuln/detail/CVE-2026-155553</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155551 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155551</link>
-<guid isPermaLink="false">CVE-2026-155551#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Stash::XS versions before 3.107 for Perl return an object's hash field in place of a method's error when the error quotes Perl's missing-method text. Template::Stash::XS is the default XS implementation of the Template Toolkit variable store. When a method called from a template dies with a string, the stash treats the method as missing if Perl's missing-method text appears anywhere in the error. Nothing checks whether the class defines the method, and the stash falls back to the object's hash entry of the same name. A remote user who passes that text to a method which quotes its argument in an error gets the field the method guards, or undef where there is none, instead of the error.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155551">https://www.cve.org/CVERecord?id=CVE-2026-155551</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155551">https://nvd.nist.gov/vuln/detail/CVE-2026-155551</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155550 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155550</link>
-<guid isPermaLink="false">CVE-2026-155550#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Directive versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a hash with a variable first key in a CALL directive. Template::Directive generates the Perl code for template directives. call() emits the compiled CALL expression as the start of a Perl statement. For a hash such as { $title =&gt; 1 }, Perl parses the opening brace as a bare block, so a following / starts a pattern match that swallows the opening quote of the next string literal, and the rest of that literal compiles as Perl. A template author can run arbitrary Perl with the permissions of the rendering process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155550">https://www.cve.org/CVERecord?id=CVE-2026-155550</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155550">https://nvd.nist.gov/vuln/detail/CVE-2026-155550</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155549 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155549</link>
-<guid isPermaLink="false">CVE-2026-155549#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Template::VMethods versions before 3.107 for Perl expose and delete private members via a key argument to the item, exists, defined, delete and sort virtual methods. Template::VMethods implements the virtual methods of template variables. Template Toolkit hides members whose names start with _ or . from templates. The hash methods item, exists, defined and delete, and the field arguments of the list sort method, do not apply that rule to a key passed as an argument. The check in item compares against a copy of the private-name pattern taken before it is set, so it never matches. Where a template passes a request value as the key, a remote user can read, test for or delete private members of application data, and sort rows by a private field.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155549">https://www.cve.org/CVERecord?id=CVE-2026-155549</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155549">https://nvd.nist.gov/vuln/detail/CVE-2026-155549</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155547 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155547</link>
-<guid isPermaLink="false">CVE-2026-155547#cvss</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Template::Document versions before 3.107 for Perl allow templates to plant blocks in cached templates that run in other users' pages via blocks(). Template::Document is the compiled template object, which the provider caches and shares between requests. blocks() returns the document's own table of named blocks rather than a copy, and a template can call it on a cached document, for example one fetched through a VIEW. Processing the document puts that table ahead of the providers when names are looked up, so an entry a template adds replaces the template of that name. A template author can make every later page that processes the cached document run a block of their choosing, with that request's variables in scope.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155547">https://www.cve.org/CVERecord?id=CVE-2026-155547</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155547">https://nvd.nist.gov/vuln/detail/CVE-2026-155547</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-155117 - Mitel MiCollab [CVSS 7.8 | KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-155117</link>
-<guid isPermaLink="false">CVE-2026-155117#kev</guid>
-<pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-18</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-155117">https://www.cve.org/CVERecord?id=CVE-2026-155117</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155117">https://nvd.nist.gov/vuln/detail/CVE-2026-155117</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
 </item>
 </channel>
 </rss>
