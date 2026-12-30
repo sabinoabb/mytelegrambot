@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 30 Dec 2026 14:26:24 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 15:18:13 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-162177 - Mercury MNVR816 [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162177</link>
+<guid isPermaLink="false">CVE-2026-162177#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 15:18:13 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A vulnerability was detected in Mercury MNVR816 3.0.1.0.6. This vulnerability affects unknown code of the file /usr/bin/dsd. The manipulation of the argument timezone results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162177">https://www.cve.org/CVERecord?id=CVE-2026-162177</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162177">https://nvd.nist.gov/vuln/detail/CVE-2026-162177</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-20305 - Cisco Cisco Identity Services Engine Software [CVSS 9.1 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-20305</link>
@@ -817,14 +825,6 @@
 <pubDate>Tue, 29 Dec 2026 21:35:02 +0000</pubDate>
 <category>KEV</category>
 <description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-18</p><p><b>CVSS 3.1:</b> 7.2 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H</code></p><p>A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could let the attacker run arbitrary operating system commands with potential impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146857">https://www.cve.org/CVERecord?id=CVE-2026-146857</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146857">https://nvd.nist.gov/vuln/detail/CVE-2026-146857</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-91115 - silverstripe silverstripe-framework [CVSS 8.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-91115</link>
-<guid isPermaLink="false">CVE-2026-91115#poc</guid>
-<pubDate>Tue, 29 Dec 2026 20:38:10 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H</code></p><p>Silverstripe Framework is a PHP framework which powers the Silverstripe CMS. From 6.0.0 until 6.2.13, the writer option of i18nTextCollectorTask is passed to the dependency injector without validating that it names an allowed writer implementation. A crafted dev task URL can therefore instantiate arbitrary objects with attacker-controlled constructor arguments and execute code on the server. An administrator can be induced to run the task by following a link because the nested task did not require confirmation, and a site in dev mode exposes the path without authentication. CMS 5 is not affected. This issue is fixed in version 6.2.13.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/clare8151214/cve-2026-91115-lab">https://github.com/clare8151214/cve-2026-91115-lab</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-91115">https://www.cve.org/CVERecord?id=CVE-2026-91115</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-91115">https://nvd.nist.gov/vuln/detail/CVE-2026-91115</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-91115.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-91115.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
