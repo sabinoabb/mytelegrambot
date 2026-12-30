@@ -6,8 +6,24 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 30 Dec 2026 20:14:19 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 21:12:26 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-68774 - Siemens RUGGEDCOM RMC8388 V5.X [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-68774</link>
+<guid isPermaLink="false">CVE-2026-68774#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 21:12:26 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>A vulnerability has been identified in RUGGEDCOM RMC8388 V5.X (All versions &lt; V5.10.0), RUGGEDCOM RS416Pv2 V5.X (All versions &lt; V5.10.0), RUGGEDCOM RS416v2 V5.X (All versions &lt; V5.10.0), RUGGEDCOM RS900 (32M) V5.X (All versions &lt; V5.10.0), RUGGEDCOM RS900G (32M) V5.X (All versions &lt; V5.10.0), RUGGEDCOM RSG2100 (32M) V5.X (All versions &lt; V5.10.0), RUGGEDCOM RSG2100P (32M) V5.X (All versions &lt; V5.10.0), RUGGEDCOM RSG2288 V5.X (All versions &lt; V5.10.0), RUGGEDCOM RSG2300 V5.X (All versions &lt; V5.10.0), RUGGEDCOM RSG2300P V5.X (All versions &lt; V5.10.0), RUGGEDCOM RSG2488 V5.X (All versions &lt; V5.10.0), RUGGEDCOM RSG907R (All versions &lt; V5.10.0), RUGGEDCOM RSG908C (All versions &lt; V5.10.0), RUGGEDCOM RSG909R (All versions &lt; V5.10.0), RUGGEDCOM RSG910C (All versions &lt; V5.10.0), RUGGEDCOM RSG920P V5.X (All versions &lt; V5.10.0), RUGGEDCOM RSL910 (All versions &lt; V5.10.0), RUGGEDCOM RST2228 (All versions &lt; V5.10.0), RUGGEDCOM RST2228P (All versions &lt; V5.10.0), RUGGEDCOM RST916C (All versions &lt; V5.10.0), RUGGEDCOM RST916P (All versions &lt; V5.10.0). Affected devices do not properly validate the signature algorithm of TLS certificates, accepting certificates signed with cryptographically weak algorithms (MD5, SHA1_RSA, SHA224_RSA) during TLS handshake processing. This could allow an unauthenticated remote attacker to perform a man-in-the-middle attack against the TLS server of the affected device, compromising the confidentiality and integrity of communications.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-68774">https://www.cve.org/CVERecord?id=CVE-2026-68774</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-68774">https://nvd.nist.gov/vuln/detail/CVE-2026-68774</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-146561 [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-146561</link>
+<guid isPermaLink="false">CVE-2026-146561#cvss</guid>
+<pubDate>Wed, 30 Dec 2026 21:12:26 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>Mojo::Content::MultiPart versions before 9.56 for Perl allow memory exhaustion via deeply nested multipart bodies. Mojo::Content::MultiPart parses HTTP multipart content. A part with a multipart Content-Type of its own is parsed as nested multipart content, with no limit on the depth. Each read is passed down through every open level, and each level keeps its own copy of the data in a buffer. max_buffer_size is checked for each level separately. A remote client can make a server use more than 1 GB of memory with a request of about 2 MB.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146561">https://www.cve.org/CVERecord?id=CVE-2026-146561</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146561">https://nvd.nist.gov/vuln/detail/CVE-2026-146561</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-61539 - xorbitsai inference [CVSS 10.0 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-61539</link>
@@ -806,24 +822,6 @@
 <pubDate>Wed, 30 Dec 2026 02:45:30 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/roman-sv-sec/CVE-2026-154017">https://github.com/roman-sv-sec/CVE-2026-154017</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154017">https://www.cve.org/CVERecord?id=CVE-2026-154017</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154017">https://nvd.nist.gov/vuln/detail/CVE-2026-154017</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154017.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154017.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-130001 - mustache mustache [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-130001</link>
-<guid isPermaLink="false">CVE-2026-130001#cvss+poc</guid>
-<pubDate>Wed, 30 Dec 2026 02:45:30 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (2 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Mustache for Ruby is a logic-less template library for Ruby. Prior to 1.1.3, an attacker who controls a template string can chain built-in reflection and metaprogramming methods, including class, superclass and subclasses, to reach objects and functions not explicitly passed to the template. The advisory demonstrates arbitrary code execution in the Ruby application's context on Ruby 3.3 and later without additional dependencies or configuration, as well as file access and resource exhaustion. Additional methods provided by the application or installed gems can expand the attack surface. The advisory reports this issue fixed in version 1.1.3.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/LLCForge/CVE-2026-130001">https://github.com/LLCForge/CVE-2026-130001</a><br/><a href="https://github.com/cveForge/CVE-2026-130001">https://github.com/cveForge/CVE-2026-130001</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-130001">https://www.cve.org/CVERecord?id=CVE-2026-130001</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-130001">https://nvd.nist.gov/vuln/detail/CVE-2026-130001</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-130001.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-130001.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-127506 - Oracle Corporation Oracle Text [CVSS 9.9 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-127506</link>
-<guid isPermaLink="false">CVE-2026-127506#cvss+poc</guid>
-<pubDate>Wed, 30 Dec 2026 02:45:30 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Vulnerability in the Oracle Text component of Oracle Database Server. Supported versions that are affected are 19.3-19.33, 21.3-21.24 and 23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to compromise Oracle Text. While the vulnerability is in Oracle Text, attacks may significantly impact additional products (scope change). Successful attacks of this vulnerability can result in takeover of Oracle Text. CVSS 3.1 Base Score 9.9 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H).</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/arrowv14342492abdoul-ship-it/syzygy-oracle-hardening">https://github.com/arrowv14342492abdoul-ship-it/syzygy-oracle-hardening</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-127506">https://www.cve.org/CVERecord?id=CVE-2026-127506</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-127506">https://nvd.nist.gov/vuln/detail/CVE-2026-127506</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-127506.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-127506.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
