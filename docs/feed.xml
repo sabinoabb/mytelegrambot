@@ -6,8 +6,32 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Thu, 31 Dec 2026 02:44:41 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 03:46:12 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-52351 - ILIAS ILIAS [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-52351</link>
+<guid isPermaLink="false">CVE-2026-52351#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 03:46:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>ILIAS before 9.20, 10 before 10.8 and 11 before 11.1 allows SQL injection in the MyStaff lists. ilTable2GUI::determineOffsetAndOrder() takes the sort field from an attacker-controlled table navigation request parameter, for example myst_lu_table_nav, and the in_array($order, $this-&gt;sortable_fields) allowlist is only applied when that parameter is empty, so setting it bypasses the allowlist. The unvalidated value is then concatenated into the ORDER BY clause of raw queries in ilMStListUsers::getData(), ilMStListCourses::getData(), and ilMStListCompetencesSkills::getData(). This allows arbitrary database content to be read, including password hashes and active session identifiers from usr_data and usr_session, which enables takeover of an administrator session. Because the manipulated sort value is persisted in the session by storeProperty(), the injected ORDER BY keeps executing on subsequent requests. (ILIAS 8 is also affected.)</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-52351">https://www.cve.org/CVERecord?id=CVE-2026-52351</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-52351">https://nvd.nist.gov/vuln/detail/CVE-2026-52351</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162911 - MIKO MikoPBX [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162911</link>
+<guid isPermaLink="false">CVE-2026-162911#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 03:46:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability that allows unauthenticated attackers to inject Asterisk applications by embedding unfiltered SIP call data in ExecIf() and $[...] expressions. Attackers calling through a trunk can send a crafted caller number containing ')' and ':' characters to add a MixMonitor application that executes OS commands as root.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162911">https://www.cve.org/CVERecord?id=CVE-2026-162911</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162911">https://nvd.nist.gov/vuln/detail/CVE-2026-162911</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162910 - MIKO MikoPBX [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162910</link>
+<guid isPermaLink="false">CVE-2026-162910#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 03:46:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that allows attackers with SIP extension credentials to inject scripts via the device User-Agent header. When administrators view the employee page, unescaped User-Agent values from getStatus and getHistory run in their session, enabling REST API calls including system:executeBashCommand as root.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162910">https://www.cve.org/CVERecord?id=CVE-2026-162910</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162910">https://nvd.nist.gov/vuln/detail/CVE-2026-162910</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-162901 - Dolibarr dolibarr [CVSS 9.2]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-162901</link>
@@ -803,30 +827,6 @@
 <pubDate>Wed, 30 Dec 2026 11:10:56 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N</code></p><p>ZKTeco DL-852Q28B-LP camera is vulnerable to Path Traversal in the file-read function. An unauthenticated attacker can use traversal sequences to bypass authentication and read arbitrary files on the server. This issue was fixed in version 5.0.2.1 20261216.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156502">https://www.cve.org/CVERecord?id=CVE-2026-156502</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156502">https://nvd.nist.gov/vuln/detail/CVE-2026-156502</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162399 - Red Hat Red Hat Enterprise Linux 10 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162399</link>
-<guid isPermaLink="false">CVE-2026-162399#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 10:15:13 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters. The agent processes the managed server's INFO response in an unsafe way, allowing a client of the managed server to execute arbitrary commands as root on the cluster node. An attacker needs client access to the managed server with permission to run a small set of database commands; on servers without authentication configured, any client that can reach the server port can exploit this flaw to gain root privileges on the cluster node.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162399">https://www.cve.org/CVERecord?id=CVE-2026-162399</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162399">https://nvd.nist.gov/vuln/detail/CVE-2026-162399</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162122 - Universidad de Chile SUCHAI Flight Software [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162122</link>
-<guid isPermaLink="false">CVE-2026-162122#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 10:15:13 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. This affects the function obc_system of the file src/system/cmdOBC.c of the component OBC Command Handler. Such manipulation leads to os command injection. The attack can be launched remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162122">https://www.cve.org/CVERecord?id=CVE-2026-162122</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162122">https://nvd.nist.gov/vuln/detail/CVE-2026-162122</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162121 - Mercury MAC1200R [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162121</link>
-<guid isPermaLink="false">CVE-2026-162121#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 10:15:13 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in Mercury MAC1200R 2.0_150228/2.0_161124. The impacted element is an unknown function of the file /bin/ated. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162121">https://www.cve.org/CVERecord?id=CVE-2026-162121</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162121">https://nvd.nist.gov/vuln/detail/CVE-2026-162121</a></p>]]></description>
 </item>
 </channel>
 </rss>
