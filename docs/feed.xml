@@ -6,8 +6,35 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Thu, 31 Dec 2026 17:39:35 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 18:39:04 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-163604 - craftcms cms [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163604</link>
+<guid isPermaLink="false">CVE-2026-163604#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 18:39:04 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In Craft CMS 5.12.8 and 6.0.0-beta.6, RelationArgumentHandler::getIds() passes the criteria of the relatedToEntries, relatedToAssets, relatedToCategories, relatedToTags and relatedToUsers GraphQL arguments to the element type’s resolver, which calls a query method for each criteria key. When Dev Mode is off, Craft doesn’t reject fields that the type they’re selected on doesn’t define, so their arguments aren’t validated, nor are the arguments of the fields within them, but eager loading still passes them to these handlers and to eager-loading queries. A request to /actions/graphql/api can therefore call query methods such as andWhere() with raw SQL, or attachBehaviors() with arbitrary object configuration.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163604">https://www.cve.org/CVERecord?id=CVE-2026-163604</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163604">https://nvd.nist.gov/vuln/detail/CVE-2026-163604</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-160777 - Halo Service Solutions HaloPSA [CVSS 9.8 | KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160777</link>
+<guid isPermaLink="false">CVE-2026-160777#cvss+kev+poc</guid>
+<pubDate>Thu, 31 Dec 2026 18:39:04 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-31; PoC pubblica su GitHub (2 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/foxcornlab/halopsa-scanner">https://github.com/foxcornlab/halopsa-scanner</a><br/><a href="https://github.com/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation">https://github.com/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160777">https://www.cve.org/CVERecord?id=CVE-2026-160777</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160777">https://nvd.nist.gov/vuln/detail/CVE-2026-160777</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160777.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160777.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-149920 - craftcms cms [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-149920</link>
+<guid isPermaLink="false">CVE-2026-149920#cvss+poc</guid>
+<pubDate>Thu, 31 Dec 2026 18:39:04 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>If you have a Craft site with a public GraphQL endpoint that allows anonymous queries, you should update immediately. If you can’t update right away, disable the public GraphQL schema or block anonymous access to the GraphQL API. Preconditions: * The GraphQL API is reachable, and the public schema is enabled with read access to at least one section. * Dev Mode is disabled, which is the recommended setting for production. Impact An attacker without an account can run any SQL query with the same database permissions Craft has. They can read any table Craft can access, including users’ password hashes and GraphQL access tokens. On MySQL and MariaDB, they can also change data. Remediation Update to Craft CMS 4.18.10, 5.12.6, or 6.0.0-beta.4. If you can’t update right away, disable the public GraphQL schema or block anonymous access to the GraphQL API. More details will be added to GHSA-vr5f-x4ch-vcpx https://github.com/craftcms/cms/security/advisories/GHSA-vr5f-x4ch-vcpx on January 4th, 2027, at the latest.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/hashgraph-online/cve-2026-149920-craft-cms-graphql-sqli">https://github.com/hashgraph-online/cve-2026-149920-craft-cms-graphql-sqli</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149920">https://www.cve.org/CVERecord?id=CVE-2026-149920</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149920">https://nvd.nist.gov/vuln/detail/CVE-2026-149920</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-149920.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-149920.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-160909 - joomboost.com JoomVideos extension for Joomla [CVSS 9.0]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-160909</link>
@@ -802,30 +829,6 @@
 <pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, an unauthenticated sender can provide a one-to-three-byte DATA_FRAG single-fragment sample. CacheChange_t::calculate_required_fragmented_payload_size allocates only the payload length, while setFragmentSize unconditionally writes a four-byte fragment index into that buffer, causing an out-of-bounds heap write and possible process termination. This issue is fixed in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162644">https://www.cve.org/CVERecord?id=CVE-2026-162644</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162644">https://nvd.nist.gov/vuln/detail/CVE-2026-162644</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162631 - eProsima Fast-DDS [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162631</link>
-<guid isPermaLink="false">CVE-2026-162631#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, a remote unauthenticated sender can include a malformed EDS_* static endpoint property in an SPDP DATA(p) participant announcement when Static Endpoint Discovery is enabled. EDPStaticProperty::fromProperty parses an unbounded number of dot-separated integer segments into a four-byte entity ID, and an unsigned index underflow permits attacker-controlled writes beyond that stack buffer, causing a crash and potentially code execution. This issue is fixed in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162631">https://www.cve.org/CVERecord?id=CVE-2026-162631</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162631">https://nvd.nist.gov/vuln/detail/CVE-2026-162631</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162192 - Tenda AC6 [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162192</link>
-<guid isPermaLink="false">CVE-2026-162192#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in Tenda AC6 15.03.05.19/15.03.05.20. This affects the function GetUrlValue in the library /lib/libCfm.so. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been made available to the public and could be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162192">https://www.cve.org/CVERecord?id=CVE-2026-162192</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162192">https://nvd.nist.gov/vuln/detail/CVE-2026-162192</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160443 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160443</link>
-<guid isPermaLink="false">CVE-2026-160443#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl buffer whole backend responses in memory for HEAD requests in the proxy helpers. Mojolicious::Plugin::DefaultHelpers provides the default helpers of Mojolicious, including proxy-&gt;get_p, proxy-&gt;post_p and proxy-&gt;start_p, which forward a request to a backend server. The helpers copy the data they receive from the backend to the response for the client. The body of a response to a HEAD request is never sent, so the data stays in memory. A remote client can exhaust the memory of an application that forwards large resources by sending HEAD requests.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160443">https://www.cve.org/CVERecord?id=CVE-2026-160443</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160443">https://nvd.nist.gov/vuln/detail/CVE-2026-160443</a></p>]]></description>
 </item>
 </channel>
 </rss>
