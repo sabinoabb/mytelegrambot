@@ -6,8 +6,58 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Thu, 31 Dec 2026 06:57:12 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 08:08:17 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-81735 - bytedance UI-TARS-desktop [CVSS 10.0 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-81735</link>
+<guid isPermaLink="false">CVE-2026-81735#cvss+poc</guid>
+<pubDate>Thu, 31 Dec 2026 08:08:17 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to '::' when no host was given, so startSseAndStreamableHttpMcpServer bound the Streamable HTTP and SSE MCP transports to every interface, and its authentication middleware was optional: middlewares are applied only when a caller supplies them. The @agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem entry points call startSseAndStreamableHttpMcpServer with a host and port alone and pass no middleware, so neither server required a credential. The commands server exposes a run_command tool that hands its caller-supplied command string to promisify(child_process.exec), so any unauthenticated client able to reach the port could run arbitrary commands as the user running the server, and the filesystem server exposed its file read and write tools on the same terms. The listen default became 127.0.0.1 in commit c2ad42e3eb9b27830db41a3e6f51ca7179d9b168; the package version stayed at 1.2.4 across that change, so the boundary is the commit rather than a release.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/koalstingkdelaney-gif/ghostcorp-ui-tars-mitigation">https://github.com/koalstingkdelaney-gif/ghostcorp-ui-tars-mitigation</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-81735">https://www.cve.org/CVERecord?id=CVE-2026-81735</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-81735">https://nvd.nist.gov/vuln/detail/CVE-2026-81735</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-81735.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-81735.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162740 - ICP DAS UA-5200 [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162740</link>
+<guid isPermaLink="false">CVE-2026-162740#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 08:08:17 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was determined in ICP DAS UA-5200 1.5.6.5/1.5.8.7. Affected by this issue is the function _GetWebAllLink_ of the file /app/Web/Server/ArmAngstromInstructionSet.js of the component Web Server CGI Interface. Executing a manipulation of the argument ParameterArray can lead to os command injection. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162740">https://www.cve.org/CVERecord?id=CVE-2026-162740</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162740">https://nvd.nist.gov/vuln/detail/CVE-2026-162740</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162739 - ICP DAS UA-2200 [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162739</link>
+<guid isPermaLink="false">CVE-2026-162739#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 08:08:17 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was found in ICP DAS UA-2200 1.5.6.5/1.5.9.2. Affected by this vulnerability is the function Lan1_SetIpv4StaticIp/Lan2_SetIpv4StaticIp of the file /app/Web/Server/ArmAngstromInstructionSet.js of the component LAN IPv4 Static IP Command. Performing a manipulation of the argument ParameterArray results in os command injection. Remote exploitation of the attack is possible. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162739">https://www.cve.org/CVERecord?id=CVE-2026-162739</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162739">https://nvd.nist.gov/vuln/detail/CVE-2026-162739</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162643 - DVDFab Passkey [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162643</link>
+<guid isPermaLink="false">CVE-2026-162643#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 08:08:17 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A flaw has been found in DVDFab Passkey 8.0.3.10. The affected element is an unknown function in the library DVDFAB.SYS. This manipulation causes exposed ioctl with insufficient access control. The attack is restricted to local execution. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162643">https://www.cve.org/CVERecord?id=CVE-2026-162643</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162643">https://nvd.nist.gov/vuln/detail/CVE-2026-162643</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-152453 - impleCode Product Catalog Simple [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-152453</link>
+<guid isPermaLink="false">CVE-2026-152453#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 08:08:17 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in impleCode Product Catalog Simple post-type-x allows Blind SQL Injection.This issue affects Product Catalog Simple: from n/a through 1.9.3.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152453">https://www.cve.org/CVERecord?id=CVE-2026-152453</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152453">https://nvd.nist.gov/vuln/detail/CVE-2026-152453</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-149358 - CAREL boss Supervisors [KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-149358</link>
+<guid isPermaLink="false">CVE-2026-149358#kev+poc</guid>
+<pubDate>Thu, 31 Dec 2026 08:08:17 +0000</pubDate>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-29; PoC pubblica su GitHub (1 repository indicizzati)</p><p>CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation">https://github.com/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149358">https://www.cve.org/CVERecord?id=CVE-2026-149358</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149358">https://nvd.nist.gov/vuln/detail/CVE-2026-149358</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-149358.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-149358.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-162635 - Libre Space Foundation upsat-ecss-services [CVSS 10.0]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-162635</link>
@@ -772,58 +822,6 @@
 <pubDate>Wed, 30 Dec 2026 15:18:13 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A vulnerability was detected in Mercury MNVR816 3.0.1.0.6. This vulnerability affects unknown code of the file /usr/bin/dsd. The manipulation of the argument timezone results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162177">https://www.cve.org/CVERecord?id=CVE-2026-162177</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162177">https://nvd.nist.gov/vuln/detail/CVE-2026-162177</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-20305 - Cisco Cisco Identity Services Engine Software [CVSS 9.1 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-20305</link>
-<guid isPermaLink="false">CVE-2026-20305#cvss+poc</guid>
-<pubDate>Wed, 30 Dec 2026 14:26:24 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H</code></p><p>A vulnerability in the diagnostic tools of Cisco ISE and ISE-PIC could allow an authenticated, remote attacker to perform command injection attacks on the underlying operating system and elevate privileges to&amp;nbsp;root. To exploit this vulnerability, the attacker must have valid administrative credentials. This vulnerability is due to improper validation of user-supplied input. An attacker could exploit this vulnerability by sending crafted commands to the web-based management interface of an affected device. A successful exploit could allow the attacker to execute arbitrary code on the device and elevate privileges to root. In single-node deployments, successful exploitation of this vulnerability could cause the affected ISE node to become unavailable, resulting in a denial of service (DoS) condition. In that condition, endpoints that have not already authenticated would be unable to access the network until the node is restored.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/mister-utka/CVE-2026-20305-PoC-Reverse-Shell">https://github.com/mister-utka/CVE-2026-20305-PoC-Reverse-Shell</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-20305">https://www.cve.org/CVERecord?id=CVE-2026-20305</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-20305">https://nvd.nist.gov/vuln/detail/CVE-2026-20305</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-20305.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-20305.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162442 - SQLite SQLite [CVSS 6.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162442</link>
-<guid isPermaLink="false">CVE-2026-162442#poc</guid>
-<pubDate>Wed, 30 Dec 2026 14:26:24 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 6.8 MEDIUM<br/><code>CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N</code></p><p>SQLite 3.55.0 contains an uncontrolled recursion vulnerability in sqlite3ExprCodeGeneratedColumn() in src/expr.c that allows attackers to exhaust the stack by bypassing expression depth limits. Attackers can supply a database file or SQL defining chained VIRTUAL generated columns wrapping deeply nested function calls to crash the host process.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/MohamedXploit/CVE-2026-162442">https://github.com/MohamedXploit/CVE-2026-162442</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162442">https://www.cve.org/CVERecord?id=CVE-2026-162442</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162442">https://nvd.nist.gov/vuln/detail/CVE-2026-162442</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162442.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162442.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-162357 - Ubiquiti Inc Cloud Keys [CVSS 9.0 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162357</link>
-<guid isPermaLink="false">CVE-2026-162357#cvss+poc</guid>
-<pubDate>Wed, 30 Dec 2026 14:26:24 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.0 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H</code></p><p>A malicious actor with access to the network could, under certain conditions, exploit a Session Isolation vulnerability found in UniFi OS to bypass authentication and gain unauthorized access to the host device.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ashrafzaryouh/CVE-2026-162357">https://github.com/ashrafzaryouh/CVE-2026-162357</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162357">https://www.cve.org/CVERecord?id=CVE-2026-162357</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162357">https://nvd.nist.gov/vuln/detail/CVE-2026-162357</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162357.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162357.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-162164 - meteor meteor [CVSS 9.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162164</link>
-<guid isPermaLink="false">CVE-2026-162164#cvss+poc</guid>
-<pubDate>Wed, 30 Dec 2026 14:26:24 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Meteor before 3.4.4 and 3.5 before 3.5.5 contains a NoSQL injection vulnerability in the accounts-passwordless requestLoginTokenForUser DDP method that allows unauthenticated attackers to inject MongoDB queries via an object-valued selector.id. Attackers can submit $expr predicates over private account fields and use differing 500 and 403 error responses as a Boolean oracle to recover password-reset tokens and TOTP secrets for account takeover.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/googlesky/CVE-2026-162164">https://github.com/googlesky/CVE-2026-162164</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162164">https://www.cve.org/CVERecord?id=CVE-2026-162164</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162164">https://nvd.nist.gov/vuln/detail/CVE-2026-162164</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162164.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162164.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160199 - iTerm2 iTerm2 [CVSS 8.6 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160199</link>
-<guid isPermaLink="false">CVE-2026-160199#poc</guid>
-<pubDate>Wed, 30 Dec 2026 14:26:24 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.6 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>iTerm2 from 3.5.0beta6 before 3.7.11 accepts SSH Integration connection arguments from terminal output without verifying their origin, and reuses them in a local command without proper quoting. An attacker who can get text printed in the terminal, or who controls an SSH server, can run a command on the user's Mac when the user then chooses Split Pane, Duplicate Session, or Clone Session. The issue is fixed in 3.7.11 and 3.7.11beta2.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-160199">https://github.com/superslop/CVE-2026-160199</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160199">https://www.cve.org/CVERecord?id=CVE-2026-160199</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160199">https://nvd.nist.gov/vuln/detail/CVE-2026-160199</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160199.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160199.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-159389 - ShortPixel ShortPixel Image Optimizer [CVSS 9.9 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159389</link>
-<guid isPermaLink="false">CVE-2026-159389#cvss+poc</guid>
-<pubDate>Wed, 30 Dec 2026 14:26:24 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Improper Control of Generation of Code ('Code Injection') vulnerability in ShortPixel ShortPixel Image Optimizer shortpixel-image-optimiser allows Remote Code Inclusion.This issue affects ShortPixel Image Optimizer: from n/a through 6.6.3.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/im0xfay/CVE-2026-159389">https://github.com/im0xfay/CVE-2026-159389</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159389">https://www.cve.org/CVERecord?id=CVE-2026-159389</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159389">https://nvd.nist.gov/vuln/detail/CVE-2026-159389</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159389.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159389.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
