@@ -6,7 +6,7 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Thu, 31 Dec 2026 09:16:48 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 10:16:28 +0000</lastBuildDate>
 <ttl>30</ttl>
 <item>
 <title>CVE-2026-81735 - bytedance UI-TARS-desktop [CVSS 10.0 | PoC]</title>
@@ -299,12 +299,12 @@
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Magic before 23.5.19 contains a path traversal vulnerability in the unauthenticated download-pdf and download-txt endpoints that allows attackers to read any file under the files/ root via ../ sequences in the file parameter. Attackers can read files/config/appsettings.json to obtain the magic:auth:secret signing key, forge a root JWT, and execute Hyperlambda code through the evaluator endpoint.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162879">https://www.cve.org/CVERecord?id=CVE-2026-162879</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162879">https://nvd.nist.gov/vuln/detail/CVE-2026-162879</a></p>]]></description>
 </item>
 <item>
-<title>CVE-2026-162746 [PoC]</title>
+<title>CVE-2026-162746 - Froala WYSIWYG Editor [CVSS 5.3 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-162746</link>
 <guid isPermaLink="false">CVE-2026-162746#poc</guid>
 <pubDate>Thu, 31 Dec 2026 02:44:41 +0000</pubDate>
 <category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Andoreatta/CVE-2026-162746-froala-5.6.1-encoded-colon-bypass">https://github.com/Andoreatta/CVE-2026-162746-froala-5.6.1-encoded-colon-bypass</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162746">https://www.cve.org/CVERecord?id=CVE-2026-162746</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162746">https://nvd.nist.gov/vuln/detail/CVE-2026-162746</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162746.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162746.json</a></p>]]></description>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 5.3 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P</code></p><p>A vulnerability has been found in Froala WYSIWYG Editor up to 5.6.1. This affects the function html.set. The manipulation leads to cross site scripting. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Andoreatta/CVE-2026-162746-froala-5.6.1-encoded-colon-bypass">https://github.com/Andoreatta/CVE-2026-162746-froala-5.6.1-encoded-colon-bypass</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162746">https://www.cve.org/CVERecord?id=CVE-2026-162746</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162746">https://nvd.nist.gov/vuln/detail/CVE-2026-162746</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162746.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162746.json</a></p>]]></description>
 </item>
 <item>
 <title>CVE-2026-162745 - Froala WYSIWYG Editor [CVSS 5.3 | PoC]</title>
