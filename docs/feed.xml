@@ -6,8 +6,40 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Wed, 30 Dec 2026 23:59:47 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 00:55:46 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-162826 - BaaRai ARTEX [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162826</link>
+<guid isPermaLink="false">CVE-2026-162826#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 00:55:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability because sandboxCheckBrowserInput inspects only URL arguments and ignores the filename argument of shared-browser MCP tools. A malicious scanned page can steer the agent into browser_network_request writing attacker bytes into the panel, planting a PKCS#11 module that Chromium loads to run code as the executor.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162826">https://www.cve.org/CVERecord?id=CVE-2026-162826</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162826">https://nvd.nist.gov/vuln/detail/CVE-2026-162826</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162819 - BaaRai ARTEX [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162819</link>
+<guid isPermaLink="false">CVE-2026-162819#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 00:55:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute server-side JavaScript in the panel process by abusing unfiltered shared-browser Playwright MCP tools. Attacker-influenced target content can prompt-inject agents into calling browser_run_code_unsafe, browser_file_upload or browser_drop to access other engagements' workspaces, browser profiles and audit data.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162819">https://www.cve.org/CVERecord?id=CVE-2026-162819</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162819">https://nvd.nist.gov/vuln/detail/CVE-2026-162819</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162809 - BaaRai ARTEX [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162809</link>
+<guid isPermaLink="false">CVE-2026-162809#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 00:55:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>BaaRai ARTEX before 0.7.3 contains an improper certificate validation vulnerability that allows man-in-the-middle attackers to impersonate the configured HTTPS global egress proxy because InsecureSkipVerify and SslInsecure are enabled. Attackers intercepting the direct/pinned and recorder upstream paths can capture Basic Proxy-Authorization credentials sent after CONNECT and read or alter proxied traffic.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162809">https://www.cve.org/CVERecord?id=CVE-2026-162809</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162809">https://nvd.nist.gov/vuln/detail/CVE-2026-162809</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162808 - BaaRai ARTEX [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162808</link>
+<guid isPermaLink="false">CVE-2026-162808#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 00:55:46 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>BaaRai ARTEX from 0.5.1 before 0.7.3 contains a rate limit bypass vulnerability that allows remote attackers to brute force the admin password by rotating IPv6 addresses. The loginLimiter.allow function keys buckets on full client addresses, so attackers can send POST requests to /api/auth/login from one /64 without triggering 429 responses.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162808">https://www.cve.org/CVERecord?id=CVE-2026-162808</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162808">https://nvd.nist.gov/vuln/detail/CVE-2026-162808</a></p>]]></description>
+</item>
 <item>
 <title>AGGIORNAMENTO: CVE-2026-94182 - PaperCut PaperCut NG/MF [CVSS 9.3 | KEV | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-94182</link>
@@ -793,38 +825,6 @@
 <pubDate>Wed, 30 Dec 2026 09:16:33 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Deserialization of Untrusted Data vulnerability in Viszt Péter Csomagpontok és szállítási címkék WooCommerce-hez hungarian-pickup-points-for-woocommerce allows Object Injection.This issue affects Csomagpontok és szállítási címkék WooCommerce-hez: from n/a through 4.3.5.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159722">https://www.cve.org/CVERecord?id=CVE-2026-159722</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159722">https://nvd.nist.gov/vuln/detail/CVE-2026-159722</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159675 - Cyberchimps Responsive [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159675</link>
-<guid isPermaLink="false">CVE-2026-159675#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 09:16:33 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Cyberchimps Responsive responsive allows Blind SQL Injection.This issue affects Responsive: from n/a through 6.5.5.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159675">https://www.cve.org/CVERecord?id=CVE-2026-159675</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159675">https://nvd.nist.gov/vuln/detail/CVE-2026-159675</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159673 - Cryout Creations Tempera [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159673</link>
-<guid isPermaLink="false">CVE-2026-159673#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 09:16:33 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Cryout Creations Tempera tempera allows Blind SQL Injection.This issue affects Tempera: from n/a through 1.8.4.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159673">https://www.cve.org/CVERecord?id=CVE-2026-159673</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159673">https://nvd.nist.gov/vuln/detail/CVE-2026-159673</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-157129 - Jegstudio Gutenverse [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157129</link>
-<guid isPermaLink="false">CVE-2026-157129#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 09:16:33 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Jegstudio Gutenverse gutenverse allows Blind SQL Injection.This issue affects Gutenverse: from n/a through 4.2.6.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157129">https://www.cve.org/CVERecord?id=CVE-2026-157129</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157129">https://nvd.nist.gov/vuln/detail/CVE-2026-157129</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160458 - Cinc Cinc Server [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160458</link>
-<guid isPermaLink="false">CVE-2026-160458#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 06:55:38 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>oc-id, the account-management web service in Cinc Server 14.14.1 through 15.x before 15.10.136, signs the password-reset links it emails with a fixed default key that ships in its public source code, instead of the secret generated for each server. The public server installer code does not override that default. A remote, unauthenticated attacker who knows a user's username and email address and can reach the server's /id/ pages can produce a valid reset link without access to the user's mailbox, and use it to set that user's password. The built-in superuser account appears to be exposed in the same way, which would give the attacker control of the whole server; this was found by reading the source and has not been tested. The email-change links added in 12.9.0 are also signed with the default key that leads to this vulnerability. NOTE: products announced elsewhere as EOL are reportedly also affected.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160458">https://www.cve.org/CVERecord?id=CVE-2026-160458</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160458">https://nvd.nist.gov/vuln/detail/CVE-2026-160458</a></p>]]></description>
 </item>
 </channel>
 </rss>
