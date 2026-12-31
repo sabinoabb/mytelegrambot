@@ -1,12 +1,53 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-31T18:39:04Z",
+ "generato": "2026-12-31T19:38:58Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-163630",
+   "primo_inserimento": "2026-12-31T19:38:58Z",
+   "storico": [
+    {
+     "data": "2026-12-31T19:38:58Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T19:38:58Z",
+   "pubblicata": "2026-12-31T18:53:12.574Z",
+   "descrizione": "imagemagick-webui before 1.1.10 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge login tokens using a default, publicly published jwt_secret value. Attackers can sign HS256 tokens for any user id to impersonate that user and read, modify, or delete their images, even with REQUIRE_LOGIN enabled.",
+   "titolo_cna": "imagemagick-webui before 1.1.10 Authentication Bypass via Default JWT_SECRET",
+   "cwe": [
+    "CWE-1392"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "PrzemekSkw",
+   "prodotto": "imagemagick-webui",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-163630",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-163630"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-163630#cvss",
+   "titolo": "CVE-2026-163630 - PrzemekSkw imagemagick-webui [CVSS 9.8]"
+  },
   {
    "cve": "CVE-2026-163604",
    "primo_inserimento": "2026-12-31T18:39:04Z",

@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Thu, 31 Dec 2026 18:39:04 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 19:38:58 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-163630 - PrzemekSkw imagemagick-webui [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163630</link>
+<guid isPermaLink="false">CVE-2026-163630#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 19:38:58 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>imagemagick-webui before 1.1.10 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge login tokens using a default, publicly published jwt_secret value. Attackers can sign HS256 tokens for any user id to impersonate that user and read, modify, or delete their images, even with REQUIRE_LOGIN enabled.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163630">https://www.cve.org/CVERecord?id=CVE-2026-163630</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163630">https://nvd.nist.gov/vuln/detail/CVE-2026-163630</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-163604 - craftcms cms [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-163604</link>
@@ -821,14 +829,6 @@
 <pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Invoice Ninja through 5.14.3 contains a two-factor authentication bypass vulnerability in the OAuth login endpoint POST /api/v1/oauth_login. The password login calls verifyTwoFactor() before returning an API token, but the Google, Microsoft, and Apple sign-in paths in existingOauthUser(), handleGoogleOauth(), and loginOrCreateFromSocialite() log the user in and return an API token without checking whether the account has two-factor authentication enabled. Attackers who obtain a valid sign-in token for the victim's linked Google, Microsoft, or Apple identity can log in without the one-time password and gain full access to the victim's Invoice Ninja account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-82030">https://www.cve.org/CVERecord?id=CVE-2026-82030</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-82030">https://nvd.nist.gov/vuln/detail/CVE-2026-82030</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162644 - eProsima Fast-DDS [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162644</link>
-<guid isPermaLink="false">CVE-2026-162644#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, an unauthenticated sender can provide a one-to-three-byte DATA_FRAG single-fragment sample. CacheChange_t::calculate_required_fragmented_payload_size allocates only the payload length, while setFragmentSize unconditionally writes a four-byte fragment index into that buffer, causing an out-of-bounds heap write and possible process termination. This issue is fixed in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162644">https://www.cve.org/CVERecord?id=CVE-2026-162644</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162644">https://nvd.nist.gov/vuln/detail/CVE-2026-162644</a></p>]]></description>
 </item>
 </channel>
 </rss>
