@@ -1,12 +1,258 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-31T12:07:32Z",
+ "generato": "2026-12-31T13:30:09Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-163527",
+   "primo_inserimento": "2026-12-31T13:30:09Z",
+   "storico": [
+    {
+     "data": "2026-12-31T13:30:09Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T13:30:09Z",
+   "pubblicata": "2026-12-31T13:03:20.053Z",
+   "descrizione": "MONAI Label 0.1.0 before 0.8.9 contains an insecure default initialization vulnerability that allows unauthenticated attackers to access the server because start_server binds to all interfaces while MONAI_LABEL_AUTH_ENABLE defaults to false. Attackers with network access can read and modify studies, images and labels through datastore endpoints and invoke administrative API operations.",
+   "titolo_cna": "MONAI Label 0.1.0 before 0.8.9 Unauthenticated Access via Insecure Default Bind Address",
+   "cwe": [
+    "CWE-1188"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "Project-MONAI",
+   "prodotto": "MONAI Label",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-163527",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-163527"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-163527#cvss",
+   "titolo": "CVE-2026-163527 - Project-MONAI MONAI Label [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-163495",
+   "primo_inserimento": "2026-12-31T13:30:09Z",
+   "storico": [
+    {
+     "data": "2026-12-31T13:30:09Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T13:30:09Z",
+   "pubblicata": "2026-12-31T13:03:56.720Z",
+   "descrizione": "ComfyUI-Login before 1.0.1 contains an authentication bypass vulnerability in the check_login_status middleware in password.py that skips login checks for paths ending in .js, .css, .css.map or .ico. Unauthenticated attackers can call /userdata/{file} routes with such suffixed file names to read, rename, overwrite and delete user data files including saved workflows and comfy.settings.json.",
+   "titolo_cna": "ComfyUI-Login before 1.0.1 Authentication Bypass via Static File Suffix",
+   "cwe": [
+    "CWE-288"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "liusida",
+   "prodotto": "ComfyUI-Login",
+   "cvss": {
+    "punteggio": 9.4,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-163495",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-163495"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.4 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-163495#cvss",
+   "titolo": "CVE-2026-163495 - liusida ComfyUI-Login [CVSS 9.4]"
+  },
+  {
+   "cve": "CVE-2026-163474",
+   "primo_inserimento": "2026-12-31T13:30:09Z",
+   "storico": [
+    {
+     "data": "2026-12-31T13:30:09Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T13:30:09Z",
+   "pubblicata": "2026-12-31T13:04:19.874Z",
+   "descrizione": "Stormkit before 2026.09.28.1 contains a missing authentication vulnerability in handlerInboundWebhooks() that allows unauthenticated attackers to trigger deployments by sending unsigned Git provider webhooks. Attackers knowing a connected repository name can forge pull request payloads pointing to attacker-controlled repositories, running build scripts with environment variables and Git access tokens exposed.",
+   "titolo_cna": "Stormkit before 2026.09.28.1 Missing Authentication via Inbound Git Provider Webhooks",
+   "cwe": [
+    "CWE-306"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "stormkit-io",
+   "prodotto": "stormkit-io",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-163474",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-163474"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-163474#cvss",
+   "titolo": "CVE-2026-163474 - stormkit-io stormkit-io [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-163473",
+   "primo_inserimento": "2026-12-31T13:30:09Z",
+   "storico": [
+    {
+     "data": "2026-12-31T13:30:09Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T13:30:09Z",
+   "pubblicata": "2026-12-31T13:04:20.985Z",
+   "descrizione": "Stormkit before 2026.09.29.1 contains a missing authentication vulnerability in the GET /admin/git/github/callback handler that only validates a JWT state token also issued to anonymous visitors. Unauthenticated attackers can complete the manifest flow with their own GitHub App to overwrite GitHub credentials, taking over login, repository access, and webhook-triggered builds.",
+   "titolo_cna": "Stormkit before 2026.09.29.1 Missing Authentication via GitHub App Manifest Callback",
+   "cwe": [
+    "CWE-306"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "stormkit-io",
+   "prodotto": "stormkit-io",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-163473",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-163473"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-163473#cvss",
+   "titolo": "CVE-2026-163473 - stormkit-io stormkit-io [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-163465",
+   "primo_inserimento": "2026-12-31T13:30:09Z",
+   "storico": [
+    {
+     "data": "2026-12-31T13:30:09Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T13:30:09Z",
+   "pubblicata": "2026-12-31T13:04:29.782Z",
+   "descrizione": "Guaardvark before 3.7.0 contains a missing authentication vulnerability in plugin control routes of backend/api/plugins_api.py because /api/plugins is absent from the auth_guard protected prefix lists. Unauthenticated remote attackers can start, stop, install and reconfigure plugins, rewriting a plugin's service_url to redirect chat and render requests to attacker-controlled servers.",
+   "titolo_cna": "Guaardvark before 3.7.0 Missing Authentication via Plugin Control Endpoints",
+   "cwe": [
+    "CWE-306"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "guaardvark",
+   "prodotto": "guaardvark",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-163465",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-163465"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-163465#cvss",
+   "titolo": "CVE-2026-163465 - guaardvark guaardvark [CVSS 9.8]"
+  },
+  {
+   "cve": "CVE-2026-163464",
+   "primo_inserimento": "2026-12-31T13:30:09Z",
+   "storico": [
+    {
+     "data": "2026-12-31T13:30:09Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T13:30:09Z",
+   "pubblicata": "2026-12-31T13:04:30.881Z",
+   "descrizione": "Guaardvark before 3.6.0 contains a missing authentication vulnerability that allows unauthenticated remote attackers to reach POST /api/swarm/launch because auth_guard.py omits it from protected route lists. Attackers can submit a plan that swarm coding agents execute with permission prompts disabled, achieving remote code execution as the Guaardvark user.",
+   "titolo_cna": "Guaardvark before 3.6.0 Missing Authentication via Swarm Launch Endpoint",
+   "cwe": [
+    "CWE-306"
+   ],
+   "assigner": "VulnCheck",
+   "vendor": "guaardvark",
+   "prodotto": "guaardvark",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-163464",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-163464"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-163464#cvss",
+   "titolo": "CVE-2026-163464 - guaardvark guaardvark [CVSS 9.8]"
+  },
   {
    "cve": "CVE-2026-162750",
    "primo_inserimento": "2026-12-31T11:13:24Z",
