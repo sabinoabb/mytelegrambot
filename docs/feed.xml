@@ -6,8 +6,32 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Thu, 31 Dec 2026 20:32:09 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 21:30:17 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-163684 - madarco agentbox [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163684</link>
+<guid isPermaLink="false">CVE-2026-163684#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 21:30:17 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>AgentBox before 0.39.0 contains an argument injection vulnerability in the relay's handleGitRpc() function that allows code inside a box to execute host commands via unsanitized git remote values. Attackers, including prompt-injected coding agents, can send a git.fetch or git.push remote beginning with a dash to run commands on the host as the AgentBox user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163684">https://www.cve.org/CVERecord?id=CVE-2026-163684</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163684">https://nvd.nist.gov/vuln/detail/CVE-2026-163684</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162952 - D-Link DIR-868L [CVSS 9.4]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162952</link>
+<guid isPermaLink="false">CVE-2026-162952#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 21:30:17 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability was detected in D-Link DIR-868L 2.03b01/2.05WWB02. This affects the function SetSysEmailSettings of the file /etc/events/SENDMAIL.php of the component HNAP1. Performing a manipulation of the argument SMTPServerAddress results in os command injection. The attack is possible to be carried out remotely. The exploit is now public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162952">https://www.cve.org/CVERecord?id=CVE-2026-162952</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162952">https://nvd.nist.gov/vuln/detail/CVE-2026-162952</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162950 - Tenda AC15 [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162950</link>
+<guid isPermaLink="false">CVE-2026-162950#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 21:30:17 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A weakness has been identified in Tenda AC15 15.03.05.19. Affected by this vulnerability is the function fromSetWirelessRepeat of the file /goform/WifiExtraSet. This manipulation of the argument wpapsk_crypto causes buffer overflow. Remote exploitation of the attack is possible. The exploit has been made available to the public and could be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162950">https://www.cve.org/CVERecord?id=CVE-2026-162950</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162950">https://nvd.nist.gov/vuln/detail/CVE-2026-162950</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-163672 - eanygo SadernT [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-163672</link>
@@ -805,30 +829,6 @@
 <pubDate>Wed, 30 Dec 2026 19:25:43 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>Mojo::UserAgent versions before 9.56 for Perl allow memory exhaustion via WebSocket servers that send pings without reading the replies. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. Each ping frame is answered with a pong frame, and the number of pong frames waiting to be written is not limited. When the server does not read them, they are queued in memory. A server can exhaust the memory of a client that opens a WebSocket to it.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160334">https://www.cve.org/CVERecord?id=CVE-2026-160334</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160334">https://nvd.nist.gov/vuln/detail/CVE-2026-160334</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160322 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160322</link>
-<guid isPermaLink="false">CVE-2026-160322#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 19:25:43 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Mojo::IOLoop::Server versions before 9.56 for Perl keep connections with an unfinished TLS handshake open without a timeout. Mojo::IOLoop::Server is the non-blocking TCP server used by the Mojolicious HTTP servers. No timer is started when a connection to a TLS listener is accepted. The inactivity timeout only applies once the handshake has finished, so a connection that sends nothing, or stops partway through the handshake, stays open until the client closes it. A remote client can use up the file descriptors of a server by opening idle connections.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160322">https://www.cve.org/CVERecord?id=CVE-2026-160322</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160322">https://nvd.nist.gov/vuln/detail/CVE-2026-160322</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160305 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160305</link>
-<guid isPermaLink="false">CVE-2026-160305#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 19:25:43 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl relay truncated chunked responses as complete in the proxy helpers. Mojolicious::Plugin::DefaultHelpers provides the default helpers of Mojolicious, including proxy-&gt;get_p, proxy-&gt;post_p and proxy-&gt;start_p, which forward a request to a backend server. When the backend response ends, the helpers write the final chunk to the client without checking for an error. A response cut short by a closed connection or a timeout is ended the same way as a complete one. An attacker who can interrupt the connection to the backend can make clients and caches accept a truncated response as complete.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160305">https://www.cve.org/CVERecord?id=CVE-2026-160305</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160305">https://nvd.nist.gov/vuln/detail/CVE-2026-160305</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160302 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160302</link>
-<guid isPermaLink="false">CVE-2026-160302#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 19:25:43 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Mojo::Server versions from 8.72 before 9.56 for Perl accept the X-Forwarded-Proto header from clients that are not trusted proxies. Mojo::Server is the base class of the Mojolicious HTTP servers. Setting trusted_proxies turns on reverse_proxy for every connection. The list is used to evaluate X-Forwarded-For, but "X-Forwarded-Proto: https" sets the request scheme whoever sent it. A client that connects to the server directly can make a plaintext request appear as HTTPS to is_secure, and bypass redirects or checks that require HTTPS.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160302">https://www.cve.org/CVERecord?id=CVE-2026-160302</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160302">https://nvd.nist.gov/vuln/detail/CVE-2026-160302</a></p>]]></description>
 </item>
 </channel>
 </rss>
