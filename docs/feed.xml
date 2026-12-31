@@ -6,8 +6,100 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Thu, 31 Dec 2026 13:30:09 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 14:47:13 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-76886 - Wireshark Foundation Wireshark [CVSS 8.1 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-76886</link>
+<guid isPermaLink="false">CVE-2026-76886#poc</guid>
+<pubDate>Thu, 31 Dec 2026 14:47:13 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.1 HIGH<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>C12.22 protocol dissector crash in 4.6.0 to 4.6.7 and 4.4.0 to 4.4.18 allows denial of service</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/jesusfriasmar/Laboratorio-de-gestion-de-vulnerabilidades">https://github.com/jesusfriasmar/Laboratorio-de-gestion-de-vulnerabilidades</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-76886">https://www.cve.org/CVERecord?id=CVE-2026-76886</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-76886">https://nvd.nist.gov/vuln/detail/CVE-2026-76886</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-76886.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-76886.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-163459 - ionize ionize [CVSS 8.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163459</link>
+<guid isPermaLink="false">CVE-2026-163459#poc</guid>
+<pubDate>Thu, 31 Dec 2026 14:47:13 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>Ionize CMS through 1.0.8.1 contains a mass assignment vulnerability in TagManager_User::process_data() that allows authenticated users to modify their role by submitting unfiltered POST fields. Attackers can submit the front-end profile form with id_role=1 to make their account a super-admin and gain full administrative control of the site.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/zapstiko/CVE-2026-163459">https://github.com/zapstiko/CVE-2026-163459</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163459">https://www.cve.org/CVERecord?id=CVE-2026-163459</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163459">https://nvd.nist.gov/vuln/detail/CVE-2026-163459</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-163459.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-163459.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-163458 - ionize ionize [CVSS 6.9 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163458</link>
+<guid isPermaLink="false">CVE-2026-163458#poc</guid>
+<pubDate>Thu, 31 Dec 2026 14:47:13 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 6.9 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N</code></p><p>Ionize CMS through 1.0.8.1 contains an improper authentication vulnerability in Auth::login() and Auth::xhr_login() that lets pending, unactivated accounts log in. Unauthenticated attackers can self-register an account with the pending role and log in via /admin/auth/login or /admin/auth/xhr_login to obtain an authenticated session.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/zapstiko/CVE-2026-163458">https://github.com/zapstiko/CVE-2026-163458</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163458">https://www.cve.org/CVERecord?id=CVE-2026-163458</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163458">https://nvd.nist.gov/vuln/detail/CVE-2026-163458</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-163458.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-163458.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-163456 - ionize ionize [CVSS 6.9 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163456</link>
+<guid isPermaLink="false">CVE-2026-163456#poc</guid>
+<pubDate>Thu, 31 Dec 2026 14:47:13 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 6.9 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N</code></p><p>Ionize CMS through 1.0.8.1 contains a missing authentication vulnerability in the media file manager upload route that allows unauthenticated attackers to upload files by sending non-XHR requests that bypass admin checks. Attackers can send a multipart POST to admin/media/filemanager/upload to write allowed-extension files into the web-accessible files/ directory and overwrite existing files using replace=1.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/zapstiko/CVE-2026-163456">https://github.com/zapstiko/CVE-2026-163456</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163456">https://www.cve.org/CVERecord?id=CVE-2026-163456</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163456">https://nvd.nist.gov/vuln/detail/CVE-2026-163456</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-163456.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-163456.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-162896 - oauth2-proxy oauth2-proxy [CVSS 9.3 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162896</link>
+<guid isPermaLink="false">CVE-2026-162896#cvss+poc</guid>
+<pubDate>Thu, 31 Dec 2026 14:47:13 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>OAuth2 Proxy 7.5.1 before 7.15.5 contains an authentication bypass vulnerability that allows unauthenticated attackers to reach protected resources by exploiting inconsistent skip-auth path interpretation in isAllowedPath() and GetRequestPath(). Attackers can send paths with encoded dot segments, leading double slashes, or servlet matrix parameters that match --skip-auth-route or --skip-auth-regex exemptions while downstream components resolve them to protected resources.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/sbani/CVE-2026-162896-PoC">https://github.com/sbani/CVE-2026-162896-PoC</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162896">https://www.cve.org/CVERecord?id=CVE-2026-162896</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162896">https://nvd.nist.gov/vuln/detail/CVE-2026-162896</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162896.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162896.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-162819 - BaaRai ARTEX [CVSS 9.3 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162819</link>
+<guid isPermaLink="false">CVE-2026-162819#cvss+poc</guid>
+<pubDate>Thu, 31 Dec 2026 14:47:13 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute server-side JavaScript in the panel process by abusing unfiltered shared-browser Playwright MCP tools. Attacker-influenced target content can prompt-inject agents into calling browser_run_code_unsafe, browser_file_upload or browser_drop to access other engagements' workspaces, browser profiles and audit data.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-162819">https://github.com/superslop/CVE-2026-162819</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162819">https://www.cve.org/CVERecord?id=CVE-2026-162819</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162819">https://nvd.nist.gov/vuln/detail/CVE-2026-162819</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162819.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162819.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-162809 - BaaRai ARTEX [CVSS 9.1 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162809</link>
+<guid isPermaLink="false">CVE-2026-162809#cvss+poc</guid>
+<pubDate>Thu, 31 Dec 2026 14:47:13 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>BaaRai ARTEX before 0.7.3 contains an improper certificate validation vulnerability that allows man-in-the-middle attackers to impersonate the configured HTTPS global egress proxy because InsecureSkipVerify and SslInsecure are enabled. Attackers intercepting the direct/pinned and recorder upstream paths can capture Basic Proxy-Authorization credentials sent after CONNECT and read or alter proxied traffic.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-162809">https://github.com/superslop/CVE-2026-162809</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162809">https://www.cve.org/CVERecord?id=CVE-2026-162809</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162809">https://nvd.nist.gov/vuln/detail/CVE-2026-162809</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162809.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162809.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-162808 - BaaRai ARTEX [CVSS 9.2 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162808</link>
+<guid isPermaLink="false">CVE-2026-162808#cvss+poc</guid>
+<pubDate>Thu, 31 Dec 2026 14:47:13 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>BaaRai ARTEX from 0.5.1 before 0.7.3 contains a rate limit bypass vulnerability that allows remote attackers to brute force the admin password by rotating IPv6 addresses. The loginLimiter.allow function keys buckets on full client addresses, so attackers can send POST requests to /api/auth/login from one /64 without triggering 429 responses.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-162808">https://github.com/superslop/CVE-2026-162808</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162808">https://www.cve.org/CVERecord?id=CVE-2026-162808</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162808">https://nvd.nist.gov/vuln/detail/CVE-2026-162808</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162808.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162808.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-161715 - Linux Linux [CVSS 7.0 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161715</link>
+<guid isPermaLink="false">CVE-2026-161715#poc</guid>
+<pubDate>Thu, 31 Dec 2026 14:47:13 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.0 HIGH<br/><code>CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: netfilter: conntrack: prevent helper extension relocation nf_ct_ext_add() may relocate an unconfirmed conntrack's extension blob when the current allocation is too small. struct nf_conn_help embeds the hlist head for the master's expectations. The first expectation's lnode.pprev therefore points into that extension blob. An nftables CT expectation object can link an expectation before a later NAT expression adds extensions to the same unconfirmed conntrack. If an addition relocates the blob, the copied hlist head still points to the expectation, but the expectation's pprev continues to point into the freed old blob. Removing the expectation later executes hlist_del_rcu() and writes through this stale pointer. Reserve enough storage for every extension whenever the helper extension is added. Account for the alignment padding that may be required between extensions so the reservation is independent of their addition order. No expectation can be linked before its master has a helper extension, so subsequent additions fit in the existing allocation and cannot invalidate expectation list pointers. Conntracks without helpers are unaffected.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/FuckYourAndroid/CVE-2026-161715">https://github.com/FuckYourAndroid/CVE-2026-161715</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161715">https://www.cve.org/CVERecord?id=CVE-2026-161715</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161715">https://nvd.nist.gov/vuln/detail/CVE-2026-161715</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161715.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161715.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-159771 - WPExperts APIExperts Square for WooCommerce [CVSS 4.3 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-159771</link>
+<guid isPermaLink="false">CVE-2026-159771#poc</guid>
+<pubDate>Thu, 31 Dec 2026 14:47:13 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 4.3 MEDIUM<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N</code></p><p>Missing Authorization vulnerability in WPExperts APIExperts Square for WooCommerce woosquare allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects APIExperts Square for WooCommerce: from n/a before 4.8.0.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/HisokaDrip/CVE-2026-159771">https://github.com/HisokaDrip/CVE-2026-159771</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159771">https://www.cve.org/CVERecord?id=CVE-2026-159771</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159771">https://nvd.nist.gov/vuln/detail/CVE-2026-159771</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159771.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159771.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2017-6548 [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2017-6548</link>
+<guid isPermaLink="false">CVE-2017-6548#poc</guid>
+<pubDate>Thu, 31 Dec 2026 14:47:13 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>Buffer overflows in networkmap on ASUS RT-N56U, RT-N66U, RT-AC66U, RT-N66R, RT-AC66R, RT-AC68U, RT-AC68R, RT-N66W, RT-AC66W, RT-AC87R, RT-AC87U, RT-AC51U, RT-AC68P, RT-N11P, RT-N12+, RT-N12E B1, RT-AC3200, RT-AC53U, RT-AC1750, RT-AC1900P, RT-N300, and RT-AC750 routers with firmware before 3.0.0.4.380.7378; RT-AC68W routers with firmware before 3.0.0.4.380.7266; and RT-N600, RT-N12+ B1, RT-N11P B1, RT-N12VP B1, RT-N12E C1, RT-N300 B1, and RT-N12+ Pro routers with firmware before 3.0.0.4.380.9488; and Asuswrt-Merlin firmware before 380.65_2 allow remote attackers to execute arbitrary code on the router via a long host or port in crafted multicast messages.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Igor-Pupk0/CVE-2017-6548">https://github.com/Igor-Pupk0/CVE-2017-6548</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2017-6548">https://www.cve.org/CVERecord?id=CVE-2017-6548</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2017-6548">https://nvd.nist.gov/vuln/detail/CVE-2017-6548</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2017/CVE-2017-6548.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2017/CVE-2017-6548.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-163527 - Project-MONAI MONAI Label [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-163527</link>
@@ -315,14 +407,6 @@
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Gately 0.3.0 before 0.8.3 contains an authentication bypass vulnerability in GitHub sign-in that allows attackers to spoof allowed identities by matching numeric IDs. Attackers can register a GitHub account whose login name equals an allow-listed numeric account ID, which allowed() in internal/thirdauth/allow.go accepts, to obtain an administrator console session.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162900">https://www.cve.org/CVERecord?id=CVE-2026-162900</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162900">https://nvd.nist.gov/vuln/detail/CVE-2026-162900</a></p>]]></description>
 </item>
 <item>
-<title>CVE-2026-162896 - oauth2-proxy oauth2-proxy [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162896</link>
-<guid isPermaLink="false">CVE-2026-162896#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 02:44:41 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>OAuth2 Proxy 7.5.1 before 7.15.5 contains an authentication bypass vulnerability that allows unauthenticated attackers to reach protected resources by exploiting inconsistent skip-auth path interpretation in isAllowedPath() and GetRequestPath(). Attackers can send paths with encoded dot segments, leading double slashes, or servlet matrix parameters that match --skip-auth-route or --skip-auth-regex exemptions while downstream components resolve them to protected resources.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162896">https://www.cve.org/CVERecord?id=CVE-2026-162896</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162896">https://nvd.nist.gov/vuln/detail/CVE-2026-162896</a></p>]]></description>
-</item>
-<item>
 <title>CVE-2026-162892 - croffasia itsaplan [CVSS 9.1]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-162892</link>
 <guid isPermaLink="false">CVE-2026-162892#cvss</guid>
@@ -420,30 +504,6 @@
 <pubDate>Thu, 31 Dec 2026 00:55:46 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability because sandboxCheckBrowserInput inspects only URL arguments and ignores the filename argument of shared-browser MCP tools. A malicious scanned page can steer the agent into browser_network_request writing attacker bytes into the panel, planting a PKCS#11 module that Chromium loads to run code as the executor.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162826">https://www.cve.org/CVERecord?id=CVE-2026-162826</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162826">https://nvd.nist.gov/vuln/detail/CVE-2026-162826</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162819 - BaaRai ARTEX [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162819</link>
-<guid isPermaLink="false">CVE-2026-162819#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 00:55:46 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute server-side JavaScript in the panel process by abusing unfiltered shared-browser Playwright MCP tools. Attacker-influenced target content can prompt-inject agents into calling browser_run_code_unsafe, browser_file_upload or browser_drop to access other engagements' workspaces, browser profiles and audit data.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162819">https://www.cve.org/CVERecord?id=CVE-2026-162819</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162819">https://nvd.nist.gov/vuln/detail/CVE-2026-162819</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162809 - BaaRai ARTEX [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162809</link>
-<guid isPermaLink="false">CVE-2026-162809#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 00:55:46 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>BaaRai ARTEX before 0.7.3 contains an improper certificate validation vulnerability that allows man-in-the-middle attackers to impersonate the configured HTTPS global egress proxy because InsecureSkipVerify and SslInsecure are enabled. Attackers intercepting the direct/pinned and recorder upstream paths can capture Basic Proxy-Authorization credentials sent after CONNECT and read or alter proxied traffic.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162809">https://www.cve.org/CVERecord?id=CVE-2026-162809</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162809">https://nvd.nist.gov/vuln/detail/CVE-2026-162809</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162808 - BaaRai ARTEX [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162808</link>
-<guid isPermaLink="false">CVE-2026-162808#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 00:55:46 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>BaaRai ARTEX from 0.5.1 before 0.7.3 contains a rate limit bypass vulnerability that allows remote attackers to brute force the admin password by rotating IPv6 addresses. The loginLimiter.allow function keys buckets on full client addresses, so attackers can send POST requests to /api/auth/login from one /64 without triggering 429 responses.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162808">https://www.cve.org/CVERecord?id=CVE-2026-162808</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162808">https://nvd.nist.gov/vuln/detail/CVE-2026-162808</a></p>]]></description>
 </item>
 <item>
 <title>AGGIORNAMENTO: CVE-2026-94182 - PaperCut PaperCut NG/MF [CVSS 9.3 | KEV | PoC]</title>
@@ -766,62 +826,6 @@
 <pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>Mojo::UserAgent versions before 9.56 for Perl send cookies to the wrong host for URLs with a null character in the host name. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. The host name is not checked for null characters. The cookie jar compares the whole name, while the connection is made to the part before the null character. For "192.0.2.1%00.example.com" the cookies for example.com are sent to 192.0.2.1. An attacker who controls a URL or a redirect that the user agent follows can read cookies stored for another domain.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160437">https://www.cve.org/CVERecord?id=CVE-2026-160437</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160437">https://nvd.nist.gov/vuln/detail/CVE-2026-160437</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160435 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160435</link>
-<guid isPermaLink="false">CVE-2026-160435#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>Mojo::Date versions before 9.56 for Perl accept years with more than four digits, causing later dates to be parsed incorrectly. Mojo::Date parses and generates HTTP dates. parse passes the year to Time::Local, which caches a value for each month and does not distinguish years that are 65536 apart. After a date in the year 67562 has been parsed, dates in the same month of 2026 are 65536 years off until the process is restarted. A remote client can use a header such as If-Modified-Since to make date comparisons in a server process give wrong results.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160435">https://www.cve.org/CVERecord?id=CVE-2026-160435</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160435">https://nvd.nist.gov/vuln/detail/CVE-2026-160435</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160434 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160434</link>
-<guid isPermaLink="false">CVE-2026-160434#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Mojolicious::Routes::Pattern versions before 9.56 for Perl do not escape placeholder values in generated paths. Mojolicious::Routes::Pattern renders the paths that url_for generates from routes. Values are inserted into the path unchanged, including slashes and dot segments. For a route /user/:id, the value "../admin" gives the path /user/../admin, which clients resolve to /admin. An attacker who controls a placeholder value can make links and redirects of an application point to a different resource.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160434">https://www.cve.org/CVERecord?id=CVE-2026-160434</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160434">https://nvd.nist.gov/vuln/detail/CVE-2026-160434</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160433 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160433</link>
-<guid isPermaLink="false">CVE-2026-160433#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Mojo::Message::Request versions from 9.51 before 9.56 for Perl remove the SCRIPT_NAME prefix twice from some request paths under CGI and PSGI. Mojo::Message::Request represents an HTTP request. The prefix is removed from PATH_INFO unless REQUEST_URI starts with SCRIPT_NAME followed by PATH_INFO. A path with additional slashes or dot segments does not pass this comparison. With an application mounted at /app, a request for /app//app/admin is dispatched to the route for /admin. A remote client can bypass a path rule for /app/admin in the web server or a reverse proxy.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160433">https://www.cve.org/CVERecord?id=CVE-2026-160433</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160433">https://nvd.nist.gov/vuln/detail/CVE-2026-160433</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-71999 - Robustel M1200 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-71999</link>
-<guid isPermaLink="false">CVE-2026-71999#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 17:14:39 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the /weblogin endpoint that allows unauthenticated remote attackers to execute arbitrary commands as root. When username validation or authentication fails, weblogin.lua concatenates the original, unvalidated username parameter into a double-quoted argument of a /usr/bin/black_box command run through os.execute, where shell command substitution remains active. Attackers can send a login request with a username containing $(...) command substitution to execute commands in the root nginx process.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-71999">https://www.cve.org/CVERecord?id=CVE-2026-71999</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-71999">https://nvd.nist.gov/vuln/detail/CVE-2026-71999</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160460 - ClickHouse Langfuse [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160460</link>
-<guid isPermaLink="false">CVE-2026-160460#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 17:14:39 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>An issue has been discovered in Langfuse that, under certain conditions, could allow an authenticated user with dataset-editing permissions to execute arbitrary code on the Langfuse worker. A user can provide a specially crafted field mapping and dataset schema that lead to arbitrary code execution within the shared worker process, exposing data belonging to other projects and organizations in the same deployment.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160460">https://www.cve.org/CVERecord?id=CVE-2026-160460</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160460">https://nvd.nist.gov/vuln/detail/CVE-2026-160460</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-103161 - HCL Software BigFix Server Automation [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-103161</link>
-<guid isPermaLink="false">CVE-2026-103161#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 17:14:39 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>HCL BigFix Server Automation is affected by a Cleartext Transmission of Sensitive Information vulnerability in its SA REST API, which could allow an attacker capable of monitoring network traffic to intercept data over an unencrypted communication channel, enabling the unauthorized capture of credentials, authentication tokens, or other confidential data. CVSS v3.1 Base Score: 9.1 (Critical)</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-103161">https://www.cve.org/CVERecord?id=CVE-2026-103161</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-103161">https://nvd.nist.gov/vuln/detail/CVE-2026-103161</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162585 - ycode ycode [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162585</link>
-<guid isPermaLink="false">CVE-2026-162585#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 16:18:10 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Ycode before 1.45.11 contains a missing authorization vulnerability that allows unauthenticated attackers to gain designer access because resolveRole() in lib/roles.ts assigns roleless Supabase accounts a default role. Attackers can self-register using the public Supabase anon key to read form submissions, modify and publish site custom code, and create API keys and MCP tokens.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162585">https://www.cve.org/CVERecord?id=CVE-2026-162585</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162585">https://nvd.nist.gov/vuln/detail/CVE-2026-162585</a></p>]]></description>
 </item>
 </channel>
 </rss>
