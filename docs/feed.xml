@@ -6,8 +6,152 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Thu, 31 Dec 2026 05:47:52 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 06:57:12 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-162635 - Libre Space Foundation upsat-ecss-services [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162635</link>
+<guid isPermaLink="false">CVE-2026-162635#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A weakness has been identified in Libre Space Foundation upsat-ecss-services up to 616003e52e2ab282054b89c1dfac0b4bd0f96e1b. Impacted is the function power_control_api of the file platform/adcs/power_ctrl.c of the component ADCS Power Control Telecommand Handler. This manipulation causes stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made available to the public and could be used for attacks. This product follows a rolling release approach for continuous delivery, so version details for affected or updated releases are not provided. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162635">https://www.cve.org/CVERecord?id=CVE-2026-162635</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162635">https://nvd.nist.gov/vuln/detail/CVE-2026-162635</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128816 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128816</link>
+<guid isPermaLink="false">CVE-2026-128816#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the WebAllCommandSh function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128816">https://www.cve.org/CVERecord?id=CVE-2026-128816</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128816">https://nvd.nist.gov/vuln/detail/CVE-2026-128816</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128815 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128815</link>
+<guid isPermaLink="false">CVE-2026-128815#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the TestLine function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128815">https://www.cve.org/CVERecord?id=CVE-2026-128815</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128815">https://nvd.nist.gov/vuln/detail/CVE-2026-128815</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128814 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128814</link>
+<guid isPermaLink="false">CVE-2026-128814#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the ReadRuntimeData and WriteRuntimeData function API endpoints of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128814">https://www.cve.org/CVERecord?id=CVE-2026-128814</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128814">https://nvd.nist.gov/vuln/detail/CVE-2026-128814</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128813 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128813</link>
+<guid isPermaLink="false">CVE-2026-128813#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the GenerateHttpsCertificate function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128813">https://www.cve.org/CVERecord?id=CVE-2026-128813</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128813">https://nvd.nist.gov/vuln/detail/CVE-2026-128813</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128812 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128812</link>
+<guid isPermaLink="false">CVE-2026-128812#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the MqttConnectionTest function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128812">https://www.cve.org/CVERecord?id=CVE-2026-128812</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128812">https://nvd.nist.gov/vuln/detail/CVE-2026-128812</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128811 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128811</link>
+<guid isPermaLink="false">CVE-2026-128811#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the Curl function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128811">https://www.cve.org/CVERecord?id=CVE-2026-128811</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128811">https://nvd.nist.gov/vuln/detail/CVE-2026-128811</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128810 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128810</link>
+<guid isPermaLink="false">CVE-2026-128810#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the archive operation function API endpoints of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128810">https://www.cve.org/CVERecord?id=CVE-2026-128810</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128810">https://nvd.nist.gov/vuln/detail/CVE-2026-128810</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128809 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128809</link>
+<guid isPermaLink="false">CVE-2026-128809#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the file operation function API endpoints of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128809">https://www.cve.org/CVERecord?id=CVE-2026-128809</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128809">https://nvd.nist.gov/vuln/detail/CVE-2026-128809</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128808 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128808</link>
+<guid isPermaLink="false">CVE-2026-128808#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the VariableInformation API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128808">https://www.cve.org/CVERecord?id=CVE-2026-128808</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128808">https://nvd.nist.gov/vuln/detail/CVE-2026-128808</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128807 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128807</link>
+<guid isPermaLink="false">CVE-2026-128807#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the SetAIEnable function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128807">https://www.cve.org/CVERecord?id=CVE-2026-128807</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128807">https://nvd.nist.gov/vuln/detail/CVE-2026-128807</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128806 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128806</link>
+<guid isPermaLink="false">CVE-2026-128806#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the TestTelegram function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128806">https://www.cve.org/CVERecord?id=CVE-2026-128806</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128806">https://nvd.nist.gov/vuln/detail/CVE-2026-128806</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128805 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128805</link>
+<guid isPermaLink="false">CVE-2026-128805#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the TestEmail function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128805">https://www.cve.org/CVERecord?id=CVE-2026-128805</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128805">https://nvd.nist.gov/vuln/detail/CVE-2026-128805</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128804 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128804</link>
+<guid isPermaLink="false">CVE-2026-128804#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the SetTime function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128804">https://www.cve.org/CVERecord?id=CVE-2026-128804</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128804">https://nvd.nist.gov/vuln/detail/CVE-2026-128804</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128803 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128803</link>
+<guid isPermaLink="false">CVE-2026-128803#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the SetHostname function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128803">https://www.cve.org/CVERecord?id=CVE-2026-128803</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128803">https://nvd.nist.gov/vuln/detail/CVE-2026-128803</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128802 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128802</link>
+<guid isPermaLink="false">CVE-2026-128802#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the Ping function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128802">https://www.cve.org/CVERecord?id=CVE-2026-128802</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128802">https://nvd.nist.gov/vuln/detail/CVE-2026-128802</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128801 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128801</link>
+<guid isPermaLink="false">CVE-2026-128801#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the Tools API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128801">https://www.cve.org/CVERecord?id=CVE-2026-128801</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128801">https://nvd.nist.gov/vuln/detail/CVE-2026-128801</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-128800 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-128800</link>
+<guid isPermaLink="false">CVE-2026-128800#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Missing Authentication for Critical Function in the web management API of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to invoke administrative functions via crafted API requests.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128800">https://www.cve.org/CVERecord?id=CVE-2026-128800</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128800">https://nvd.nist.gov/vuln/detail/CVE-2026-128800</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-162920 - Yuzu tech Kroki [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-162920</link>
@@ -680,153 +824,6 @@
 <category>CVSS</category>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Improper Control of Generation of Code ('Code Injection') vulnerability in ShortPixel ShortPixel Image Optimizer shortpixel-image-optimiser allows Remote Code Inclusion.This issue affects ShortPixel Image Optimizer: from n/a through 6.6.3.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/im0xfay/CVE-2026-159389">https://github.com/im0xfay/CVE-2026-159389</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159389">https://www.cve.org/CVERecord?id=CVE-2026-159389</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159389">https://nvd.nist.gov/vuln/detail/CVE-2026-159389</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159389.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-159389.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-157840 - Linux Linux [CVSS 9.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157840</link>
-<guid isPermaLink="false">CVE-2026-157840#cvss+poc</guid>
-<pubDate>Wed, 30 Dec 2026 14:26:24 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (3 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4 tcp_v4_err() and udp_err() look up the socket that sent the quoted packet by its IPv4 address fields, and can find an IPv6 socket that never sends IPv4. Such a socket holds the LOOPBACK4_IPV6 placeholder (127.0.0.6) in those fields, which a remote sender can write in the quoted header, and a UDP socket bound to :: is found by port alone. The IPv4 handler then acts on the IPv6 socket. A Fragmentation Needed caches an IPv4 route in it, which the next IPv6 transmit reads as an rt6_info, 32 bytes past the end of the rtable: BUG: KASAN: slab-out-of-bounds in ip6_xmit+0x141/0x1020 Read of size 8 at addr ff110000110c19d0 by task v4mapped_rtable/239 A destination unreachable aborts a pending IPv6 handshake, and ipv4_sk_update_pmtu() reads a cached rt6_info as an rtable. This is remotely reachable in at least three ways. A TCP child that cookie_v6_check() creates from an ACK with a v4-mapped source address is hashed by the placeholder (2^29 guesses for the cookie). An ordinary IPv6 connection is found the same way if its hash equals the hash of the placeholder tuple (2^32 attempts, as long as nothing leaks the keys). The third way is an L2TP tunnel socket over UDP/IPv6 bound to ::, which is found by port alone. Fix this where the handlers act on the socket: - tcp_v4_err() ignores the error if the socket sends IPv6: its icsk_af_ops build an IPv6 header, or it is a request made from an IPv6 SYN. The address alone is not enough, as an IPv6 connection can have a v4-mapped local address. - udp_err() and __udp4_lib_err_encap() ignore an IPv6 socket whose local address is neither :: nor v4-mapped, and ipv4_sk_update_pmtu() leaves a cached route of another family alone. The latter covers an unconnected kernel L2TP socket bound to ::, which sends IPv6. Also, make mptcpv6_handle_mapped() and mptcp_subflow_tcp_fallback() use WRITE_ONCE() so this can't introduce a data race with tcp_v4_err(), which now reads icsk_af_ops even while the user owns the socket. Tested on v7.4-rc7 and on stable 7.3, 6.18, 6.12, 6.6 and 6.1 with KASAN. Without the patch, a forged ICMPv4 error triggers the report above through each of the three routes; with it, none do. v4-mapped sockets and dual-stack sockets that send IPv4 still get their ICMP errors. I found the second and third remote routes during an LLM-based variant analysis of netdev patches that had KASAN reports. Hyunwoo Kim found the first route.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/re4/ConfusedTCP-CVE-2026-157840-POC">https://github.com/re4/ConfusedTCP-CVE-2026-157840-POC</a><br/><a href="https://github.com/topway-ai/confusedtcp-guard">https://github.com/topway-ai/confusedtcp-guard</a><br/><a href="https://github.com/mahdi-salmanzade/CVE-2026-157840">https://github.com/mahdi-salmanzade/CVE-2026-157840</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157840">https://www.cve.org/CVERecord?id=CVE-2026-157840</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157840">https://nvd.nist.gov/vuln/detail/CVE-2026-157840</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157840.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-157840.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-157741 - Linux Linux [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-157741</link>
-<guid isPermaLink="false">CVE-2026-157741#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 14:26:24 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: xdp: Size zero-copy skbs from the data, not the frame size xdp_build_skb_from_zc() gives the skb head the frame size of the XSk buffer, with the skb shared info at its end. Only multi-buffer pools reserve tailroom, so a device may fill a single-buffer XSk frame to its end. Packet data then overwrites the whole shared info of the new skb, 320 bytes on x86_64, its flags, frag list and destructor_arg included. With 2K chunks, no UMEM headroom and the default MTU, a 1514 byte frame that XDP passes on ice, idpf or gve needs 256 + 1514 + 320 = 2090 bytes and gets 2048, and the sender controls the first 48 bytes. The copies of the head and the fragments also round the length up to 16 bytes, and read and write past the data, with 4K chunks past the end of the page. Size the head from the data, and copy the exact length. Heads larger than a page come from kmalloc, not the page pool. Found again by an AI code review agent, and the 2K case by reading the code. Reproduced out of tree, with a test module and the AF_XDP page-pool RFC on fbnic in QEMU.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-157741">https://www.cve.org/CVERecord?id=CVE-2026-157741</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-157741">https://nvd.nist.gov/vuln/detail/CVE-2026-157741</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-147502 - nfs-ganesha NFS-Ganesha [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-147502</link>
-<guid isPermaLink="false">CVE-2026-147502#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 14:26:24 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>NFS-Ganesha V4.0 through V15.14 contains a heap buffer overflow vulnerability in xdr_setaclargs that allows unauthenticated remote clients to corrupt heap memory via mismatched ACL entry counts. Attackers can send a single AUTH_NONE NFSACL v3 SETACL request with acl_access_count zero and 4096 entries to crash ganesha.nfsd or potentially execute code.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-147502">https://www.cve.org/CVERecord?id=CVE-2026-147502</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-147502">https://nvd.nist.gov/vuln/detail/CVE-2026-147502</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-144337 - osTicket osTicket [CVSS 9.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-144337</link>
-<guid isPermaLink="false">CVE-2026-144337#cvss+poc</guid>
-<pubDate>Wed, 30 Dec 2026 14:26:24 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N</code></p><p>osTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated stored cross-site scripting vulnerability in email-derived collaborator display names. User::fromVars() applies Format::htmldecode() after Format::sanitize(), so a double-encoded HTML payload in a To or Cc display name survives sanitization and is stored as active markup. The staff ticket preview (ticket-preview.tmpl.php) then renders the name via getName() without escaping. Attackers can send a crafted inbound email to execute arbitrary JavaScript in an administrator's session when the administrator previews the ticket, allowing them to read the CSRF token and create a persistent, attacker-controlled administrator account.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/rahulreddykarne/CVE-2026-144337-osticket">https://github.com/rahulreddykarne/CVE-2026-144337-osticket</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-144337">https://www.cve.org/CVERecord?id=CVE-2026-144337</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144337">https://nvd.nist.gov/vuln/detail/CVE-2026-144337</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-144337.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-144337.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-143980 - DDVTECH mistserver [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-143980</link>
-<guid isPermaLink="false">CVE-2026-143980#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 14:26:24 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>MistServer before 3.13.1 contains a server-side request forgery vulnerability in the RTMP output handler that allows unauthenticated viewers to make the server issue HEAD and GET requests to attacker-chosen URLs by supplying the audio parameter in the play stream name, which is passed directly to HTTP::URIReader::open without validation. Attackers can target the local controller API on port 4242, which trusts requests lacking X-Forwarded-For or X-Real-IP headers as local and authorized, to add a stream with a ts-exec source and achieve remote code execution as the MistServer process user (root in the official image).</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-143980">https://www.cve.org/CVERecord?id=CVE-2026-143980</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143980">https://nvd.nist.gov/vuln/detail/CVE-2026-143980</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-141591 - zcaceres mcp-fetch-server [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-141591</link>
-<guid isPermaLink="false">CVE-2026-141591#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 14:26:24 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N</code></p><p>mcp-fetch-server 1.1.0 before 1.2.0 contains a server-side request forgery vulnerability in validateUrl and validateResolvedIp that fails to block IPv4-mapped IPv6 addresses. Attackers controlling URLs passed to fetch tools can use hex-form IPv6 literals, trailing-dot localhost, or *.localhost names to reach loopback services, internal hosts, and cloud metadata endpoints.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-141591">https://www.cve.org/CVERecord?id=CVE-2026-141591</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-141591">https://nvd.nist.gov/vuln/detail/CVE-2026-141591</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-138348 - Apache Software Foundation Apache Pinot [CVSS 8.8 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-138348</link>
-<guid isPermaLink="false">CVE-2026-138348#poc</guid>
-<pubDate>Wed, 30 Dec 2026 14:26:24 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>Apache Pinot 1.3.0 through 1.6.0 accepts unregistered plan-node types during time-series worker plan deserialization and allows Groovy script functions in time-series leaf expressions. A caller who can submit plans to a worker configured to execute those expressions could run code with the privileges of the Pinot server process. Code execution was reported on version 1.6.0. Restrict inbound access to each server’s query-worker port to trusted Pinot workloads. Where both multi-stage SQL and time-series execution can be disabled, set pinot.multistage.engine.enabled=false on every server and restart the servers. Disabling time-series queries on the broker alone leaves the worker decoder reachable. Apache Pinot 1.6.1, released on December 16, 2026, is the first release containing the fix. Users running Apache Pinot 1.3.0 through 1.6.0 should upgrade to 1.6.1.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/YounesHfa/CVE-2026-138348">https://github.com/YounesHfa/CVE-2026-138348</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-138348">https://www.cve.org/CVERecord?id=CVE-2026-138348</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138348">https://nvd.nist.gov/vuln/detail/CVE-2026-138348</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138348.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-138348.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-137688 - Red Hat Red Hat Enterprise Linux 10 [CVSS 8.2 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-137688</link>
-<guid isPermaLink="false">CVE-2026-137688#poc</guid>
-<pubDate>Wed, 30 Dec 2026 14:26:24 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.2 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H</code></p><p>A flaw was found in QEMU's vhost-net implementation. A guest with a virtio-net device on the vhost-net data path can re-arm a virtqueue whose rings QEMU has already freed, causing the host kernel's vhost worker to write used-ring entries into freed QEMU heap memory, including a guest-chosen buffer index and length. This could lead to a denial of service or host code execution.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/afdulfauzan/cve-2026-137688-poc">https://github.com/afdulfauzan/cve-2026-137688-poc</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-137688">https://www.cve.org/CVERecord?id=CVE-2026-137688</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-137688">https://nvd.nist.gov/vuln/detail/CVE-2026-137688</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-137688.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-137688.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160019 - Bas Elbers Invoices for WooCommerce [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160019</link>
-<guid isPermaLink="false">CVE-2026-160019#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 13:29:54 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Deserialization of Untrusted Data vulnerability in Bas Elbers Invoices for WooCommerce woocommerce-pdf-invoices allows Object Injection.This issue affects Invoices for WooCommerce: from n/a through 3.2.1.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160019">https://www.cve.org/CVERecord?id=CVE-2026-160019</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160019">https://nvd.nist.gov/vuln/detail/CVE-2026-160019</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159755 - Dimitri Grassi Salon booking system [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159755</link>
-<guid isPermaLink="false">CVE-2026-159755#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 13:29:54 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Incorrect Privilege Assignment vulnerability in Dimitri Grassi Salon booking system salon-booking-system allows Privilege Escalation.This issue affects Salon booking system: from n/a through 10.33.2.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159755">https://www.cve.org/CVERecord?id=CVE-2026-159755</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159755">https://nvd.nist.gov/vuln/detail/CVE-2026-159755</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159746 - WP Mailster WP Mailster [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159746</link>
-<guid isPermaLink="false">CVE-2026-159746#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 13:29:54 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in WP Mailster WP Mailster wp-mailster allows SQL Injection.This issue affects WP Mailster: from n/a through 1.9.2.0.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159746">https://www.cve.org/CVERecord?id=CVE-2026-159746</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159746">https://nvd.nist.gov/vuln/detail/CVE-2026-159746</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-159730 - Ruben Garcia AutomatorWP [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-159730</link>
-<guid isPermaLink="false">CVE-2026-159730#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 13:29:54 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Deserialization of Untrusted Data vulnerability in Ruben Garcia AutomatorWP automatorwp allows Object Injection.This issue affects AutomatorWP: from n/a through 6.1.7.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-159730">https://www.cve.org/CVERecord?id=CVE-2026-159730</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-159730">https://nvd.nist.gov/vuln/detail/CVE-2026-159730</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-147485 - Alchemy Phraseanet [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-147485</link>
-<guid isPermaLink="false">CVE-2026-147485#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 13:29:54 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Path traversal in Alchemy Phraseanet 4.1.20 and lower allowing an authenticated remote attacker to write arbitrary file outside the intended directory and execute arbitrary code as app user by overwriting www/api.php file.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-147485">https://www.cve.org/CVERecord?id=CVE-2026-147485</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-147485">https://nvd.nist.gov/vuln/detail/CVE-2026-147485</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162487 - COPA-DATA zenon [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162487</link>
-<guid isPermaLink="false">CVE-2026-162487#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 12:07:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>COPA-DATA zenon uses default credentials for the built-in zenOnSrv account of the ZENON_2022 SQL Server instance. An unauthenticated remote attacker with network access to the instance can use these credentials to access the product databases it hosts. This issue affects zenon before 16 build 714421.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162487">https://www.cve.org/CVERecord?id=CVE-2026-162487</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162487">https://nvd.nist.gov/vuln/detail/CVE-2026-162487</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162484 - COPA-DATA zenon [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162484</link>
-<guid isPermaLink="false">CVE-2026-162484#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 12:07:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>In COPA-DATA zenon, STRATONRT.EXE, which listens on TCP port 1200, does not properly validate file names supplied in file operation requests. An unauthenticated remote attacker can use directory traversal sequences to read and delete arbitrary files on the drive used by STRATONRT.EXE, and to create or overwrite files, including executables, anywhere within the top-level directory of its working path. These operations are performed in the security context of the user running STRATONRT.EXE. This issue affects zenon before 16 build 714421.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162484">https://www.cve.org/CVERecord?id=CVE-2026-162484</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162484">https://nvd.nist.gov/vuln/detail/CVE-2026-162484</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162432 - projectnessie nessie [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162432</link>
-<guid isPermaLink="false">CVE-2026-162432#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 12:07:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Nessie before 0.110.2 contains an authentication bypass vulnerability in NessieAuthMechanism.authenticate() because checkPath() matches anonymous paths against the raw request path instead of the normalized path. Unauthenticated remote attackers can send requests starting with an anonymous prefix like /nessie-openapi containing dot segments to reach protected Nessie REST API endpoints.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162432">https://www.cve.org/CVERecord?id=CVE-2026-162432</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162432">https://nvd.nist.gov/vuln/detail/CVE-2026-162432</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162131 - Achal Dhir Open DHCP Server [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162131</link>
-<guid isPermaLink="false">CVE-2026-162131#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 12:07:59 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security vulnerability has been detected in Achal Dhir Open DHCP Server 2.01. The affected element is the function openSection of the file OpenDHCPServer.cpp. The manipulation leads to out-of-bounds write. The attack needs to be performed locally. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162131">https://www.cve.org/CVERecord?id=CVE-2026-162131</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162131">https://nvd.nist.gov/vuln/detail/CVE-2026-162131</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-162129 - Vantiva SBG10 [CVSS 10.0 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162129</link>
-<guid isPermaLink="false">CVE-2026-162129#cvss+poc</guid>
-<pubDate>Wed, 30 Dec 2026 12:07:59 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A security flaw has been discovered in Vantiva SBG10 9.1.103AA72. This issue affects the function cmWEB_ValidCredential in the library libarris_web.so of the component CM Web UI credential handler. Performing a manipulation of the argument credential results in stack-based buffer overflow. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor explains: "The cited SURFboard device is no longer supported or in production and is not sold through our authorized retail channels. Units may still be available through third-party sellers; however, such sales do not change the device's support status or extend its product lifecycle. Because the device is out of support, we do not provide ongoing maintenance, security updates, or firmware updates for it. We recommend replacing it with a currently supported product." This vulnerability only affects products that are no longer supported by the maintainer.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/yerodin/CVE-2026-162129">https://github.com/yerodin/CVE-2026-162129</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162129">https://www.cve.org/CVERecord?id=CVE-2026-162129</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162129">https://nvd.nist.gov/vuln/detail/CVE-2026-162129</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162129.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162129.json</a></p>]]></description>
 </item>
 </channel>
 </rss>

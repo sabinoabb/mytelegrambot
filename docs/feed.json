@@ -1,12 +1,751 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2026-12-31T05:47:52Z",
+ "generato": "2026-12-31T06:57:12Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-162635",
+   "primo_inserimento": "2026-12-31T06:57:12Z",
+   "storico": [
+    {
+     "data": "2026-12-31T06:57:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T06:57:12Z",
+   "pubblicata": "2026-12-31T05:45:11.372Z",
+   "descrizione": "A weakness has been identified in Libre Space Foundation upsat-ecss-services up to 616003e52e2ab282054b89c1dfac0b4bd0f96e1b. Impacted is the function power_control_api of the file platform/adcs/power_ctrl.c of the component ADCS Power Control Telecommand Handler. This manipulation causes stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made available to the public and could be used for attacks. This product follows a rolling release approach for continuous delivery, so version details for affected or updated releases are not provided. The vendor was contacted early about this disclosure but did not respond in any way.",
+   "titolo_cna": "Libre Space Foundation upsat-ecss-services ADCS Power Control Telecommand power_ctrl.c power_control_api stack-based overflow",
+   "cwe": [
+    "CWE-119",
+    "CWE-121"
+   ],
+   "assigner": "VulDB",
+   "vendor": "Libre Space Foundation",
+   "prodotto": "upsat-ecss-services",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-162635",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-162635"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-162635#cvss",
+   "titolo": "CVE-2026-162635 - Libre Space Foundation upsat-ecss-services [CVSS 10.0]"
+  },
+  {
+   "cve": "CVE-2026-128816",
+   "primo_inserimento": "2026-12-31T06:57:12Z",
+   "storico": [
+    {
+     "data": "2026-12-31T06:57:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T06:57:12Z",
+   "pubblicata": "2026-12-31T06:34:31.336Z",
+   "descrizione": "OS Command Injection in the WebAllCommandSh function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "titolo_cna": "ICP DAS U-7526M Firmware - OS Command Injection",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "ZUSO ART",
+   "vendor": "ICP DAS Co., Ltd.",
+   "prodotto": "U-7526M firmware",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-128816",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128816"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-128816#cvss",
+   "titolo": "CVE-2026-128816 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]"
+  },
+  {
+   "cve": "CVE-2026-128815",
+   "primo_inserimento": "2026-12-31T06:57:12Z",
+   "storico": [
+    {
+     "data": "2026-12-31T06:57:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T06:57:12Z",
+   "pubblicata": "2026-12-31T06:34:09.697Z",
+   "descrizione": "OS Command Injection in the TestLine function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "titolo_cna": "ICP DAS U-7526M Firmware - OS Command Injection",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "ZUSO ART",
+   "vendor": "ICP DAS Co., Ltd.",
+   "prodotto": "U-7526M firmware",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-128815",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128815"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-128815#cvss",
+   "titolo": "CVE-2026-128815 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]"
+  },
+  {
+   "cve": "CVE-2026-128814",
+   "primo_inserimento": "2026-12-31T06:57:12Z",
+   "storico": [
+    {
+     "data": "2026-12-31T06:57:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T06:57:12Z",
+   "pubblicata": "2026-12-31T06:33:43.864Z",
+   "descrizione": "OS Command Injection in the ReadRuntimeData and WriteRuntimeData function API endpoints of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "titolo_cna": "ICP DAS U-7526M Firmware - OS Command Injection",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "ZUSO ART",
+   "vendor": "ICP DAS Co., Ltd.",
+   "prodotto": "U-7526M firmware",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-128814",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128814"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-128814#cvss",
+   "titolo": "CVE-2026-128814 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]"
+  },
+  {
+   "cve": "CVE-2026-128813",
+   "primo_inserimento": "2026-12-31T06:57:12Z",
+   "storico": [
+    {
+     "data": "2026-12-31T06:57:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T06:57:12Z",
+   "pubblicata": "2026-12-31T06:33:00.513Z",
+   "descrizione": "OS Command Injection in the GenerateHttpsCertificate function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "titolo_cna": "ICP DAS U-7526M Firmware - OS Command Injection",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "ZUSO ART",
+   "vendor": "ICP DAS Co., Ltd.",
+   "prodotto": "U-7526M firmware",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-128813",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128813"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-128813#cvss",
+   "titolo": "CVE-2026-128813 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]"
+  },
+  {
+   "cve": "CVE-2026-128812",
+   "primo_inserimento": "2026-12-31T06:57:12Z",
+   "storico": [
+    {
+     "data": "2026-12-31T06:57:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T06:57:12Z",
+   "pubblicata": "2026-12-31T06:32:26.308Z",
+   "descrizione": "OS Command Injection in the MqttConnectionTest function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "titolo_cna": "ICP DAS U-7526M Firmware - OS Command Injection",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "ZUSO ART",
+   "vendor": "ICP DAS Co., Ltd.",
+   "prodotto": "U-7526M firmware",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-128812",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128812"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-128812#cvss",
+   "titolo": "CVE-2026-128812 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]"
+  },
+  {
+   "cve": "CVE-2026-128811",
+   "primo_inserimento": "2026-12-31T06:57:12Z",
+   "storico": [
+    {
+     "data": "2026-12-31T06:57:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T06:57:12Z",
+   "pubblicata": "2026-12-31T06:32:00.081Z",
+   "descrizione": "OS Command Injection in the Curl function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "titolo_cna": "ICP DAS U-7526M Firmware - OS Command Injection",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "ZUSO ART",
+   "vendor": "ICP DAS Co., Ltd.",
+   "prodotto": "U-7526M firmware",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-128811",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128811"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-128811#cvss",
+   "titolo": "CVE-2026-128811 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]"
+  },
+  {
+   "cve": "CVE-2026-128810",
+   "primo_inserimento": "2026-12-31T06:57:12Z",
+   "storico": [
+    {
+     "data": "2026-12-31T06:57:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T06:57:12Z",
+   "pubblicata": "2026-12-31T06:31:20.569Z",
+   "descrizione": "OS Command Injection in the archive operation function API endpoints of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "titolo_cna": "ICP DAS U-7526M Firmware - OS Command Injection",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "ZUSO ART",
+   "vendor": "ICP DAS Co., Ltd.",
+   "prodotto": "U-7526M firmware",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-128810",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128810"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-128810#cvss",
+   "titolo": "CVE-2026-128810 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]"
+  },
+  {
+   "cve": "CVE-2026-128809",
+   "primo_inserimento": "2026-12-31T06:57:12Z",
+   "storico": [
+    {
+     "data": "2026-12-31T06:57:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T06:57:12Z",
+   "pubblicata": "2026-12-31T06:30:48.390Z",
+   "descrizione": "OS Command Injection in the file operation function API endpoints of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "titolo_cna": "ICP DAS U-7526M Firmware - OS Command Injection",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "ZUSO ART",
+   "vendor": "ICP DAS Co., Ltd.",
+   "prodotto": "U-7526M firmware",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-128809",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128809"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-128809#cvss",
+   "titolo": "CVE-2026-128809 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]"
+  },
+  {
+   "cve": "CVE-2026-128808",
+   "primo_inserimento": "2026-12-31T06:57:12Z",
+   "storico": [
+    {
+     "data": "2026-12-31T06:57:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T06:57:12Z",
+   "pubblicata": "2026-12-31T06:30:23.477Z",
+   "descrizione": "OS Command Injection in the VariableInformation API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "titolo_cna": "ICP DAS U-7526M Firmware - OS Command Injection",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "ZUSO ART",
+   "vendor": "ICP DAS Co., Ltd.",
+   "prodotto": "U-7526M firmware",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-128808",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128808"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-128808#cvss",
+   "titolo": "CVE-2026-128808 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]"
+  },
+  {
+   "cve": "CVE-2026-128807",
+   "primo_inserimento": "2026-12-31T06:57:12Z",
+   "storico": [
+    {
+     "data": "2026-12-31T06:57:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T06:57:12Z",
+   "pubblicata": "2026-12-31T06:29:48.545Z",
+   "descrizione": "OS Command Injection in the SetAIEnable function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "titolo_cna": "ICP DAS U-7526M Firmware - OS Command Injection",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "ZUSO ART",
+   "vendor": "ICP DAS Co., Ltd.",
+   "prodotto": "U-7526M firmware",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-128807",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128807"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-128807#cvss",
+   "titolo": "CVE-2026-128807 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]"
+  },
+  {
+   "cve": "CVE-2026-128806",
+   "primo_inserimento": "2026-12-31T06:57:12Z",
+   "storico": [
+    {
+     "data": "2026-12-31T06:57:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T06:57:12Z",
+   "pubblicata": "2026-12-31T06:29:07.794Z",
+   "descrizione": "OS Command Injection in the TestTelegram function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "titolo_cna": "ICP DAS U-7526M Firmware - OS Command Injection",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "ZUSO ART",
+   "vendor": "ICP DAS Co., Ltd.",
+   "prodotto": "U-7526M firmware",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-128806",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128806"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-128806#cvss",
+   "titolo": "CVE-2026-128806 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]"
+  },
+  {
+   "cve": "CVE-2026-128805",
+   "primo_inserimento": "2026-12-31T06:57:12Z",
+   "storico": [
+    {
+     "data": "2026-12-31T06:57:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T06:57:12Z",
+   "pubblicata": "2026-12-31T06:28:18.775Z",
+   "descrizione": "OS Command Injection in the TestEmail function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "titolo_cna": "ICP DAS U-7526M Firmware - OS Command Injection",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "ZUSO ART",
+   "vendor": "ICP DAS Co., Ltd.",
+   "prodotto": "U-7526M firmware",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-128805",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128805"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-128805#cvss",
+   "titolo": "CVE-2026-128805 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]"
+  },
+  {
+   "cve": "CVE-2026-128804",
+   "primo_inserimento": "2026-12-31T06:57:12Z",
+   "storico": [
+    {
+     "data": "2026-12-31T06:57:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T06:57:12Z",
+   "pubblicata": "2026-12-31T06:27:48.938Z",
+   "descrizione": "OS Command Injection in the SetTime function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "titolo_cna": "ICP DAS U-7526M Firmware - OS Command Injection",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "ZUSO ART",
+   "vendor": "ICP DAS Co., Ltd.",
+   "prodotto": "U-7526M firmware",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-128804",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128804"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-128804#cvss",
+   "titolo": "CVE-2026-128804 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]"
+  },
+  {
+   "cve": "CVE-2026-128803",
+   "primo_inserimento": "2026-12-31T06:57:12Z",
+   "storico": [
+    {
+     "data": "2026-12-31T06:57:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T06:57:12Z",
+   "pubblicata": "2026-12-31T06:27:11.328Z",
+   "descrizione": "OS Command Injection in the SetHostname function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "titolo_cna": "ICP DAS U-7526M Firmware - OS Command Injection",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "ZUSO ART",
+   "vendor": "ICP DAS Co., Ltd.",
+   "prodotto": "U-7526M firmware",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-128803",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128803"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-128803#cvss",
+   "titolo": "CVE-2026-128803 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]"
+  },
+  {
+   "cve": "CVE-2026-128802",
+   "primo_inserimento": "2026-12-31T06:57:12Z",
+   "storico": [
+    {
+     "data": "2026-12-31T06:57:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T06:57:12Z",
+   "pubblicata": "2026-12-31T06:26:35.158Z",
+   "descrizione": "OS Command Injection in the Ping function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "titolo_cna": "ICP DAS U-7526M Firmware - OS Command Injection",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "ZUSO ART",
+   "vendor": "ICP DAS Co., Ltd.",
+   "prodotto": "U-7526M firmware",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-128802",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128802"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-128802#cvss",
+   "titolo": "CVE-2026-128802 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]"
+  },
+  {
+   "cve": "CVE-2026-128801",
+   "primo_inserimento": "2026-12-31T06:57:12Z",
+   "storico": [
+    {
+     "data": "2026-12-31T06:57:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T06:57:12Z",
+   "pubblicata": "2026-12-31T06:25:47.426Z",
+   "descrizione": "OS Command Injection in the Tools API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+   "titolo_cna": "ICP DAS U-7526M Firmware - OS Command Injection",
+   "cwe": [
+    "CWE-78"
+   ],
+   "assigner": "ZUSO ART",
+   "vendor": "ICP DAS Co., Ltd.",
+   "prodotto": "U-7526M firmware",
+   "cvss": {
+    "punteggio": 10.0,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-128801",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128801"
+   ],
+   "motivi": [
+    "CVSS 4.0 10.0 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-128801#cvss",
+   "titolo": "CVE-2026-128801 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]"
+  },
+  {
+   "cve": "CVE-2026-128800",
+   "primo_inserimento": "2026-12-31T06:57:12Z",
+   "storico": [
+    {
+     "data": "2026-12-31T06:57:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2026-12-31T06:57:12Z",
+   "pubblicata": "2026-12-31T06:24:57.064Z",
+   "descrizione": "Missing Authentication for Critical Function in the web management API of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to invoke administrative functions via crafted API requests.",
+   "titolo_cna": "ICP DAS U-7526M Firmware - Missing Authentication for Critical Function",
+   "cwe": [
+    "CWE-306"
+   ],
+   "assigner": "ZUSO ART",
+   "vendor": "ICP DAS Co., Ltd.",
+   "prodotto": "U-7526M firmware",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-128800",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128800"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.3 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-128800#cvss",
+   "titolo": "CVE-2026-128800 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 9.3]"
+  },
   {
    "cve": "CVE-2026-162920",
    "primo_inserimento": "2026-12-31T04:50:12Z",
