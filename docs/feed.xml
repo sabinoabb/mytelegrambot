@@ -6,8 +6,40 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Thu, 31 Dec 2026 19:38:58 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 20:32:09 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-163672 - eanygo SadernT [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163672</link>
+<guid isPermaLink="false">CVE-2026-163672#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 20:32:09 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in eanygo SadernT. This issue affects SadernT: 4.2.27.25 and earlier.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163672">https://www.cve.org/CVERecord?id=CVE-2026-163672</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163672">https://nvd.nist.gov/vuln/detail/CVE-2026-163672</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-161558 - GongRzhe Gmail-MCP-Server [CVSS 8.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161558</link>
+<guid isPermaLink="false">CVE-2026-161558#poc</guid>
+<pubDate>Thu, 31 Dec 2026 20:32:09 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H</code></p><p>Gmail-MCP-Server 1.1.10 through 1.1.11 contains a path traversal vulnerability in the download_attachment tool handler that allows remote attackers to write files outside savePath via unsanitized attachment filenames. Attackers can email victims attachments with ../ sequences in filenames so the AI agent overwrites files like shell startup scripts, leading to code execution.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ManoelVictorD/atualizacao-que-nao-vem">https://github.com/ManoelVictorD/atualizacao-que-nao-vem</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161558">https://www.cve.org/CVERecord?id=CVE-2026-161558</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161558">https://nvd.nist.gov/vuln/detail/CVE-2026-161558</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161558.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161558.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160654 - aaronsb obsidian-mcp-plugin [CVSS 8.5 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160654</link>
+<guid isPermaLink="false">CVE-2026-160654#poc</guid>
+<pubDate>Thu, 31 Dec 2026 20:32:09 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.5 HIGH<br/><code>CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Semantic Notes Vault MCP (obsidian-mcp-plugin) before 0.13.4 contains a code injection vulnerability in ExpressionEvaluator.evaluate() that allows attackers to bypass assertNoForbiddenAccess() using non-literal computed property keys. Attackers can place a crafted .base file in a shared or synced vault to execute JavaScript with Node.js access when an MCP client queries it through the bases tool.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ManoelVictorD/cofre-que-executa">https://github.com/ManoelVictorD/cofre-que-executa</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160654">https://www.cve.org/CVERecord?id=CVE-2026-160654</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160654">https://nvd.nist.gov/vuln/detail/CVE-2026-160654</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160654.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160654.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160650 - datalayer jupyter-mcp-server [CVSS 7.1 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160650</link>
+<guid isPermaLink="false">CVE-2026-160650#poc</guid>
+<pubDate>Thu, 31 Dec 2026 20:32:09 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 7.1 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N</code></p><p>jupyter-mcp-server 0.22.1 before 2.2.6 contains a missing authorization vulnerability in the connect_to_jupyter MCP tool that lets callers repoint backend Jupyter configuration. Attackers able to invoke MCP tools can supply an attacker-controlled jupyter_url and jupyter_token to redirect notebook and code execution traffic and issue server-side requests.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ManoelVictorD/notebook-apontado-mcp">https://github.com/ManoelVictorD/notebook-apontado-mcp</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160650">https://www.cve.org/CVERecord?id=CVE-2026-160650</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160650">https://nvd.nist.gov/vuln/detail/CVE-2026-160650</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160650.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160650.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-163630 - PrzemekSkw imagemagick-webui [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-163630</link>
@@ -797,38 +829,6 @@
 <pubDate>Wed, 30 Dec 2026 19:25:43 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Mojo::Server versions from 8.72 before 9.56 for Perl accept the X-Forwarded-Proto header from clients that are not trusted proxies. Mojo::Server is the base class of the Mojolicious HTTP servers. Setting trusted_proxies turns on reverse_proxy for every connection. The list is used to evaluate X-Forwarded-For, but "X-Forwarded-Proto: https" sets the request scheme whoever sent it. A client that connects to the server directly can make a plaintext request appear as HTTPS to is_secure, and bypass redirects or checks that require HTTPS.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160302">https://www.cve.org/CVERecord?id=CVE-2026-160302</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160302">https://nvd.nist.gov/vuln/detail/CVE-2026-160302</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160289 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160289</link>
-<guid isPermaLink="false">CVE-2026-160289#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 19:25:43 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Mojo::UserAgent versions from 9.31 before 9.56 for Perl keep TLS certificate verification disabled after the insecure attribute is turned off. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. With insecure set, the user agent writes SSL_verify_mode 0 into the hash held by its tls_options attribute, not into a copy. The setting stays there when insecure is cleared and applies to every later connection. An application that reuses one user agent for an unverified request and then for verified ones accepts any certificate on the later connections.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160289">https://www.cve.org/CVERecord?id=CVE-2026-160289</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160289">https://nvd.nist.gov/vuln/detail/CVE-2026-160289</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160288 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160288</link>
-<guid isPermaLink="false">CVE-2026-160288#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 19:25:43 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>Mojo::UserAgent versions before 9.56 for Perl allow memory exhaustion via many 1xx informational responses in one read. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. client_read calls itself for each 1xx response left in the data it was given, with no limit on their number. Many short 1xx responses in one read drive the recursion until memory runs out. A server can exhaust the memory of a client that sends it a request.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160288">https://www.cve.org/CVERecord?id=CVE-2026-160288</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160288">https://nvd.nist.gov/vuln/detail/CVE-2026-160288</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160283 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160283</link>
-<guid isPermaLink="false">CVE-2026-160283#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 19:25:43 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Mojo::Content versions before 9.56 for Perl allow HTTP request smuggling via repeated or malformed Content-Length headers. Mojo::Content is the base class for HTTP message content. A Content-Length that is not a number, including the joined value of two Content-Length headers, is treated as 0 and the request is accepted. Mojo::Server::Daemon then parses the body as the next request on the connection. Behind a reverse proxy that forwards such a request and frames it by the first value, an attacker can send a request the proxy did not inspect.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160283">https://www.cve.org/CVERecord?id=CVE-2026-160283</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160283">https://nvd.nist.gov/vuln/detail/CVE-2026-160283</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-82030 - invoiceninja invoiceninja [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-82030</link>
-<guid isPermaLink="false">CVE-2026-82030#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Invoice Ninja through 5.14.3 contains a two-factor authentication bypass vulnerability in the OAuth login endpoint POST /api/v1/oauth_login. The password login calls verifyTwoFactor() before returning an API token, but the Google, Microsoft, and Apple sign-in paths in existingOauthUser(), handleGoogleOauth(), and loginOrCreateFromSocialite() log the user in and return an API token without checking whether the account has two-factor authentication enabled. Attackers who obtain a valid sign-in token for the victim's linked Google, Microsoft, or Apple identity can log in without the one-time password and gain full access to the victim's Invoice Ninja account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-82030">https://www.cve.org/CVERecord?id=CVE-2026-82030</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-82030">https://nvd.nist.gov/vuln/detail/CVE-2026-82030</a></p>]]></description>
 </item>
 </channel>
 </rss>
