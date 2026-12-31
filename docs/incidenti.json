@@ -1,40 +1,427 @@
 {
-"aggiornato": "2026-12-31T04:50:14Z",
+"aggiornato": "2026-12-31T05:47:53Z",
 "fonti": {
 "Google News": {
 "ok": true,
-"ultima_lettura": "2026-12-31T04:50:14Z"
+"ultima_lettura": "2026-12-31T05:47:53Z"
 },
 "Google News (inglese)": {
 "ok": true,
-"ultima_lettura": "2026-12-31T04:50:14Z"
+"ultima_lettura": "2026-12-31T05:47:53Z"
 },
 "Cybersecurity360": {
 "ok": true,
-"ultima_lettura": "2026-12-31T04:50:14Z"
+"ultima_lettura": "2026-12-31T05:47:53Z"
 },
 "Security Affairs": {
 "ok": true,
-"ultima_lettura": "2026-12-31T04:50:14Z"
+"ultima_lettura": "2026-12-31T05:47:53Z"
 },
 "BleepingComputer": {
 "ok": true,
-"ultima_lettura": "2026-12-31T04:50:14Z"
+"ultima_lettura": "2026-12-31T05:47:53Z"
 },
 "DataBreaches.net": {
 "ok": true,
-"ultima_lettura": "2026-12-31T04:50:14Z"
+"ultima_lettura": "2026-12-31T05:47:53Z"
 },
 "The Record": {
 "ok": true,
-"ultima_lettura": "2026-12-31T04:50:14Z"
+"ultima_lettura": "2026-12-31T05:47:53Z"
 },
 "ransomware.live": {
 "ok": true,
-"ultima_lettura": "2026-12-31T04:50:14Z"
+"ultima_lettura": "2026-12-31T05:47:53Z"
 }
 },
 "voci": [
+{
+"id": "ab11928c23850f14",
+"titolo": "Zoho was hit by a data breach after attackers compromised two employees' accounts through a social engineering attack. The copied information may include customers' names, job titles, email addresses, phone numbers, company details, subscription and re",
+"vittima": "",
+"testata": "Instagram",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81ZlNKSVRPMndPblhrZU9YYkE2MDJra3RxVFdHb2RCMXNYbzJUUGg5Nk51ZTJFMTg5WTZlMldyLWJPaWhoZmo5bHdMWFJtbG1jVmc?oc=5",
+"data": "2026-12-31T05:42:16Z"
+},
+{
+"id": "3e249c0bb5ae7d30",
+"titolo": "Anthropic: \"Abbiamo impedito un attacco hacker\"",
+"vittima": "",
+"testata": "Tgcom24",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcDFrVmxlRTVMWEwzWVk2NTMzYjFKbFVINV9jaGdaQUU4eHNhMzNqcmxnU1FxVW1JRVlPS1lpNTNQS1c3NU9DVTZDSEJLOV9wa0tqY3pBZ0Q1R2hIbGZ0ZEthVVdOd1NBLXR3T1RpV21QLXFLa044ZG5QVHN6NlNXT1ZlQ3ZFQldoQU9xdlZsV095QVl0LVN0M1RzYk9qazYwMmV6M9IBaEFVX3lxTE5TUlNDbF9ickswQXJJM0YwNlRwRVJpVUlsZjEwd2M2MzRsYkJVMlhEcnlTX3RGWENoZUFfT1VZU2VsSFRxSjFpMkVlanI1d1ZsemN4Z1dFMmpGQzN0QVpDWjMtLXUzYTVl?oc=5",
+"data": "2026-12-31T05:34:54Z"
+},
+{
+"id": "7c757d3bf06c8c64",
+"titolo": "Anthropic Foils Cyberattack Attempts, CEO Calls For Stronger AI Security",
+"vittima": "",
+"testata": "BW Businessworld",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWlByVk1JdUJoM1VZNDFrUWZHdVpXR0F1S0pvVjYyVmNrUXpmZXRkZU02WXlJenROWXZoTXJxakNuX0ROellHaWQ0ZU96RjRJMk1XRjRrX2hrYVJxcmtNU1ljajkwR0JwSlRLNVd6UkN1cmtxc0VoajltYTExa3l4R1JucHlpZ2lVWmtxd0w3YlFMclkzRFRJV1lCR1N1OVdMLXlFRjhWOXdNSXBYY3BSdHdQRFVvUQ?oc=5",
+"data": "2026-12-31T05:34:35Z"
+},
+{
+"id": "9218f2cb5d4680a5",
+"titolo": "New Zealand Police Takes Websites Offline After Cyber Incident",
+"vittima": "",
+"testata": "www.suaralandak.co.id",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EWVNmeXc4QlM1YXFDUzF1b2RsdnZkc0RDWHQ5MVNHekhBdUl6akZ3TVgxQUNRZkhHMFRTRnlkcmdITTQ2cFhmaUJGaC1UYTFMcE1La2ZlNGpLMUtCS3hmVkt0cXNQWFhHRW9ELTlMc0t2aGow?oc=5",
+"data": "2026-12-31T05:32:45Z"
+},
+{
+"id": "6e271cc956fe88d5",
+"titolo": "Slovakia's Government Office confirms cyberattack",
+"vittima": "",
+"testata": "www.revolutionradio.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQjlSNzVrV3Z0dnpqbmhzUlpXVTZ6T2JqZld3cmc0bzM3SkR0MG12M1VNSTlrS0tvbDZEVEFxRHNWbHhRUnZZLWZFeTgzeld1cUt1cFJUSjh5ci1abHFZcTM5VDAyeFVhNXhxRlR4bnQ3YlhSREtHeEtxVDZsclRFTlRpT20xNXRTRWlXSnhRMWxVclBVU0hGdEdGV21zQmgwb2FFYVlxS0dhZw?oc=5",
+"data": "2026-12-31T05:31:52Z"
+},
+{
+"id": "1d2ca13c5b479bea",
+"titolo": "Cyberattack delivers $1 billion Christmas sales blow to Woolworths",
+"vittima": "",
+"testata": "News24",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcS1SNHNaZEIyVjlib2ZIUW1wY29XYXI3MHFGdk5SVU5ET29KS3Q0d21TcnhkTG1KMUkzbGFIQWl0SG5PNmNvMVYyRFQ4UEtwd3BGQnRhLU9tXzRmTHFQZW5nOEJBQ3QzMnZwejdJZldFQk5ZS1ZxZDZuOHFUaDIzM0ZGU2hQR2VtLWk0aGpYcDg4d1ExNm51eGd6WnFkMmZjNlZEYmFxZjlWN2hpXzl1czJlNURneWRxOUlrWVY0amNLMzBjdjNNWVFxNXJwZXhDVUQzWEZibmJsczh2TEpmYzdvbVZ3Q1lHRExLV0NHV3YyMWRXVEw0b1VHV3rSAYICQVVfeXFMT2MyN3B5MHZNSHhOdGVpSWpLb3Z6a29aRmFMUVUydDJXTVNtN08zVXRYMUdXWXlDM2hvQlJfMms1NUFCRGRKVGhDY085dUFTWkQxS01PbVJEVmtHSTlKR29KUXZUVlNXcHNEMWxZalVJZXZWckFFZW1BU21neXVjV25Vd25UUE9SLVYwXzdCdUh6cTBHdVZadE43U0M2ekdEd2IwZUV6WUJqRDVJZGp6RWZaX1FseDN4cVNyanhwU1VocWUtT0hKcmd6TzJ0eXFKVUJZZmhXOE5td2t1WHNSbFhaM3R5ZlluY2I0OTI2UmpDajdocmJwOVFueVZRQmdoSXVB?oc=5",
+"data": "2026-12-31T05:31:42Z"
+},
+{
+"id": "f5981a656dace299",
+"titolo": "Hackers steal CommSec customers’ IDs and headshots",
+"vittima": "",
+"testata": "The Australian",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPMzQ2RGpfaWFZWV9UWWVsQWhQbGVOdk1GbGFLZzZhdzZmeE5YRTVMcFdsSTE5dWpDVExpSGM0V0hPZ1UxeEY4d25hSFZMcEw2cHVPQ1N1MUxLNHgyZ2U3SmRnb1VRY1BzVmZpd1FfZ1dNVVl1Nm85YWhfWVBiVVdFZUZTRUhUeXRhOVJnZ3FIOU1LUGwyMmZvekJFdVRoYU56UzBHOWZvdlhwNUczbHV6azg3RUhZamo0emxjeDUyQUJIaGZ2d1RVc2JZYXhtSG9CUEJOaU9ocE5DQnVaWVp3ZE9BNTI0eXkwUDVYRzFyX1RYcW1CVDg3aXdLM2szRkVrNkluMjZwR25LdHcyNFF2bXk4Q29Hd2FPRmc?oc=5",
+"data": "2026-12-31T05:31:02Z"
+},
+{
+"id": "177d78ab8e9f6f76",
+"titolo": "Zoho Customer Data Breach Exposes Business Details and Raises Cybersecurity Concerns",
+"vittima": "",
+"testata": "Dailyhunt",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOUWRUd21zc1l1TGFfRi1FMGpTOEF5bUJDUUFhSm0wT19mSnZab3E0TDdfQ2VMbzhtY3VzejRXWmpWY0wyY1RlRk1UbDh4QXZXckVEWnVDcDRaSmhhWUwzNEcxdGQ0dER6d2t6Z2s2a0ktVFhoamJuLXd5TmZDY2N0T05XemNDX3lHbnNWTURUQnoxNEhzWnBHNGsyMVBVT29aeTFDUUtxVGJZMTZPOFRnUFY1c2hfdXlscDRrV2NlVjlQNkdDTzU4c29aZEFNRXROWGVBeHo3dGluM2JySlJkN0hVRC03NVpqTDJJVkkwVTUtQXo2RjhEaVZHYmtvYjUzQ0E4NF9UU2tidw?oc=5",
+"data": "2026-12-31T05:30:26Z"
+},
+{
+"id": "7480baee11912146",
+"titolo": "Zoho Confirms Cyberattack, Says Customer Names And Billing Details May Have Been Exposed",
+"vittima": "",
+"testata": "News18",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3R3Q0tnbXEwczNjcGx0ajhSOHFBb0dMWjlvQXg5cEQ3Ni1EeGxJSG01eS03ak9xbHhTSTlwZlAzd0syckdMeVRWQ196UHJLN1JERVRHS2VfQlcxM3ZVMk4wWFpUZnJXeWR0RlFEY2F3MzFIZ2lMTm5maThMYjhqdWFKRjdNZzY5azJ4akdOR1pQSmF2ak9UN1VHNklYU2tkZEpyakZLanZNRmV0cWcwdlROR0NGaXB3TTBCeVJtWUhUdmF6TDN3ZdIBzgFBVV95cUxNN2RLRGZrd3pabE1KREZiZ1VURjBnSmFJVkRKdVNXYVN4S25iakV1anNaWW9kb0VLRFJURmY3Z0hCT3FtQmxQajBWTFdEc3VBLW0yQ2d6d1V5N3BfYUpYM2VvRkFSeGhvdVhBRS0yRmVId0R3YjgxSTc5Q3U4Z2lEWUowdHJxb2M4ZW9La2RKWWY4MkRUYTh3dnpJRjEtVmNRVWdOY1JCSmZwOGNFblhCOGV0WU9FdXVGalRNUEFuMjNGMnQxN1YtalpLMnkxUQ?oc=5",
+"data": "2026-12-31T05:28:17Z"
+},
+{
+"id": "da85c5eb5971948d",
+"titolo": "NCERT New Class 10 Textbook: Operation Sindoor, Cyberattack…",
+"vittima": "",
+"testata": "theopenpress.in",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEFyZHRzdzkybjRKMzR2QmxSaDBncFBldXZ5SjZDd2xYZngyUDhvazNlWmhkQ0x1WnJRNjJMMnBWbFBQd3c3aXR6VVEyekhBYURiSURXRnRZYkdmbXJxZjNBVk9WR1hfZFBRUjcxY3A1b19mOEVDMHFUVGd6NllTNHNubVNhVWl3Y1BVWExrQjc4Nk1n?oc=5",
+"data": "2026-12-31T05:28:00Z"
+},
+{
+"id": "6776442d41c03d1b",
+"titolo": "Spain resumes vehicle registrations as cyberattack suspect is remanded in custody",
+"vittima": "",
+"testata": "www.razonysaber.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR0JoLVV5bUxVbjZqY01NZ0RKdEROVUY2em5iQ1l1VUJsNVVVVmtDVmxhSEdVVFQybnN6QjRpT0JJdV9Hc05GNHJaRkFBVS1pc0FwWTY4Y2JTVGhKZlR2aWpjVDBiNGU4dDZPWGpqT1EySVExNjJMNGp0cDIybWltQ0wzaldiekpGUWxkcXV5VzNFSFZYTTdMd2M3NGhzZmJsU3oxZy1n?oc=5",
+"data": "2026-12-31T05:27:01Z"
+},
+{
+"id": "83d3dc20f7043a49",
+"titolo": "Zoho Confirms Customer Information Exposed After Hackers Gained Access To Employee Accounts",
+"vittima": "",
+"testata": "ETV Bharat",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb2RoR0tLVEpoeFIya0Z4eWhzR290azkwc0VvQ2xCbEdjNmV6NC05XzRmVnRSVzctSENuczcwRXVPb2swR0Z4ZVVGTkV3enR1VGVsNGRlclJ3WklmUlE3MVExendqU0R4V0huYmZFazBrcGlleUlodDhtTGFFZi0xb0dRV1ByRXlMc2tBX2JvTUZ5aGJyei0wN3FuSFA0Q0JaWW1ORGxCczJsMFVWTHhlU0xVMTM2bjF3bXIxT1AtUmZ1bjlBbTVsekVteEZqZEFDOFFmZWx0WkNPYThHZTk00gHkAUFVX3lxTE9oeDJETEJMUmtjQlVTTFlkUU4yTVVoRU9CaFI1b3gydTJrRmxCRTlvSTFPT1ZjUWltYmc2Wkw2cVZJWnJCNnZySFl5cTBVZ0VvZmpITnhRSjk1YnJuTEo0Z0c2alRLalE2QnRtbHM3Vi1POXE5XzhRdTE5OWVyY1hwNF95VXVoc1NvaUUzOGpCbFNLUGpuT0szTWgwSXZuaTFMYUV2TG4ycTQ5bDRrSWM4dVRKZGM0VmxJNWRneDVxSlRuWWxUSzllUWdEUXhnLWc0cHhhTWlCelVSTU5aTzk0cVRZZA?oc=5",
+"data": "2026-12-31T05:26:57Z"
+},
+{
+"id": "8051c0a99bb6275c",
+"titolo": "Zoho confirms data breach after phishing attack compromises employee accounts",
+"vittima": "",
+"testata": "CEO Economy",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY1ZnNC1jcjJQVWR6WllNYV8yb2V0QnJNQVcyREZNUllXOUszaHhHN3RVMUxsNjdQOW1TVm1aMndIT2hrTzFkOHo1TGRhcUR4cHQ4Tjc2Qjc5aWc3cFlRaGhUWmV0ZzlKNlQyNUJMU1lGcmk4MVpnX25HS1J5LTNxNC05YTNLbFNuOUJiR1l1V1ZvTEtiU25hSmEwc2kyUTJlRDE0?oc=5",
+"data": "2026-12-31T05:26:02Z"
+},
+{
+"id": "be73e0f6763d5c86",
+"titolo": "​Zoho Confirms Data Breach Affecting Invoices, Contracts and Contact Details",
+"vittima": "",
+"testata": "The 420.in",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQckU4OTIwY25uaGZOa0I0amwxdF9YYVJicDU3M3FBUnNCSzdBSjdzOXZZeVZxRmtJdUN2YTZyQVgtbnZHSVFUend1M25TOU5EdVZIc3dfOFJHVlFsaXI5bUZPWTZVUTIzX2pKMy1tMjFpT2ZDZXlLN1NyeVBFZEc3Z0d5bXg1ZlN6QXV2MXg1eFFGUUt3RkVHOA?oc=5",
+"data": "2026-12-31T05:25:54Z"
+},
+{
+"id": "8ae66e7024eee94a",
+"titolo": "Zoho Suffers Data Breach After Social Engineering Attack Tricks Employees",
+"vittima": "",
+"testata": "Analytics India Magazine",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjJlOUhBUmV6SEpscU5oem5GR2FYcnBUVmNlbVBod1RmNHhtS21xVUZ2UlNhZjhic0plbjMwN3RSMVE5anFVMHBkdmxLS1ptWXpyZDFPdVAtZEl0dG1xaDVwLVVnY011Z3puVGtHRGlYNWVoVWRId1JYenRXeS1UN0ZlSi1ackxJSlhiTjRLenNLWGRYbkRjYy04c1dLbjRYWlI2Y1ZmTXFicWpxQmpwRll3?oc=5",
+"data": "2026-12-31T05:23:26Z"
+},
+{
+"id": "b3055b9b8f02dcad",
+"titolo": "NHG Health Data Breach Exposes Healthier SG Information of 246,000 Individuals, Raising Healthcare Cybersecurity Concerns.",
+"vittima": "",
+"testata": "CXO Digitalpulse",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMU9FVVFkNThNQTF6Z1ZGYUh4TGZZYnMwbkxrRi1fcU5jZXlSdHFCdlpnaFZqbFB1dzQ4MDNUOEV5MVJ3RW42QV9WaW5hWWFlQm1BalFQTEJ0bFZXYXZuZElCVTVyZVpIVE5wUjBRUy1pZklvc2ZVVXAwWVZiM0d2cFpxSFRVcHlmNFo5TUlxWFdyQTUwZWJwcERvX2EtRFBqODc4ekdud1psUzdRNl81Wk9ZNTctMGxVdVpncGxUSl9RMjV4REY3OGd0T1l6SVhtYl9SSERTdmh5WlNEQ3hUSFc2OXBLY2M?oc=5",
+"data": "2026-12-31T05:22:21Z"
+},
+{
+"id": "bc9c27b094b2e5e4",
+"titolo": "Cyberattack on Bank of India steals over USD 560,000 crore through 175 fraudulent transactions",
+"vittima": "",
+"testata": "Hiru News",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdUhlTF94cnhVbVlnSHJRd2UyYkxkcWNwZ2RNLS1fQjRSTUY5YkRNRjNUTndDUDNZYXFyVmdRZVZvR3VhUVY4eWJsbkMyMjktcUJ5ZGdFTlg2UjU4Q2FsakZQMGJZaWdvMHE2b1ZLWTlIOGxSZ1JVNWdoNFJ1MDhOR003UmtoRGU4eVRZejA5LXI2TjRYUFNoSTJLTGRuLW1WdlZBQm1uT1A1QW5tNmtNR2NvY053cktabHZOWWFFQjY4ajRYYW81Mktobw?oc=5",
+"data": "2026-12-31T05:17:40Z"
+},
+{
+"id": "acaa496369be1c91",
+"titolo": "‘We apologise for this security lapse': Zoho reports security breach involving customer records",
+"vittima": "",
+"testata": "Mathrubhumi English",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTi1uLVJVUGtUWDlTUktXcVZ5VUZEQlJrRFBvVDZkbzhHOUhXY3dtMkZ0Q190djdDZjV4dXUzWXRkQmdqcExLX3hsRFU5eXhQbkhodzNOYVYwdDlWTWM4TnI5SHhqTGtPQ3Zfa0pCY3o1Q2p5LUhKdFJSanprTXUxLWNyUVZmNzQyaTZjQ0U3dXNQRWdUbGl6Z3VmWWRTd9IBowFBVV95cUxNQkoxQm9Bd05KOWhsMVMyMmFvbWYyTVNfbENoTms0eG5CMmx1QlVRRDZUZ3pRV19CMll2ZXhIWVV6R2ROaTdFZUpVWGxJeGl2NGRGc3lCVGw4a0JaMjQ2elFyZlVEaU16dzlOLXhrbmZMaW9JWUV4eUZOeExlZUVnYmFpWHZaWUpCTy01clM2QWlxR0ZLel83LXNLMnBOREFXSDdV?oc=5",
+"data": "2026-12-31T05:17:39Z"
+},
+{
+"id": "bc3ef3a97ed1de90",
+"titolo": "Woolworths reveals cost of cyber attack as sales suffer",
+"vittima": "",
+"testata": "NZ Herald",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNVFvMHROWnVxM2tIVUxIdkw1QmtzeTJmeV9wcElXTHNpNVltZGk3NVpTMUM3ZEpEbnBjQklZUmdrNmhhcndkM285Z2RpUGZTOXUtaDlvT1lBY3doUENwYVFRQm1DZ3hoVHZwTjNWZ0NEaDB3UEEyVlZwRWRSZm01b0d0c1lYSDNDSjBNeFc5SUhNejVTRG9heVduTlpHZHlUS0JJSTVJQ1dNR0kxeExOejRRQXRJdXo0aWdDTURRd2E?oc=5",
+"data": "2026-12-31T05:15:00Z"
+},
+{
+"id": "f6e3d68afcfec4e1",
+"titolo": "Zoho confirms customer data exposure after cyberattack on employee accounts; warns of payment fraud",
+"vittima": "",
+"testata": "The Statesman",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSjdoTkxvOHVkbGZ6dmRJTnVmRWZVZGs0bS1pOTJ1TUhOZVM4Tm1IU2l3aE1wTUo0WG14TjYwQ3VTZERkWnVOY091Wl9FbDdFUm1CYmZUR0lKVVZLMXBTT2dVTWl2eWtiYmZ0NFdlal9ucjRfQnNrbmNubnYxcWp4MHVwSVEyT2RHRkRjTkU3ckFTYkxVMXRINkxIeTZfbVRUX28wTFR1d1JlalA5OEYzOTBWOXNHWmhDMUhJQnZlMmNBNzBJeUhMQllDVWPSAdIBQVVfeXFMUGhfQ3luWHNfODN5RENHWFp0OFFDZ0YzSEtrT1QweEQ5ZmFtbHBnVGVTTVo0aXZFblNmdHVsNzV2cnk1Umxrbllkd3djRmJCZms3a1JzRHU5ck1jbTRJaVk2V2U0TWxZdHhXLWpLRzVLUERueHRhd3lwLVVZOUExTUtvU2djZE9UeTZXREdlMXdDUTFHS2s4T1dTWGVFUzY5Vl9WZDV1LS1xaFlvSnBmYkI3RDlHem5fUzVvVmZUdlhiOVNqWHdrMXY2bUpLczVlb2lR?oc=5",
+"data": "2026-12-31T05:14:00Z"
+},
+{
+"id": "d61bb55d02551221",
+"titolo": "Hackers stole $557,000 from Bank of India customers by disguising big transfers as ₹1 payments",
+"vittima": "",
+"testata": "Techish Kenya",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BbGJoMzNpYzRmR1g5QlZUazR5UFBxRG51M1FGYVNvZ09NVlhSdXpKZnhDb09ZUHY0OUdMc1BXbm5lMHJYbUpSQV9CVFltNExxd3ZpTVMzN3FrVE5SS21FSnd2VjVnSDFLOUs1Uk9jSTVyZl92UWNpcmJmVUQ4QUk?oc=5",
+"data": "2026-12-31T05:10:11Z"
+},
+{
+"id": "2261b3178d851c26",
+"titolo": "Hackerato il Parlamento francese! Sui siti istituzionali compare la firma di 0xRuby",
+"vittima": "",
+"testata": "Red Hot Cyber",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVHZnTGlBS1NUOVF1Z183N25XNFBfMk54MEo0aENHQUlQb2NPakZ3VmJoRFhEZUlhWmV0WlRwd0xJcE9sVU5LWXl2dFJWbWtXRDFhSWYyUW13cHdNdHA3bW9lYUE0bjZSbDhkZDlJRWlIekpvVkwyMkltNEVPelpjVmJMQVljaVJsSkZNTVZFYjZuVnA3d0xzbWxFcFRZNTlLOG93ZURfNnpDOHNvTE9lZ3NtUHNMS3c?oc=5",
+"data": "2026-12-31T05:10:00Z"
+},
+{
+"id": "4c9ca8277a8304f3",
+"titolo": "Cybersecurity Incident Disables SQDC and Sports Experts Websites",
+"vittima": "",
+"testata": "cwibc.co.id",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rVUwzanRpNk80NFZ2N2ZBX2dzR0dKZFBvOWh3dDJucmh2SjE5M2lyUXNoSzEySDIxUUlPVjRxOEdpQ0tDRnlscGMxSUVfb1R3ZmVudkR3T0p4bnJkMWZtalJEM3A2UXUzb1ln?oc=5",
+"data": "2026-12-31T05:06:56Z"
+},
+{
+"id": "8965b681d6ee1941",
+"titolo": "Australian supermarket giant Woolworths says cyberattack cost it USD 647m",
+"vittima": "",
+"testata": "Hiru News",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSGVucEJNTllEWWlrZnRXMGdoRG45NkpldVpZbmpWX3VDOE8zR19rUFVtTHJxd3dKMjZfd0ZkWWJXWTBUcGluXzBfNFZyMVhLV1pBVlA1MkM4Rjcwa3JhcWRWSzZrSlJRblhSbkE1VWlfZGdQRllDaFp5eTBrUjdhZkd2OW51c2xiNllscnhib2M1V3lWZ0IwZDdManVmYjVjc09GSnoyUjBub3FXRnFXZw?oc=5",
+"data": "2026-12-31T05:05:39Z"
+},
+{
+"id": "9957dff2545bf6cc",
+"titolo": "Client data leak: hackers hit about 30 financial companies",
+"vittima": "",
+"testata": "Around Prague",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNekRoa2dCb2NwSXdBd3JRcjRqUEwyZzVsM01wZmdxZmkyTHdhZWs5VlJtVS13RXByVUpybnY5Tkx6WWlhNGpRRnFxNk5JVnJnRjFhR3B5ci03WERST19kS2poWVNfeFZoQVhMa09pY05aMDNUaWE1Q2Z1OVVoN0dQbDh6LUg0NDRYV2hWcW02T21XdFRfWHFHV1B4WHU1WXQ3VDFYdkFZcGdDM1dYQ0NzeVVPMmRQM1EwdDlrSlJR?oc=5",
+"data": "2026-12-31T05:05:21Z"
+},
+{
+"id": "876bea7d7b295919",
+"titolo": "Telekom Payments Cyberattack Exposes Personal Data of 275 People",
+"vittima": "",
+"testata": "Greek City Times",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZRFQ3MFloajB1MHBmQk1rYThTQVE5Y3ZKVTBYd1RXVnJ3eGhfSjVhc19PdWJFWTlCbjQxR2xJNWhPZUVveThEYUJKQWtsdEplbjVJTkpSbTlMOWVqMHNKWVFkN3gwWmlQUnhCUm13WklzYjBSOVE?oc=5",
+"data": "2026-12-31T05:04:45Z"
+},
+{
+"id": "a63cb60f4b717bab",
+"titolo": "Woolworths says December cyberattacks cost A$1B in lost sales",
+"vittima": "",
+"testata": "MLQ.ai",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZVpnTUFIUHFPS3J1YXhlRTd6WkNkRldaZ2VCZUZ6c1dHX3JUcElQMUpKQktNM1BKY3QyUlN3RHl4a2FEVHFhaUcxY2dQS2M2QXg1R2Q1MEFDc1NGYUUwWjhqelJJOTlYaF9ZeHgzLVgxRVBiZDZhZ1hxMWJQYnpWUHFhVkpvLS1uTmI1ZFVOeUJKX2xBZ0FTTnNyc2ZLcG9VQTc0b1hlYUw4cE1uZTE1bWE2NzkwaHBn?oc=5",
+"data": "2026-12-31T05:03:45Z"
+},
+{
+"id": "20ac24211b889641",
+"titolo": "Zoho confirms hackers stole customer records after social-engineering two employees",
+"vittima": "",
+"testata": "MLQ.ai",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWHp1RXFtUGNlSzdnXy1NbUdGSnJMNlBqVzA2emFLTjV2THJuQUVPT3EtbzJWZ1ZNQ2oxRFBBbi0tWGFYcU1GWFFsQjdjRXdQVjBldzJHOERuS01BemU1QzB1OHlrV0c5OTVzY3RGU1E1WDZZVjhqaDZmZ0l5SDJPMEFZeUtJbWstTXdXUl90dU91LU1iUVFkNXYyU1Y1M2NhOGpQY2Rqbw?oc=5",
+"data": "2026-12-31T05:03:45Z"
+},
+{
+"id": "29ba9280a3e560de",
+"titolo": "2 S'pore police eServices hit by data breach, over 200 people's personal info accessed",
+"vittima": "",
+"testata": "Mothership",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RaGIzTHYycFRDYkxUS3JZcGlxUTJfdEY3VUNaZm92WDhmQjVVclUyd0R4Q1l3bDlUU3ZPYzdEU0taZ3lFb1NVR0xRbFh2dkkzRXhyV2JiRDFFM2RtbUI1QVVTcGlqRHpNVm1kdmltTWpfLXhwcE9raw?oc=5",
+"data": "2026-12-31T05:03:29Z"
+},
+{
+"id": "99e3b7eb39122d74",
+"titolo": "Colombia’s DIAN switches to manual origin-certificate procedures after cyberattack",
+"vittima": "",
+"testata": "International Business Times",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iU1dOZzg3RXpBSWdqNXNiZ2w0SlhnQW9sRGl5M2NEZEExYzVHY3Bkajl5TWtYeE5sWnJZV2ctOXVTNkhxcEFzNkFxcFJSTWN0UlFIa3pEb2dHejdTYmJZNUdaSHphNTJBenY0?oc=5",
+"data": "2026-12-31T05:02:55Z"
+},
+{
+"id": "177c8f4a80473d04",
+"titolo": "Alphabet's Gemini Breach: The Question That Matters Is What the Hacker Took",
+"vittima": "",
+"testata": "AD HOC NEWS",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR2RZVlJjdUhrZ0pYYXNaUE1Ydng2UFVFU1BPdkVkUFdPeEJQZXJHM1NWYWtReXNFMm55R1ZJRTd1TmJRYVg2RlpmYndRRzdOVGVoZXBnallodmFfNncxVzJNdkNONlBuNFZQSXhWcVdPSVM5bGVYV2J1WWRUYUVoYzVVOWV1bVBCTW5uVGl4MlhXbjhVMlpjQV9PVFloNXRQckN3a2hCQm9IMEg4bUhSenJ6RWVBdkR0YnNYVndXS2NqV282VEs2REFTNDBpMDVrUkpyeFlYcUtfN2xTR0tV?oc=5",
+"data": "2026-12-31T05:02:05Z"
+},
+{
+"id": "7a4d52d7ab4cdafa",
+"titolo": "Oklahoma Wildlife Agency Probes Third Party Data Breach",
+"vittima": "",
+"testata": "www.suaralandak.co.id",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIS2VpUHZ2OEo3UlpyMHZrYkU4cWF6UjFjZGxRRVNlbGp0aDhhXzVaWVBkajJBY2NBVUhQc0FqSEtqLW5MNmRsQjFiZ3RwXzB4Z1dHTVVHd0RJTkhhMnQ1aGhMeThkMFBHUTAycE9jQQ?oc=5",
+"data": "2026-12-31T05:01:37Z"
+},
+{
+"id": "0165bc9794191732",
+"titolo": "Australia’s Woolworths reveals US$647 mn sales hit after cyberattack",
+"vittima": "",
+"testata": "Macau Business",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeU5KTXMzUHRDOGVQcUJRVnFrYTFUUUNxYzk3OGNwMEpOY2FmYVFIbnlIcVhRZlZOcTVhYW1YNXVLMURrclRrUkhFaWt4SkdvdHN1aHBucUJoM0pZdGJvTnA1elo3SE5zYnMyQTdJSWZMTnFJR1JnQ0lOay1USW5MRGFUdUxOa3RGY3RENjFHZW9zZXRHWEVWaw?oc=5",
+"data": "2026-12-31T05:01:34Z"
+},
+{
+"id": "cdabdbda30d95e4f",
+"titolo": "Personal data of more than 200 people compromised in Singapore police e-services breach",
+"vittima": "",
+"testata": "The Star",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWmprVW0yejJSbG9GS2pPS2dlSGNmVjQ5MVM4SVZua2l5aElaMzFFOHhFN3JodEFnRTU0THNHWXBJcGJadzJnUjFnSjFXanZKSWlRR3BQbG1hNXg5MnR0NXU5X28wQlRyVzFWdWdrVDZweVJKOUNFSzR1V01KSl9OS0RyRktudXp2U010ekJac1NCa0RJeXlzbmphdnQ4VVpNRnRpOC1IY0pFOS0ybnZmLVI3eW56YmpnbzU0c05xZFFMbzBtc1R1dWFlMzZxdFFQUlZmYUplanFWblh0SnpHSlZXZmQ?oc=5",
+"data": "2026-12-31T05:00:00Z"
+},
+{
+"id": "b38902dec8772aea",
+"titolo": "Cyberattacks Cost India’s Financial Sector ₹419 Crore In 2026; RBI Asks Banks To Simulate 25+ Attacks",
+"vittima": "",
+"testata": "PUNE PULSE",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONkVoNy11Qk1HY1RiU2pxek9KT1M4cWpRRGNMYTNCZkFHdTY0ZGZLcmp3UllLQmZFNGYtNEVxUXRwenllbjZEOHJSLXd5b3dDV2JUMExzWmdJbTREN1JDY21MaFdVckUzcHc0cEJKYl90QkRJNWQxR2N3MVNMQk1pdU1vUVF3WFB4bGJVbGJuLUQ3LVBxeVR4R2s2TThvX1YyeTZwRUc2MTFJb3ltMzQxMDJ5YmQ3RkNhQ2NOdEVXUkc0YzUtVGdXVnZ2Zw?oc=5",
+"data": "2026-12-31T04:59:23Z"
+},
+{
+"id": "38e138de3f531379",
+"titolo": "Anthropic Thwarts Cyberattack Attempts, CEO Says Data and Models Safe",
+"vittima": "",
+"testata": "UrduPoint",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTHV4a2hZSUNjTURkUVRzVm0xQVFWMHJWLW4zb1Fkb3ZkT01UUm5jWExnT2JLQTlLRWlaSVkxcUpiNFE0OVFKd3BTOVdmMWp2QWUxdmNfT0gybG9oUTg1dmp5WHlLaktGeFJMMGo2Yl9tZkF6VEF2Y3hFOW41MnNfazNHb0VwWGxwU3hVQ1h2Qjk0NUxWMU5ENkpQZw?oc=5",
+"data": "2026-12-31T04:57:20Z"
+},
+{
+"id": "f514f2bf0b79ee07",
+"titolo": "Zoho reports data breach, customer contact and billing details exposed in social engineering attack",
+"vittima": "",
+"testata": "The Financial Express",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQandWQjBYQ1IxR29xLTltdEg5ZE15MlRXYVdYYjVIS0xYdXlzSDl2VG9QUjhMbmxmcGRjY0RzSGpZWGJMOTgwT1JTVTBnSHZXdjVrMS1HbGNablpuUFZrQWJhc3N2NS0zM3owQXEzOUlWZ3FiLWtvS2FWVVdGRHYyRlZTbmx5Zl9OdlgxY0VlRTg0N29UMUVNNmFuUTBIQmdKcTB4eFpJaG5aVUZtVFQ0b29yYzczMDZ4bXBtN1MxQXd3NUQ4Wm5xRlF2ZUNJMkExdjdNU0diLWNLTG9IS3ZpWC1Qc3ZteGkyTnRBcTRBRdIB9gFBVV95cUxQcWNuNk1LZUNHaHdNR1FqY3JpcUR5RnVxQUduR0VBbGFlbDh0TU02WWxnaWNIVHdaU09hamhWQVRCRk9UNERSNzFWQjA0SnM5OXV3cTlnVHN3dVc2Q0dBTEdscXBRRzV0RVpDbXNIV0R5eEZGSFdhbkNVS0pEZ2NxOW53T2ZrdTBnTGhhZTV4dGVRMzVnU0RuUFdJemJSblpYNG55UDR4czZTenFyQmJHbDVrWmo4YUdZdWNDSmFtNWsycE53WTg1bTN2X2NlQWRueGdIcEZ3Nk9KcHFSQUIxTm5scGFQY0o5c1lxRjM2c25FaHZUbEE?oc=5",
+"data": "2026-12-31T04:56:29Z"
+},
+{
+"id": "c17622028f89b629",
+"titolo": "Spanish Football Federation Hit by Cyberattack, Disrupting Player Registration System",
+"vittima": "",
+"testata": "news.sbs.co.kr",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5bFVsckxkSU1fSlFnQ1JxTzY4eG5LOWNHUGlMQ2hHaDRRcG52c0hCdGM5TEFvSE9GcVRwdGNOTTl4TmZwcnh2TF90c05RQ25jYVMzR2pvZ3puS2dRaFNPazhKQjZOUQ?oc=5",
+"data": "2026-12-31T04:56:00Z"
+},
+{
+"id": "03651d5500d91b68",
+"titolo": "Lahore businesses stop accepting JazzCash, Easypaisa payments over cyberattack fears",
+"vittima": "",
+"testata": "Pakistan Observer",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMnZ3RHRuSHdXSzk1b0FsUnc4SmNsRkpkRG05TkhrOVFQT0pnZ05EaTNNTXBBdHBlc0VXazZ1cW9XaUxiY2hqQ3NKdHI4WjJjdWZOX29JRm5VQlV4WFpyamI1Um5WR2lRNFZ0Nnl5S1NwNm5EQ3Q4R0dHZE5OT1lxSnMxZDRFYnhBV2l1UU52YThpX28tTU1BYllXQXVDdDR0R1NTU0RLdHotUzh5?oc=5",
+"data": "2026-12-31T04:55:45Z"
+},
+{
+"id": "8afb72638857e82c",
+"titolo": "Baylor, Scott and White reports data breach",
+"vittima": "",
+"testata": "WFAA",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX1NYNXI3VHRmSzMySTI3VW5TakI1SE9BVTdReTJGVlo0UDlSY2lEcDM5Um9icmZINlNsTTEwRW1sMG1wTVFUeFVYOGNvczh1OE9ZNlQxZnZCM1p0YzNmdUxNS3NZUHJtbnRoNFEtUy1nU2M4R2M1QnZCaWpaYm5BU2d2c0FOdkt1bHdFa0t3cmVUUkxvM1N0RjJZNy1LUVVMN1lHMDkzeXpSX0VNVkVZeldvTnRoQQ?oc=5",
+"data": "2026-12-31T04:55:32Z"
+},
+{
+"id": "9c950e4b7ea01a20",
+"titolo": "FBI probing cyberattack on Google that exposed Gemini AI code",
+"vittima": "",
+"testata": "NewsBytes",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaVlreV9wV2FQVjV3QU4zVWZRZXU1WnVEb3dKLUEtWFI0d3pjOHpERlNkeDRtUDRjNXBGRGw3RWYwajZVLTBDNHd1STJxUWJPM1FYNDJza0RnbEFJaXYyMXAxLXZZLTRsZElCaVhZRlczR0l1VG5uTDFhaVl4WmduWmZKbG9na3FPWW1JS3ZfVkZPTkR5cVI5YlVrdXBMZ3IwczJ3VU5xS1pXZ3JHamc?oc=5",
+"data": "2026-12-31T04:52:43Z"
+},
+{
+"id": "69f2ab483cc4a0da",
+"titolo": "Zoho data breach: Social engineering attack compromises two employee accounts, customer records copied",
+"vittima": "",
+"testata": "Fortune India",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOLVYyRXhyNUtNMmhkMkdhTUVNcTRSVnVlUWhhM1ZWeW44a0Q5aUxZQjZLRjB6N1A0c050a3NzdmNiSDNoNnRvbGZ6N1RZc21BRmFaUTJwV0tPUmIzSUtWd3RSMm8yYWJhZHNYcEMteW14VUFrUmt6RmgtT0h4dEVPbDc4YUxXdDEwOGFVcmk5bjByaWU1U1FHUVJqaXgzVE9qbG9FbzRaLUpMU3pWdWRuVTRYQWtwQ1VZaUhZUk1tcE0wRmlqUFZsUmxSMllEbmdHZHhkXzN6dENubnRIaHFtNtIB7gFBVV95cUxPWlJXZlJFTXNnR1k1RUF0LW81NWFqVlpaQ2pUd3IySU9UcXNtdllNVTJvYnNmak1XWi1rcHY3dXhjSnBXMFBNS1gzUldycnRPTVJQdUVXN1pwd041OUNFUzNfVDRObkx4aVJSWGFrX25lV1dYd1RqN0RxR3o5N3h0Ym95dzh4Sk1GdmFUay1TQVZNTHFRSXRpN3BKWm9rSmpRNTBsSlNULTFzTTE4cU1wMXFmWW9MZ3NISFFDOTFOWHJVOUN1bGk4ZXlQekUwckRqcm1rVllkeTJIYTdla0JObEpVbnF2MlVjbDg0SV9n?oc=5",
+"data": "2026-12-31T04:48:53Z"
+},
+{
+"id": "d8f133b2c3916260",
+"titolo": "Woolworths Cyberattack: Online Shopping Expected to Return in January",
+"vittima": "",
+"testata": "Around Prague",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN3dta0I4OU0xdjNpRVhMblRQaFpiRU0yWU9UdnNvdTZfa2xYem83MkFKWV84bnVvZEFMMVBQQmxJRlRDaFpmN0tXV2p1UUZWZzBuQ1NrcDNBVXl1aC1HRGkzd1JLOEdKM3dsaHhUbU9ZSU16OF8ySDByY0tsVUloRjZBY1puQWl6U3lRS3gyYk51ZlhfTVdRNEg5T3hOeVRGZGpsVnFabkJoUQ?oc=5",
+"data": "2026-12-31T04:48:21Z"
+},
 {
 "id": "1a841f646acf37c1",
 "titolo": "NAU reports cybersecurity incident as University of Arizona continues to deal with cyberattack",
@@ -43,6 +430,24 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcURxOGdjOU56SU85UncyUVEyQ3RSVjRZa1FDTmMzdDlMRU1rVVd3c05pd0htZkRadnFNVUx2X1dvVzFHWjBrOE9kd3Z6XzBMaFprUUZlU19UNTNuMkNrRmR5cEZTci1wc2FoX251cy1tWWxobEV1ZzdZOU1Gdms2b1FnSnlNVmJSMGxSUm1Ec1BzUThBVXRFQ3Q0M0ljSGVjY1d2OUtBcURCNEd4SFJXekMzZHgzbkJEaFlNOHdFSHVPbUxpVXdBcFVPbmFtME9lb3NZVGVQZms5ZXkzUnRYSnF4Mkt6X2JuaGdFX0Z6eEJvZlZid0RKdHZTbDd1eXNmTm5CQUszLXRENHBPTmc?oc=5",
 "data": "2026-12-31T04:48:00Z"
+},
+{
+"id": "c2b91f253af16f73",
+"titolo": "Zoho Data Breach: Hackers Compromise Employee Accounts, Copy Customer and Invoice Records",
+"vittima": "",
+"testata": "APAC Media",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTk4taFBaaUt1ekZncWoxSldXY2V1VHZjTDZXNjU1UnhSRWpqX2E3RnZMc3FGdEVOXzJkUTRQSFNYYkZFT01oMTQwd0pmd1VUX2FkY1A3a19acV9PNVJIV1BjTzMxTWJwSkV5cHZZZnRCOHZpdm5pYTJiMFhIVnNpNXVqQlA?oc=5",
+"data": "2026-12-31T04:46:49Z"
+},
+{
+"id": "40b818c54eeaa530",
+"titolo": "Google Confirms Theft of Gemini 4 Code as FBI Investigates Christmas Cyberattack",
+"vittima": "",
+"testata": "International Business Times",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iSFRtc3FqTmdjTTc2MS1nTzBGT1plbjFRTUs1Y2FURG4zWUpQX3dhUm1JYkgzRkc2VEJ3NExtdE1KQzlCQjlUZ1dlMVNoQUFFemZlUjExVzBHZUNqdHlhWTJzVFM?oc=5",
+"data": "2026-12-31T04:46:17Z"
 },
 {
 "id": "b03e6cdebdbf20dd",
@@ -171,6 +576,15 @@
 "data": "2026-12-31T04:17:49Z"
 },
 {
+"id": "4ca05129a2dcc6b3",
+"titolo": "Woolworths Reports A$1bn Losses After Cyberattacks",
+"vittima": "",
+"testata": "Demokratis.co.id",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UTjBhUEJWbF83Q0dmdFF4X0JpdW0zRmw5dXFCMjFIMDNBbDVvWnBLei01T3gyZG4tX0VUaUNCNExPQ1BaMGtZa2hON05JRjljYXV0bDdSa2R2d09uakZzSGVqWkVIZEtBREZmZ3VIeVg?oc=5",
+"data": "2026-12-31T04:17:39Z"
+},
+{
 "id": "102a2ba7e71d0c9a",
 "titolo": "Woolworths Reports A1bn Losses After Cyberattack",
 "vittima": "",
@@ -200,6 +614,15 @@
 {
 "id": "42a4df14b2082040",
 "titolo": "Zoho discloses customer data breach",
+"vittima": "",
+"testata": "YourStory.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PZzhkTml5QmJkQ3lfdEp1UjBLTllQSGJxaDhOaGJzbFhOZXFkWDB3NFZnMmhxUkEzRDRPdTZ1NXNtMldnaDZweExhVGx4cWgyTEpTVGFPeVo4RVFPRl9iUHpJSjJrZw?oc=5",
+"data": "2026-12-31T04:04:22Z"
+},
+{
+"id": "c27f674237980202",
+"titolo": "Zoho hit by data breach, customer logins unaffected",
 "vittima": "",
 "testata": "YourStory.com",
 "fonte": "Google News (inglese)",
@@ -1771,6 +2194,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeVI4TkdoeE1xYXlyY1diWHBLcW1nVjhjeEowWWhiUUtVaVJOVlFSeFFjem9rMVhDc1lCNWlxZ1Z0c0ZfS1dKNzhOcWdEVGVURkJIR295UkRGSUNONXoyOGM3alNKeVNhekViMjBIdWZhQk1ONHVUWE12c2VXWjZvSVlDaHR4aDl5ZDBKM0J6b2I5OC1SVkE?oc=5",
 "data": "2026-12-30T22:31:00Z"
+},
+{
+"id": "74b1547651476ecb",
+"titolo": "PRIVACY ALERT: ezTaxReturn.com, LLC Under Investigation for Data Breach Affecting Approximately 2.6 Million People",
+"vittima": "",
+"testata": "Law Firm Newswire",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWElnejl0dzUwZGJpZzZXbFMtVVd2RFJoemxpS1hBek9BTVM5QmhHZUE1QnZsWkQtMmZHb0J4NW5ZblQ5OXl1MVBjNlBZLW0tRktZbmFpdFdNN1VKUDE2QlFmczdNVVBFWU5aTlc0VlpxSTdvTV95c09rdmkxS2ZjaEZvNHZ5cjhYZjZMNzZOR1cxMjFLcm43Vll5bkpuY3Y5THJaRkxXa3J1VFUteDhvRmZzY2pySk4yZnZ5RXhReWlWZUVsU1dUUkdvOUxqREJvSVRMRzBGRzFJLVg2M1lfNTdDWQ?oc=5",
+"data": "2026-12-30T22:30:00Z"
 },
 {
 "id": "4ec3e91191eb152b",
