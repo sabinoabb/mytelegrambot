@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Thu, 31 Dec 2026 15:42:05 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 16:42:12 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-160909 - joomboost.com JoomVideos extension for Joomla [CVSS 9.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160909</link>
+<guid isPermaLink="false">CVE-2026-160909#cvss</guid>
+<pubDate>Thu, 31 Dec 2026 16:42:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>Joomla Extension - joomboost.com - Uploads, imports and embed codes bypass member rights, file type and quota checks in JoomVideos extension 1.0.0-6.2.0 - Not every form for uploads, imports and embed codes applied the rights of the member, the allowed file types and the quotas. The issue is fixed in version 6.2.1.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160909">https://www.cve.org/CVERecord?id=CVE-2026-160909</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160909">https://nvd.nist.gov/vuln/detail/CVE-2026-160909</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-76886 - Wireshark Foundation Wireshark [CVSS 8.1 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-76886</link>
@@ -818,14 +826,6 @@
 <pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl buffer whole backend responses in memory for HEAD requests in the proxy helpers. Mojolicious::Plugin::DefaultHelpers provides the default helpers of Mojolicious, including proxy-&gt;get_p, proxy-&gt;post_p and proxy-&gt;start_p, which forward a request to a backend server. The helpers copy the data they receive from the backend to the response for the client. The body of a response to a HEAD request is never sent, so the data stays in memory. A remote client can exhaust the memory of an application that forwards large resources by sending HEAD requests.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160443">https://www.cve.org/CVERecord?id=CVE-2026-160443</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160443">https://nvd.nist.gov/vuln/detail/CVE-2026-160443</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160437 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160437</link>
-<guid isPermaLink="false">CVE-2026-160437#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 18:07:53 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>Mojo::UserAgent versions before 9.56 for Perl send cookies to the wrong host for URLs with a null character in the host name. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. The host name is not checked for null characters. The cookie jar compares the whole name, while the connection is made to the part before the null character. For "192.0.2.1%00.example.com" the cookies for example.com are sent to 192.0.2.1. An attacker who controls a URL or a redirect that the user agent follows can read cookies stored for another domain.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160437">https://www.cve.org/CVERecord?id=CVE-2026-160437</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160437">https://nvd.nist.gov/vuln/detail/CVE-2026-160437</a></p>]]></description>
 </item>
 </channel>
 </rss>
