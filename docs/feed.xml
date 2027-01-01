@@ -6,8 +6,18 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Fri, 01 Jan 2027 11:13:54 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 12:07:06 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-149358 - CAREL Industries S.p.A. boss [CVSS 9.3 | KEV | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-149358</link>
+<guid isPermaLink="false">CVE-2026-149358#cvss+kev+poc</guid>
+<pubDate>Fri, 01 Jan 2027 12:07:06 +0000</pubDate>
+<category>CVSS</category>
+<category>KEV</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-29; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A/AU:Y</code></p><p>CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthenticated remote attacker with network access to the web management interface can obtain administrative access to the supervisor. Exploitation was observed in November 2026.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation">https://github.com/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149358">https://www.cve.org/CVERecord?id=CVE-2026-149358</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149358">https://nvd.nist.gov/vuln/detail/CVE-2026-149358</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-149358.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-149358.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2027-26554 - pyscada PyScada [CVSS 5.3 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2027-26554</link>
@@ -506,15 +516,6 @@
 <pubDate>Thu, 31 Dec 2026 08:08:17 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.3 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L</code></p><p>Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in impleCode Product Catalog Simple post-type-x allows Blind SQL Injection.This issue affects Product Catalog Simple: from n/a through 1.9.3.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-152453">https://www.cve.org/CVERecord?id=CVE-2026-152453</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152453">https://nvd.nist.gov/vuln/detail/CVE-2026-152453</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-149358 - CAREL boss Supervisors [KEV | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-149358</link>
-<guid isPermaLink="false">CVE-2026-149358#kev+poc</guid>
-<pubDate>Thu, 31 Dec 2026 08:08:17 +0000</pubDate>
-<category>KEV</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-29; PoC pubblica su GitHub (1 repository indicizzati)</p><p>CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation">https://github.com/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-149358">https://www.cve.org/CVERecord?id=CVE-2026-149358</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149358">https://nvd.nist.gov/vuln/detail/CVE-2026-149358</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-149358.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-149358.json</a></p>]]></description>
 </item>
 <item>
 <title>CVE-2026-162635 - Libre Space Foundation upsat-ecss-services [CVSS 10.0]</title>

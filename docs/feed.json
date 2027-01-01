@@ -1,12 +1,86 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2027-01-01T11:13:54Z",
+ "generato": "2027-01-01T12:07:06Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-149358",
+   "primo_inserimento": "2026-12-29T18:43:46Z",
+   "storico": [
+    {
+     "data": "2026-12-29T18:43:46Z",
+     "evento": "nuova",
+     "dettaglio": "aggiunta al KEV"
+    },
+    {
+     "data": "2026-12-31T08:08:17Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio PoC"
+    },
+    {
+     "data": "2027-01-01T12:07:06Z",
+     "evento": "aggiornamento",
+     "dettaglio": "aggiunto criterio CVSS"
+    }
+   ],
+   "criteri": [
+    "cvss",
+    "kev",
+    "poc"
+   ],
+   "evento": "aggiornamento",
+   "aggiornato": "2027-01-01T12:07:06Z",
+   "kev": {
+    "dateAdded": "2026-12-29",
+    "dueDate": "2027-01-01",
+    "vendorProject": "CAREL",
+    "product": "boss Supervisors",
+    "vulnerabilityName": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+    "knownRansomwareCampaignUse": "Unknown",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "shortDescription": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision."
+   },
+   "vendor": "CAREL Industries S.p.A.",
+   "prodotto": "boss",
+   "descrizione": "CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthenticated remote attacker with network access to the web management interface can obtain administrative access to the supervisor. Exploitation was observed in November 2026.",
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-149358",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-149358.json"
+   ],
+   "motivi": [
+    "CVSS 4.0 9.3 (>= 9.0, fonte CNA)",
+    "Presente nel CISA KEV dal 2026-12-29",
+    "PoC pubblica su GitHub (1 repository indicizzati)"
+   ],
+   "guid": "CVE-2026-149358#cvss+kev+poc",
+   "titolo": "AGGIORNAMENTO: CVE-2026-149358 - CAREL Industries S.p.A. boss [CVSS 9.3 | KEV | PoC]",
+   "poc": [
+    {
+     "url": "https://github.com/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation",
+     "descrizione": "Free public remediation kit for CAREL boss CVE-2026-149358 — predictable privileged credentials, boss mini hotfix trap, hunt checklist",
+     "stelle": 0
+    }
+   ],
+   "pubblicata": "2027-01-01T11:31:05.100Z",
+   "titolo_cna": "Predictable privileged account credentials in CAREL boss supervisors",
+   "cwe": [
+    "CWE-1391"
+   ],
+   "assigner": "ENISA",
+   "cvss": {
+    "punteggio": 9.3,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A/AU:Y",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   }
+  },
   {
    "cve": "CVE-2027-26554",
    "primo_inserimento": "2027-01-01T08:12:15Z",
@@ -2878,60 +2952,6 @@
    ],
    "guid": "CVE-2026-152453#cvss",
    "titolo": "CVE-2026-152453 - impleCode Product Catalog Simple [CVSS 9.3]"
-  },
-  {
-   "cve": "CVE-2026-149358",
-   "primo_inserimento": "2026-12-29T18:43:46Z",
-   "storico": [
-    {
-     "data": "2026-12-29T18:43:46Z",
-     "evento": "nuova",
-     "dettaglio": "aggiunta al KEV"
-    },
-    {
-     "data": "2026-12-31T08:08:17Z",
-     "evento": "aggiornamento",
-     "dettaglio": "aggiunto criterio PoC"
-    }
-   ],
-   "criteri": [
-    "kev",
-    "poc"
-   ],
-   "evento": "aggiornamento",
-   "aggiornato": "2026-12-31T08:08:17Z",
-   "kev": {
-    "dateAdded": "2026-12-29",
-    "dueDate": "2027-01-01",
-    "vendorProject": "CAREL",
-    "product": "boss Supervisors",
-    "vulnerabilityName": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
-    "knownRansomwareCampaignUse": "Unknown",
-    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-    "shortDescription": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision."
-   },
-   "vendor": "CAREL",
-   "prodotto": "boss Supervisors",
-   "descrizione": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
-   "riferimenti": [
-    "https://www.cve.org/CVERecord?id=CVE-2026-149358",
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
-    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-    "https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-149358.json"
-   ],
-   "motivi": [
-    "Presente nel CISA KEV dal 2026-12-29",
-    "PoC pubblica su GitHub (1 repository indicizzati)"
-   ],
-   "guid": "CVE-2026-149358#kev+poc",
-   "titolo": "AGGIORNAMENTO: CVE-2026-149358 - CAREL boss Supervisors [KEV | PoC]",
-   "poc": [
-    {
-     "url": "https://github.com/koalstingkdelaney-gif/ghostcorp-carel-boss-mitigation",
-     "descrizione": "Free public remediation kit for CAREL boss CVE-2026-149358 — predictable privileged credentials, boss mini hotfix trap, hunt checklist",
-     "stelle": 0
-    }
-   ]
   },
   {
    "cve": "CVE-2026-162635",
