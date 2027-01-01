@@ -6,8 +6,33 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Fri, 01 Jan 2027 14:25:05 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 15:19:00 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-163905 - NocoBase NocoBase [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163905</link>
+<guid isPermaLink="false">CVE-2026-163905#cvss</guid>
+<pubDate>Fri, 01 Jan 2027 15:19:00 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>NocoBase before 2.2.59 contains an incorrect authorization vulnerability in the @nocobase/database Repository that allows authenticated users to access unauthorized collections by supplying a targetCollection or values.__collection override. Attackers with self sign-up accounts can call actions like uiSchemaTemplates:get to read other users' e-mails and roles and grant themselves the admin role.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163905">https://www.cve.org/CVERecord?id=CVE-2026-163905</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163905">https://nvd.nist.gov/vuln/detail/CVE-2026-163905</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-163891 - PGYER codefever [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163891</link>
+<guid isPermaLink="false">CVE-2026-163891#cvss</guid>
+<pubDate>Fri, 01 Jan 2027 15:19:00 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>PGYER CodeFever before commit a698d5a contains a two-factor authentication bypass vulnerability that allows attackers with a user's password to brute force verification codes. Attackers can send repeated requests to POST /user/verify without attempt limits, or authenticate via Git over HTTP using only credentials, to access accounts and repositories.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163891">https://www.cve.org/CVERecord?id=CVE-2026-163891</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163891">https://nvd.nist.gov/vuln/detail/CVE-2026-163891</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-127227 - Red Hat Red Hat build of Keycloak 26.4 [CVSS 9.6 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-127227</link>
+<guid isPermaLink="false">CVE-2026-127227#cvss+poc</guid>
+<pubDate>Fri, 01 Jan 2027 15:19:00 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.6 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (5 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.6 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N</code></p><p>A flaw was found in Keycloak. When completing an identity provider broker login flow, Keycloak records that the flow was finished in the authentication session without tracking which user completed it. A remote attacker with a valid brokered account can manipulate the active user in the session to bypass authentication, allowing them to log in as any local user—including realm administrators—without requiring the victim's password or multi-factor authentication (MFA).</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/dinosn/CVE-2026-127227">https://github.com/dinosn/CVE-2026-127227</a><br/><a href="https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide">https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide</a><br/><a href="https://github.com/moldabekov/cve-2026-127227">https://github.com/moldabekov/cve-2026-127227</a><br/><a href="https://github.com/Dancan254/keycloak-cve-2026-127227">https://github.com/Dancan254/keycloak-cve-2026-127227</a><br/><a href="https://github.com/foxcornlab/keycloak-saml-scanner">https://github.com/foxcornlab/keycloak-saml-scanner</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-127227">https://www.cve.org/CVERecord?id=CVE-2026-127227</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-127227">https://nvd.nist.gov/vuln/detail/CVE-2026-127227</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-127227.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-127227.json</a></p>]]></description>
+</item>
 <item>
 <title>AGGIORNAMENTO: CVE-2026-163740 - Dolibarr Dolibarr ERP CRM [CVSS 9.8 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-163740</link>
@@ -798,32 +823,6 @@
 <category>CVSS</category>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>HentaiPark 0.14.5 before 0.17.3 contains an authentication bypass vulnerability in the Web build API server because the onRequest hook in session.ts checks the undecoded request URL for the /api/v1/ prefix. Unauthenticated attackers can percent-encode path characters to reach any /api/v1/* route without a session, skipping app-lock, Origin and Host checks to export backups containing cookies and API keys or change settings.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-162003">https://github.com/superslop/CVE-2026-162003</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162003">https://www.cve.org/CVERecord?id=CVE-2026-162003</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162003">https://nvd.nist.gov/vuln/detail/CVE-2026-162003</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162003.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162003.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-154967 - yootheme.com YOOtheme Pro extension for Joomla [CVSS 9.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-154967</link>
-<guid isPermaLink="false">CVE-2026-154967#cvss+poc</guid>
-<pubDate>Thu, 31 Dec 2026 02:44:41 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Joomla Extension - yootheme.com - Unauthenticated remote code execution via GraphQL directives in YOOtheme Pro 4.5.0-4.5.36, 5.0.0-5.0.59 - Insufficient validation of directives in GraphQL queries of the page builder allowed an internal directive to be used in layout queries. In combination with the customizer preview handling, an unauthenticated attacker can execute arbitrary PHP functions. The issue is fixed in versions 4.5.37 and 5.0.60.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Nxploited/CVE-2026-154967">https://github.com/Nxploited/CVE-2026-154967</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-154967">https://www.cve.org/CVERecord?id=CVE-2026-154967</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154967">https://nvd.nist.gov/vuln/detail/CVE-2026-154967</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154967.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-154967.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-137719 - ASUS Touchpad driver [CVSS 7.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-137719</link>
-<guid isPermaLink="false">CVE-2026-137719#poc</guid>
-<pubDate>Thu, 31 Dec 2026 02:44:41 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 7.3 HIGH<br/><code>CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>**unsupported-when-assigned** An uncontrolled Search Path Element in ASUS Touchpad driver package, allows a local, low-privileged user to execute arbitrary code with SYSTEM privileges via a crafted library placed in a user-writable installation staging directory. (This issue affects the following ASUS laptop models: X751MA/X751MD, T200TA, T300FA, X205TA/X205TAW, X453MA, T100TAF, UX303LAB/UX303LNB, T300CHI/T300CHIA, UX305FA, X553MA, T100TAL, X455LAB/X455LDB/X455LNB, TP550LAB/TP550LJ, TP300LA/TP300LD, Q502LAB, X751LAB/X751LDB/X751LNB, X751SA/X751SJ/X751SV, X555LAB/X555LDB/X555LNB, TP300LAB/TP300LDB/TP300LJ, Q302LAB, N551ZU, T100CHI, GL552JX, TP500LAB/TP500LB, N751JX/N751JW, UX301LAB, X555LJ/X555LB/X555LF, X302LA/X302LJ, X550MJ, X751MJ, X455LJ/X455LF/X455LB, N501JW, G501JW, X751LJ/X751LB/X751LX, X450MJ, N551JX/N551JW, T100TAN, G771JW, K401LB, K501LB/K501LX, X550JF/X550JX, UX305LA, E402MA/E502MA, T100HAF, UX303LB, G551JX/G551JW, N551JB, X555LI, Q551LB, X450JB, Z450LA, X555DA/X555DG, X555YA/X555YI, P552SJ/P452SJ/P452SA/P552SA, T100HA, Z550MA, E403SA, E202SA, UX303UA/UX303UB, T100HAN, GX700VO, E205SA, X751LJC, X751YI, X455YI/X455YA, X456UA/X456UJ/X456UF/X456UB, X556UA/X556UB/X556UJ/X556UF, GL552VW, N552VX, T301CA, X555UA/X555UJ/X555UB/X555UF, K501UB/K501UX, G752VL/G752VY/G752VT, UX305CA, X453SA/X553SA, N551VW, G551VW, Q503UA, E402SA/E502SA, X555SJ, Q552UB, TP300UA/Q302UA, GL752VW, X756UA/X756UB/X756UJ/X756UX, UX305UA, TP501UA/TP501UB, TP301UA/TP301UJ/Q303UA, N552VW, P453UA/P453UJ, K401UB, X302UA/X302UJ, P553UA/P553UJ, E200HA, N501VW, G501VW, N752VX, X550WA/X550WE/X550WAK/X550WEK, X540LA/X540LJ, X540SA/X540SAA, X540SC/X540SCA, PU403UA/PU403UF, X550ZE/X550ZA, P452LA/P452LJ, P552LA/P552LJ, X302UV, X456UAM/X456UV/X456UR/X456UQ, X556UAM/X556UQ/X556UR/X556UV, K501UQ/K501UXM/K501UW, X756UAM/X756UV, K401UQ, X756UQ/X756UXM/X756UW, T100CHIN, TP501UAM/TP501UQ, X540YA, X555QG/X555QA/X555BP/X555BA, X540UP, X550IU, X556UQK/X556UAK, K401UQK, X756UAK/X756UVK, X756UQK/X756UXK/X756UWK, TP501UAK/TP501UQK, P2540UA/P2540UV, P4540UQ, X556URK, E402BA/E402BP, B9440UA/B9440UAV, X550VQ, X751NA/X751NV, P2440UA/P2440UQ, X751BP, X550VXK, P5440UA/P5340UA/P5340UF/P5240UA/P5240UF/P5440UF, T103HAF, X550IK, E402WA, X411UF, W700G3P.) Refer to the 'End-of-Life Notice for ASUS Touchpad Driver' section on the ASUS Security Advisory for more information.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/barkleesanders/asus-cve-2026-137719-analysis">https://github.com/barkleesanders/asus-cve-2026-137719-analysis</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-137719">https://www.cve.org/CVERecord?id=CVE-2026-137719</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-137719">https://nvd.nist.gov/vuln/detail/CVE-2026-137719</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-137719.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-137719.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2025-34328 - AudioCodes Limited AudioCodes Fax/IVR Appliance [CVSS 9.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2025-34328</link>
-<guid isPermaLink="false">CVE-2025-34328#cvss+poc</guid>
-<pubDate>Thu, 31 Dec 2026 02:44:41 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>AudioCodes Fax Server and Auto-Attendant IVR appliances versions up to and including 2.6.23 include a web administration component (F2MAdmin) that exposes an unauthenticated script-management endpoint at AudioCodes_files/utils/IVR/diagram/ajaxScript.php. The saveScript action writes attacker-supplied data directly to a server-side file path under the privileges of the web service account, which runs as NT AUTHORITY\\SYSTEM on Windows deployments. A remote, unauthenticated attacker can write arbitrary files into the product’s web-accessible directory structure and subsequently execute them.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/pap4yo/AudioCodes-RCE">https://github.com/pap4yo/AudioCodes-RCE</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-34328">https://www.cve.org/CVERecord?id=CVE-2025-34328</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-34328">https://nvd.nist.gov/vuln/detail/CVE-2025-34328</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-34328.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-34328.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
