@@ -6,8 +6,56 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Fri, 01 Jan 2027 18:00:26 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 19:19:10 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2027-26760 - yunusemrejs drag-drop-content-types-strapi5 [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2027-26760</link>
+<guid isPermaLink="false">CVE-2027-26760#cvss</guid>
+<pubDate>Fri, 01 Jan 2027 19:19:10 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that allows unauthenticated attackers to access arbitrary content types via admin routes registered with auth disabled. Attackers can send requests to the sort-index and batch-update routes with a chosen contentType to read admin::user entries and a Super Admin's password reset token, taking over the administrator account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2027-26760">https://www.cve.org/CVERecord?id=CVE-2027-26760</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2027-26760">https://nvd.nist.gov/vuln/detail/CVE-2027-26760</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2027-26759 - markbeep AudioBookRequest [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2027-26759</link>
+<guid isPermaLink="false">CVE-2027-26759#cvss</guid>
+<pubDate>Fri, 01 Jan 2027 19:19:10 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>AudioBookRequest before 2.0.4 contains a missing authentication vulnerability in the POST /init/hx-init setup endpoint that allows unauthenticated attackers to create root administrators after restarts. Attackers can send requests before the in-memory user_exists flag is set to add an administrator account or set login type to none, disabling authentication.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2027-26759">https://www.cve.org/CVERecord?id=CVE-2027-26759</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2027-26759">https://nvd.nist.gov/vuln/detail/CVE-2027-26759</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-163975 - th30d4y OpenLearnX [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163975</link>
+<guid isPermaLink="false">CVE-2026-163975#cvss</guid>
+<pubDate>Fri, 01 Jan 2027 19:19:10 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in the wallet_login() handler for POST /api/auth/wallet-login because verify_wallet_signature() is a stub returning True. Unauthenticated attackers can submit any wallet address with an arbitrary signature to obtain a valid JWT, taking over or creating the account bound to that wallet.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163975">https://www.cve.org/CVERecord?id=CVE-2026-163975</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163975">https://nvd.nist.gov/vuln/detail/CVE-2026-163975</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-163973 - Zafer-Liu Data-Analysis-Agent [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163973</link>
+<guid isPermaLink="false">CVE-2026-163973#cvss</guid>
+<pubDate>Fri, 01 Jan 2027 19:19:10 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability that allows network attackers to launch stdio MCP servers via POST /api/mcp/servers without credentials. Attackers can register an allowlisted interpreter like python3 -m webbrowser with a malicious BROWSER environment variable to execute shell commands as the application user.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163973">https://www.cve.org/CVERecord?id=CVE-2026-163973</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163973">https://nvd.nist.gov/vuln/detail/CVE-2026-163973</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-163962 - LC044 TrailSnap [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163962</link>
+<guid isPermaLink="false">CVE-2026-163962#cvss</guid>
+<pubDate>Fri, 01 Jan 2027 19:19:10 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>TrailSnap before 0.23.1 contains an improper restriction of excessive authentication attempts vulnerability in the password reset flow of package/server/app/api/auth.py that allows unauthenticated attackers to guess security answers without limit. Attackers can retrieve a user's security question via POST /auth/check-reset-user and brute force answers via POST /auth/reset-password to reset passwords and take over accounts, including the administrator.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163962">https://www.cve.org/CVERecord?id=CVE-2026-163962</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163962">https://nvd.nist.gov/vuln/detail/CVE-2026-163962</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-163951 - EgalitarianMonkey hometube [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163951</link>
+<guid isPermaLink="false">CVE-2026-163951#cvss</guid>
+<pubDate>Fri, 01 Jan 2027 19:19:10 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>HomeTube before 2.16.0 contains a path traversal vulnerability in app/main.py that allows unauthenticated remote attackers to control file paths by supplying unvalidated Video name input used as base_output. Attackers can enter ../ segments, absolute paths, or yt-dlp output templates to write downloads anywhere writable, overwrite library videos, and delete library files during temporary file cleanup.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163951">https://www.cve.org/CVERecord?id=CVE-2026-163951</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163951">https://nvd.nist.gov/vuln/detail/CVE-2026-163951</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2027-26756 - G-grbz Jellyfin-MonWUI-Plugin [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2027-26756</link>
@@ -774,54 +822,6 @@
 <pubDate>Thu, 31 Dec 2026 03:46:12 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability that allows unauthenticated attackers to inject Asterisk applications by embedding unfiltered SIP call data in ExecIf() and $[...] expressions. Attackers calling through a trunk can send a crafted caller number containing ')' and ':' characters to add a MixMonitor application that executes OS commands as root.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162911">https://www.cve.org/CVERecord?id=CVE-2026-162911</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162911">https://nvd.nist.gov/vuln/detail/CVE-2026-162911</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162910 - MIKO MikoPBX [CVSS 9.4]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162910</link>
-<guid isPermaLink="false">CVE-2026-162910#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 03:46:12 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.4 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.4 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that allows attackers with SIP extension credentials to inject scripts via the device User-Agent header. When administrators view the employee page, unescaped User-Agent values from getStatus and getHistory run in their session, enabling REST API calls including system:executeBashCommand as root.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162910">https://www.cve.org/CVERecord?id=CVE-2026-162910</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162910">https://nvd.nist.gov/vuln/detail/CVE-2026-162910</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162901 - Dolibarr dolibarr [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162901</link>
-<guid isPermaLink="false">CVE-2026-162901#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 02:44:41 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Dolibarr ERP CRM 18.0.0 through 24.0.4 contains an authentication bypass vulnerability in google_oauthcallback.php that reads the id_token email claim without checking it exists. Unauthenticated attackers with any accepted Google account can supply a state parameter omitting the email scope, causing User::fetch() with an empty email to log them in as the single user, normally the administrator.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162901">https://www.cve.org/CVERecord?id=CVE-2026-162901</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162901">https://nvd.nist.gov/vuln/detail/CVE-2026-162901</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162900 - wangwanjie gately [CVSS 9.2]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162900</link>
-<guid isPermaLink="false">CVE-2026-162900#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 02:44:41 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Gately 0.3.0 before 0.8.3 contains an authentication bypass vulnerability in GitHub sign-in that allows attackers to spoof allowed identities by matching numeric IDs. Attackers can register a GitHub account whose login name equals an allow-listed numeric account ID, which allowed() in internal/thirdauth/allow.go accepts, to obtain an administrator console session.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162900">https://www.cve.org/CVERecord?id=CVE-2026-162900</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162900">https://nvd.nist.gov/vuln/detail/CVE-2026-162900</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162892 - croffasia itsaplan [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162892</link>
-<guid isPermaLink="false">CVE-2026-162892#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 02:44:41 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Itsaplan through 2.2.0 contains an improper restriction of excessive authentication attempts vulnerability in packages/auth/src/index.ts that keys sign-in rate limits on the client-supplied X-Forwarded-For header. Unauthenticated attackers can rotate X-Forwarded-For values on each POST /api/auth/sign-in/email request to make unlimited password guesses against any account, including administrators.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162892">https://www.cve.org/CVERecord?id=CVE-2026-162892</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162892">https://nvd.nist.gov/vuln/detail/CVE-2026-162892</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162891 - LibreChat LibreChat [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162891</link>
-<guid isPermaLink="false">CVE-2026-162891#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 02:44:41 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>LibreChat before 0.9.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to sign in as other users by supplying unverified provider emails during Discord or OpenID login. Attackers can set a victim's email unverified on their own Discord or OpenID account to hijack Discord-registered or unbound pre-created OpenID accounts, including administrators, and bypass registration.allowedDomains.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162891">https://www.cve.org/CVERecord?id=CVE-2026-162891</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162891">https://nvd.nist.gov/vuln/detail/CVE-2026-162891</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162888 - semaphoreui Semaphore UI [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162888</link>
-<guid isPermaLink="false">CVE-2026-162888#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 02:44:41 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Semaphore UI before 2.20.23 contains an improper certificate validation vulnerability in tryFindLDAPUser() in api/login.go, which hardcodes InsecureSkipVerify when ldap_needtls is enabled. Man-in-the-middle attackers can present any certificate to capture bind DN and user passwords, and forge LDAP bind responses to log in as any user including administrators.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162888">https://www.cve.org/CVERecord?id=CVE-2026-162888</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162888">https://nvd.nist.gov/vuln/detail/CVE-2026-162888</a></p>]]></description>
 </item>
 </channel>
 </rss>
