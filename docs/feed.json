@@ -1,12 +1,52 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2027-01-01T05:51:45Z",
+ "generato": "2027-01-01T06:59:18Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-156884",
+   "primo_inserimento": "2027-01-01T06:59:18Z",
+   "storico": [
+    {
+     "data": "2027-01-01T06:59:18Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2027-01-01T06:59:18Z",
+   "pubblicata": "2027-01-01T06:41:01.674Z",
+   "descrizione": "Pexip Infinity before 41.3, plus 42.0 and 42.1, is affected by improper input validation that allows a remote attacker to trigger an abort or execute code remotely as an unprivileged user on a Pexip Infinity Conferencing Node.",
+   "cwe": [
+    "CWE-787"
+   ],
+   "assigner": "mitre",
+   "vendor": "Pexip",
+   "prodotto": "Infinity",
+   "cvss": {
+    "punteggio": 9.8,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-156884",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156884"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.8 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-156884#cvss",
+   "titolo": "CVE-2026-156884 - Pexip Infinity [CVSS 9.8]"
+  },
   {
    "cve": "CVE-2026-49451",
    "primo_inserimento": "2027-01-01T02:47:15Z",

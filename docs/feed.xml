@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Fri, 01 Jan 2027 05:51:45 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 06:59:18 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-156884 - Pexip Infinity [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156884</link>
+<guid isPermaLink="false">CVE-2026-156884#cvss</guid>
+<pubDate>Fri, 01 Jan 2027 06:59:18 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Pexip Infinity before 41.3, plus 42.0 and 42.1, is affected by improper input validation that allows a remote attacker to trigger an abort or execute code remotely as an unprivileged user on a Pexip Infinity Conferencing Node.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156884">https://www.cve.org/CVERecord?id=CVE-2026-156884</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156884">https://nvd.nist.gov/vuln/detail/CVE-2026-156884</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-49451 - microsoft OpenAPI.NET [CVSS 7.5 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-49451</link>
@@ -822,14 +830,6 @@
 <pubDate>Wed, 30 Dec 2026 20:14:19 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Mojo::URL versions before 9.56 for Perl render a path that starts with two slashes as a link to another host. Mojo::URL parses and generates URLs. A URL without a host is written out with its path unchanged, so the path //example.com/x becomes a reference to the host example.com. In an application with a wildcard route at the root, url_for, url_with and redirect_to for the current route produce such a URL from the request path. An attacker can craft a link to the application whose response redirects to, or contains links and form actions for, a host the attacker chose.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160256">https://www.cve.org/CVERecord?id=CVE-2026-160256</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160256">https://nvd.nist.gov/vuln/detail/CVE-2026-160256</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160253 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160253</link>
-<guid isPermaLink="false">CVE-2026-160253#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 20:14:19 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Mojolicious versions before 9.56 for Perl route paths that only share a prefix with a mounted application to that application. Mojolicious is a web framework. A partial route, the kind Mojolicious::Plugin::Mount creates, matches its prefix without requiring a separator after it. With an application mounted at /app, a request for /appadmin is dispatched to its /admin route. A remote client can bypass an access check on /app/admin in the host application or in a reverse proxy.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160253">https://www.cve.org/CVERecord?id=CVE-2026-160253</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160253">https://nvd.nist.gov/vuln/detail/CVE-2026-160253</a></p>]]></description>
 </item>
 </channel>
 </rss>
