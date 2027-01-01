@@ -6,8 +6,49 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Fri, 01 Jan 2027 13:29:23 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 14:25:05 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-163740 - Dolibarr Dolibarr ERP CRM [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163740</link>
+<guid isPermaLink="false">CVE-2026-163740#cvss+poc</guid>
+<pubDate>Fri, 01 Jan 2027 14:25:05 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in check_user_password_ldap() that allows unauthenticated attackers to log in by submitting an empty password. Attackers who know a login name, including an administrator's, can exploit directories treating empty-password binds as unauthenticated success via WebDAV, SOAP, or OpenID-enabled logins to open that user's session.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-163740">https://github.com/superslop/CVE-2026-163740</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163740">https://www.cve.org/CVERecord?id=CVE-2026-163740</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163740">https://nvd.nist.gov/vuln/detail/CVE-2026-163740</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-163740.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-163740.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160808 [PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160808</link>
+<guid isPermaLink="false">CVE-2026-160808#poc</guid>
+<pubDate>Fri, 01 Jan 2027 14:25:05 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p>Net::FTP versions from 1.28 before 3.19 for Perl accept plaintext replies sent before the TLS handshake as TLS replies in starttls. starttls does not discard replies received before the handshake, so later commands take them as their own. It also ignores a failure to turn on encryption for data connections. A network attacker can append an error line to the server's plaintext reply to AUTH TLS. starttls then returns true but leaves data connections unencrypted, and login can return true without sending the password.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/suominen/CVE-2026-160808">https://github.com/suominen/CVE-2026-160808</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160808">https://www.cve.org/CVERecord?id=CVE-2026-160808</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160808">https://nvd.nist.gov/vuln/detail/CVE-2026-160808</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160808.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160808.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160795 - Alinto SOPE [CVSS 8.7 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160795</link>
+<guid isPermaLink="false">CVE-2026-160795#poc</guid>
+<pubDate>Fri, 01 Jan 2027 14:25:05 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.7 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N</code></p><p>SOPE before 5.12.15, the application server framework used by SOGo, contains a path traversal vulnerability in the web server resource handler that allows unauthenticated remote attackers to read arbitrary files accessible to the SOGo process. The _handleWebServerResourcesRequest method of WOResourceRequestHandler passes the resource name and language components taken from the request path to the resource manager without rejecting path separators or dot segments, so a request containing encoded '..', '/', or '\' sequences resolves outside the resource directories and returns the file contents. In deployments such as mailcow-dockerized, exposed files include configuration containing credentials that grant access to every mailbox.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/al4n4n/achilles-heel">https://github.com/al4n4n/achilles-heel</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160795">https://www.cve.org/CVERecord?id=CVE-2026-160795</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160795">https://nvd.nist.gov/vuln/detail/CVE-2026-160795</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160795.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160795.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-160013 - Wasiliy Strecker Contest Gallery [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160013</link>
+<guid isPermaLink="false">CVE-2026-160013#cvss</guid>
+<pubDate>Fri, 01 Jan 2027 14:25:05 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Improper Control of Generation of Code ('Code Injection') vulnerability in Wasiliy Strecker Contest Gallery contest-gallery allows Remote Code Inclusion.This issue affects Contest Gallery: from n/a before 35.0.3.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160013">https://www.cve.org/CVERecord?id=CVE-2026-160013</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160013">https://nvd.nist.gov/vuln/detail/CVE-2026-160013</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-158615 - HAProxy HAProxy [CVSS 7.4 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-158615</link>
+<guid isPermaLink="false">CVE-2026-158615#poc</guid>
+<pubDate>Fri, 01 Jan 2027 14:25:05 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.4 HIGH<br/><code>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>In HAProxy 3.2.5 before 3.2.30, 3.3 before 3.3.21, 3.4 before 3.4.11, and 3.5 before 3.5.2, when data is fast-forwarded (zero-copy forwarding) on an HTTP/2 connection, a pending RST_STREAM frame can be emitted at an incorrect point, causing a one-byte out-of-bounds write that corrupts a list pointer in adjacent memory. The malicious payload must come from a backend server, so exploitation requires an attacker who controls both a client and a server that HAProxy forwards to. In most cases the result is a crash of the HAProxy process (denial of service). On an otherwise idle system, it can allow reading process memory, including TLS secrets; this was demonstrated on ARM64. The issue does not allow arbitrary code execution but can expose memory/secrets.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-158615">https://github.com/superslop/CVE-2026-158615</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-158615">https://www.cve.org/CVERecord?id=CVE-2026-158615</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-158615">https://nvd.nist.gov/vuln/detail/CVE-2026-158615</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158615.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-158615.json</a></p>]]></description>
+</item>
 <item>
 <title>AGGIORNAMENTO: CVE-2026-149358 - CAREL Industries S.p.A. boss [CVSS 9.3 | KEV | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-149358</link>
@@ -179,14 +220,6 @@
 <pubDate>Fri, 01 Jan 2027 02:47:15 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey access page that allows unauthenticated attackers to overwrite vendor user passwords via the setPassword() action. Attackers who know or enumerate a survey ID can take over the respondent's vendor account or register a new one, then read and modify that vendor's surveys, answers and documents.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163741">https://www.cve.org/CVERecord?id=CVE-2026-163741</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163741">https://nvd.nist.gov/vuln/detail/CVE-2026-163741</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-163740 - Dolibarr Dolibarr ERP CRM [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-163740</link>
-<guid isPermaLink="false">CVE-2026-163740#cvss</guid>
-<pubDate>Fri, 01 Jan 2027 02:47:15 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in check_user_password_ldap() that allows unauthenticated attackers to log in by submitting an empty password. Attackers who know a login name, including an administrator's, can exploit directories treating empty-password binds as unauthenticated success via WebDAV, SOAP, or OpenID-enabled logins to open that user's session.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163740">https://www.cve.org/CVERecord?id=CVE-2026-163740</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163740">https://nvd.nist.gov/vuln/detail/CVE-2026-163740</a></p>]]></description>
 </item>
 <item>
 <title>AGGIORNAMENTO: CVE-2026-162826 - BaaRai ARTEX [CVSS 9.3 | PoC]</title>
@@ -791,42 +824,6 @@
 <category>CVSS</category>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>AudioCodes Fax Server and Auto-Attendant IVR appliances versions up to and including 2.6.23 include a web administration component (F2MAdmin) that exposes an unauthenticated script-management endpoint at AudioCodes_files/utils/IVR/diagram/ajaxScript.php. The saveScript action writes attacker-supplied data directly to a server-side file path under the privileges of the web service account, which runs as NT AUTHORITY\\SYSTEM on Windows deployments. A remote, unauthenticated attacker can write arbitrary files into the product’s web-accessible directory structure and subsequently execute them.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/pap4yo/AudioCodes-RCE">https://github.com/pap4yo/AudioCodes-RCE</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2025-34328">https://www.cve.org/CVERecord?id=CVE-2025-34328</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-34328">https://nvd.nist.gov/vuln/detail/CVE-2025-34328</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-34328.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2025/CVE-2025-34328.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2022-51038 - VirtoCommerce vc-platform [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2022-51038</link>
-<guid isPermaLink="false">CVE-2022-51038#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 02:44:41 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Virto Commerce Platform 3.0.0 before 3.216.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge JWT access tokens using a hard-coded signing key. Attackers can sign tokens with the shipped virtocommerce.pfx key carrying the __administrator role to list accounts and create administrator accounts via the platform API.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2022-51038">https://www.cve.org/CVERecord?id=CVE-2022-51038</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2022-51038">https://nvd.nist.gov/vuln/detail/CVE-2022-51038</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-94182 - PaperCut PaperCut NG/MF [CVSS 9.3 | KEV | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-94182</link>
-<guid isPermaLink="false">CVE-2026-94182#cvss+kev+poc</guid>
-<pubDate>Wed, 30 Dec 2026 22:10:33 +0000</pubDate>
-<category>CVSS</category>
-<category>KEV</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-30; PoC pubblica su GitHub (2 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:L/SI:N/SA:N</code></p><p>A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/hashgraph-online/cve-2026-94182-papercut-release-station-token">https://github.com/hashgraph-online/cve-2026-94182-papercut-release-station-token</a><br/><a href="https://github.com/safebyte-sbc/papercut-cve-2026-94182">https://github.com/safebyte-sbc/papercut-cve-2026-94182</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-94182">https://www.cve.org/CVERecord?id=CVE-2026-94182</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-94182">https://nvd.nist.gov/vuln/detail/CVE-2026-94182</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-94182.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-94182.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-160619 - PaperCut NG, MF [CVSS 9.2 | KEV | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160619</link>
-<guid isPermaLink="false">CVE-2026-160619#cvss+kev+poc</guid>
-<pubDate>Wed, 30 Dec 2026 22:10:33 +0000</pubDate>
-<category>CVSS</category>
-<category>KEV</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); Presente nel CISA KEV dal 2026-12-30; PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/foxcornlab/papercut-scanner">https://github.com/foxcornlab/papercut-scanner</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160619">https://www.cve.org/CVERecord?id=CVE-2026-160619</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160619">https://nvd.nist.gov/vuln/detail/CVE-2026-160619</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160619.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160619.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160618 - PaperCut NG, MF [CVSS 5.9 | KEV]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160618</link>
-<guid isPermaLink="false">CVE-2026-160618#kev</guid>
-<pubDate>Wed, 30 Dec 2026 22:10:33 +0000</pubDate>
-<category>KEV</category>
-<description><![CDATA[<p><b>Motivo:</b> Presente nel CISA KEV dal 2026-12-30</p><p><b>CVSS 4.0:</b> 5.9 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API. On servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content to any folder writable by the Application Server account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160618">https://www.cve.org/CVERecord?id=CVE-2026-160618</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160618">https://nvd.nist.gov/vuln/detail/CVE-2026-160618</a><br/><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p>]]></description>
 </item>
 </channel>
 </rss>
