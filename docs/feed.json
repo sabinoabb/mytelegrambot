@@ -1,12 +1,54 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2027-01-01T20:06:56Z",
+ "generato": "2027-01-01T21:07:19Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-163799",
+   "primo_inserimento": "2027-01-01T21:07:19Z",
+   "storico": [
+    {
+     "data": "2027-01-01T21:07:19Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2027-01-01T21:07:19Z",
+   "pubblicata": "2027-01-01T20:45:11.610Z",
+   "descrizione": "A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01. The affected element is the function UPGCGI_WebShell of the file /cgi-bin/webupg. The manipulation of the argument cmd leads to os command injection. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer supported by the maintainer.",
+   "titolo_cna": "D-Link DAP-1360 webupg UPGCGI_WebShell os command injection",
+   "cwe": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "assigner": "VulDB",
+   "vendor": "D-Link",
+   "prodotto": "DAP-1360",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-163799",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-163799"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-163799#cvss",
+   "titolo": "CVE-2026-163799 - D-Link DAP-1360 [CVSS 9.9]"
+  },
   {
    "cve": "CVE-2027-21409",
    "primo_inserimento": "2027-01-01T20:06:56Z",
