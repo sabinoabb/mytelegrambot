@@ -6,8 +6,16 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Fri, 01 Jan 2027 21:07:19 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 22:03:03 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-163802 - D-Link DCS-932L [CVSS 10.0]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163802</link>
+<guid isPermaLink="false">CVE-2026-163802#cvss</guid>
+<pubDate>Fri, 01 Jan 2027 22:03:03 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P</code></p><p>A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function websKernalParameter of the file /bin/alphapd. Such manipulation of the argument Currenttime leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163802">https://www.cve.org/CVERecord?id=CVE-2026-163802</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163802">https://nvd.nist.gov/vuln/detail/CVE-2026-163802</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-163799 - D-Link DAP-1360 [CVSS 9.9]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-163799</link>
@@ -814,14 +822,6 @@
 <pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the SetHostname function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128803">https://www.cve.org/CVERecord?id=CVE-2026-128803</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128803">https://nvd.nist.gov/vuln/detail/CVE-2026-128803</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-128802 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-128802</link>
-<guid isPermaLink="false">CVE-2026-128802#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the Ping function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128802">https://www.cve.org/CVERecord?id=CVE-2026-128802</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128802">https://nvd.nist.gov/vuln/detail/CVE-2026-128802</a></p>]]></description>
 </item>
 </channel>
 </rss>
