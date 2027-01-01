@@ -1,40 +1,166 @@
 {
-"aggiornato": "2027-01-01T02:47:16Z",
+"aggiornato": "2027-01-01T03:50:10Z",
 "fonti": {
 "Google News": {
 "ok": true,
-"ultima_lettura": "2027-01-01T02:47:16Z"
+"ultima_lettura": "2027-01-01T03:50:10Z"
 },
 "Google News (inglese)": {
 "ok": true,
-"ultima_lettura": "2027-01-01T02:47:16Z"
+"ultima_lettura": "2027-01-01T03:50:10Z"
 },
 "Cybersecurity360": {
 "ok": true,
-"ultima_lettura": "2027-01-01T02:47:16Z"
+"ultima_lettura": "2027-01-01T03:50:10Z"
 },
 "Security Affairs": {
 "ok": true,
-"ultima_lettura": "2027-01-01T02:47:16Z"
+"ultima_lettura": "2027-01-01T03:50:10Z"
 },
 "BleepingComputer": {
 "ok": true,
-"ultima_lettura": "2027-01-01T02:47:16Z"
+"ultima_lettura": "2027-01-01T03:50:10Z"
 },
 "DataBreaches.net": {
 "ok": true,
-"ultima_lettura": "2027-01-01T02:47:16Z"
+"ultima_lettura": "2027-01-01T03:50:10Z"
 },
 "The Record": {
 "ok": true,
-"ultima_lettura": "2027-01-01T02:47:16Z"
+"ultima_lettura": "2027-01-01T03:50:10Z"
 },
 "ransomware.live": {
 "ok": true,
-"ultima_lettura": "2027-01-01T02:47:16Z"
+"ultima_lettura": "2027-01-01T03:50:10Z"
 }
 },
 "voci": [
+{
+"id": "9760491eee2b9c77",
+"titolo": "‘Quite scary’: Details stolen in mycar hack",
+"vittima": "",
+"testata": "The Australian",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQOGQ4NzdCUEp0R1ZSQ3hlcHZoLThfUU1NdTdobS1FR1piaV9yVUVXS2dUTUhWek9GLTRmX21KblhEcGVSRzRIa1BDLWFMLWdScnJhS0F1TjhiUmlNTnBUcENSeUVSd2VsMVNUcl9xRmpNSHF3bkdLWjdQUk9XTzNQc2NvRS04cjlkNGJrZVVBa0wxd0FNdFl3VFFab3ZPd0JRSmdpdTlFYTl1UWdOZjFTdGFEX2ZtbjFVNktOalR2VHNGWC1CLVgtbUZHVGFuVmdULXNQWTFwQVdObmN3ZHhiRnJIUkVmRm9JSVE2VV9xbUNhcFh4WGpEa1l6Y21ha0U1LU9v?oc=5",
+"data": "2027-01-01T03:36:00Z"
+},
+{
+"id": "921f7d2ab381bd5a",
+"titolo": "Italian bank IT provider CSE shuts down digital channels for four days after AI-powered cyberattack",
+"vittima": "",
+"testata": "finance.biggo.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RRk42c0oxd1RXamxPVWRuckc3cEFPbGllMDU2ZVJXSkJWZlZvaS1FMDFPY3dhNVlnV1hGUnd3TVc5SkRRYTIwVGplQ25WR2NkRUE3eEZzV2NzV2RfcldfSGU4eFpNUHFnVFFvNmRDZEtfWlhFUFE?oc=5",
+"data": "2027-01-01T03:35:00Z"
+},
+{
+"id": "5b660714f7b5bb40",
+"titolo": "France takes ID card, passport website offline after data breach",
+"vittima": "",
+"testata": "NST Online",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSkhjTEo1N0JsVzdpT2JrYm81QWxwMHBvdWNBUDFUZEpsZUQxNC16NzhWYnJnQjRMU1pjdkotZm84NUJzaXlZY1NyR3ZRN0ZKYmx6VVdkaTIwMTdqRlo4OWRDSGs3Tk5oQllHajNWSVR0TWVoY2xXV3VObFJ3SUtXY0ZJNFFyV3EzOWxxRjJpaGpTWjF3bGlLZEFBUUwxVjYwMjNMX1ZkbWxVQnZOdk9ERi14WkPSAboBQVVfeXFMTzNzMThhNGhZUE9IUEdJcXZvd2VIRldkZVQyT0NWa0c4N2FEcW1NdmQ0dDdIamlGRXc0eFhhZ2d6aTVBV1U0M1JuMlRtVEVLOFBMTHVQNnM4eFZ1SUZweTNRbThKcDVGeWpuWm0wcmx5UDBORlFUODVVajhSNTNNakFma2hHWHB0MWhsXzF1cHNYSXh3TFVsTXlRS0NCd0hOZDB4RDR6aEJCOTFmbGRXVU5jVUJhZTBOa2FB?oc=5",
+"data": "2027-01-01T03:30:28Z"
+},
+{
+"id": "6e9dfa93a537422b",
+"titolo": "Seoul National University Gmail Leak Follows Vendor Breach, Month After Library Hack",
+"vittima": "",
+"testata": "파이낸셜뉴스",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wcVhUQzZDYnZGZGRHMzJIamU1cXh3TkVIcmhIY01naGlYRkc3Q2Zjd3VOZ1RJT3NwQmotUGp4QTlDeWg2RjdBeG5CVGdOQWpWb3Z2bTBrZEE?oc=5",
+"data": "2027-01-01T03:15:08Z"
+},
+{
+"id": "ff7989ac7269913c",
+"titolo": "DCB Bank Reports Cybersecurity Incident Amid Bank Cyberattack Concerns, No Financial Impact on Customers",
+"vittima": "",
+"testata": "Kotak Neo",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdW80bnZkenZXUmJXRUFuUEMteG9uQjVZMlRLYU44V1ktcEQ5NG9wX0JUWjRKdGVOQnJwbVlfdFpiZGVLSWNEeE9COWViMDJ5dTl6cmdyTmlfTXJIeXhia19LY2dkRi1ITVNIaW9aXzBCeHYxcWhIWDlSWm0yaFJuT19WWkZjQkVwMXFjdXJNM2xBemQ3ajdTY0JlMDRhTGtQWmZKcS1OZ1FTcEQ5OWFKdktsNmtqSzlBMUNkdzhucG1rWXI2WHBRakJ5aTFDQnlSYVR2Z0JYcw?oc=5",
+"data": "2027-01-01T03:13:33Z"
+},
+{
+"id": "2e545f3082124b00",
+"titolo": "Arisk links wallet to tenth DeFi security incident",
+"vittima": "",
+"testata": "grafa.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWWNWV2lJYkxFcW12alVNQmt5QWlvRmYyNGZ3eVFweE9veVNyeDdRcldCYlo4SW16VnBzUDdqVVFTdWpVbGNCUUtJMlFCLVNxaEM1SzlJRXh6WU9jTV94S1d2dDY3bzN3NXFIb1d3aUhQV05qMHN2dzQ2ODduNWhsZTR5RjhSZWc?oc=5",
+"data": "2027-01-01T03:04:39Z"
+},
+{
+"id": "7a6fe46086f91282",
+"titolo": "French prosecutors say suspect same hacker behind holiday cyberattacks",
+"vittima": "",
+"testata": "The Star",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR1JPRkhhbkFuS3N1Zjl3TjdBR1FRWUtKSWhSSE1XQnBidzE3QjZFOWhGSkVTdGJJUW9IcEowSVRJeU9xblBXOXpRTENKc0hIX2tWUDJtaVlUZUhleUxiRVh2eV93T09NQ2NROG8tbmdacnNIeFZJc3lvRXlOd005ZUJqS2NQRDNheTN5Q18zMWNJdzBlQWVFS0hWUUJPM0JJdFNVdnNjY3NuTExlaXI3V3Vsd2FOVmVSbUlHXzBpU1M?oc=5",
+"data": "2027-01-01T03:00:00Z"
+},
+{
+"id": "e5da52d75e517ef1",
+"titolo": "Major Aussie pharmacy shuts down website amid cyberattack fears",
+"vittima": "",
+"testata": "7NEWS",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNc3JMM2paNzBwcEd6cWZJQzlJOHkyWGh4bkJBY3A4UzNaYjFPS0g5Y25PbzZxcHFDczBEYW5wbktTUndKQzVaMjd4ZmxIM083UVNidm9YN3lFVHpEODVGTGZIVVdKbWRpc2hrQ0ItWW1WbWVyV2kzcGd1dF9CX1dtVnI5M0Y3am15WGQ4eWp3ZHhGMkZhSzBtVnRmcVpVV2poVFhkOVZtQ2xKMHUxZUR1eVhsdU9wT2F6UGFTSDdFcEZROWJzX2pyVDFOZzQ3NW9kODVTbW5MRDBvVkp0NkwtQS1Lc3V5UVpJQnlmbk5lcFlEMzhkcXUtNWJlcw?oc=5",
+"data": "2027-01-01T03:00:00Z"
+},
+{
+"id": "e581125b9a652078",
+"titolo": "2027 New Year Predictions Roll In: AI Self-Development, Superintelligence and Tenfold Cyberattack Risk Share the Stage",
+"vittima": "",
+"testata": "BigGo Finance",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TNGZwbDFuaXM0WlNWb09hSTZmeXI0N1BmeVp4OVpNRUR5TTNrTEdDX2NXcV9uUVVYOWRxbjRyRTBhVjNfX2kzLV9Falg0M2pQX0E5dThQUlJfc3RwT09LTkpnUHZrTXM0YUVlSFVhRnRiTlJIeUE?oc=5",
+"data": "2027-01-01T02:55:00Z"
+},
+{
+"id": "649923d8083c3ee7",
+"titolo": "Seoul National University reports second data breach in just over a month",
+"vittima": "",
+"testata": "Chosunbiz",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcGlGdk1ndTNEcHlob25UYVNvVW1LN0xDV3RDbUZVUjlRci16Wm1EYzNjeVE1UzJTNldHSXBVbV9IY1hRQ1Q1ajRhMUV4cFl6czNUVkhSeE81S2x0QlNEQjA1aklGQnRnVVhLbUtRaEtTLTM5TWRvR0ZzcDVuRmhmbNIBlAFBVV95cUxPXzZHUnAwaHQzalNsRWlaQTM5azUyRTFVd2g4d0IxbmRVbEhkVjZoVkZCb21IWGtXRDA3VnRUN0FRRlpjS1E5RUZTQ29lbXBaWU83T09ZdDdNT1d3NHdpQnJERzZYa251MGRqaFpsVExBRTVvZjRaWXhEVkNwYWRCYjFCVzJ0aWUxeGR2WE1oVEpUeWJL?oc=5",
+"data": "2027-01-01T02:47:00Z"
+},
+{
+"id": "a704eb59007dbad2",
+"titolo": "Stolen data posted online, says aged care provider",
+"vittima": "",
+"testata": "The Post NZ",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTBWb3ZsNk5wcTZOeXUzUmdIemxaUWROYmhYb2pVRWN3Vm5xbHNNUEJtbU1qNzJoU3E5S1VidXdocHVXQWZOY1o2TVBnLXI5X1EySGR3Z1F6UnZnSEJMOGUyWFJvclQ5eXpKLXV0eWlCWFdXYTF3aldrSDhiZlRtVFJMRHQ2d3B6Ul9TX25MTnNuRzJTeEZiLQ?oc=5",
+"data": "2027-01-01T02:39:46Z"
+},
+{
+"id": "a6f3c36fc3c59323",
+"titolo": "Ixina France warns customer order and contact data may be exposed after server cyberattack",
+"vittima": "",
+"testata": "Gizmo Times",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY0NyUnlwY2FSMktyQU9qbjFKV0dWMUsyZjRUcDJwZVA5c2I5aTRkSFQ3SlNHTFp3QTZBUEd5Sl9jTXI1dGxlM0lYaFVEdkc0ZVJ2NjZHSTFJWnFMTXBhRC0xLTNiVTFQZnlqYldMV1A0aFhqb0NCTzdrVTFZV1Z5blpvX3FiR1gtTkE?oc=5",
+"data": "2027-01-01T02:39:00Z"
+},
+{
+"id": "36965737ed009646",
+"titolo": "AccountantsWorld pauses payment processing after security breach; no customer funds loss identified",
+"vittima": "",
+"testata": "Gizmo Times",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3d0UDJjUmtnR3BJWVlmWHhiWW56bVdLY1AtNWk2QXpDMGxRRUN2SVZvMmVsM3VsLXBwMElUN1htazF5YlhqTTgwQVNyVWQ0SlFQWUF5bV9mdUR1RXVEQWN5R2ZlY0tnbTZhWFZJdy1xVnFKcE9Iem5UUTdXSGs1VUl6LXdYai1Gd1VwcUp6MUF1VVhPeDczaHVmVWM?oc=5",
+"data": "2027-01-01T02:38:39Z"
+},
+{
+"id": "5175552c84584891",
+"titolo": "AI start-up Plaud, which runs note-taking platform, hit by cybersecurity incident in Singapore",
+"vittima": "",
+"testata": "The Straits Times",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSWt1b2ZjYnBvSUZ2S1RyZFRxSEhjamlBUVZtTnhqV0JFNW1ISmJxQU9hanRGWm1haGlYUndvdmZtWlNRcy0wZktsSG5KVTlNTVJGOWVvdGwwbFA2ME1CWkJUVGJEd1dwdjNqOG5mV0VnTHk1a2c3d1hCRDUzakU4OXQ1RnZJcXFXV0hjRTY0RGJLWlNCNks4LW1UTVc3N2hrclB4LWt5Y2Yzc3ZOSWRmN29yT3d1aUROaHpsTjg1RGo0U25NcjUyN2dWRQ?oc=5",
+"data": "2027-01-01T02:33:00Z"
+},
 {
 "id": "6eac2e27b9d9af9f",
 "titolo": "Canadians Withdraw Record Cash After Cyberattack Warnings",
@@ -295,6 +421,24 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hdXRzMGNsc205bUItdE1qZmZLeWhsc2RCdXRDUFdhRi1NTVlmQUszYlJlSEJ4Tjg1ZUltMWx4emJ2eTlLZHphcWtYTS12a1h2WVBlcG43WmVNWjNaZVFRQlNqN2hDa3ROY1BmMVlUM3cxQU8wbHc?oc=5",
 "data": "2027-01-01T00:20:00Z"
+},
+{
+"id": "3ba066d93c6172ca",
+"titolo": "Data leaked in Gyeonggi disability program — NBNTV Global",
+"vittima": "",
+"testata": "내외경제TV",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41WTdxTHlPeFBYOUl5MFdlMDktNHR3NlIyZFlBSHAwazhINEYyTjN6aEkweHQ1cGJGQTZHVm1wYXVwTGhMaEZJVDUwVWVuektYOUpGUXV5VzRrdzcxaU9fMm5GMHNoa2QyMDBkRXlqZw?oc=5",
+"data": "2027-01-01T00:15:54Z"
+},
+{
+"id": "81d310a7de88ad3e",
+"titolo": "AICLRUN warns of scams after data breach — NBNTV Global",
+"vittima": "",
+"testata": "내외경제TV",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNODZMZHBITTF6SDkwZG5vSmdrQmczc25ZRDQzaUs4OWdYR0RrUTQtYUwtc0phOTZfYlFRYVptMFNLMWhpaDhWdFFUMkdyUWZubjhlTDhlMVlMbmo4SDl5Z3hFM0ZLQ0tfaDZkcjhXWQ?oc=5",
+"data": "2027-01-01T00:14:24Z"
 },
 {
 "id": "dbbe7cadac95e646",
@@ -2484,6 +2628,15 @@
 "data": "2026-12-31T17:05:00Z"
 },
 {
+"id": "7ed1fd1b7263dd00",
+"titolo": "Paradigm Press, LLC Data Breach",
+"vittima": "",
+"testata": "Federman & Sherwood",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE93Mkxvcll4WEhya281a0R5cll1cUEtbDlqYXdFTWR2TWhkVnNrbzVob2hvVXJLWHd5UVRPYWU3TFZHcUpXMkVTcURra1ZWT1d1anRIZ1ZkRUsyN1M3Z0xiSEl2dDZxcmU2UFJtLXBzeWJwZw?oc=5",
+"data": "2026-12-31T17:04:10Z"
+},
+{
 "id": "08d2baf664ce4679",
 "titolo": "Virginia declares state of emergency after cyberattacks hit social services, wildlife systems",
 "vittima": "",
@@ -2491,6 +2644,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObEtNYktLY1R3STAyYkRUdG9fU2hGalVwZ2FOOWQ2SmRTSkJ5QnVtQWhJNmRST0NXU25tSk1Jb0dYanF0eVRsSHlDNnQ5RWwzOUg1TXEzUk14NFhjckljZ19IblhGMjZYUTNHMVN1RU80dUpBdWtQRVl3aDlFOGNGM0NESVNJQ2dBSFFwVjNnYTVyUdIBlwFBVV95cUxQV2JEdGk1YUQ2V0FtcFItaXpORHN1MWtTSkl6ZWw4dXJjbWp4MWtNb09PVWxubnRQb3pOZmdjbUZtdVo0VzdUcTRZcjY4QTN2SWFvbmR3czg1SG5RNHB3ZThRVlhOZFZuZGUwclp1LTdHVWxIdTc1N2U3MDY3ZmJzQnJpX0dSdV9hb29jbWpIMjloN1VhRnpV?oc=5",
 "data": "2026-12-31T17:01:14Z"
+},
+{
+"id": "d522c94a9bcb03dc",
+"titolo": "SofterWare, Inc. Data Breach",
+"vittima": "",
+"testata": "Federman & Sherwood",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lVFJaTUVhX2JkUWltaVlDaV9YcFp0LWlrenh4NU1kck9CTFZkaElGd3h2d2JJcDRHUmw1eVlnZW9jWldsTnFaM0VVdmllUEo1WEMtNHA5QkdtVUZ4dmVaRGFqamE5OXBYT01kQQ?oc=5",
+"data": "2026-12-31T16:58:58Z"
 },
 {
 "id": "d61709c916bd6810",
