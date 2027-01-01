@@ -6,8 +6,40 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Fri, 01 Jan 2027 16:15:07 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 17:11:37 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2027-26756 - G-grbz Jellyfin-MonWUI-Plugin [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2027-26756</link>
+<guid isPermaLink="false">CVE-2027-26756#cvss</guid>
+<pubDate>Fri, 01 Jan 2027 17:11:37 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Jellyfin-MonWUI-Plugin (JMSFusion) through 3.7.0 contains a missing authentication vulnerability in JMSFusionApiController and SliderAssetsController that allows unauthenticated attackers to change plugin configuration and read files. Attackers can POST to /Plugins/JMSFusion/Configuration to set ScriptDirectory to root, then read the Jellyfin database via /slider to steal administrator access tokens.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2027-26756">https://www.cve.org/CVERecord?id=CVE-2027-26756</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2027-26756">https://nvd.nist.gov/vuln/detail/CVE-2027-26756</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2027-26730 - Nevysha Cozy-Nest [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2027-26730</link>
+<guid isPermaLink="false">CVE-2027-26730#cvss</guid>
+<pubDate>Fri, 01 Jan 2027 17:11:37 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Cozy-Nest through 2.4.4 contains a missing authentication vulnerability in the get_image and delete_image handlers that allows unauthenticated attackers to read and delete arbitrary files via the path parameter. Attackers can send GET or DELETE requests to /cozy-nest/image to read files like /proc/self/cmdline, disclosing --api-auth and --gradio-auth credentials, or remove files.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2027-26730">https://www.cve.org/CVERecord?id=CVE-2027-26730</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2027-26730">https://nvd.nist.gov/vuln/detail/CVE-2027-26730</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-163937 - coderaiser cloudcmd [CVSS 9.2]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163937</link>
+<guid isPermaLink="false">CVE-2026-163937#cvss</guid>
+<pubDate>Fri, 01 Jan 2027 17:11:37 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>Cloud Commander before 19.25.2 contains an improper restriction of excessive authentication attempts vulnerability in server/server.js that allows unauthenticated attackers to bypass login rate limiting. Attackers can rotate X-Forwarded-For header values or send Basic credentials through socket.io handshakes to make unlimited password guesses against the configured account.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163937">https://www.cve.org/CVERecord?id=CVE-2026-163937</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163937">https://nvd.nist.gov/vuln/detail/CVE-2026-163937</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-163919 - jamebal jmal-cloud-server [CVSS 9.1]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163919</link>
+<guid isPermaLink="false">CVE-2026-163919#cvss</guid>
+<pubDate>Fri, 01 Jan 2027 17:11:37 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>jmal-cloud-server before 2.16.11 contains a path traversal vulnerability in MultipartUpload that allows attackers holding a folder share link to manipulate files via unvalidated chunked upload identifiers. Attackers can send crafted identifiers to POST /api/public/merge or /api/public/upload to recursively delete other users' storage directories and write chunk data outside the chunk store.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163919">https://www.cve.org/CVERecord?id=CVE-2026-163919</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163919">https://nvd.nist.gov/vuln/detail/CVE-2026-163919</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-163905 - NocoBase NocoBase [CVSS 9.8]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-163905</link>
@@ -790,39 +822,6 @@
 <pubDate>Thu, 31 Dec 2026 02:44:41 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.1 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Semaphore UI before 2.20.23 contains an improper certificate validation vulnerability in tryFindLDAPUser() in api/login.go, which hardcodes InsecureSkipVerify when ldap_needtls is enabled. Man-in-the-middle attackers can present any certificate to capture bind DN and user passwords, and forge LDAP bind responses to log in as any user including administrators.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162888">https://www.cve.org/CVERecord?id=CVE-2026-162888</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162888">https://nvd.nist.gov/vuln/detail/CVE-2026-162888</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162879 - polterguy magic [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162879</link>
-<guid isPermaLink="false">CVE-2026-162879#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 02:44:41 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Magic before 23.5.19 contains a path traversal vulnerability in the unauthenticated download-pdf and download-txt endpoints that allows attackers to read any file under the files/ root via ../ sequences in the file parameter. Attackers can read files/config/appsettings.json to obtain the magic:auth:secret signing key, forge a root JWT, and execute Hyperlambda code through the evaluator endpoint.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162879">https://www.cve.org/CVERecord?id=CVE-2026-162879</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162879">https://nvd.nist.gov/vuln/detail/CVE-2026-162879</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162746 - Froala WYSIWYG Editor [CVSS 5.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162746</link>
-<guid isPermaLink="false">CVE-2026-162746#poc</guid>
-<pubDate>Thu, 31 Dec 2026 02:44:41 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 5.3 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P</code></p><p>A vulnerability has been found in Froala WYSIWYG Editor up to 5.6.1. This affects the function html.set. The manipulation leads to cross site scripting. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Andoreatta/CVE-2026-162746-froala-5.6.1-encoded-colon-bypass">https://github.com/Andoreatta/CVE-2026-162746-froala-5.6.1-encoded-colon-bypass</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162746">https://www.cve.org/CVERecord?id=CVE-2026-162746</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162746">https://nvd.nist.gov/vuln/detail/CVE-2026-162746</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162746.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162746.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162745 - Froala WYSIWYG Editor [CVSS 5.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162745</link>
-<guid isPermaLink="false">CVE-2026-162745#poc</guid>
-<pubDate>Thu, 31 Dec 2026 02:44:41 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 5.3 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P</code></p><p>A flaw has been found in Froala WYSIWYG Editor up to 5.6.0. The impacted element is the function html.set of the file js/froala_editor.min.js. Executing a manipulation can lead to cross site scripting. The attack can be launched remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass">https://github.com/Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162745">https://www.cve.org/CVERecord?id=CVE-2026-162745</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162745">https://nvd.nist.gov/vuln/detail/CVE-2026-162745</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162745.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162745.json</a></p>]]></description>
-</item>
-<item>
-<title>AGGIORNAMENTO: CVE-2026-162003 - twobirdsfly Hentai-Park [CVSS 9.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162003</link>
-<guid isPermaLink="false">CVE-2026-162003#cvss+poc</guid>
-<pubDate>Thu, 31 Dec 2026 02:44:41 +0000</pubDate>
-<category>CVSS</category>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>HentaiPark 0.14.5 before 0.17.3 contains an authentication bypass vulnerability in the Web build API server because the onRequest hook in session.ts checks the undecoded request URL for the /api/v1/ prefix. Unauthenticated attackers can percent-encode path characters to reach any /api/v1/* route without a session, skipping app-lock, Origin and Host checks to export backups containing cookies and API keys or change settings.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-162003">https://github.com/superslop/CVE-2026-162003</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162003">https://www.cve.org/CVERecord?id=CVE-2026-162003</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162003">https://nvd.nist.gov/vuln/detail/CVE-2026-162003</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162003.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162003.json</a></p>]]></description>
 </item>
 </channel>
 </rss>
