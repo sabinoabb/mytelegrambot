@@ -6,8 +6,73 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Fri, 01 Jan 2027 01:43:36 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 02:47:15 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-49451 - microsoft OpenAPI.NET [CVSS 7.5 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-49451</link>
+<guid isPermaLink="false">CVE-2026-49451#poc</guid>
+<pubDate>Fri, 01 Jan 2027 02:47:15 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.5 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H</code></p><p>The OpenAPI.NET SDK contains a useful object model for OpenAPI documents in .NET along with common serializers to extract raw OpenAPI JSON and YAML documents from the model. From 2.0.0-preview11 until 2.7.5 and 3.5.4, a small OpenAPI document containing a circular schema reference can cause process termination through stack overflow in Microsoft.OpenApi. The issue affects OpenAPI document parsing through public OpenAPI.NET reader APIs and has been confirmed across both JSON and YAML reader paths. This vulnerability is fixed in 2.7.5 and 3.5.4.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/BrunoCoelho-dev/CVE-2026-49451-Microsoft-OpenAPI-Research">https://github.com/BrunoCoelho-dev/CVE-2026-49451-Microsoft-OpenAPI-Research</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-49451">https://www.cve.org/CVERecord?id=CVE-2026-49451</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-49451">https://nvd.nist.gov/vuln/detail/CVE-2026-49451</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-49451.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-49451.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-163768 - WGDashboard WGDashboard [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163768</link>
+<guid isPermaLink="false">CVE-2026-163768#cvss</guid>
+<pubDate>Fri, 01 Jan 2027 02:47:15 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>WGDashboard 4.3.0 before 4.3.5 contains an improper restriction of excessive authentication attempts vulnerability that allows unauthenticated attackers to take over client accounts by brute-forcing six-digit reset tokens. Attackers knowing a client's email can request a token, guess all values via /client/api/resetPassword, reset the password and TOTP secret, and read WireGuard private keys.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163768">https://www.cve.org/CVERecord?id=CVE-2026-163768</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163768">https://nvd.nist.gov/vuln/detail/CVE-2026-163768</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-163741 - LeeMangold OpenGRC [CVSS 9.3]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163741</link>
+<guid isPermaLink="false">CVE-2026-163741#cvss</guid>
+<pubDate>Fri, 01 Jan 2027 02:47:15 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey access page that allows unauthenticated attackers to overwrite vendor user passwords via the setPassword() action. Attackers who know or enumerate a survey ID can take over the respondent's vendor account or register a new one, then read and modify that vendor's surveys, answers and documents.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163741">https://www.cve.org/CVERecord?id=CVE-2026-163741</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163741">https://nvd.nist.gov/vuln/detail/CVE-2026-163741</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-163740 - Dolibarr Dolibarr ERP CRM [CVSS 9.8]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163740</link>
+<guid isPermaLink="false">CVE-2026-163740#cvss</guid>
+<pubDate>Fri, 01 Jan 2027 02:47:15 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in check_user_password_ldap() that allows unauthenticated attackers to log in by submitting an empty password. Attackers who know a login name, including an administrator's, can exploit directories treating empty-password binds as unauthenticated success via WebDAV, SOAP, or OpenID-enabled logins to open that user's session.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163740">https://www.cve.org/CVERecord?id=CVE-2026-163740</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163740">https://nvd.nist.gov/vuln/detail/CVE-2026-163740</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-162826 - BaaRai ARTEX [CVSS 9.3 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162826</link>
+<guid isPermaLink="false">CVE-2026-162826#cvss+poc</guid>
+<pubDate>Fri, 01 Jan 2027 02:47:15 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability because sandboxCheckBrowserInput inspects only URL arguments and ignores the filename argument of shared-browser MCP tools. A malicious scanned page can steer the agent into browser_network_request writing attacker bytes into the panel, planting a PKCS#11 module that Chromium loads to run code as the executor.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-162826">https://github.com/superslop/CVE-2026-162826</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162826">https://www.cve.org/CVERecord?id=CVE-2026-162826</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162826">https://nvd.nist.gov/vuln/detail/CVE-2026-162826</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162826.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162826.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162448 - w1.fi hostapd [CVSS 7.6 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162448</link>
+<guid isPermaLink="false">CVE-2026-162448#poc</guid>
+<pubDate>Fri, 01 Jan 2027 02:47:15 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 7.6 HIGH<br/><code>CVSS:4.0/AV:A/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>hostapd 2.7 through 2.12.2 with Fast BSS Transition and FT-SAE contains an authentication bypass vulnerability because (Re)Association processing in src/ap/ieee802_11.c checks only the WLAN_STA_AUTH flag. Attackers in radio range can send a spoofed SAE Commit that clears the PMK, then associate with FT-SAE using keys derived from an all-zero XXKey to impersonate the station.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/Nexxus67/cve-2026-162448">https://github.com/Nexxus67/cve-2026-162448</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162448">https://www.cve.org/CVERecord?id=CVE-2026-162448</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162448">https://nvd.nist.gov/vuln/detail/CVE-2026-162448</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162448.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162448.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162304 - modelcontextprotocol registry [CVSS 5.3 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162304</link>
+<guid isPermaLink="false">CVE-2026-162304#poc</guid>
+<pubDate>Fri, 01 Jan 2027 02:47:15 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 5.3 MEDIUM<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N</code></p><p>MCP Registry 0.0.1 before 1.8.57 contains an allocation of resources without limits vulnerability in package ownership validation that allows authenticated publishers to exhaust memory. Attackers can submit server entries referencing npm, PyPI, or NuGet packages with oversized metadata, indexes, or READMEs to slow the service or interrupt other users' requests.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/ManoelVictorD/registro-com-limite-mcp">https://github.com/ManoelVictorD/registro-com-limite-mcp</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162304">https://www.cve.org/CVERecord?id=CVE-2026-162304</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162304">https://nvd.nist.gov/vuln/detail/CVE-2026-162304</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162304.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162304.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-109880 - Elementor Elementor Website Builder [CVSS 8.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-109880</link>
+<guid isPermaLink="false">CVE-2026-109880#poc</guid>
+<pubDate>Fri, 01 Jan 2027 02:47:15 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 8.8 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H</code></p><p>Cross-Site Request Forgery (CSRF) vulnerability in Elementor Elementor Website Builder elementor allows Cross Site Request Forgery.This issue affects Elementor Website Builder: from n/a through 4.4.3.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/synapes620/CVE-2026-109880">https://github.com/synapes620/CVE-2026-109880</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-109880">https://www.cve.org/CVERecord?id=CVE-2026-109880</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-109880">https://nvd.nist.gov/vuln/detail/CVE-2026-109880</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-109880.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-109880.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-162960 - Linksys RE6700 [CVSS 10.0]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-162960</link>
@@ -605,14 +670,6 @@
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Virto Commerce Platform 3.0.0 before 3.216.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge JWT access tokens using a hard-coded signing key. Attackers can sign tokens with the shipped virtocommerce.pfx key carrying the __administrator role to list accounts and create administrator accounts via the platform API.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2022-51038">https://www.cve.org/CVERecord?id=CVE-2022-51038</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2022-51038">https://nvd.nist.gov/vuln/detail/CVE-2022-51038</a></p>]]></description>
 </item>
 <item>
-<title>CVE-2026-162826 - BaaRai ARTEX [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162826</link>
-<guid isPermaLink="false">CVE-2026-162826#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 00:55:46 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N</code></p><p>BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability because sandboxCheckBrowserInput inspects only URL arguments and ignores the filename argument of shared-browser MCP tools. A malicious scanned page can steer the agent into browser_network_request writing attacker bytes into the panel, planting a PKCS#11 module that Chromium loads to run code as the executor.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162826">https://www.cve.org/CVERecord?id=CVE-2026-162826</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162826">https://nvd.nist.gov/vuln/detail/CVE-2026-162826</a></p>]]></description>
-</item>
-<item>
 <title>AGGIORNAMENTO: CVE-2026-94182 - PaperCut PaperCut NG/MF [CVSS 9.3 | KEV | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-94182</link>
 <guid isPermaLink="false">CVE-2026-94182#cvss+kev+poc</guid>
@@ -773,62 +830,6 @@
 <pubDate>Wed, 30 Dec 2026 20:14:19 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Mojolicious versions before 9.56 for Perl route paths that only share a prefix with a mounted application to that application. Mojolicious is a web framework. A partial route, the kind Mojolicious::Plugin::Mount creates, matches its prefix without requiring a separator after it. With an application mounted at /app, a request for /appadmin is dispatched to its /admin route. A remote client can bypass an access check on /app/admin in the host application or in a reverse proxy.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160253">https://www.cve.org/CVERecord?id=CVE-2026-160253</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160253">https://nvd.nist.gov/vuln/detail/CVE-2026-160253</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-126605 - Proton AG Proton Pass [CVSS 5.3 | PoC]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-126605</link>
-<guid isPermaLink="false">CVE-2026-126605#poc</guid>
-<pubDate>Wed, 30 Dec 2026 20:14:19 +0000</pubDate>
-<category>PoC</category>
-<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 5.3 MEDIUM<br/><code>CVSS:4.0/AV:P/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/AU:N</code></p><p>Authentication bypass in the Face ID app lock in Proton Pass for iOS before v. 1.21.1 allows an attacker with physical access to an already unlocked device to open vault items behind the lock screen via VoiceOver, leading to the disclosure and modification of stored credentials.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/S-cpu3/CVE-2026-126605">https://github.com/S-cpu3/CVE-2026-126605</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-126605">https://www.cve.org/CVERecord?id=CVE-2026-126605</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-126605">https://nvd.nist.gov/vuln/detail/CVE-2026-126605</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-126605.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-126605.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-110272 [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-110272</link>
-<guid isPermaLink="false">CVE-2026-110272#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 20:14:19 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>Mojo::Message::Request versions before 9.51 for Perl remove a SCRIPT_NAME prefix from PATH_INFO under CGI and PSGI even if the server has already removed it. Mojo::Message::Request represents an HTTP request. Any text at the start of PATH_INFO that matches SCRIPT_NAME is removed, without requiring a separator after it. With an application mounted at /app, requests for /app/app/admin and /app/appadmin are both dispatched to the route for /admin. A remote client can bypass a path rule for /app/admin in the web server or a reverse proxy.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-110272">https://www.cve.org/CVERecord?id=CVE-2026-110272</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-110272">https://nvd.nist.gov/vuln/detail/CVE-2026-110272</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-162663 - sadoyan aralez [CVSS 9.3]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-162663</link>
-<guid isPermaLink="false">CVE-2026-162663#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 19:25:43 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.3 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 9.3 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N</code></p><p>Aralez before 0.96.2 contains an incorrect authorization vulnerability in ForwardAuth::validate() that sets X-Forwarded-Uri to the auth endpoint path instead of the requested path. Unauthenticated attackers can bypass path-based auth rules when the auth service permits its own endpoint, reading protected responses and invoking protected upstream operations.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162663">https://www.cve.org/CVERecord?id=CVE-2026-162663</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162663">https://nvd.nist.gov/vuln/detail/CVE-2026-162663</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160432 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160432</link>
-<guid isPermaLink="false">CVE-2026-160432#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 19:25:43 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Mojo::Message::Request versions before 9.56 for Perl decode the request path twice under CGI and PSGI, allowing access checks of a web server to be bypassed. Mojo::Message::Request represents an HTTP request. PATH_INFO has already been percent-decoded by the web server, but it is parsed as an encoded path and decoded again. A request for "/%2561dmin" arrives as "/%61dmin" and is dispatched to the route for /admin. A remote client can bypass a path rule for /admin in the web server or a reverse proxy.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160432">https://www.cve.org/CVERecord?id=CVE-2026-160432</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160432">https://nvd.nist.gov/vuln/detail/CVE-2026-160432</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160431 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160431</link>
-<guid isPermaLink="false">CVE-2026-160431#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 19:25:43 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N</code></p><p>Mojo::Message::Request versions before 9.56 for Perl keep the request path percent-encoded, allowing access checks on the path to be bypassed. Mojo::Message::Request represents an HTTP request. The path of the request URL is a string as the client sent it, while the router decodes it before matching. A request for "/%61dmin" is dispatched to the route for /admin, but its path does not compare equal to "/admin". A remote client can bypass access checks that compare the request path in a hook or an under callback.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160431">https://www.cve.org/CVERecord?id=CVE-2026-160431</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160431">https://nvd.nist.gov/vuln/detail/CVE-2026-160431</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160427 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160427</link>
-<guid isPermaLink="false">CVE-2026-160427#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 19:25:43 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>Mojo::UserAgent::CookieJar versions before 9.56 for Perl store an unlimited number of cookies, allowing CPU exhaustion. Mojo::UserAgent::CookieJar is the cookie jar of Mojo::UserAgent. add compares each new cookie with every cookie already stored for the domain, and there is no limit on their number. The time to store cookies is quadratic in their number. A server that sets many cookies over several responses can block a client for seconds.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160427">https://www.cve.org/CVERecord?id=CVE-2026-160427</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160427">https://nvd.nist.gov/vuln/detail/CVE-2026-160427</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160338 [CVSS 9.1]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160338</link>
-<guid isPermaLink="false">CVE-2026-160338#cvss</guid>
-<pubDate>Wed, 30 Dec 2026 19:25:43 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CISA-ADP)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H</code></p><p>Mojolicious::Command::Author::generate::dockerfile versions from 8.65 before 9.56 for Perl generate a Dockerfile that runs the application in development mode. Mojolicious::Command::Author::generate::dockerfile is the command that creates a Dockerfile for a Mojolicious application. The generated Dockerfile starts the prefork server without a mode, and the default is development. In this mode the error page for an exception shows the configuration of the application. A remote client that can trigger an exception can read secrets from the configuration, such as the session secret, and use that to forge session cookies.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160338">https://www.cve.org/CVERecord?id=CVE-2026-160338</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160338">https://nvd.nist.gov/vuln/detail/CVE-2026-160338</a></p>]]></description>
 </item>
 </channel>
 </rss>
