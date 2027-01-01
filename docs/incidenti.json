@@ -1,40 +1,202 @@
 {
-"aggiornato": "2027-01-01T17:11:39Z",
+"aggiornato": "2027-01-01T18:00:27Z",
 "fonti": {
 "Google News": {
 "ok": true,
-"ultima_lettura": "2027-01-01T17:11:39Z"
+"ultima_lettura": "2027-01-01T18:00:27Z"
 },
 "Google News (inglese)": {
 "ok": true,
-"ultima_lettura": "2027-01-01T17:11:39Z"
+"ultima_lettura": "2027-01-01T18:00:27Z"
 },
 "Cybersecurity360": {
 "ok": true,
-"ultima_lettura": "2027-01-01T17:11:39Z"
+"ultima_lettura": "2027-01-01T18:00:27Z"
 },
 "Security Affairs": {
 "ok": true,
-"ultima_lettura": "2027-01-01T17:11:39Z"
+"ultima_lettura": "2027-01-01T18:00:27Z"
 },
 "BleepingComputer": {
 "ok": true,
-"ultima_lettura": "2027-01-01T17:11:39Z"
+"ultima_lettura": "2027-01-01T18:00:27Z"
 },
 "DataBreaches.net": {
 "ok": true,
-"ultima_lettura": "2027-01-01T17:11:39Z"
+"ultima_lettura": "2027-01-01T18:00:27Z"
 },
 "The Record": {
 "ok": true,
-"ultima_lettura": "2027-01-01T17:11:39Z"
+"ultima_lettura": "2027-01-01T18:00:27Z"
 },
 "ransomware.live": {
 "ok": true,
-"ultima_lettura": "2027-01-01T17:11:39Z"
+"ultima_lettura": "2027-01-01T18:00:27Z"
 }
 },
 "voci": [
+{
+"id": "35c811373017e827",
+"titolo": "A new US state declares emergency over AI-driven cyberattack",
+"vittima": "",
+"testata": "FlipItMoney",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTG56Vl9OM0duZnFtR25ERTB1ZFdFNlluMGlITm01SS01S0dPb0U1S2d0dHZEd3dPV29sWkp0eW5YYzM0QmRMVDg0SUFvSzV4Sk12Ml9EVl9KR05MdEdRRTRRNEpCTVBYVW9XckQ0QmcydFRKTVZsUnFjdFBOSVM2VWUzYlhISTVBWXR2b0ZtXzA?oc=5",
+"data": "2027-01-01T17:52:57Z"
+},
+{
+"id": "b8f582d4de5c433e",
+"titolo": "Caixa Geral de Depósitos restores online banking after cyberattack",
+"vittima": "",
+"testata": "Crypto Briefing",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tZlVVME5wZUdSY1ZiTG1rU01TRzhPOERhZEg1alQ1UzBwdGp1bmxLbFJDbHVTTE5sdHN1N3A4MDlnZGpCTF83b2dTZDhGZ2dtVml5WTRSVGhPejByd1RlNkM5MXY4Y2VPZEZETEFmTGpYcmVIMlVRVTg5VmFNZw?oc=5",
+"data": "2027-01-01T17:52:14Z"
+},
+{
+"id": "14ba94e32229dfb8",
+"titolo": "Ai cyberattacks disrupt india's banks highlighting urgent need for advanced cybersecurity - India Today",
+"vittima": "",
+"testata": "India Today",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVDNKWlBjU09QekhQeWpoMVg2ZlMyMVprVnV4TGhpMlJqbFdJYTJaNHdVX21mbUFkRTZRRlY5WVBuSFluTXo0d0daeEtRQi1WSWVXR2pma0YyS2pZTzR6Tlp6S1V4Sm5qQno0MGJWeTV2eUh3SWdPdHg1dFVGYl9fdWRyVUdGeVJRMVpGWi1OLTFVelQ5V29LYnYtMFpXWUNaZExSX3VNQjF5d2hYQ3RtbmVJQXhjRUpIUno2NlJ1a3luMGNPOXV4RVlXNTVpSl94UDFjVGZValg3UFpIN0x6VUFia9IB6AFBVV95cUxQU3dmWng5N0oxSlRmR3NKMWQ4V0d0a1FPSy1BMzJ5eWdybDhRVW16NnBjSmI0QTR5RjBCOGtSYlFrQThEczlRRU5ucTdLSHRGOTUySWF1V0pHclpsYTlCZ09QaFpqUWlnV2RTaWtHNmo0R0I5eUoyZHFhUG16RDZoVkJBeXE2WTVBaEtJWThPUUl1d3lTeWktZU1GbURMZUpZNXVUbUtXTmd2VUNwSjh2TDBEc3hwbGlmTnptQzV3S3Z1ejA5aDBKemhiRE5qNTRvMG9xanlINDlJZ3ZlX3JhVzR0WjFwcEJx?oc=5",
+"data": "2027-01-01T17:49:04Z"
+},
+{
+"id": "f006665ef449ad1c",
+"titolo": "Plaud Data Breach Exposes Some Recordings, Transcripts, and AI Summaries",
+"vittima": "",
+"testata": "The Mac Observer",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU0xRYmhoN21VNTJmcUloYnBqUUdzVHpUUmZULWN2MWhYMTk2RlNyaEVhQXMtaTdjYWRIWEpaazBVUEJmS1ZrRlZQS1VSNXo0elZGQXVzeG5oN3RzTExfUUJiZndieHA4ajhJRHIySzFlYkpmNDNINThnb3NMWG9wR2xUWWUxYXd3MENJX0JZN21vX3JvbmlsT2tqWnZWSU9BTXB3eEtDTQ?oc=5",
+"data": "2027-01-01T17:48:45Z"
+},
+{
+"id": "ecdb4a010c42b839",
+"titolo": "Plaud data breach, violate registrazioni e trascrizioni",
+"vittima": "",
+"testata": "Meteora Web",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX21sMnFjUGxuci1PVmJzbmFaYWw3YjFwX3ZVcE0taFpNU1hDZTdjcTNaQUtnZ05sdVhiUDRFX0VieWphdjg5emJwU3htbE1TNXc3OWVmUTRTb01PSjBzdEJQQUR0ay1hV09iV3ZZaURwT2JGdzM5Z2x6RlNBVHFpalotRmhZd3RVaGdzbHhsdVkwWng2c2RheG9tMEFCcFBmR18xNFU1MG0?oc=5",
+"data": "2027-01-01T17:37:53Z"
+},
+{
+"id": "6ea12afd8cf20646",
+"titolo": "PowerSchool Must Overhaul Security and Pay $1.2 Million in Student Data Breach",
+"vittima": "",
+"testata": "The South Shore Press",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORXJqb196OVdxemg3bHIyTUlRNXZ3THpaV0NqbV95RlAxeVFsQk95M01NSzBrQ3NuWEtFRVBoR0dfNkN5czVXb0xNNEt3VTBvVWFYZXA3d3J6LVFTQ3dhYXhUT2hMZzE4TTZ4M0tuczdqS2ExWm02dkc1ZlhTQmVXdndYX0EtNE9nakZRUXc3SzFmalpaN2lVYlo1TkNYemlMWWlZd05MX29acDkyWUtSeWFqQW1MTjlDVTc3U0ZmMjRUUQ?oc=5",
+"data": "2027-01-01T17:36:25Z"
+},
+{
+"id": "8905ad41aadc9a21",
+"titolo": "Protect your data if a company reports a cybersecurity incident",
+"vittima": "",
+"testata": "Yahoo Tech",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ0hWVWVMQnlTZFJ4TmpSakhSdkg1MU5Cek4tdjdHc3FIVFJNUnE1V2dULS0zdnphMEM1Z1h3aXh3UUVZaHNia01rOHRNbXllWWZCUW5SNll6QWVtaXpJNW9DSjc1ZzJ0U0YzT3FrZDBVYm9WcWlLaE4tQjZNNUgtbFFObmpMMmR0QlBNYWpTVzRfM2E1N3JUcFY4V1VRNjE3ZUdmLU5n?oc=5",
+"data": "2027-01-01T17:33:18Z"
+},
+{
+"id": "d8c74c0019e4c5b2",
+"titolo": "Rajasthan cyberattack: Property registration offices face glitch, daily loss up to Rs 55 crore",
+"vittima": "",
+"testata": "The New Indian Express",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZlFMOFFzOVk1LVBDak9DNUFqOWVwOElubDlJWl9YajFEQmcxemtUbWVtVmdxTV95c1dJN0NJWTBkN19CNjlaWHQzbkFvUXJVbVB6NE4xSm96bF82TVRKa2NucWVUMlFDcEMxR3g5Y19fcXFDN3p2ejhLMzNvek9MX1NpazZHU09kLVE0Q0lLMzdDWTdXM184NHZwTGRxNkxzX2FONFB1bldtTmN5RFBTNmJuX0NkUnhiTklEb29Jcy1NQk92bFc0RG1fQWROZFlwc3BlRWJKZHlMaGhJa1hMQTJXeW5ibTNoZkHSAfcBQVVfeXFMTWthcnVhS3pFa3k3WS1HZUVQQ0YxSHQ2RlFNV1paN19oTktDN1JjX3RpcTBNb3psRW9tWUNVV3pyb0tITUZfR0stSUJfQkZFdXZZU0JIR3BiYjE2U1hUTkFJcXR3aXNlTWg4R2F6VmJJNmU3RFZtVGowbXJpbkFOejhTWGVvYS1QOWs4V01KVGVJUzRILWJlbEpHT3ZkUXlQX2JzWkpmMS0tdmEzeEVPMEdEcnVFa0NOZGpyaTR6d0tZMzZubGp6WDJiWHZFLTN2MXNSaHdoWEtod1FMajZiX09LX2xHbGRiQ3RDSGVaTHkzckZhVGlfRQ?oc=5",
+"data": "2027-01-01T17:32:53Z"
+},
+{
+"id": "e38236446892ec68",
+"titolo": "Regione. Disservizi infrastrutture digitali, si tratta di un attacco informatico",
+"vittima": "",
+"testata": "Maremma News",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVkN1eldwVC1RU0JCSkdQNERzRTVKTFYyLUJJTksxYkdkNndhamNpakNnNXdoSU1iTzhYQm9udW5lZGgyVzlYLWV1N2JhNUhiVENfV0JfUkRja25RMEU2SHg3dlgybTBaUTdPNklYZnBKbFd2ZnIzRjMyamc2ZnJLZGVzMFoyTVZMY1loMy0yODVUZzJid25oSGJjNHdUNUVGZGdNV2JTcjhUY2ZzbFVGLXhkaXBNZi10N3p5ZQ?oc=5",
+"data": "2027-01-01T17:30:00Z"
+},
+{
+"id": "460b620aea97c94c",
+"titolo": "Mainers stretched thin as state unemployment website remains down after cyberattack",
+"vittima": "",
+"testata": "newscentermaine.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOUJNTU9tRGp6cnJjUGlscVo4dTRZMi1CX3Z3T3JUQjBBZllFRUNiLWRCaHBxMHZSejkzaDltSDV0VEk1clQ3MS0yaENBRXZubm9NYVhIVnJLeFJ1YlBKVTRHZTdRQ0pFdFBvQjJFejdMVVdYdGw0c1ZtR3JHYl9WWW1iUjc5VVRoWDAyd25KRHQydG45X0tRWjBscGZySi1mb19UMURtV2lTOUpnUzhTUlN5eHg0RkFBcDcwTzkwdFlFMHdhVi1DVVZXWFJtekZPZzJURXVSa1l4QkduMnRDUG9PVWN4TjQ3WmcxdmYyZURJU3lfdHBhbDROYzEwem1tcWFJZ0lJVVEyQQ?oc=5",
+"data": "2027-01-01T17:30:00Z"
+},
+{
+"id": "f0831f2a11f12d6b",
+"titolo": "Attacco hacker in Virginia: stato d’emergenza sui sussidi",
+"vittima": "",
+"testata": "The Cryptonomist",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyR1lKNzRmS3VWWngtbHlibjBTeWVpR0hQWEZlYXo1UEZqQ2dpQjlWbW0zemF6MzBJbjBQNU83el85SkNfVlFRMGEyalZiMnpwXzRqZFpfRnFjc2pobFhxcTlvLVNXcmFjcEkxaWJmMA?oc=5",
+"data": "2027-01-01T17:19:48Z"
+},
+{
+"id": "a404be8be1c86484",
+"titolo": "Virginia Cyberattack Hits EBT Card Data, Delays TANF",
+"vittima": "",
+"testata": "Eastern Shore Undercover",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdFJfaXNZWUstQmw0Nzl0NEszMm55YWxIb1RacTd3ZHk5dGVMTTNoV0FNR1B1TjU5RWs3Znh4clM5M3VUbUJDWnhma0JMLWtWTVlRQXRMMEZZSW82R002WEdzeHhmWWw5UGUyY2FiRlNBWFBfckEyTERjVE8xcVNfVk5GMDRFU2J2Wks1REI0V2Nobmo5WGR6STN1Qzc4YmdCLTl1dA?oc=5",
+"data": "2027-01-01T17:18:26Z"
+},
+{
+"id": "116cb10b2ddc4a14",
+"titolo": "German CDU Shuts Down Platform After Suspected Cyberattack",
+"vittima": "",
+"testata": "KarloBag.eu",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ1h1T0pjMGJOZTlpbTBtOEpNaDlTcEdleXpseFNRQ29jWklVRXVkd1FIRmpZWTlSWE9tQmd2M0NLcERSS1NZZjBtNjVheWQyajhRMm5YU2N6UnZVVVY5Z2tGTHVueGFsa2VrTGhKYjBjQS1vUWRIYVRqcXl6c3U1S3FuaURPUHVXTnpFWnc3Q1BIYm5sMEFkYTNhQzZ1ZXVWd0NsTDhoMXBraVNiWGZWRjVZaWU4TXJHbnY2dkln?oc=5",
+"data": "2027-01-01T17:17:22Z"
+},
+{
+"id": "162d246b2625c67f",
+"titolo": "VINCI Autoroutes hack: IBANs potentially stolen",
+"vittima": "",
+"testata": "FrenchBreaches",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUVEzRDl2Sm9CbGxJQzhEOU5IZW93cjdCUDJPbEFVaWo3Z25MM0c2TlFzZnBIMEdTWlJTZWVjMGlkV1A5T0Q1NzJ2QzMxVm5PYkpjOEpwT0NpZGFaazI0OEltcXpGalBWWWJ1NGd5bHAzTjdJdkdSMXVCNHRwczJ4azBBYV9kbFJDTzBocHdkV0VPUk5kVDBpT3NXS3FORC1CY0VMWg?oc=5",
+"data": "2027-01-01T17:11:00Z"
+},
+{
+"id": "7d1d4c8709fb1267",
+"titolo": "Animax conferma un attacco informatico / I dati di alcuni clienti sono stati consultati ed estratti senza autorizzazione",
+"vittima": "",
+"testata": "Informat.ro",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWVJYcVNIbWlDYVY1VWduTG1fZkFJUHM0MDFlNTJNTi1WUktMbXRUN2liYW1kZXdqcTFJSlVuTEdWcTc0alVMUkM1cUdNTUl4X0gzQkNBTjE2RTgxMWhGQlB1LUtLaEpHMWxFWU1oNWZtTTRpS0lfbWVRN2hLQTNrMExmb01hX1pZbDhZYkpDWnJ4YkNqWHBHMVZPTTRaZE1HRFVhMUwxWVR2NEZDQzh1WDZFSUQ?oc=5",
+"data": "2027-01-01T17:10:34Z"
+},
+{
+"id": "81db8dc62d06eccf",
+"titolo": "Animax confirms cyberattack / Customer data accessed and extracted without authorization",
+"vittima": "",
+"testata": "Informat.ro",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLWV2QmtYend4MURFV3NQaUJrZ1hTREF6a3A2ajNScldtWHV4SGdzQ0JjQ093SDBPZVRjaVI1czRaNnlIaWVDVVZ2aDZYYTAxeDBmYy13LVQ2Q2tTM1BkREx3OVhqTlNFMVZiSnVUd0lIVk9BaVhfTGUydDhSZEZyR21IcklYaXFFN05TQWt2SktPdXRKeWo1RlFGNy04VUtEZnc?oc=5",
+"data": "2027-01-01T17:10:34Z"
+},
+{
+"id": "9c778015cd97beff",
+"titolo": "Michelin: cyberattack at the French tire giant",
+"vittima": "",
+"testata": "FrenchBreaches",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVm1YOWZsMlJmYTB6TFM5eVdRSHF6dFBEcllMUDc1SHZYQzRWR0g0SE9vQVNJbHhReXVLMF9uT0VFbENpcXdFZVQ4TUF4b3pCek9waDJqSDdlbEtMTXdsWVJkNGdEaTJmVlRRNENlT3NoUDVNbWtlQUVVdmhKdVNDcFRFMkx2bTRXZ1R0bEYwQVpUSTFEeXo2eE5sUmUzem90Wmc?oc=5",
+"data": "2027-01-01T17:03:00Z"
+},
+{
+"id": "590ffd51d05954da",
+"titolo": "Plaud discloses data breach affecting user recordings and transcripts",
+"vittima": "",
+"testata": "Techloy",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaThkYmpoeHduR245UXJpSmdLelFrcUd5eEZfQVNsVFBZd3dvRDFoeVNUVGdIbGVVcmQwdXotYUYyOTVUMjdHLTJac1puemJTVEpqbWVPQnFKNWl6VWFyb2x2TWd0d0Fpc3ZqdGJIdnpzNE5SOXZwNjg2UGdnTUQ4Q0NITE5hay0zZ3V6OHBHYkZKbXZ1XzljUlFLRlRlSXNKQ2hRbV9lblE5bUU?oc=5",
+"data": "2027-01-01T17:02:15Z"
+},
 {
 "id": "86d775d12f85c461",
 "titolo": "LockBit rivendica un attacco a Poste Italiane, cosa c'è di vero",
@@ -72,6 +234,15 @@
 "data": "2027-01-01T16:49:32Z"
 },
 {
+"id": "8e9b38915d5792e6",
+"titolo": "Plaud, the AI voice recorder giant, hacked: customer conversations compromised",
+"vittima": "",
+"testata": "FrenchBreaches",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVWw0Vmo3NXZIWGNJZ0Z6dWoyZU11YjY5QzFFSDFqR0hodi02RjlEQ1BHMVd0OXUyaWdwQ2tNb1dWYlhwY3JOLVhrOUlPUlZ1OUpuUU91Z3lNc1dIWU5BM1RYTC1TRUxuRk0tcEZoakp3dVdUcVRlWkFRY3RzOWROdFItc2pOdS00cjFr?oc=5",
+"data": "2027-01-01T16:47:00Z"
+},
+{
 "id": "8217d92f7198267b",
 "titolo": "Coinbase Loses $86 Million in Christmas-Day Cyberattack",
 "vittima": "",
@@ -79,6 +250,24 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcWVKZHJDMUYyclJWX042YTNVNzladFFabmlaVEs4ckpuejEzcy1SUUd3b3RvNUpDNEU1R2h6WDN3SjFPUVQ5ZTdnQW5uaWlpbEZ5ZTY5YS1jMUJxNHBzQnhhZWdIUkZzbDlJTHFmRWwzZHlzYkdYSHpXdl8yQTJYRlp6dVNacE00?oc=5",
 "data": "2027-01-01T16:45:20Z"
+},
+{
+"id": "21ade4ca7540b265",
+"titolo": "Orlando Health Restores Electronic Health Records After Cyberattack",
+"vittima": "",
+"testata": "NewsBreak: Local News & Alerts",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS3A4N21obHc1eUJIMEQzV3pMV3RRd1BqSnJjaUpEVlZoeTNNRDVOWm9MQjFnNzhTS0YyWFI3OUNYNDJ3TzVVZmdmUjJmWl82aWJKYkhNU0xIbVRWdUVDbU1WVHBMZ19UVGw0YXZIa3hqbzNFRkx3RUFlMTV0a1FLLXVXclBURUh1SS1KY2l3NkRvMVBTT3hBSXZwTWxDa1hNQkxXVkxsMFgwMTNCVHpFWTBkYUdqOTBxSFlXVjc5ZWJoRzB0b2JONw?oc=5",
+"data": "2027-01-01T16:44:57Z"
+},
+{
+"id": "92281db758f04acb",
+"titolo": "AI recorder maker Plaud discloses AWS cloud breach exposing recordings and transcripts",
+"vittima": "",
+"testata": "MLQ.ai",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQakw5UEZ1QkZlM2dWaVU5cEl5M0R3ekk3UG1WdVFjbFA4SW9BeE1rZDNHWWdIbzJEZU1UWllKeG5HS2Q4MHFFUXUyaFNUQW9JbFlYdm5LZjY2dVdjanNCendGSUZSZWM0clo4cjlyVWluZVdVUFFUMEViOENzaGdaRFZ3YnMwLTlNaUttMjFVNWxzbFBJSmU5bzZSekZyelpoSld3bWRtdmE4SHc?oc=5",
+"data": "2027-01-01T16:41:16Z"
 },
 {
 "id": "4b8e36597590783c",
@@ -106,6 +295,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQlY1ZFZUekw1NzFVNE9TdzNOTjJGa0Z0QUppZ0VyalZrZlNuTmE3RzlMZlppUUhMcklrVkZfbjNWWGQwdjVLVWZPV3BFa1VNQ0VaNDFRd3dOemFlRlFfQUhEeldKZTNNWkVnUUdZUWZFd2RrZ2RzREJ0NU9USVF0WDdpRXJSSFg5RFJmRTFMa085LUl2S2ZLSGdZd1p3U0VxeXE4RkdhcUk5bElEd1E?oc=5",
 "data": "2027-01-01T16:25:55Z"
+},
+{
+"id": "61b4b9f8d1fa95fb",
+"titolo": "Kela data breach compromises information of 8,000 employees",
+"vittima": "",
+"testata": "Helsinki Times",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY0NfeFo4eFlVdHpFYVZLNlZxVGRwRW1IUmlnWS1GTWVlZHZjR2dQZ3k1TFRPbDE4eE5rR0IwZEFFUDVWQUJVWVRmQ2pucDhpaU5YeXdFOWJLU0lHWHF0eGQ0bF9VcHNBLTFKb0VVTTJLVE9Ma3dTSGFOc3hvaFd1V3pVTkQwUkt2WVV6TUVPbEtiTWtWT0xuSXNpTDNncjc2cDM4MWEwRkVVcnUwMmJzeEhqWkY5a05qMDU4QTI4bXlEWFZma1A0bzN3?oc=5",
+"data": "2027-01-01T16:23:42Z"
 },
 {
 "id": "b4fe2e82f4e7fb7d",
@@ -243,6 +441,15 @@
 "data": "2027-01-01T15:44:04Z"
 },
 {
+"id": "a6b649d41408d65a",
+"titolo": "Coupler.io expands breach alerts after Salesforce suspends app access",
+"vittima": "",
+"testata": "Hacked.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GOWV4YzJEeDdyNHFWYXRYVDVmZ2hlc1lPcWQ2ZU11LVl0YW44aGcycWxvNWpwZUJmQ1UtaEpCNmxsbTNQODJRTHYyZU5mRVI3aWNvZWpzUTk3ZmZCLVg2VFRLNVVlRUVvaUVMNVpUQTNlUQ?oc=5",
+"data": "2027-01-01T15:41:06Z"
+},
+{
 "id": "0052386e06fdc2e3",
 "titolo": "EveHR breach exposed employee benefits and voucher records",
 "vittima": "",
@@ -252,6 +459,24 @@
 "data": "2027-01-01T15:41:05Z"
 },
 {
+"id": "16893d729e46e56a",
+"titolo": "Turkish scholarship breach affects an estimated 78,915 people",
+"vittima": "",
+"testata": "Hacked.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tTjQ5NXN6eEpSV2VMMDlmWTh0dE82VG9sdFFlaTJuSHNzUmNIR2w1MnBOZEprbGZmdTNsYkp6NDBFeW1LcHg5VldsblhwMHNYNi1wMU1QeGtBenNiVnlUN3hISmRfeDZ4S1JZcEtVdGpqMUdFRmN5a3hR?oc=5",
+"data": "2027-01-01T15:41:04Z"
+},
+{
+"id": "6aadb0135b65f270",
+"titolo": "Ekşi Sözlük says breach exposed some private messages reported by users",
+"vittima": "",
+"testata": "Hacked.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zZmRQN2s3Q3dQbERFOUMtMmozT01HNnkyZGFXX0d4U0w1czYyZ3RfVG5tcFVIR0lWeUx0ZEh6Wk1Hc2pyUVJqVE1Qc0dwcl9IVmY2QmhwcHIxNjFKTmtQeDFnWVh0VXVoUUd5dUhJMjJYUk5FUzJyaQ?oc=5",
+"data": "2027-01-01T15:41:03Z"
+},
+{
 "id": "75b3bcb1f78526e0",
 "titolo": "Attacco informatico alle banche, servizi online sospesi fino alle 7 del 4 gennaio",
 "vittima": "",
@@ -259,6 +484,15 @@
 "fonte": "Google News",
 "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2xYSUxFdktkbXlCbnJFZXRUQ1VxOU9pbjJ3QzZVU0s1YUpUZmVSTnV3WS1RUy0yN1QzNEVNb3EyYzBXNW5XaUVQRkUwdTJSUEk1MHhVa1ZNUHVxZmFKcXkxV05sQWVZQURVT2dwbmF0LWtwMzhHem9IVW1xanM2bXZ2MlVyYVRGRGkyQk01MVVldURhZ0d1WGxhLTg1SERFbGZfNHJtS0QzOWE0VXpSbnRB?oc=5",
 "data": "2027-01-01T15:40:57Z"
+},
+{
+"id": "e7a6c968c9c65f2f",
+"titolo": "Foxit and Zapier Breaches and CISA's HaloPSA Deadline",
+"vittima": "",
+"testata": "Howl.Link",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8xdjl0OW9tb21YOVhoQVAyOWNSNk5ob21ITW9kZ09SRmk5MkprZUdOUGl5Sk0tWUxfTGNj?oc=5",
+"data": "2027-01-01T15:39:00Z"
 },
 {
 "id": "80a27937476fd327",
@@ -520,6 +754,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcThwSFduSmVIOTJCamJZX25xdnBJM0xyVGhZeE5TbmdsTkhBQjdpTW9PYjJiUTdXX1BFT3pqcjBicm1zcWV0eGozb01LS3FPRXRuUnAyODBOd1F1LU5kQkdsQzZiUF9tTks3bXAxMlZXV3l1c0NGRGhQREptUExLVmVKaU9BdnpYNUpNOUxNcFpsQzhRMERyNXFIV1pjVXM?oc=5",
 "data": "2027-01-01T14:43:06Z"
+},
+{
+"id": "b339bf5a056234a9",
+"titolo": "Chemist Warehouse confirms data breach affecting around 4,300 customers in Australia and New Zealand",
+"vittima": "",
+"testata": "Gizmo Times",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQczczZGw2MFpuN3RzSDJiX0JiTDRNNDYyOEgyVkpqRUJmdWI5Y2Q1cnVFWV8yY1A0QWp4d2NyMmtEWUgwblR6enhGZ2JpWXY0Skg4SDA1cE5zemZwaTZXZ1JmTDhVTHZPU05jdDNqYVJ4UDJ3QXdOV0lwUUFNRWwtc21rUmRtS0FaQUxDbjNDYmZHYVRzcHBzY213?oc=5",
+"data": "2027-01-01T14:42:16Z"
 },
 {
 "id": "f538f9aa8e091f50",
@@ -810,6 +1053,15 @@
 "data": "2027-01-01T13:46:03Z"
 },
 {
+"id": "37e8787a5319f189",
+"titolo": "SBI data theft: 20-year-old polytechnic student arrested",
+"vittima": "",
+"testata": "Rediff.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYkVhSUtNQ3ZiZHhXMlpCdU04RE1RY3B6cGJuM3BxZHNxLTJ6T0NyQzdaNDF0WjB5SktwUS1Ud0RzbnV1UnJSWS1OR3dybEprQllKNlNxVF8zRVlxTnFVel9wa1JzelNQNkl0UDhhR0YzNHN4ZW1vTk44bi00djRMNDRmWjhmNnNiSVRMSk05VEJzeXEtYkRqTGJET3lORngzWjY1V1VYVnXSAasBQVVfeXFMUHVTOUhqWUpIUllxQ1RoazUza1JkMTVOUHVOLW4xWTFwMVZoUzN6ZnYxUUg4YmtQdlc4ZFpYUU80aVhrSmhLU2JBalBfRlpYZFNrOWdPMVhISDRUMWdMMkNELVFwcVhuMzJJQXZSS1ozS0dNMkNEZkJSYktoSUN2OURDSS1hSDNEdmVxY1lhdjA3MXA0MlZ4OHFtU2VCS2JYeG9pb3dNNUFCeWVB?oc=5",
+"data": "2027-01-01T13:46:03Z"
+},
+{
 "id": "48e3489fb973eaf9",
 "titolo": "PTSB becomes latest Irish company to be hit by cyberattack",
 "vittima": "",
@@ -1024,6 +1276,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CVlFMUVNVX3REcjNMRGt2MFJiRV9kQUZwV2F3a0xiVFFmaUVDYWpQZ0tLZVVqRng1ZElBN2p4T1RxWkFIX1E4UzVzZU02QnB3X2lLWDkwSUhTeTl5UTlPZVI5MHF5MG1tbWdRRlowMHgxOTQ5RGNMQWcxdE0?oc=5",
 "data": "2027-01-01T12:44:20Z"
+},
+{
+"id": "65359ba9ee0e0d70",
+"titolo": "Attacco informatico ad A2A, violati i dati di alcuni clienti",
+"vittima": "",
+"testata": "ÈliveBrescia TV",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX2ZSOHJCbUxLVUxyRzg5ejBCYnJQUTNBLTd4dTB1aFJTd2FZZThwQmlRSUJ1cjQzU0lETUNXQkJldlhQWTRRYWl1WnIwMmVpcVZ1bFhSWUlheXBSOVpFQkZPbVVOcE1mdTNoTTdUT2FtQmxwbEZpWk9Welg5UlpNMVpORGxHR0FJMkpZZWFiSTVHZ9IBmgFBVV95cUxPTzIxNjZsM29wQXNYbFRKR05lUVp5NzNLMnhDUEpSeTUxM3gwWUdpYlRNNjYzSlpaeXQyNGNQUVhhbDg0S0k0YUY4a0JKSHdUdGd6UkJNUDMxR2pHdDV6VzZJS0hBcmxpdlhQTlcyNnhkVGFzb09lMDI1Y3RMWXl6R29fOFJVQ0h1VkwyZlZNY2tDNnRLbWN1a253?oc=5",
+"data": "2027-01-01T12:41:04Z"
 },
 {
 "id": "5e501a5b0e488a52",
@@ -1942,6 +2203,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4SEgwOVd0M2JxS0pDaV85UHdiVjVDQk0tV3JydTZmWmpXY19pMWtyMXoxZmJHTmNJNTdSV3B4cU9fbXJHYkd6TnpPUEpST1B4TjJFaDZwaThINWtPbXozSkJmSENsM1p0a1dRMGtCMA?oc=5",
 "data": "2027-01-01T09:11:24Z"
+},
+{
+"id": "d87ec0e2b123ba54",
+"titolo": "French Cyber Attack, SIM Application Service Discontinued",
+"vittima": "",
+"testata": "VOI.ID",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9MMUxvRUhObmlWQUgzS1BfbGF0eEllT1FMdWdIbzRicDdZRGFHMXlQdFZvZ2xjVEZMWjE2MTU5dE5od9IBQkFVX3lxTE9MMUxvRUhObmlWQUgzS1BfbGF0eEllT1FMdWdIbzRicDdZRGFHMXlQdFZvZ2xjVEZMWjE2MTU5dE5odw?oc=5",
+"data": "2027-01-01T09:10:41Z"
 },
 {
 "id": "ac8b5552a88db4f1",
@@ -50013,114 +50283,6 @@
 "data": "2026-12-22T18:04:15Z"
 },
 {
-"id": "575a6be5fbcad7f1",
-"titolo": "Insurance giant confirms data breach. Is your info at risk?",
-"vittima": "",
-"testata": "Kurt the CyberGuy",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTWh3RUlpNmllQ1ZyQy04cFFIcmxTY3JMc1FLb2taMV9zU2J3VWdXUERtc19ncExMRkp5dEN2UElKNk5GVjZmbDBhZVJzM1Y3ZTJZWENWSGNtV0o4U2ZrN1ktRlhBSFl2RVlsTzlDUTBQNFN3QUhrNzIwWmF0V3MybDAwdw?oc=5",
-"data": "2026-12-22T18:00:00Z"
-},
-{
-"id": "0a6ed91306a48ca8",
-"titolo": "Baltimore Medical System data breach class action settlement",
-"vittima": "",
-"testata": "Top Class Actions",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUFVHLWxMSDg0TFFIdlFVSURvSVpDUEJNRjQwQVVqREFYZGxOQWZFeGFJRDV5S01paE5xZENaRWhMd0U5VExqR1pNRFJJRW9MNEhNRU1VR2lxajRSQzJ5aFJIRllqLUVZQ3BnRzl5QThCWjFqNzZHQ0pIWjAyZzRKc2FLYlhNakFreDAzTWtoYmNFTFNxbmlnM2FjQjUzRDA2YmlfekFrWmo5eFRXLUE?oc=5",
-"data": "2026-12-22T18:00:00Z"
-},
-{
-"id": "97d4dfddbd4818b6",
-"titolo": "Kansas declares state of disaster after cyberattack, days after Microsoft president's chilling 60-day warn",
-"vittima": "",
-"testata": "The Economic Times",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNRlpZQWFod0JpeHlUOVo5aWw4R2ZQZGgyTk9waXhwTkN2S1ltTjhXY3BUNWZNSGdpVDFRcUpIM3k1QW43Y01mejVIbm5QREVPRG4wazB6OGlwWUNVbmFkNFBQUmd2TVM1d3cxajNMS3Uwc3owU3c4Ylo3amRPc1FUeFMxUWoyRFdMVk02bjBVSElsU3ItQTg2TWtiaTRLS2xud0lLSG9zWjVSUXV5akN1dWxDaUhXcGFrYkU4ZXl4XzR1a2g2RkUxXzlBem50QWJaUThsbm1sc18tcWVSa2ZNWU5PV2pLOVg4Rm1wM3poS3JBbjhrdHRFZW9Yd3hPc1g2UzUyLXhfdlo1VHJfSEltNXNENFR1dGQ4VmZNNjhzWUJ6NElf0gGqAkFVX3lxTE02cGxRaHI2amFNXzZzVWhacDNHcXUtaXJBdlc3MTBRWXBGcEVaakJETElyMF9WUHNqR2tvSktRWFZ6cXE1UzZYLVZNYk56TFUwLVFQTkt1czY0QWt1blctRnprTUhhOTRJM2hrdUNjQnFSdnFKN1kzVDBVcy1GTzBjVFMzS2c0NnJ3OFpoNENwRy1Ta1Q3SzVYdFdacjJ0VzBBcUo0MDZfd1BheW92eUlQWmROelVGM1BHRXl1RmlaeG05WG9qVmI0SUJZbFNnN1htc1Z1aUNWeUlNdUNEX2ZfMjUyek9PMXB6SFdSNXhjSGRLUmpKalluU3p4eGgxQ2JLM1JrcHoxRWtvLV9nM3BvcmFxdTJVaFRrQV82QXRzQWVQWm1CX1V1QWc?oc=5",
-"data": "2026-12-22T17:54:29Z"
-},
-{
-"id": "2f7fe609cc25578c",
-"titolo": "Orlando Health hit by cyber incident disabling services",
-"vittima": "",
-"testata": "Yahoo",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTDIxY0VDTFBkblJXeVNvbmVfcURQRnJyU211QXRwRjZHX2RRTjZwX1REVEF4TW45NnNQcm0yN3QtVVVWOEFiVm4wX3lCZnRPaE1ZRW9oMnIxZ09PRWZYYXh1b2c2bFBDcUdHZHFpOXZqMFBiVHhPamltWDRMWjZJMENEUXIxWFZqcnc?oc=5",
-"data": "2026-12-22T17:53:00Z"
-},
-{
-"id": "0a33710d0c6d9548",
-"titolo": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
-"vittima": "",
-"testata": "CyberScoop",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNUdSUEZvZUUzaDQ4LUtXTlNvRkM3Vll4NEJFRHJucHR6RkVJdU5lY2dHRkZBdUJsU0REbm9WbDFyTUtzX1M3MFlIbHVIZjBabFJsNDJMVVdnSzQxS19rM2dHRzBXRTk2R2RzSzl2OEt3QnhTcU9hLUh4a3lBS2E5YVZnVkhEeE1KZ2l3NksxZw?oc=5",
-"data": "2026-12-22T17:51:08Z"
-},
-{
-"id": "adac2388ba158413",
-"titolo": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
-"vittima": "",
-"testata": "The Record from Recorded Future News",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kSzRYOVVYREI1RmRaZWdQWkp0b1B5Tl90NllTYllfOUNPTFdnWmh6NE8zUVFXOWpQNkJSN1ZoWGgtTjRpS1R1dE9CbVk0OEF5a0FXZkk5dmlRRzlFOEhV?oc=5",
-"data": "2026-12-22T17:51:03Z"
-},
-{
-"id": "bad1a3762db287d9",
-"titolo": "UK Labour Party says some member data was accessed in cyber incident",
-"vittima": "",
-"testata": "Crypto Briefing",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaRTE2MFEzTDJMenU3bGw2cFhBMXNxNnp0a3c4WXVWWHYtLXRtZS1nZHQ2YlB0Y0dIZ3lVZm9TMVlIcm1qWW9scjFHOWN4VXh2Um51WV9jNlFseFdNcUcxVXZNRG1ZMDk4bTJ2d09Sbw?oc=5",
-"data": "2026-12-22T17:50:03Z"
-},
-{
-"id": "791c9acb37a64d42",
-"titolo": "OhioHealth Data Breach Lawsuit Investigation",
-"vittima": "",
-"testata": "Claim Depot",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NbEN5aHlLSTgwRV8zLXlzTWhqWkFsUFRLczhZYktnOXJSNVRjZGtHczBBc1llMzRwQ0M1emNfR0FzSmowN2xqano5b2gyd0J3Mmhnb3E3Q0p2RzhWYjhnbjdmRUIwYXBwWlhNWjl6bFRkVHpmN3JtRw?oc=5",
-"data": "2026-12-22T17:44:21Z"
-},
-{
-"id": "271d9b7cf24bc938",
-"titolo": "Coles Probes Cyber Incident, Says No Evidence Customer Data Stolen",
-"vittima": "",
-"testata": "BigGo Finance",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vN3VYZEhnUmswbFFOUF84NkFNX3E4SnY1d0NoUEhPZGtLR2xnZURjcHRBdm02aVVlRXJSUUMzb0dlXzh4a1l1cDJueWVKdDFxMmsxM0FFWDNWYWV3M2RxaHR3eVdtbXJGREtUWV9KSE40eEQxSkE?oc=5",
-"data": "2026-12-22T17:42:19Z"
-},
-{
-"id": "757016079411f6ed",
-"titolo": "City of Cambridge also impacted by calendar system data breach",
-"vittima": "",
-"testata": "CityNews Kitchener",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZklNM1N5eUtCZHpLaWNTMHdpR2JfbENUVjltczc4V0hxalFyZVFKNDIyQnhxeFZFSGJJdmpSMG5DRHdkZnRlY2txLUhNV0FrZnJBUlk2R3V4WnRDdVFucDBLZXpxQ1hrd0hoS04wWHhBMDFHM2dFU2N6b19KUTYxSEZLVWpMbnFsNlVDVGtmQVEyMlZoMjFuTGFFSVJONkFPS3A5ZGwwWQ?oc=5",
-"data": "2026-12-22T17:41:14Z"
-},
-{
-"id": "364e6bbe02c50788",
-"titolo": "HMRC data breach investigation reveals theft of 8.5 mn people’s personal data",
-"vittima": "",
-"testata": "Beinsure",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ05mVS1FcndhQlRTanBFZEctU0pZVUI4SkdyRGtpY2V1UFNfTlhSOVF0Vlc1NGNQTHpQVm1NQlVmbUNnelJHTEdJWmoxdldGUTNxWENacHdqWFhnLU9WRGNlRTNNZWJVdTRWMlpoZC1jRktnY2hjQ3NPTnp1ZjVKenVvTFFFQzlLOXg5VkpCbjI2UnFvN3JwTzd0Q0RNeWNjQVhNQXFR?oc=5",
-"data": "2026-12-22T17:36:48Z"
-},
-{
-"id": "09da7198674391ba",
-"titolo": "SailPoint CEO On Massive Cyberattack, AI Agent Risk For Companies In 2027",
-"vittima": "",
-"testata": "CRN",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPekFRUFNDTVJtOWJVTzRDQWVoVHVGVjFhWm1hZ1lVWWFjTHJDVHEwV1pHdEpxaGZJZWYxMS11aDNpcVBkeHMydmw2aHlNUFRaT1NYbmoxVTdrMVU1UV9rVGlDYVdDSW1QS2RwMlU5UjI4TXNFY2d1V1JPWnU2a3VPOGlGeURpcEt1YjQyLXQ1Y3l6YmNHWG9nY01oZXdnWlJDd1ZXQ1NjeVZVTW5mZUduTw?oc=5",
-"data": "2026-12-22T17:36:00Z"
-},
-{
 "id": "5050105153e39f4c",
 "titolo": "Unieuro è stata hackerata: colpiti i clienti del programma fedeltà Unieuro Club",
 "vittima": "",
@@ -50128,78 +50290,6 @@
 "fonte": "Google News",
 "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGZ6UU90cERCZGdfdUc0VDNjbW5VdHBMaURwRU0yNUNFblQ4bWpSWlBwSVBDNFVENUs1TGxjTzhEYTBET25KMDgwc3kzckJadS11dFRZSWR5UzJNeE9UMC02QTNkYlRWWE9kdVpfU3B0dDgxYkpucXhpS1k4VHhod3RxYnlCZ0pyVE9RQ2FtWG9PT2s?oc=5",
 "data": "2026-12-22T17:36:00Z"
-},
-{
-"id": "bc4f9c6525a5ab77",
-"titolo": "Papa Data Breach Lawsuit Investigation",
-"vittima": "",
-"testata": "Claim Depot",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81VHY2TWVQRy1TV0MxallHcmVjdlJ1WkhzNnp1ZUdlQTFOcXZWNDdJbG4tZW1rTWtCZzU3WjZiUzNqbGtxY2tuMjNZVTJwaVZScGxyQ204OHI3bVJDT05zcEZ4Zk1rZWZoU244RjhZNVc?oc=5",
-"data": "2026-12-22T17:34:12Z"
-},
-{
-"id": "34ab9584026addf6",
-"titolo": "Flagship Cruises & Events Data Breach Lawsuit Investigation",
-"vittima": "",
-"testata": "Claim Depot",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX1Q2VTQ0d0wySTBRZVA3YXJ4QVZadU5IUUFyWVAtcEFrc1Y1Vl9pUVJSYUIySzF5Qnd2Q25ER0laclV6RzB1SFFqTlJZZkFGUU5lbTE1YlhzM2gzVjc2SFNEaVVtSFhnUVY4bkMxSlcxN21veXVLRnFjYTdtNldOZGhaekRVcTdkdlE?oc=5",
-"data": "2026-12-22T17:31:48Z"
-},
-{
-"id": "b7cc48277e8af3bc",
-"titolo": "Ivanti Cloud ITSM outage continues following security incident",
-"vittima": "",
-"testata": "TechTarget",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMEtIUEFxcWhQWlZnbFBja2hUSDV6Qkc2M2dSX0lFTTVtYjFlODhiNXhNeTJKeEpOb3BHOVRqWXl0YkxrWm51V0pyTHp3bjdYTGpfX2k4TEEyb1pMSWs3WFJybFQ0bGlabXR0MTlDa3NPTjBQM215WXVyaHBTWlRKdUc1WU85UTlqM2VidDdiQVZWdkVsRUJMWms3Z1RXZTNvaFlEbQ?oc=5",
-"data": "2026-12-22T17:28:55Z"
-},
-{
-"id": "d8b4ada421c23123",
-"titolo": "Guitar Center discloses data breach affecting over 4 million customers",
-"vittima": "",
-"testata": "SC Media",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTzhnYlctbEJvdWtNSHp5WHRCb3JTSmJKZExuaXJnQk1hZ19sczU3V0pRbFoxcWNtZ1lWaTJJSmQzYTl1bzkweDBNNkVEbmFNR0Fva1Z5QnNPa21PaXE3dGhPVm1IMURvWGpyYndnMGJCeVRna2tZVURiRlR4bUNUTUJuQVh6YjR1LXV6T0hyX2JNSlJSc2Q0WG5iSTJjWVhrUXc?oc=5",
-"data": "2026-12-22T17:28:51Z"
-},
-{
-"id": "61dbaa7aedb6eabf",
-"titolo": "USPS says cyber incident is contained after The Cabal claims data theft",
-"vittima": "",
-"testata": "Digg",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1CeGcwbmxFZWlMNngxdUNNdEliT0ZsTTdTdW1oSWN5SjNENURtZmgwak5ZUEJDNjJEN2lLY01qMWJzTlRu?oc=5",
-"data": "2026-12-22T17:27:40Z"
-},
-{
-"id": "0625f20921279abf",
-"titolo": "These are the main types of cyberattacks used for data theft",
-"vittima": "",
-"testata": "TechPana",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOWWtsSVB4VDloYUtlbVpoc2pUeVhyYkdKLTRDd19mOFI3V2kxQUlvTFpvVWE3TGZnQnJpOW5CM2dhdGlxRV84QVlEdG04VGRxbVZDMjZ0QVlyWEMxckMtWFZ2VUwyVHpIcGh6TlJWa214V183SnJjVll5R3hPaDdKRmZJNGtFZzYxYmFNNlo3cGJreURISGdUQl9RRjRjNlFHa2tQQzQ3QUhaVWFtLXlmek9FTkZKUVhVQTduYmMzY2tkZlBsSExtWjRyZEctM0VGRTFmMGxfbTlTRmhvYS1QOFlfSmVaWUJ0eEMydVBLa1U0T0ZEN0x1YmI3M3ZzMWYxcEFmeG9CR2V4eS1MemVlTFdsSFIzR1JmOFQtY0Z6Z0NEZUVHZ1hGQUM0Yk1vaEZNbl9mTG5GQkY2MFBDcjBSRg?oc=5",
-"data": "2026-12-22T17:21:41Z"
-},
-{
-"id": "c7cd390aca0f6050",
-"titolo": "Quest Diagnostics breach affected 2.45 million people, including 212,000 Texans",
-"vittima": "",
-"testata": "Houston Chronicle",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2VadFJaeHIyVEdDRjNoQVYxUVp2Qi1iYllrTVRLdkpCbmdCaWVWS1l2SkVaZWxtenV3MjQxdU9mTWFmV0lQZmt6bzVvcS1nNVl4clMxaVBTVnNYWXFWRzNIVThCNE5YcmRORDVPWHcyWXltbVFBMDFwRkw0ZGlZREo1dkJkczFJZmRsSklReHM5OUMwNlNnbXpIbWlQNFEtQUhXS25UcmxKdTFkbUhVRQ?oc=5",
-"data": "2026-12-22T17:17:51Z"
-},
-{
-"id": "b56a8ed858553b3d",
-"titolo": "Duke warned of holiday cyber risks. Now some sites are offline in security incident",
-"vittima": "",
-"testata": "Raleigh News & Observer",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44aEtzQV9FX05faEtVUDZ4TDItLV94Zm1pdVd0cVctUGx2YlBjZjVELUZlSWxWZ1BMRmZySmZjbXB6VzFiWHJuWmN3VlNNLVBlNDZRdnA2dHY3TEVTbHN5Tjh6c3NKUVlEZDRRLV9acjB0Vk5HYUN0U3ItNNIBe0FVX3lxTFBPVGo1c2wxc0NmX25zWi1icW1xQjlteC1IT053d3hWazZYT1c0Z0lyWUdCX1dJMkJUc2RGMmZwazB2QnI4TVhrbERGUDZXT0gxcVBuVExEcjVoV1pmSjNfTTRxaGRxNGdzNFVvNmJHSDZoNDVqRUdQaWVLbw?oc=5",
-"data": "2026-12-22T17:15:14Z"
 },
 {
 "id": "f38821ac626402c4",
@@ -50218,15 +50308,6 @@
 "fonte": "Google News",
 "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVm91V0hKM0ozR3paRmlYQS1uXzU3ZVpEXzhlTDVkYVRYWnBpbWZfQlpsT09ZMm5ULVJQN0w4ckNERXM3Q1AzUlJJTXMxcm1aSmdZdy1adnc4SVdnX3BuakZsSmNtQldrZUFMb2QwRWF2a0tocVk5Z0dCYkxsbzE4Sm41bnJOcS1jd2ZiRVp6RllNQjBwQUdqNjJoUFpIcHdKYzAxTlZHTXhWdGppZlR2a1BiM0s5T2hXWm1JNTQxb1E3N0VpY2YzM1JpVHhQVEtNS3BCaFQzaHRhNVB2dDZ6VlJhSWxfbXkxRS1YYtIB8gFBVV95cUxNUjl6aVVOVkxiU2hMT2diRjdPT3dDenlDYlBQX2YwNm16R2lTYlVjZERiYlhWYUFzN2ptV2Z2YVAzdHUxZzNUbFBDUXZvUFBZUWd1NVBtMkdwRC0zVmR0ZmJmLXQ0VFgyWndEc25XLVN5dzhNNG1tekxlOGFHNEVJWnJENk1nNHF5aTJnSlpXR28xS3I2bFdaam9uam8xTzROclRyb01hQ1k2dnpBVXUtbzJPZ05sek9Tcll3UmVrRmNBRzVHT0RNekIyWjl5c0g2MFRlbExaVWpodDctSUk2OGZKMG9XNHpNZ0trbXZmMHpTZw?oc=5",
 "data": "2026-12-22T17:14:24Z"
-},
-{
-"id": "24ff14fb63cbce78",
-"titolo": "USPS Confirms Cyberattack but Data Theft Remains Unclear",
-"vittima": "",
-"testata": "SQ Magazine",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lbDVWR19CcENWUWsxakViZ0llUzFmX3ZKMkVzVGJpVEhnQ0lNc1I3VzhEcUVZVXV1SEl6bTNhRDAxazdySGhickZTT1MyYVZLVnRSNFdXcklXeVYzQktKYklrSF9ZR3ItYlRVRld2UQ?oc=5",
-"data": "2026-12-22T17:13:46Z"
 },
 {
 "id": "a3b11fbd43f9bf5b",
