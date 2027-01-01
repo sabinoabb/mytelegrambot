@@ -1,40 +1,175 @@
 {
-"aggiornato": "2026-12-31T23:28:54Z",
+"aggiornato": "2027-01-01T00:03:46Z",
 "fonti": {
 "Google News": {
 "ok": true,
-"ultima_lettura": "2026-12-31T23:28:54Z"
+"ultima_lettura": "2027-01-01T00:03:46Z"
 },
 "Google News (inglese)": {
 "ok": true,
-"ultima_lettura": "2026-12-31T23:28:54Z"
+"ultima_lettura": "2027-01-01T00:03:46Z"
 },
 "Cybersecurity360": {
 "ok": true,
-"ultima_lettura": "2026-12-31T23:28:54Z"
+"ultima_lettura": "2027-01-01T00:03:46Z"
 },
 "Security Affairs": {
 "ok": true,
-"ultima_lettura": "2026-12-31T23:28:54Z"
+"ultima_lettura": "2027-01-01T00:03:46Z"
 },
 "BleepingComputer": {
 "ok": true,
-"ultima_lettura": "2026-12-31T23:28:54Z"
+"ultima_lettura": "2027-01-01T00:03:46Z"
 },
 "DataBreaches.net": {
 "ok": true,
-"ultima_lettura": "2026-12-31T23:28:54Z"
+"ultima_lettura": "2027-01-01T00:03:46Z"
 },
 "The Record": {
 "ok": true,
-"ultima_lettura": "2026-12-31T23:28:54Z"
+"ultima_lettura": "2027-01-01T00:03:46Z"
 },
 "ransomware.live": {
-"ok": true,
+"ok": false,
 "ultima_lettura": "2026-12-31T23:28:54Z"
 }
 },
 "voci": [
+{
+"id": "ab277186a13e3661",
+"titolo": "Lecornu: Cyberattacks increasingly threaten France’s security",
+"vittima": "",
+"testata": "IDNFinancials",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZnROSTNUSWxXMG4xdlVFOVp4WXlYTV80OVAtd254NklEWk5DaE91QjU5d1h6MEdXcmJtWUhodHNvblNRX1M3aHpLNFFnaHVycXIweWRnVjlFNEJLcGVvMURLY0Fjd01sYml0R09HWHVHeEw5Z2MwS1BnUEY3d09FbUttSFpxMm1pMGExYkl4SUJRZG1ndXRMQlBxZ2M0ZXJucGc?oc=5",
+"data": "2027-01-01T00:00:00Z"
+},
+{
+"id": "3a5426b53635f8e1",
+"titolo": "Virginia joins four other US states in intensified cyberattack fight",
+"vittima": "",
+"testata": "ABS-CBN",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQME9xOGk5dTFjYk1Pb29fOC1KRnRBWS1LTzdwU1JvS3pjZDh5bXJwS1RlaVZUSDh6YnJidDFjd1VUTmJ2TXFaUlZaUm9acmJXdUwtYVR3VHVhNzJWVXlma2Z0WkhqSktSSDc1SkYtWUxOUVlxT3pJdnVCNzBtOE9uQkotZ0lLcjVBZG1ibC1pbDNXeHduWlo0b1hUejFmTnhNR1REc3VHVlc1SVZmb2JNRkl4cWpRNE5xVUluOXRWMA?oc=5",
+"data": "2026-12-31T23:52:12Z"
+},
+{
+"id": "edd7c72d4f63eada",
+"titolo": "Popular sleepwear brand Peter Alexander hit by cyber attack",
+"vittima": "",
+"testata": "News24",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPeDYxZHpHdVhlWlpzTzV1TmVJMDdscGR1ZE54MEVVX2k5aTltNFlyWnd1TE1YNWw2RldaVlhFdWphcVJBN2pBMUdwWjNGeDIzXzRRX01LbWl0cV8tcEZlWEJKaFNPTjBtRzY4cmZfQ3hyaWJhMnVMOEc1cWV4U2ljZ3gtbXhTRlZiV3B1VTFfNV9YVVAybDNubUdfR2g1QkN0SUF0c2dpUHR2V1Uxc0NMc1V2MXYtakw5WmN6eGpWSmlRcnlvU2FlWDBrbzZodjZxMWZ0bEI0aEYwZ0lmdDVwa3hOV2JLYnY2eGtjUUMtY2gxWTRyV1VpdXJCTURGM1VnLTlWQktOZVBsdUNIblhrSklVQnBFUTjSAZwCQVVfeXFMTVNNUWxNZm5RSERtNGoxYTh0ZWM2NDgxeXpfNzhveW9BYk9DdFRiendmUnlvUUdsSUNJejdpV1ZHYlppLWpZTkttcTdIWFJ6T1FLVUtQamY5M0xhcHRLcWU3V2ZmUG1SWFNpb19vT0k3eFFjeU1GODZqcElKZzRNaDZLbTNMQkdBQU40U0FDcldJUjgtQ19hRWp2MmM2WFdOcFFTblIxdmtHSHN0WXBEcXdTbWR6d09uMUJNTS01WlpiUnlNVzM4M3VLTUthWFZ6bmx5aTk2SERKNDdNWXA3NHB1UTFtQlZDZVQtLTBSb2l6R19hU3dqRUVpZVJVUlFudl9uZjhZQWdfaFNVYzkyVFYzTzZYMGJXVW5UZE0?oc=5",
+"data": "2026-12-31T23:48:45Z"
+},
+{
+"id": "6db28c504174a7b9",
+"titolo": "Woolworths puts $90m cost on NZ cyber attack",
+"vittima": "",
+"testata": "TransportTalk",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdGxfTEJaVkNLMjJPWkZrQ1JFR1F3Slg4SHpsRnBFeWZ2M3E3bkpqcTBXczNETkRRalJZWTczcjJ0bEtKd2tEZC1KRVVuTDVKT0lsNU9Ndmx2UFBaNlU1dTdXY3BmYVcxWWFJWGNMdmxMU2doMnMxTnJJbDZFT3ItcExn?oc=5",
+"data": "2026-12-31T23:47:00Z"
+},
+{
+"id": "3640bfd602738e32",
+"titolo": "Foxit Provides Notice of Coordinated Cyberattack Affecting Foxit Systems",
+"vittima": "",
+"testata": "Yahoo Finance",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNDJlaklOTUxSRTVlWFpaclJvaU42dXZsdjZpWW1aNWVYNVdTUTdVMW1CbVVXLUtsVElDeXo0dFlULXRtaGxDeV9LM1hWUjVhZnNfdkc0eXQ1ZTg2QUF4R1BxdVF0YldGZUt4cElSU3pveWFQMVpBMFNGdnNvaXI4TnhXSi0wYlE1UURqUUlYZkl6YWQtellNdmZtbXQzQll1VG1HMDFQNkd0a2xVVlE?oc=5",
+"data": "2026-12-31T23:45:00Z"
+},
+{
+"id": "4ce8a0c6348ed019",
+"titolo": "Federal lawsuit says Denver-based company that treats eating disorders hit by cyberattack",
+"vittima": "",
+"testata": "9News",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVzdtSlp3TDRiM2Jwd2N6dVUtZDBiUkJleHF2eXJLdXVwUXBKZEtaLXVTRlI1WmNmd1NKWHZLUGVzc2M3Rjl6Y0xRYjhCc3lVbVpTOV84Vm5KU1NUUHlUcHNCd2h3NTk0c1ltQlpzZHJaWHU5cy1uamlSaHdZMFpyZG1JU29mYS1kV3c1YUlDSUsyT1A1Q2cteDlydlhHTWdNS013bGVvMVF5UElaVWJYcGo5SXE3UUtCOEdHUUJWZE9RX2NqeUJjNzJ3emhKOE41OWJVbDVRMS01cUpZQUVfVVlTN2w2aW16YmlobkN3NnVsR2NZ?oc=5",
+"data": "2026-12-31T23:45:00Z"
+},
+{
+"id": "f988c1318e7513fd",
+"titolo": "Technology minister says Alberta government 'moving at speed' to strengthen security after cyberattack",
+"vittima": "",
+"testata": "Yahoo News Canada",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUnduVk9TWWo1eEYzZUZRdG5YWHBoNDlKX1JwSWVHdE42TUNOYV9ERzBtT1NiYmduVkVUV2pISU5tVkg1TkFWalZCc3p0clhHUzJoUGRqU0t6eWpRenZPazZwY0QycmlOeVlRbVJfWkZlcnBqRWRDQkJoM3JmaWhHX2ZyUzBrS3VSVTNyVg?oc=5",
+"data": "2026-12-31T23:41:11Z"
+},
+{
+"id": "f7ef5ea34d4e7340",
+"titolo": "Unemployed Mainers frustrated as benefits site remains offline following cyberattack",
+"vittima": "",
+"testata": "WGME",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRlQ2SWp4MWFjWW45VXdKUlNzTEZDQm1Qencza1d0S0NFQlNWMEwxekNwN2VLQ29Ma2x0Y3NCbVZLUFZ0Qi1vMnpGem5lTVdwQU9BbG52cHMybWhSM1hla3JkUmZtWk00QzUtODFhTlJrSzBxSTk1elJ6MFl6VTJISm9BT3NvM2lGS1FnVG13VW9ieUlObG9SVDhhaUp4Z3Btb0ZsMk9wcVJfRG1yczdZYl9B?oc=5",
+"data": "2026-12-31T23:39:26Z"
+},
+{
+"id": "5ecc5f2a9820a9f0",
+"titolo": "Virginia Governor Declares Emergency After Cyberattack on State Systems",
+"vittima": "",
+"testata": "TOKENPOST",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QMlVHOGg3UmJSa0tGdXlFSmFVZkFOdXRuWTdvX3l0aU51YVQzZHpxZzhCQkxtUDZVc2w1dmw2cURYMWRYcTZXY2FsUjBrNXJGcTRZYlB6US1EVzg?oc=5",
+"data": "2026-12-31T23:39:10Z"
+},
+{
+"id": "8812c4c990b179b5",
+"titolo": "Mutual of Omaha cyberattack allegedly affecting 1M people prompts flurry of lawsuits",
+"vittima": "",
+"testata": "Omaha World-Herald",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeXpySzZMVnFPbk1xajhHZjRZN3B0WFJKaGg3aHo1TjJSTXl0YThtZ0szOVB1ejJQOHJyZWJua3ZJbUtPYjc0WXJlOTFBOG1zdzEzcEotclJ5SVB0akpoUHZJSlh5anFtVVBWNFlUQ2FUdjBMSDh0amR4c3JiTXFRQUdyNEdmbFhFbFQ0aVV1YU1ZVzhaaVh1WjA2bmRTNU9PVXc?oc=5",
+"data": "2026-12-31T23:37:52Z"
+},
+{
+"id": "1b52bba591f7fbe0",
+"titolo": "M.U.D. says billing services restored after cyberattack on vendor",
+"vittima": "",
+"testata": "WOWT",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORG5fN3ItNXpsOU5EdHllSmlCa194NERjbjlIc1JiNE5PMXE3eDhNRXhvUFdTeGVsUkZYeHdEWWxJd2RCZkh3RFpNdzlBQl9laTROR2YtTHV0WktIb3NEZFRHcUZVd0dzLS1rNWM2ejlEVGNRd1g4ai1kdnllbkdqNUN2R3JsbWo4VmNFX3JDRmNvV0JiME0w?oc=5",
+"data": "2026-12-31T23:37:00Z"
+},
+{
+"id": "ee2fdc5f6fc721b3",
+"titolo": "Alberta diligent on cyberattacks but AI hacking swift and complex: Tech minister",
+"vittima": "",
+"testata": "Global News",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zbFJSN1doOW1tZ3hQVkt5WU5Mb3FMcGNvTlZEOGZxb1BBRDVpbUhMNnF4RWxVMjNrVWxYQVNMVmlYaHpEX2ZUdXNWNnk0Umw2V1piUndnOE1qSngwdnJfbTFfMVNFTFRKNWVzLU8wSWIyV0F2eWVuZQ?oc=5",
+"data": "2026-12-31T23:36:19Z"
+},
+{
+"id": "9c0a86fff1aaadbd",
+"titolo": "Violazione dei dati di Baylor Scott & White Health espone i numeri di previdenza sociale di 8,78 milioni di persone",
+"vittima": "",
+"testata": "CEO Economy",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaDF5RjJ2Z3VycVFXTkREMHJaWG5xNW92T28wel9SY012bWJIaGJDWXJhVlR4c1BsWkkzNWV6MlJBWTdrd3l4Y1pZRXRORzNxZDFvNW1OZm02Uzg0eG1WdTNWQUo5cmtZU0pxTWRHNzMxellZSEx5MGVnX1AyQ1JwaURCTjZmdVV6cWQwNE1UaFlpajZaOU15TzdZXzJwX0tpWFZEazBn?oc=5",
+"data": "2026-12-31T23:28:32Z"
+},
+{
+"id": "84063679224acb25",
+"titolo": "Baylor Scott & White Health breach exposes Social Security numbers of 8.78 million people",
+"vittima": "",
+"testata": "CEO Economy",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQklZR1ppMlVEZUNwSGRaOTJnYlNBbnREQldHRFRzVlE3U09OcGhjZXYyT2ZDVGNqWmVhYzkxa3pweEhwTjVuWnZtV3o2V1VyTVRVa3RTMDJsSWtzQ1ZrdnhJLUJtNHp6QUJOQ08xT2U3UzE1R2ltVHdZXzhnYVRGTXFJYjY5YXJkaWZFSVVPNzdfVVdpUE9iWjFOWkQ0QjRRZ2c?oc=5",
+"data": "2026-12-31T23:28:32Z"
+},
+{
+"id": "aa5fee3eafa9e6bb",
+"titolo": "Orlando Health, Baptist Health restore Epic records system after cyberattack",
+"vittima": "",
+"testata": "WBMA",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcndFRjFCbksybC1IWFhuam1GZWc5UlFrVXp6cTUwUEl6Q3RGd01VN3dlSUNwZlVlS1FLUHExWTdZYVdGX2VTcGh3N0QwQktIbnQ3aTBSeTE1UXFDU3p4VDhGR08xQ2hYdzJjazJJWnc3M3ZIVzNzbjAxV2d2aTNROElxSXhxTF9JZk4xU3pUM3o1a05KeUlxa0ZvQzZYcUVvMU9nVlRsTnRXUQ?oc=5",
+"data": "2026-12-31T23:28:15Z"
+},
 {
 "id": "f0f6e44ba9241949",
 "titolo": "GMO Internet cyberattack in Japan: New digital evidence points to a network linked to North Korea",
@@ -70,6 +205,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSjNOMml4cTdkcFpVMEJ2OEswZzZ0WDJka1RFb09ORDBSSWZwU1RrcXVVaFBOeDgyMFd3aGpuejBHUFNBVEdkRVI5UmczMXhvSWd0S1hGNW9paElacXlJUmcwZFlsZ2VXY0hoNTBNXzg0NU5YZFkyWEk1X0kxXzBCQVBwN3gyQkZobkd3OTZDZEJuX1d2TGgtY1pQUVFDS2F4SWZ1WmxPZUYtVTNkcGFlaDlYU3FWU2hCLUdMbU0xc1ViV1BCVlB3TFJFMUdrRTF4MnpiTWRQZ2w3cndq?oc=5",
 "data": "2026-12-31T23:09:48Z"
+},
+{
+"id": "5a173ab94328d083",
+"titolo": "Funko warns customers of ‘security incident’ affecting customers",
+"vittima": "",
+"testata": "Yahoo",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQXzZwZUZ0cXQxaUJBbVlteEVnWjZ5OVJkdkZ1cjZ6RHpMVk9lWl9vaHRjUnJEYUxxMW92b1EzcGh0NGxQQUI4NG14TVUtTEd6SF9DRXM4U09teTR0U2xxek5fNUJuajA1MUo1LW1wcmVjTWNDWDhRLVk5OFFyeXJSd3hOS0tlWGwxb3g0VVNsUllIY3FQMXdEeA?oc=5",
+"data": "2026-12-31T23:07:41Z"
 },
 {
 "id": "5ae4e007f20eebed",
@@ -403,6 +547,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOWwwaXAyVWtiSjI5eWM3RDlZbXp1LWs0a0ZOa05nT1pFb3dKdmR2MTJwWVh1SDhvTmt6ODVaYnJ1VGhqY0VyZU1CX3E0TkVQMVFIUXFKNVVzUWdxMURyWnhmVnFOTzRVTUJUVnNJUkI2VlcyaGs3bnBhM0lTWnZuZTU0dTZkSUVBblVaUy1pYjFTWjl1dWVSSVpKOG81dDZhLUxV?oc=5",
 "data": "2026-12-31T21:35:48Z"
+},
+{
+"id": "33b8796313837bcc",
+"titolo": "Attacks on MSP vendors: Limiting the reach of a breach",
+"vittima": "",
+"testata": "Field Effect",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaEtIOFFKai1PRlNjb2lPWWc1MVd1QllBS0t0Z0ZNejZ6a1pzYmZhZF9naWhXSjlLU3V1ZXhOZ1ROMS1Sbi03NTJXZ215dGJpNFUzM2pFb29OR1I4Y1BTdGNFdnFoTWRjQWp4YVdfTHFrUGVueG90ZHJHTXlVeUNCa1VVUndVcTBkWFE?oc=5",
+"data": "2026-12-31T21:33:45Z"
 },
 {
 "id": "c95792f670d7dc32",
@@ -3166,6 +3319,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPekJIY2llLVF4bWk4TWVDM3B3cDJCU2xiTEpRTlN5TGV0R0JmQ3FORjBHTXhhZkozSWVqUWt6SU1kOFdYRDlaY1YyazEwRHUyNUFwZFVRZkNnbFhoa2RBNFM4VmxISWszTEhCOUtDQUtUZWl4SFNWNFZGWjlKT2Rlc3lrWGllVFY4dTZnNDg4N2lxWWZmQXRfM2JYeUFUVjlCaFlv?oc=5",
 "data": "2026-12-31T13:58:48Z"
+},
+{
+"id": "6727bdb6ec3bf788",
+"titolo": "British leader says Russia was behind a cyberattack on the U...",
+"vittima": "",
+"testata": "Daily American Republic",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMVg5SXQwM21pZ25LN3RTSVNrTDZxbjREWDZ3TjNIX2VmUUdIdmVYNmZ4UTZ0M21IbWFGSTVfelV0b1VaS3FfNlh5OFF6Z2Q2VVhnNGc2YVZRWEQ4RURqbjFGOWhZREVvR0ctNnVkcmRJSWJ0X3BmVjN0NzMxb2VLeFRFc0EtSFpMSm1IMThTT0txWl9IbEc5MU1zTU5lWUZnZmNiTUF4Z3p4dFU2NjlVWVFJX3R0amNIRUlVcjlVN2g?oc=5",
+"data": "2026-12-31T13:57:57Z"
 },
 {
 "id": "1366caf00faf7244",
