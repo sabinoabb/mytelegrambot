@@ -1,12 +1,95 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2027-01-02T05:37:21Z",
+ "generato": "2027-01-02T06:44:12Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
   "poc": "PoC pubblica indicizzata da nomi-sec/PoC-in-GitHub"
  },
  "voci": [
+  {
+   "cve": "CVE-2026-163815",
+   "primo_inserimento": "2027-01-02T06:44:12Z",
+   "storico": [
+    {
+     "data": "2027-01-02T06:44:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2027-01-02T06:44:12Z",
+   "pubblicata": "2027-01-02T06:15:11.227Z",
+   "descrizione": "A security vulnerability has been detected in TRENDnet TEW-752DRU 1.03B01. This affects an unknown part of the component WAN Handler. The manipulation leads to os command injection. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used.",
+   "titolo_cna": "TRENDnet TEW-752DRU WAN os command injection",
+   "cwe": [
+    "CWE-77",
+    "CWE-78"
+   ],
+   "assigner": "VulDB",
+   "vendor": "TRENDnet",
+   "prodotto": "TEW-752DRU",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-163815",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-163815"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-163815#cvss",
+   "titolo": "CVE-2026-163815 - TRENDnet TEW-752DRU [CVSS 9.9]"
+  },
+  {
+   "cve": "CVE-2026-163814",
+   "primo_inserimento": "2027-01-02T06:44:12Z",
+   "storico": [
+    {
+     "data": "2027-01-02T06:44:12Z",
+     "evento": "nuova",
+     "dettaglio": "nuova CVE"
+    }
+   ],
+   "criteri": [
+    "cvss"
+   ],
+   "evento": "nuova",
+   "aggiornato": "2027-01-02T06:44:12Z",
+   "pubblicata": "2027-01-02T06:00:22.523Z",
+   "descrizione": "A weakness has been identified in TRENDnet TEW-752DRU 1.03B01. Affected by this issue is some unknown functionality of the file /htdocs/cgibin of the component SEAMA Firmware Upload Handler. Executing a manipulation can lead to file inclusion. The attack can be executed remotely. The exploit has been made available to the public and could be used for attacks.",
+   "titolo_cna": "TRENDnet TEW-752DRU SEAMA Firmware Upload cgibin file inclusion",
+   "cwe": [
+    "CWE-73"
+   ],
+   "assigner": "VulDB",
+   "vendor": "TRENDnet",
+   "prodotto": "TEW-752DRU",
+   "cvss": {
+    "punteggio": 9.9,
+    "versione": "3.1",
+    "vettore": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C",
+    "severity": "CRITICAL",
+    "fonte": "CNA"
+   },
+   "riferimenti": [
+    "https://www.cve.org/CVERecord?id=CVE-2026-163814",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-163814"
+   ],
+   "motivi": [
+    "CVSS 3.1 9.9 (>= 9.0, fonte CNA)"
+   ],
+   "guid": "CVE-2026-163814#cvss",
+   "titolo": "CVE-2026-163814 - TRENDnet TEW-752DRU [CVSS 9.9]"
+  },
   {
    "cve": "CVE-2026-163990",
    "primo_inserimento": "2027-01-02T02:41:48Z",

@@ -6,8 +6,24 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sat, 02 Jan 2027 05:37:21 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 06:44:12 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-163815 - TRENDnet TEW-752DRU [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163815</link>
+<guid isPermaLink="false">CVE-2026-163815#cvss</guid>
+<pubDate>Sat, 02 Jan 2027 06:44:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R</code></p><p>A security vulnerability has been detected in TRENDnet TEW-752DRU 1.03B01. This affects an unknown part of the component WAN Handler. The manipulation leads to os command injection. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163815">https://www.cve.org/CVERecord?id=CVE-2026-163815</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163815">https://nvd.nist.gov/vuln/detail/CVE-2026-163815</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-163814 - TRENDnet TEW-752DRU [CVSS 9.9]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163814</link>
+<guid isPermaLink="false">CVE-2026-163814#cvss</guid>
+<pubDate>Sat, 02 Jan 2027 06:44:12 +0000</pubDate>
+<category>CVSS</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C</code></p><p>A weakness has been identified in TRENDnet TEW-752DRU 1.03B01. Affected by this issue is some unknown functionality of the file /htdocs/cgibin of the component SEAMA Firmware Upload Handler. Executing a manipulation can lead to file inclusion. The attack can be executed remotely. The exploit has been made available to the public and could be used for attacks.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163814">https://www.cve.org/CVERecord?id=CVE-2026-163814</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163814">https://nvd.nist.gov/vuln/detail/CVE-2026-163814</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-163990 - LiteSpeedTech LiteSpeed Web Server [CVSS 7.7 | PoC]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-163990</link>
@@ -810,22 +826,6 @@
 <pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the file operation function API endpoints of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128809">https://www.cve.org/CVERecord?id=CVE-2026-128809</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128809">https://nvd.nist.gov/vuln/detail/CVE-2026-128809</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-128808 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-128808</link>
-<guid isPermaLink="false">CVE-2026-128808#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the VariableInformation API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128808">https://www.cve.org/CVERecord?id=CVE-2026-128808</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128808">https://nvd.nist.gov/vuln/detail/CVE-2026-128808</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-128807 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-128807</link>
-<guid isPermaLink="false">CVE-2026-128807#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the SetAIEnable function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128807">https://www.cve.org/CVERecord?id=CVE-2026-128807</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128807">https://nvd.nist.gov/vuln/detail/CVE-2026-128807</a></p>]]></description>
 </item>
 </channel>
 </rss>
