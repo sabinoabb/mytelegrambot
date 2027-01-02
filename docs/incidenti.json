@@ -1,37 +1,37 @@
 {
-"aggiornato": "2027-01-02T01:51:37Z",
+"aggiornato": "2027-01-02T02:41:49Z",
 "fonti": {
 "Google News": {
 "ok": true,
-"ultima_lettura": "2027-01-02T01:51:37Z"
+"ultima_lettura": "2027-01-02T02:41:49Z"
 },
 "Google News (inglese)": {
 "ok": true,
-"ultima_lettura": "2027-01-02T01:51:37Z"
+"ultima_lettura": "2027-01-02T02:41:49Z"
 },
 "Cybersecurity360": {
 "ok": true,
-"ultima_lettura": "2027-01-02T01:51:37Z"
+"ultima_lettura": "2027-01-02T02:41:49Z"
 },
 "Security Affairs": {
 "ok": true,
-"ultima_lettura": "2027-01-02T01:51:37Z"
+"ultima_lettura": "2027-01-02T02:41:49Z"
 },
 "BleepingComputer": {
 "ok": true,
-"ultima_lettura": "2027-01-02T01:51:37Z"
+"ultima_lettura": "2027-01-02T02:41:49Z"
 },
 "DataBreaches.net": {
 "ok": true,
-"ultima_lettura": "2027-01-02T01:51:37Z"
+"ultima_lettura": "2027-01-02T02:41:49Z"
 },
 "The Record": {
 "ok": true,
-"ultima_lettura": "2027-01-02T01:51:37Z"
+"ultima_lettura": "2027-01-02T02:41:49Z"
 },
 "ransomware.live": {
 "ok": true,
-"ultima_lettura": "2027-01-02T01:51:37Z"
+"ultima_lettura": "2027-01-02T02:41:49Z"
 }
 },
 "voci": [
@@ -43,6 +43,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZjZNVC1JWFEwcXRaUWxrV2RrWDFlcUJjNnQ2a21oOFB1anIwS3VfZ1Y0a1EtTkloRzI4V2JXMWJjSU42V1VhVXBSWk9hTmd4c2lSVEVTcThkR2lzeEx4dnFGRXR1eUVDWmp0c2drZmFtX0x1ZWdKZS1hTC1TR3ZDSUx2SUtiSFBoeVZkdDJ5QmJZTWZHVWN6Z2ZDOXRQbjVS?oc=5",
 "data": "2027-01-02T01:44:19Z"
+},
+{
+"id": "60f58b08dcd3acd4",
+"titolo": "National Party platform hacked: Members sent fake password reset email",
+"vittima": "",
+"testata": "NZ Herald",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbHM1MHZJSXdNbDVRVXhqb1c2eUdDYjA5TVhkZjVtOG1QbTNQdnNENjNseHRhMUFvVzMwRWFycFNhVHQyNW1uQllVV3p1eGh4TzFuTzBweURucHVUUkQteHRic1lnRUh0b201U1JPbE8wdEpJR1JzTFkyaENIMGRfd1M1eEpIZ05tc3hpS0lhb2hqdHdWb2FkX05IYjNNWmxYZjFQUUd4aUFKMzVtZGdzUktDZHRGRlA1MHpmZWNJNEozQnE3NEhVNXJ6cUtqa2p3Wm5sdEFqbFl0eWRhUUQ2YWI1X0EwZExnaWc?oc=5",
+"data": "2027-01-02T01:35:41Z"
 },
 {
 "id": "fbb43933f2b44fcd",
@@ -72,6 +81,42 @@
 "data": "2027-01-02T01:04:21Z"
 },
 {
+"id": "0312ad90f1785cbf",
+"titolo": "Wetu breach exposed up to 400,000 travel records, including trip plans",
+"vittima": "",
+"testata": "Hacked.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0Vk9xSWVUdV9tTXcxWkdwN2tvWjhvTExHblJhWG9RMnBqdlRXbXk1WmxEaGd5WWViUVRsb25NSzZ3RkNHR2xqeW9sR2xGZFRELTViM1dLcklYRXBadzd2LXVBYnJlenB6UzlabDA1anBtRFp0SFBr?oc=5",
+"data": "2027-01-02T00:47:01Z"
+},
+{
+"id": "dc7c716a073e8432",
+"titolo": "Seoul National University email vendor breach exposes names and affiliations",
+"vittima": "",
+"testata": "Hacked.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4a3Z3UFJKREh4Zm5RclJxOVU1YmsyeUV6N0pBYkZMYXZjc2JMczJkZ1pNOE4yTlJpblR4QUJxZkhZTmNQNFFQclFMbFNSdG5ESExLMUJEZGpTeXFqcU5SVVFMV2c0VlZseXFlZnVQRlNZTEJ2RXFuQ0xhX0tZajg?oc=5",
+"data": "2027-01-02T00:47:00Z"
+},
+{
+"id": "71b93e7496947bad",
+"titolo": "Luxembourg’s ISO Groupe warns clients to verify payments after data theft",
+"vittima": "",
+"testata": "Hacked.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93c3g1c3UteDNiMU5TSU5jQnZScUhpQzJJRkQwRVU1X2kwQlZSVUxxVC1zZUZBSGEwVS14SGdWVjd0RU1jQTF0VzU4OFllTll6dXJud01LQWZrQ0t5bG93cWtCQmtFS1dvRVBBYjB0Mjl2RmpKSmpaRHhWQS0tZw?oc=5",
+"data": "2027-01-02T00:46:58Z"
+},
+{
+"id": "eed8934231f37afb",
+"titolo": "Gilbert investigates cybersecurity incident amid broader concerns across Arizona",
+"vittima": "",
+"testata": "ABC15 Arizona",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdExMQUhYcVFxdURqbmg1OGtzc0dwMjE0WVBYMS11Ri1jM0hqTXIwQXFIbmRYQjhBQjNhaXM0dDFSOEVuUXNXRnc5X280cV9Wd0s4NWJ3anJuWkRLbXJfaTRKSGJQal9xYmlsODVuTG1hdFhBb1N0VGptbGxpb0RpSlZaOWFUM25nMVhqWE1NbDBNLV9JU2tpb2Z3VGxFcW9Oa1NjUng3Zl9SLWlDbGRSbHNlQjNjVnJCbS1jaDdmQnRSV05oUzJTb3FzOXBnbXJYWS1fakx3?oc=5",
+"data": "2027-01-02T00:40:25Z"
+},
+{
 "id": "d68c745470165c77",
 "titolo": "New York Secures $1.2 Million PowerSchool Breach Settlement",
 "vittima": "",
@@ -79,6 +124,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3lTclZ3UEZWNkxudnBvaG5oQjFqUUJYMlZoY1VqUU5kcW5EbGUzQVBjQ1kyYmxDam1mbjZSRV9LNGJVWFBCYV9zNUR6SEkybFFma3VycE5BMGJPNjZNb0Vpc251V25aWm9KQWQzQUVadGRvOXhIdVh5cklGaVFWMEVjZTBPZzZTNllwLWt3?oc=5",
 "data": "2027-01-02T00:38:23Z"
+},
+{
+"id": "276202934899b52b",
+"titolo": "Chemist Warehouse Says 4,300 Customers Affected by Breach",
+"vittima": "",
+"testata": "findarticles.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONEpYWXVuRU94dmI5VTA1cmxXb2ZseXpiMjZMYlhLNW9QLVFJNldJS2ZCSzY3SzBac2lGZ2RTaGtzYjdxM1AxNEdaNnZiMXpCWGUyb1FfVE91ZHUwdWp6MWh5SXltX0FiX3AxazBCenoyVTJRUVV6ZWk1YUIzbmJVUl84cEs3MDg3b0NqR1ln?oc=5",
+"data": "2027-01-02T00:34:49Z"
 },
 {
 "id": "c500fab727a95e5c",
@@ -1575,6 +1629,15 @@
 "data": "2027-01-01T16:21:06Z"
 },
 {
+"id": "10143bfcef9bf78a",
+"titolo": "France hit by major data breach as hacker claims to have stolen 120 million records from national identity agency",
+"vittima": "",
+"testata": "www.systemtek.co.uk",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYkxqcWlhU1ZUQ0VUc2dDR1Q3SFgtZFJ3TnZNdVhkeWJQRGFzRVB2M0dodnp4emlMeERVcDFlZU5MVWpTbkwzaHJaN1VhTExqd2VBaklINjlYTkdkM2tnNUlVbjE3Tk12SXlHb1FMZkNyVzlqVVpFSXpvTEw1ZlRpekR4bHhoZ1ZuX0swY21pbk9SS01rbmtYampMZGU2czdXdXNhcWwzMmdnNnFyc1BNZ3ctNktaWUhWRDk1dDBQeGNteUFTcWVtVXRoRDFCX3hWUGF2SDMwam5YUEtPRmtMeXk0TjU?oc=5",
+"data": "2027-01-01T16:20:00Z"
+},
+{
 "id": "93ed3e5ea8d35041",
 "titolo": "Plaud says data breach compromised user recordings and AI transcripts",
 "vittima": "",
@@ -2977,6 +3040,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcGdqbXFTY3lxSkNQb1F0clZUUnNUWVFVdk5ubHVvM2F4ckJ5Z01SMUFoNVlKZ3hoSlRhNENhU196dndMbHczQnY3T1laNzFiZVp5cklxRTlzd2xGcjgyVGg0cW11Uk1CSmRxVXJCU0tKaDFHRDd2WjlpaXh3UFFQTzFNa0lqaWtTZ2NONFlUakxYM0FySDNPVEZOUllWNkEtWUxYc3RLeFNMOWVhc2dINWc0VWp5d3BPMG8wVzRqUGJMZlpZX2tmelNZZU0zdTVIX2tQbDNFUkhtMFJ5amt0X1A5cFZmd1ZqVjVV0gHwAUFVX3lxTE5hcGo1dzhZZndGU05BejdWcm1QU21nWl9iMFBheXZ4bjBodmpHNEtYazYzeTBJUlpXTmREbHFyMVVEYjhSd1dKUTNobXRxV19OMkpXNGhEWFJsNlZCUGFEenY2MHJQV3RiRlZHckE5OENldHZnVnR3T3UtNzhyeEJnUHplZXJfOFZHTVFxblh4bFF4WUNUSFlUMWpRQUgtalYtRTNtY0NCQ0Y1MHcwcnpPVGhjelA5NW1aTzBBeGoxdmRfWV9aMGFVX1Z1OWZjR0pMcTFpTWNGY2lsVWlMVmcteWdLUzZLY01WbUVDbHYyWA?oc=5",
 "data": "2027-01-01T11:42:20Z"
+},
+{
+"id": "2b50b11be7652fe4",
+"titolo": "2026 Year Strained Resources of Charities, Witnessed AnMed Cyberattack",
+"vittima": "",
+"testata": "The Anderson Observer",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUkxzX0lMMFp0b1d1YW9OSDZJN3ktanNVdHBnN19KMTdQeV9OMHlhcUZWenpHZTBtNnk2SHhKOEo1NEVKOWlyekhiRTFjOXVWbGdmbmlzUjdLeUItUm9vdTFETHJlUm9KNTFZcDVIbFpxb0pnLW5PSHpDaHItbjI4bjBYQjBxaGNraS1ZTE9FUUE5bkV3bDRqME9iN1RoN01vVTJMcWY2YlY2Ymc?oc=5",
+"data": "2027-01-01T11:39:03Z"
 },
 {
 "id": "55eae44920bc95bb",
@@ -50884,15 +50956,6 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWWxNVzFsNlpxX3UzWkZmakpGX1FMN0JYcDhyNG5CMHlINDBBZEhCM2NGOEgzYlhjVUJtSEJnclVyQWNRSS1ZU3RtOW5QNDk2ZHNEQXg1MWpCMjlmazFPcklySEtDMkZ0ck95eF9KcUMzdGxyd1EwQ2Vnbm8yZWNJYzFHTnJRT0FrUzJ4M0RaWlJURFFjRUNJQ1NsQ1Q4SFJZUjBVODJQbXhtaHZ4djFoUGlmWnlSUdIByAFBVV95cUxQM1VtS09kTWFUUUl2VXVtd0lRQTQxS3BMdXpIUEhtS0E4SWJuT2lta3E1LTIzc1BKbDlwM3BzUTRjbXREeTB1N093cjlYMmxkMTQxVklaeklSRGNwZ1BzVC1ZeVRqanM1ZE1DWl9FeGF3bnlRbmZnYk1xODBKUEZldHUzakd0eU4wX1U5U1NEemJQT0R6N29ya2FsTXhjc2NsQVRnOVRSRUtnR2NmZDA1WXEzUy1OdU1GaTdBN2hnTlRGdGtQS3pOVQ?oc=5",
 "data": "2026-12-23T02:46:39Z"
-},
-{
-"id": "0816e7a3447a96f2",
-"titolo": "Voya Sued Over Data Breach",
-"vittima": "",
-"testata": "planadviser",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zSHRXTHItd3F1NTl1UG5NcmFRemRpRWN6Yk50U2NjV2p4X2Y5N3FNbHJ0RndsVWFSU1JiRGp6U0NyVVJhSmtKTGRMa0FvclpZeUdaMmJKeG5MWnhoN0d1djJsZlhrdw?oc=5",
-"data": "2026-12-23T02:16:54Z"
 },
 {
 "id": "967bbb2102b2e5b6",

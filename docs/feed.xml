@@ -6,8 +6,60 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sat, 02 Jan 2027 01:51:36 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 02:41:48 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-163990 - LiteSpeedTech LiteSpeed Web Server [CVSS 7.7 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163990</link>
+<guid isPermaLink="false">CVE-2026-163990#poc</guid>
+<pubDate>Sat, 02 Jan 2027 02:41:48 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 7.7 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>lscgid in LiteSpeed Web Server Enterprise before 6.3.7 and OpenLiteSpeed before 1.9.3 allows a user who can write .htaccess files and execute CGI scripts in a virtual host to write attacker-controlled data to root-owned files, leading to privilege escalation to root. lscgid runs as root and, before switching to the unprivileged CGI uid, calls fixStderrLogPermission(), which lstat()s the path taken from the internal LS_STDERR_LOG environment variable and then open()s that path as root and dup2()s the descriptor onto the CGI's stderr (fd 2). The check only requires that the target exists, is not a symbolic link, and is owned by a uid different from the CGI uid. LiteSpeed Web Server normally sets LS_STDERR_LOG itself, but an attacker can override this through .htaccess 'SetEnv LS_STDERR_LOG &lt;path&gt;' or a RewriteRule with the '[E=LS_STDERR_LOG:&lt;path&gt;]' flag on OpenLiteSpeed (which does not process SetEnv in .htaccess). Pointing the variable at, for example /etc/crontab or /etc/cron.d, and writing a valid cron line to the CGI's stderr, results in arbitrary command execution as root.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/kaaangumus/litespeed-stderr-root">https://github.com/kaaangumus/litespeed-stderr-root</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163990">https://www.cve.org/CVERecord?id=CVE-2026-163990</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163990">https://nvd.nist.gov/vuln/detail/CVE-2026-163990</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-163990.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-163990.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-163905 - NocoBase NocoBase [CVSS 9.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163905</link>
+<guid isPermaLink="false">CVE-2026-163905#cvss+poc</guid>
+<pubDate>Sat, 02 Jan 2027 02:41:48 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>NocoBase before 2.2.59 contains an incorrect authorization vulnerability in the @nocobase/database Repository that allows authenticated users to access unauthorized collections by supplying a targetCollection or values.__collection override. Attackers with self sign-up accounts can call actions like uiSchemaTemplates:get to read other users' e-mails and roles and grant themselves the admin role.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/superslop/CVE-2026-163905">https://github.com/superslop/CVE-2026-163905</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163905">https://www.cve.org/CVERecord?id=CVE-2026-163905</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163905">https://nvd.nist.gov/vuln/detail/CVE-2026-163905</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-163905.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-163905.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-162674 - ireader media-server [CVSS 7.1 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-162674</link>
+<guid isPermaLink="false">CVE-2026-162674#poc</guid>
+<pubDate>Sat, 02 Jan 2027 02:41:48 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.1 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H</code></p><p>ireader media-server through 1.0.0 contains an integer overflow in libmov's mov_read_stsz(), mov_read_stz2() and mov_read_stsc() that leads to a heap buffer overflow. Attackers can supply a crafted MP4 file with a stsz, stz2 or stsc count of 0xFFFFFFFF to wrap the allocation size, causing memory corruption and crashes.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/n4n45h1/CVE-2026-162674">https://github.com/n4n45h1/CVE-2026-162674</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-162674">https://www.cve.org/CVERecord?id=CVE-2026-162674</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-162674">https://nvd.nist.gov/vuln/detail/CVE-2026-162674</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162674.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-162674.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-161273 - arangodb arangodb [CVSS 9.9 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161273</link>
+<guid isPermaLink="false">CVE-2026-161273#cvss+poc</guid>
+<pubDate>Sat, 02 Jan 2027 02:41:48 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.9, self-hosted deployments that do not explicitly configure JavaScript security allowlists permit server-side JavaScript, including user-defined functions, to access files, environment variables, startup options, and outbound network endpoints with the arangod process's permissions. An authenticated user able to register user-defined functions can expose secrets, modify files, or make server-side requests, while managed AMP deployments are not affected. This issue is fixed in version 3.12.9.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/wioui/arangodb-CVE-2026-161273-exploit-provefinch">https://github.com/wioui/arangodb-CVE-2026-161273-exploit-provefinch</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161273">https://www.cve.org/CVERecord?id=CVE-2026-161273</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161273">https://nvd.nist.gov/vuln/detail/CVE-2026-161273</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161273.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161273.json</a></p>]]></description>
+</item>
+<item>
+<title>AGGIORNAMENTO: CVE-2026-160013 - Wasiliy Strecker Contest Gallery [CVSS 9.9 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-160013</link>
+<guid isPermaLink="false">CVE-2026-160013#cvss+poc</guid>
+<pubDate>Sat, 02 Jan 2027 02:41:48 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Improper Control of Generation of Code ('Code Injection') vulnerability in Wasiliy Strecker Contest Gallery contest-gallery allows Remote Code Inclusion.This issue affects Contest Gallery: from n/a before 35.0.3.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/1xPwn/CVE-2026-160013">https://github.com/1xPwn/CVE-2026-160013</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160013">https://www.cve.org/CVERecord?id=CVE-2026-160013</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160013">https://nvd.nist.gov/vuln/detail/CVE-2026-160013</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160013.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160013.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-156489 - pydantic logfire [CVSS 9.2 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-156489</link>
+<guid isPermaLink="false">CVE-2026-156489#cvss+poc</guid>
+<pubDate>Sat, 02 Jan 2027 02:41:48 +0000</pubDate>
+<category>CVSS</category>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 9.2 (&gt;= 9.0, fonte CNA); PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 9.2 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N</code></p><p>When an application instrumented with logfire.instrument_mcp() from the Logfire Python SDK calls a tool of an MCP server, the name of the tool is used as part of the message template of the created span. As this name is provided by the MCP server, the message template used by Logfire can be controlled by the server, which can result in denial of service or arbitrary code execution. With version 1 of the mcp package, instrument_mcp() wraps the BaseSession.send_request() method to create a span for every request. For tool calls, the wrapper appends the name of the tool to the string passed to Logfire.span() as the message template, which is then formatted using the attributes of the span. These attributes include the request object. Logfire message templates follow the str.format() syntax, meaning fields can perform attribute and item lookups on these attributes, and can specify a format spec. A tool call is affected if the MCP server isn't trusted and the tool is called using the name advertised by the server, for example when the application lists the tools of the server with session.list_tools() and passes one of the returned names to session.call_tool(). Version 2 of the mcp package isn't affected, as instrument_mcp() does nothing there. The Claude Agent SDK integration built the message template of tool spans in a similar way, and was fixed in the same commit. Affected are applications using logfire.instrument_mcp() with version 1 of the mcp package, and calling tools of MCP servers they don't trust (such as remote or sandboxed servers). The impact is data disclosure if the attacker gains access to the formatted logs, arbitrary code execution under some conditions, and denial of service with certain complex string formatting patterns. The issue was fixed in commit 473677179b1e47308fcd87210ef2177e1caa8ac5. Message template formatting was further restricted in commits 137643a582fe978e122ece1a5c5bdd6e09ab91dc (6.0.1) and 0cac3ba7a049686b329ab334343e820dac593788 (6.1.0). As a workaround, only connect to trusted MCP servers, or validate the names of the tools (e.g. against the [a-zA-Z0-9_-]+ pattern) before calling them.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/wioui/logfire-CVE-2026-156489-exploit-provefinch">https://github.com/wioui/logfire-CVE-2026-156489-exploit-provefinch</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-156489">https://www.cve.org/CVERecord?id=CVE-2026-156489</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156489">https://nvd.nist.gov/vuln/detail/CVE-2026-156489</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156489.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-156489.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-163802 - D-Link DCS-932L [CVSS 10.0]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-163802</link>
@@ -137,14 +189,6 @@
 <description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.1 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.1 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H</code></p><p>jmal-cloud-server before 2.16.11 contains a path traversal vulnerability in MultipartUpload that allows attackers holding a folder share link to manipulate files via unvalidated chunked upload identifiers. Attackers can send crafted identifiers to POST /api/public/merge or /api/public/upload to recursively delete other users' storage directories and write chunk data outside the chunk store.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163919">https://www.cve.org/CVERecord?id=CVE-2026-163919</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163919">https://nvd.nist.gov/vuln/detail/CVE-2026-163919</a></p>]]></description>
 </item>
 <item>
-<title>CVE-2026-163905 - NocoBase NocoBase [CVSS 9.8]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-163905</link>
-<guid isPermaLink="false">CVE-2026-163905#cvss</guid>
-<pubDate>Fri, 01 Jan 2027 15:19:00 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.8 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.8 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code></p><p>NocoBase before 2.2.59 contains an incorrect authorization vulnerability in the @nocobase/database Repository that allows authenticated users to access unauthorized collections by supplying a targetCollection or values.__collection override. Attackers with self sign-up accounts can call actions like uiSchemaTemplates:get to read other users' e-mails and roles and grant themselves the admin role.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163905">https://www.cve.org/CVERecord?id=CVE-2026-163905</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163905">https://nvd.nist.gov/vuln/detail/CVE-2026-163905</a></p>]]></description>
-</item>
-<item>
 <title>CVE-2026-163891 - PGYER codefever [CVSS 9.1]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-163891</link>
 <guid isPermaLink="false">CVE-2026-163891#cvss</guid>
@@ -185,14 +229,6 @@
 <pubDate>Fri, 01 Jan 2027 14:25:05 +0000</pubDate>
 <category>PoC</category>
 <description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.7 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N</code></p><p>SOPE before 5.12.15, the application server framework used by SOGo, contains a path traversal vulnerability in the web server resource handler that allows unauthenticated remote attackers to read arbitrary files accessible to the SOGo process. The _handleWebServerResourcesRequest method of WOResourceRequestHandler passes the resource name and language components taken from the request path to the resource manager without rejecting path separators or dot segments, so a request containing encoded '..', '/', or '\' sequences resolves outside the resource directories and returns the file contents. In deployments such as mailcow-dockerized, exposed files include configuration containing credentials that grant access to every mailbox.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/al4n4n/achilles-heel">https://github.com/al4n4n/achilles-heel</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160795">https://www.cve.org/CVERecord?id=CVE-2026-160795</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160795">https://nvd.nist.gov/vuln/detail/CVE-2026-160795</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160795.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-160795.json</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-160013 - Wasiliy Strecker Contest Gallery [CVSS 9.9]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-160013</link>
-<guid isPermaLink="false">CVE-2026-160013#cvss</guid>
-<pubDate>Fri, 01 Jan 2027 14:25:05 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 3.1 9.9 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 3.1:</b> 9.9 CRITICAL<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H</code></p><p>Improper Control of Generation of Code ('Code Injection') vulnerability in Wasiliy Strecker Contest Gallery contest-gallery allows Remote Code Inclusion.This issue affects Contest Gallery: from n/a before 35.0.3.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-160013">https://www.cve.org/CVERecord?id=CVE-2026-160013</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160013">https://nvd.nist.gov/vuln/detail/CVE-2026-160013</a></p>]]></description>
 </item>
 <item>
 <title>CVE-2026-158615 - HAProxy HAProxy [CVSS 7.4 | PoC]</title>
@@ -790,38 +826,6 @@
 <pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the SetAIEnable function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128807">https://www.cve.org/CVERecord?id=CVE-2026-128807</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128807">https://nvd.nist.gov/vuln/detail/CVE-2026-128807</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-128806 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-128806</link>
-<guid isPermaLink="false">CVE-2026-128806#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the TestTelegram function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128806">https://www.cve.org/CVERecord?id=CVE-2026-128806</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128806">https://nvd.nist.gov/vuln/detail/CVE-2026-128806</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-128805 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-128805</link>
-<guid isPermaLink="false">CVE-2026-128805#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the TestEmail function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128805">https://www.cve.org/CVERecord?id=CVE-2026-128805</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128805">https://nvd.nist.gov/vuln/detail/CVE-2026-128805</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-128804 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-128804</link>
-<guid isPermaLink="false">CVE-2026-128804#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the SetTime function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128804">https://www.cve.org/CVERecord?id=CVE-2026-128804</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128804">https://nvd.nist.gov/vuln/detail/CVE-2026-128804</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-128803 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-128803</link>
-<guid isPermaLink="false">CVE-2026-128803#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the SetHostname function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128803">https://www.cve.org/CVERecord?id=CVE-2026-128803</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128803">https://nvd.nist.gov/vuln/detail/CVE-2026-128803</a></p>]]></description>
 </item>
 </channel>
 </rss>
