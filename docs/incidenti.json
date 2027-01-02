@@ -1,40 +1,157 @@
 {
-"aggiornato": "2027-01-02T10:28:36Z",
+"aggiornato": "2027-01-02T11:04:39Z",
 "fonti": {
 "Google News": {
 "ok": true,
-"ultima_lettura": "2027-01-02T10:28:36Z"
+"ultima_lettura": "2027-01-02T11:04:39Z"
 },
 "Google News (inglese)": {
 "ok": true,
-"ultima_lettura": "2027-01-02T10:28:36Z"
+"ultima_lettura": "2027-01-02T11:04:39Z"
 },
 "Cybersecurity360": {
 "ok": true,
-"ultima_lettura": "2027-01-02T10:28:36Z"
+"ultima_lettura": "2027-01-02T11:04:39Z"
 },
 "Security Affairs": {
 "ok": true,
-"ultima_lettura": "2027-01-02T10:28:36Z"
+"ultima_lettura": "2027-01-02T11:04:39Z"
 },
 "BleepingComputer": {
 "ok": true,
-"ultima_lettura": "2027-01-02T10:28:36Z"
+"ultima_lettura": "2027-01-02T11:04:39Z"
 },
 "DataBreaches.net": {
 "ok": true,
-"ultima_lettura": "2027-01-02T10:28:36Z"
+"ultima_lettura": "2027-01-02T11:04:39Z"
 },
 "The Record": {
 "ok": true,
-"ultima_lettura": "2027-01-02T10:28:36Z"
+"ultima_lettura": "2027-01-02T11:04:39Z"
 },
 "ransomware.live": {
 "ok": true,
-"ultima_lettura": "2027-01-02T10:28:36Z"
+"ultima_lettura": "2027-01-02T11:04:39Z"
 }
 },
 "voci": [
+{
+"id": "532296a897fecac6",
+"titolo": "SBP orders banks to compensate cyberattack victims",
+"vittima": "",
+"testata": "Daily Times",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNblJUYlNNSy1pRWNyZTFtRGUxaUdwSmVNMVRTVnA2UUdxUFBUTjZkZGF0TkVjTExmN1AxWmpQOXVOaVlrRnN2NnpnWTBaNm1MMl9lc3BKcVdobTZ5eVlJLXBwNEhJbUhHY3ViVXpDZmY3NGhNOFh5N1NCRGJENUtWY1Y2QjA2a1ZyN0d5dTN3?oc=5",
+"data": "2027-01-02T11:01:41Z"
+},
+{
+"id": "5c0fed5b80d82403",
+"titolo": "Mazda Warns Up to 10,831 Business Login Records May Be Exposed in Cyberattack",
+"vittima": "",
+"testata": "MotorBiscuit",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdHFBZFI2cXFWMTFaMlZ6TVpRVDJJQ0dIMDhCdEl4U05wQjZOUkZiRGoxaU40UF9xaWZONGYyVDBDd0xGZTRTX2IwN2stdjNzcXlodFlES1RZSDV1RHBYRGhsb1pXYmZmTHM5S3hWSGhoUkRlTEdOaTNJeGJRNXRINjJiOFZua3JJZWVvSHJaeUV5NElTcm1PWHV1OXA1N1M1bGpMMER2LWF6UQ?oc=5",
+"data": "2027-01-02T11:00:28Z"
+},
+{
+"id": "67f7fc25697cddbc",
+"titolo": "Attacco informatico alla Regione Toscana, servizi digitali ancora in tilt: ripristino non prima di mercoledì",
+"vittima": "",
+"testata": "Radio Siena Tv",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN0FnN2YtcUZKYXZ4ZU9IRGlvd2ZVMG1OZ0d1THlEVlBWSnpSaHh6Q2xtRDZCaDc1M1F4VGg1VEJZalFUaE8wZjFybmFGUDFPZTV0VzlRX3FsdWRzNElmSUExTEs5a1ZCTFk2ZXJ6bnFvWU9RbXpRZ1lKUGRCQXdqUkNCN0VZOUU3cnFlSnJPb0lWMmZNdHpiVDZobmRmWTl2X3lMbGhENkxKMmFjSFcxU0gzNnZEYURzWll2TW1mMXhRM0JQcUw4MVBFRDZuNVRm0gHWAUFVX3lxTE8xSy1yQllPNXVkSlJKUW1WZ2RZTWk5SElqVFdyb25GSkpocGVGbDBrNndBbVhxS0YzZG5DZ2kwVkw4RGpSWmxnUEZhVEtHbE5VY3FmeGFfaDgwSHVKemRzWnoxU2dxTmMwVVFXZWJDbVhjUEgzYXV6aDNmLS00Zlp3Rm9WR2Ywa1VMVzZ1Qld6UWtVTjNpX2dJX2RBWGFMMjFkLWNIdTV5a016NU5kUnRidlhyWjI0YmJWWFE4VzB0cUVKTUY5aXhZM2x3S21lNnFnQXVtb1E?oc=5",
+"data": "2027-01-02T11:00:17Z"
+},
+{
+"id": "575570e1f474c980",
+"titolo": "Toscana sotto attacco hacker | la sanità digitale rispolvera le ricette rosse",
+"vittima": "",
+"testata": "Zazoom Social News",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPenlzaS1FeEFOQ3Y4bm9UQ0VqLTVxN1FXV3hzRXBRRUJfN2QzS2otZXBpSDlGTEJzdkZtenJkN1JQaFpRRHZwaGNPYjhMdGZocUJCZFBWZ1hRSWpfSzluYk1NdjE4XzlRWlFKZi1hMzdYSnRUMDhPUHlNbjZBclJMNTNHYzJJVWxfTWJIaVBsRTVtcVZaV0VkMktXeHBibnVIYkpaWlVKLW50ZEJBZUNWeFUwTzRWNE1pQnc?oc=5",
+"data": "2027-01-02T11:00:00Z"
+},
+{
+"id": "806bb1b7e3fb6633",
+"titolo": "Plaud, violazione dei dati: registrazioni e trascrizioni AI a rischio",
+"vittima": "",
+"testata": "HDblog.it",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUFFSNlFJb0VoUHVwNHV5Mjh1QTNOVTNZMWZFUERXc29WV3kzbzNJWlI3Qkt1MFpxQXl0Wk1iWHNIcG9IVDhCRFZyZXBpT3hJR1pBX05LVmVXU1V3czNuMElqc0VXamdpWUtJUHJaejhQWmt0UXFEN25LZWRYcjZleHllcmpwc1d5cW95eGtUQWNoRmlFVzM1MnEyS3I?oc=5",
+"data": "2027-01-02T10:55:00Z"
+},
+{
+"id": "996973431bec4bb8",
+"titolo": "Major UK hospital operator is hit by cyber attack as systems pulled offline",
+"vittima": "",
+"testata": "The Sun",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONW5hYkRYd0Nsam5USjI5VnUzc0F0b0pmaFd4TnpfR2NKbFA3UkZRT3dESW8wSVVMLWlwT1k0V2UtY3VXM0tqMGZvcTJTVXdjM1JUbXFOeFhNRGxnY3lROEJyclhYbnB5S25mbTc2OWdpZWsyNlc5aWhNXzNBWndwbXQtMldoYUZ1RFlxdkZmaw?oc=5",
+"data": "2027-01-02T10:55:00Z"
+},
+{
+"id": "df2275cd9f998e6e",
+"titolo": "Attacco hacker a Regione Toscana, incerti tempi ripristino servizi digitali",
+"vittima": "",
+"testata": "Firenze e dintorni",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNdFJBandoX3c3cFdhMWZqOWMwTTBVemtEOVhUMjRLRzB2SUt4bm5oazIxNHVQWkhpNk4xM19GZ2VvTG1mNld6ZzlaTjR6T18wcV9BQThjbnU1NEhucGV1S2ttMmVRZ1o3eXZ0ZXY4Zk10UHFwWWxmZUZsVjBHN0VQekl3eVpzQTQ3eEJoY19NOWRlNnhaY3lhR0pwcVNsZkI2WjB6dnFEa2NTeWgtQkw1b3hRd2NuMFNsWXY0c0RGcEh3M3R5S3ZvS2VaUnpJdkZjYnZOc1hMNmY4Vk5lanRyNXRhWDM3VEZ3NUtVcXpITGE0Y0pWZG5OQWRVVDMyZDVoSUpIRmhGQTZaVUNsSjJsWTFWVlFTbWZ0MGlmRTVNY0tnbkFTWkpseHRFWlozSEk?oc=5",
+"data": "2027-01-02T10:52:00Z"
+},
+{
+"id": "71952383d14d11f6",
+"titolo": "Binance Wallet Suspends Relay Route After Cross-Chain Security Incident",
+"vittima": "",
+"testata": "UrduPoint",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMHRhYzBWdVFnU2JyamFYUWduTk11ODlXVlRlWVZTVS1URFlXbm1SeGdfc2FDN0NzdkFfQkNvWFozTUhaaEVTektQdnF3Q0pGQ3dsazJjNXc1aE4wRHZhYkp4RVhNRkowcjBrM3FJTWpZeWJta0phbFhUd2Q3TlFwd1VxemdpcjBpUmZPeFY5MVVobjVVNjE0SGJDZFpSU2NVMFNobVdrZnhUZkI2c1drZF91aXZuVDhhM1VpZXhsVW45bmVqbVhYcUJoNWtQT01DMnhSTF9KbkxlQQ?oc=5",
+"data": "2027-01-02T10:50:01Z"
+},
+{
+"id": "dc6d785e564662c9",
+"titolo": "Toscana sotto attacco hacker: la sanità digitale rispolvera le ricette rosse",
+"vittima": "",
+"testata": "L'Ortica",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd29hRURpclhYU0l6a3NMZUVVeF94ZHFGVkV6RjB3MldqUjlyVzFISmFtV3FFaHNnUU9pZXRpaVlKOE1hNExqZUJwUnlLN1AwMTktTFJIV1VJVGVRM0N3Z3FIcU44NHluU0FxTWNxZDJMUmE2U0pfMjdQdVBkdTV2VGFFd1VCb1FRYjBVZ1VWc21LMVJMbEt0alY4V2xMNzF5cU45WFp6enZmSUg2Z1RF?oc=5",
+"data": "2027-01-02T10:42:47Z"
+},
+{
+"id": "5002b719418640e6",
+"titolo": "SBP orders banks to ‘immediately compensate’ customers for cyberattack losses",
+"vittima": "",
+"testata": "Business Recorder",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdy16N2FFeWI3NTAyS0ZXam1tMERmQVVmS1BUS19YWVNrN29CZGMtSUI3dnJxTUNncDlENkF5Y01ORm1wMDd0OHRDQTVVS3c2d0RnUkNiQTZrb2tuSVVzb0RiaUltc01MeWt0Vm5NS0FsUmlNOVljT0JuUzYxbWF4QmdnZlo2ZHowQUpSZVI2bEVCNHNkM3B2OHVxVENibWhtcnIxLTZDOWJQU3dvZkpRSDA4dDB6Z9IBVkFVX3lxTE5zY0ZrQW5UUEswWVBCUlpsVVJVeVlXZ1RHZVhndDhhMmxMWENDU0t5SVRUd01GSk4xMmNnNk04NlREczVaTVZiMDhsTWVMQUJuNXNhTV9R?oc=5",
+"data": "2027-01-02T10:37:28Z"
+},
+{
+"id": "5f6f81d6e501d972",
+"titolo": "Attacco hacker alla Regione Toscana, servizi digitali ancora bloccati: gli aggiornamenti",
+"vittima": "",
+"testata": "La Nazione",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3ZDJ1eDdqcnNBNmZoRkx6T1hacDF2by1ycFRDb0FaQ1BYZEU1elN4WjFEN0JsNWY4UXQyRldGc3BsODlqTktHZ0FLclRycENmXzZvZS1oRGszMEprdmlUYW9JN24tLUhjNmFaWTNtTEdSVDlCU0p6anM0OUc?oc=5",
+"data": "2027-01-02T10:31:44Z"
+},
+{
+"id": "e8aec4d6f0db844e",
+"titolo": "German Intelligence Warns of AI-Driven Cyberattack Threats",
+"vittima": "",
+"testata": "OECD AI Policy Observatory",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1ZnRndElTeFNMaG9xalltU0Eya3pmVDBCbUlFR3lZck9jVzE4OFYzQkVJejZFQWt3dmR3bFBwa1ZBMndTZTZFeHNuN2tDQlhxQUJJbF9Tbw?oc=5",
+"data": "2027-01-02T10:28:48Z"
+},
+{
+"id": "48cf20e94be80791",
+"titolo": "Attacco informatico alla Regione Toscana, problemi con le ricette elettroniche. Disservizi: a rischio fino a martedì",
+"vittima": "",
+"testata": "Arezzo24",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSFlYaXZncnd5RjVwcFdjQkZVb1Zqb0FfSERxRE15VjEwdTQzdWpub2JyRE9SNGZac1dMVGRtbU5jakNrWEp6S3lXNWhaeTZqQTQ0RGJrMktiemV5QmdtamUwMUgwNUlRZms3WlhfTVI2eW5ydVo1WUVuQnBVU0lyY1BsVG9HMXdRT1EzS1ViWnVCOV8tdF9DTlhaZWVqR2hKaTYtS0RXcGhNVkdKOVl1MndLVDJEcDVmblRsSVFTZTNUN3hBU3JOZEEtVl90bWlVbFJTdlZGR3ZQNjhXNklWdGo4MmdUUU1OVHVv?oc=5",
+"data": "2027-01-02T10:25:51Z"
+},
 {
 "id": "a99bab831dad7a18",
 "titolo": "Toscana niente ricette e server regionali in tilt | l’attacco hacker fa saltare centinaia di prelievi",
@@ -79,6 +196,15 @@
 "fonte": "Google News",
 "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSDlOdVFJRkUyN3R6R1ZYU0taVjBuODFsYlFNOGs0cmFMUFQxRFBCNldZaVg1bWUzZEZWV0VpbHlIVU95Z08xTFRLd3RLOWJiTFFKdWVUUVp3YnBGZHhJNmJHd3lfTGFlSWdNTFJHckdPb1FqMWRoQ1p4b1JZSmZNaFpVRnBOVlpMSUpiOFhhNXBrWS1aY1FrV1J0UUZTZkx4bjhHQjRn?oc=5",
 "data": "2027-01-02T10:21:40Z"
+},
+{
+"id": "747b863b701543f0",
+"titolo": "Attacco informatico alla Regione, tecnici al lavoro",
+"vittima": "",
+"testata": "ToscanaMediaNews.it",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY2I0dGRqYkczMGJtbkpGelhjTG41ZmRySkNPZ2hFaGMwUmdZUWctMGljb3hHbE9KNXRhalNybGVOVk9iM1dwUVhBY0Fxb1NEUDl5c0paV0NodzM2WWtfd1plbjBTajlVckR1YWc0V0NKMU9TNk9XTU9UMUZ3a2hnc3RzeVF3YzBBdnZ4VjdSQThVS0lJTFhxWkNn0gGfAUFVX3lxTE1KRTI0ZTlfaVNzQ19ZdWhrQ2dDcDFOZFU1V0VfeUNvWkRNZ3dwVDJJOFVELWlIUE9HbVR4UURPd0hMYmU1TEFMMDFTa3ozSDV2b0NOMVhiWktCZXN4OUdEVjFHNW0tVUVPbHpNekRtQmFSSkxnUUlUa3ZqMmRaWjAxdEZscUZ6V1ppcWliNm5mbndGZ1doRnUwY2RCMDVHaw?oc=5",
+"data": "2027-01-02T10:16:00Z"
 },
 {
 "id": "98ac99e6b08e5a37",
@@ -135,6 +261,15 @@
 "data": "2027-01-02T10:01:34Z"
 },
 {
+"id": "1f0ed435c0322285",
+"titolo": "Cyberattack, FEMA emergency alert: Are they connected?",
+"vittima": "",
+"testata": "The Journal News | lohud.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WMVB1MkY2enQxbGcyeThhenFEWHpVZlg4OW4tcndpX1ZBTi1PS2w1cW1jcHZ1RnBiMzdhVmROMzRiSm1salBtNmhJSDlSWDZhaEFkSmhzWWh4UQ?oc=5",
+"data": "2027-01-02T10:00:02Z"
+},
+{
 "id": "e2e40fc867b1c3e9",
 "titolo": "Nuovo attacco hacker a Cucinelli sottratti dati aziendali e chiesto un riscatto",
 "vittima": "",
@@ -169,6 +304,15 @@
 "fonte": "Google News",
 "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYjZ0bmo3TUg1UWVkV01nc1FYUU43UFVQZDROczB3X2paejVZNHY3T3Z1el93N3RIN2traFhma2xTY05ud0M0dUhiS0pYZXZBNDljR1dGZE9LSjlRTDBzaXZlZ1lTWTNuZkwzX0ExdFhTY2lUZ2tsd1cweWI5a2h0MGNEWTN0QTNYNWxHUExWc1VNR2d2anFCam41M0Z0T1hrN2ktc096R2ZvbnVTQkVzMnkzM2tQYmJ3M28xTmRJQUxJMjRtN1hGZQ?oc=5",
 "data": "2027-01-02T09:32:27Z"
+},
+{
+"id": "0a6d25ba2bd98034",
+"titolo": "Tuscany cyberattack disrupts health bookings, prescriptions and weather site",
+"vittima": "",
+"testata": "Pasquale Pillitteri",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdXhwRThiQzVNeUZkOFQtLTc3RUZzSzhMcVhxUW5sX0NhRHlncWFZbHdzUUV5UjE2cnBFMmdaSVVCTXl3alJQMGVrd2cza3B3UTRqT1h6cUNMbEpCX2FyR0NBeVd1aktTRFBkbkZCamFXN3lqalZtMzhCam95RWZxOVo3Wkpaa3NaOTJELUUycw?oc=5",
+"data": "2027-01-02T09:32:14Z"
 },
 {
 "id": "b1090158c6a294cf",
@@ -306,6 +450,15 @@
 "data": "2027-01-02T09:02:16Z"
 },
 {
+"id": "f1237804f4c109f7",
+"titolo": "Norwegian fertility clinic Klinikk Hausken shuts patient portal after breach",
+"vittima": "",
+"testata": "Hacked.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oaGtEVlgyaGZOMDBoRUpuTlRULWhoaFpwQkx4akd2TkdrRGktMjRWNDdQUXBlUW94Vnd2UW94Y0JiYUVIeWZpcFh5eGpUNXVoVXJaRF9ia1R6cmk2MHdFb3c2RjFPWldvM3g4OWl6RU5RSWkzQTJDeFluczg0Zw?oc=5",
+"data": "2027-01-02T09:01:47Z"
+},
+{
 "id": "cc82e0cbf98a6148",
 "titolo": "Plaud suffers data breach exposing user recordings and transcripts",
 "vittima": "",
@@ -434,6 +587,15 @@
 {
 "id": "4b86ec189dcff3f8",
 "titolo": "Sanità toscana sotto attacco hacker? Problemi con ricette elettroniche",
+"vittima": "",
+"testata": "Livornopress",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYktKclJsMXU2Ymx3ZWZOZDlXbW1YaUdrbG5mWmNpUjhUN0J6aEo1cWFNWHJRcmE1RGhXNTZWUUljNWtWcDVmTlN3WkFidk9iTEs0Zk5ZRkdDTExQQTBzdHhoZ2RMdDVTUnlqQThkVUJqQ3gteVl4dDJnSVhjYi1HSVBMOTNPWGd2c2lsZ2RLWTRRN2t3NXBXMw?oc=5",
+"data": "2027-01-02T08:06:03Z"
+},
+{
+"id": "490cbad382a351b8",
+"titolo": "Sanità toscana sotto attacco hacker, problemi con ricette elettroniche",
 "vittima": "",
 "testata": "Livornopress",
 "fonte": "Google News",
@@ -704,6 +866,15 @@
 {
 "id": "b52352221b8f564e",
 "titolo": "Pick! Network Singapore breach: parcel and driver data",
+"vittima": "",
+"testata": "Gizmo Times",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSVJBYi1NemVrQlBvMGNLSVhPRXBFcHNfc0s2S1hydDNHRkZIdFFKVnpRZ1llbjVCVmRwQWRJN19lckdjY0gtU0syb25GaHpuMXBJRUlNTU5OX0l2YXRrLTV3ZHEyTXZKSWlEOTNJdUJTRm42eWh6S0I1YTZrN2ZGRE03Zzd3MC03dm1HSEJjdms?oc=5",
+"data": "2027-01-02T06:37:23Z"
+},
+{
+"id": "7f1ee7ce573b9a56",
+"titolo": "Singapore’s Pick! Network confirms breach involving parcel and delivery driver records",
 "vittima": "",
 "testata": "Gizmo Times",
 "fonte": "Google News (inglese)",
@@ -8080,6 +8251,15 @@
 "fonte": "Google News",
 "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR0NhMXBFbHhSdW5JRkV1QnZ3Vy1zbkxlMXU1OFV3UW1TcThmeldXN1k0cWpBNzVEdU5OUXFSNlpMZE9kT0cxdjNZQmtsd19MaDZiSzBzYkdBb0VMQ2dObEM1bHdmQjh6RGt5UG5nUlJaOGpKckcxcTJRREZyUVp6WWhqUTh3OEE1OHpLVF9EckVDWmw5d1JSSE9HY3RBZk1ETFI1d2oyNzJnaVl3czBRbFduTUxmQQ?oc=5",
 "data": "2026-12-31T19:19:12Z"
+},
+{
+"id": "ae78e32819ec4407",
+"titolo": "Attacco informatico alla Regione Toscana, disservizi anche nella sanità. Allertata la Polizia Postale",
+"vittima": "",
+"testata": "Arezzo24",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOHR3bjVuS1duSlNERFBKRXJfOWg4QzF1ajhic2dMaU56blRaZHRRUWpJVGo3QmN6ZXJIUDhMSU5ScnJ6Z2cwSWYweVB0R3FzREhvSlRVRlVxOXBiRXBoRmlqWkRmRkI0eVdPb0NtS0ZoaUdzZ3NmRzI5aU84bEVGVk1KbDBEWHVPSkU4U0h6NU9Tbm4yRlZqbVg2MkdEUjBxQ3J1Z0g4SEd2VTR6Vm1xTlRQazZwRlJ6em9BOU9XNklnWGdObDI0dTJoSmVSTnYzTC03QlBLQkg?oc=5",
+"data": "2026-12-31T19:17:28Z"
 },
 {
 "id": "cea72feba38a9fec",
@@ -51847,42 +52027,6 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMV9XSWp0U3hEcExGSjBEajlzd1JLc2RrMWF6UEVkT0t1c0ZxdzFDUEZCZ2Vqcmo4Qk9XQ2ZQRW9SVmgyNFJDaUttNlNyNkhIOGgxektFMUd4TFh0cVFoVjNQaXJfVEU0cXJ6d3FfalV0XzBRVUZjZXFvNF9aSzhrSkdSMVlZS0lvZnBnemVaa18?oc=5",
 "data": "2026-12-23T11:05:10Z"
-},
-{
-"id": "c22bdce2f62c5566",
-"titolo": "Cybersecurity News: Ivanti cloud offline, clinics and pharmacies disrupted, USPS confirms cyberattack",
-"vittima": "",
-"testata": "CISO Series",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazZQMlBqc280eEIzSUdDcHhTSmhRbjZQTVBBSjFJcXF0dmx0WjR1WFBmanZCbGhaSFB4cWhKNTFTQ0hVOUxGbjNLcVc3ejZ3TXA0OXRIWlJ1NFFLZktvTDh0d2hzTEZxRjJyRnFvdWVoZWpuZjlfaVBFUlZrUE9CcWN4dU5tZmsxNUE4SURtVEhEcVdqX0gyMWhHMXdmQUFaM3FXZlI1M0IwOWRHSDJhbkNJV1FkV1BvbUdiNzF0MA?oc=5",
-"data": "2026-12-23T11:00:00Z"
-},
-{
-"id": "b62c8e33b02d5e25",
-"titolo": "Financial services giant Voya discloses data breach affecting advisors",
-"vittima": "",
-"testata": "BleepingComputer",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYlJLRk01dWhkUGtTS192bnRaNEdoUHdTV3JOZFFtcEZiT1pHTllWMk9BZEQ1SzZScWdEaDNDU1dzMUs3NzZDWEp1X1BvOFRiRVZQRC14cjBGRjUzV3VlaVJxMDI2YnFINlFPMU50clNfTGU4MGVhWDZITjVJNTFsS09FY3RMa2xkcW5WTWpQMGVCTy1JOHhzVHhyeW9nam1QbjJPQlFydWNVdUdqeDZZVmNYdjJDSFFH0gG-AUFVX3lxTE1ZaE9ieTNQNDVmcDh5VkpuWm1Hd25nN2ZXc3hlZlAwRExDclltX2RXTG04d01ZWkNzTXdpeUQ1OVpla3RXdWZQXzVuSnA0dVFmV1BqeVBLYU1JRVhqSDk2YXRKdmdvNVJVd1VYODVuQXM0ak9tQXNSYXJpY3NqbEFlY1dGcmJtM3NacjdBbHg0VTkwRzdkRjB1NmZFeFpEdktOVzFzUGxjUnYtSUlfLXBWX0RrVDBnM1UzQVdPTXc?oc=5",
-"data": "2026-12-23T10:40:05Z"
-},
-{
-"id": "fec91847de643ecc",
-"titolo": "Fidelity International data breach exposes customer details",
-"vittima": "",
-"testata": "The Times",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQby1LMGlUbmJHTWZNV0lLcy1aVXhFQVpIdWFueTFEdE1uSjV1OTlhaUs1b1huVjhKU3R1bVZ4Ym5LdERIQ09IU3l6a3VMTXFhMHlsdm1rTWg3NTVFdWQxdWFuSXNBWXpOaGlxbkpOOHhEcnE3X2RRTGlLZThfcUNnZl9kZmtVU2dTWFVQZUt3M295STAzRjNlamhLbGZmWk1PNDFYdmM1ZEN4c3dDWXNHd01zajhFV1BlQmx1cG1UV1lUZ3RqazJlRUpORDI?oc=5",
-"data": "2026-12-23T10:32:11Z"
-},
-{
-"id": "e4b868a55d1e9111",
-"titolo": "Fidelity latest investment platform hit by cyberattack",
-"vittima": "",
-"testata": "Money Marketing",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTzZ0dDhoRE5HZVIwdmR6a0lWc1R4SC15N0ZjVmRreGNiZEVvUzBocDh6VXhqWGtRT0RMemVhempxQWpRdlczTnBIYzNWODJUdl9ZNEVQV1JuNGdQVTlXZXRMNGtvYzVoZTRvdWM1RDVTYzFsM256ZmYtaWhkVm9MYktHaFdId3VmUFN2YjdBRWEwa1dUd0VZdA?oc=5",
-"data": "2026-12-23T10:30:18Z"
 },
 {
 "id": "62aa364685fe2464",
