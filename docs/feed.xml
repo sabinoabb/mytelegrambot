@@ -6,8 +6,40 @@
 <atom:link href="https://sabinoabb.github.io/mytelegrambot/feed.xml" rel="self" type="application/rss+xml"/>
 <description>CVE con CVSS &gt;= 9.0, PoC pubblica o presenti nel CISA KEV</description>
 <language>it-it</language>
-<lastBuildDate>Sat, 02 Jan 2027 07:47:25 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 08:38:02 +0000</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>CVE-2026-163803 - averygan ReClip [CVSS 7.3 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-163803</link>
+<guid isPermaLink="false">CVE-2026-163803#poc</guid>
+<pubDate>Sat, 02 Jan 2027 08:38:02 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.3 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L/E:X/RL:X/RC:C</code></p><p>A vulnerability was identified in averygan ReClip up to 1d161d15a4fe93d9b3371377f0a421dc3e965b10. Affected by this issue is the function get_info/get_playlist_info/run_download of the file app.py of the component Api Info/Api Playlist/Api Download. The manipulation of the argument url leads to argument injection. Remote exploitation of the attack is possible. This product follows a rolling release approach for continuous delivery, so version details for affected or updated releases are not provided. The pull request to fix this issue awaits acceptance.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/YongSheng109/CVE-2026-163803">https://github.com/YongSheng109/CVE-2026-163803</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-163803">https://www.cve.org/CVERecord?id=CVE-2026-163803</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-163803">https://nvd.nist.gov/vuln/detail/CVE-2026-163803</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-163803.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-163803.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-161194 - cube-js cube [CVSS 7.7 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-161194</link>
+<guid isPermaLink="false">CVE-2026-161194#poc</guid>
+<pubDate>Sat, 02 Jan 2027 08:38:02 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.7 HIGH<br/><code>CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N</code></p><p>Cube is a semantic layer for building data applications. Prior to 1.4.4, 1.6.70, and 1.7.12 on their respective release lines, the Cube Presto and Trino driver packages use SQL parameter escaping that does not match the Presto and Trino dialects. An authenticated user can submit a crafted request whose parameter data escapes a SQL literal in either the legacy planner or Tesseract. Depending on the configuration, the altered statement may bypass row-level security and disclose data belonging to other users or tenants. Data modification and availability impact have not been established. This issue is fixed in versions 1.4.4, 1.6.70, and 1.7.12.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/VitoPyke/yasa-nday-repro">https://github.com/VitoPyke/yasa-nday-repro</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-161194">https://www.cve.org/CVERecord?id=CVE-2026-161194</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161194">https://nvd.nist.gov/vuln/detail/CVE-2026-161194</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161194.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-161194.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-146217 - Linux Linux [CVSS 7.8 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-146217</link>
+<guid isPermaLink="false">CVE-2026-146217#poc</guid>
+<pubDate>Sat, 02 Jan 2027 08:38:02 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 3.1:</b> 7.8 HIGH<br/><code>CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</code></p><p>In the Linux kernel, the following vulnerability has been resolved: rxrpc: Fix kvec overflow when padding a path-MTU probe ACK rxrpc_send_ACK() pads a PMTUD PING ACK out to call-&gt;peer-&gt;pmtud_trial + sizeof(struct rxrpc_wire_header) by appending one PAGE_SIZE zeropage kvec per page. The table it fills is call-&gt;local-&gt;kvec[], sized 1 + RXRPC_MAX_NR_JUMBO == 47 entries so that it can also hold a maximum-size jumbo DATA packet. rxrpc_alloc_ack() has already used three entries, so only 44 zeropage entries fit, and the loop has no upper bound: a probe larger than 44 * PAGE_SIZE writes past the end of the rxrpc_local allocation. pmtud_trial can be driven that large because rxrpc_assess_MTU_size() takes the peer MTU straight from dst_mtu(). An IPv4 output XFRM policy with an unresolvable ESP template makes xfrm_lookup_route() return a blackhole dst; ipv4_blackhole_route() points it at the loopback device and dst_blackhole_mtu() returns dst_dev(dst)-&gt;mtu without the IP_MAX_MTU clamp that ip_dst_mtu_maybe_forward() applies to ordinary IPv4 dsts. With loopback's MTU raised inside a netns, peer-&gt;pmtud_bad = if_mtu - hdrsize + 1 becomes huge and the probe search in rxrpc_input_probe_for_pmtud() moves pmtud_trial far beyond 64K. The XFRM policy only has to match the sport 7001 / dport 7000 that rxrpc_assess_MTU_size() hardcodes, so it blackholes the route assessment without affecting the call's own packets. CAP_NET_ADMIN in a new netns is enough, which an unprivileged user obtains with unshare(CLONE_NEWUSER|CLONE_NEWNET). Clamp the route MTU to the maximum size of an IP datagram in rxrpc_assess_MTU_size(), which keeps pmtud_bad bounded, and skip the probe altogether in rxrpc_send_ACK() if its padding would not fit the kvec table. BUG: KASAN: slab-out-of-bounds in rxrpc_send_ACK (net/rxrpc/output.c:333) Write of size 8 at addr ffff8880312f3630 by task krxrpcio/0/10441 Call Trace: rxrpc_send_ACK (net/rxrpc/output.c:333) rxrpc_input_call_event (net/rxrpc/call_event.c:484)</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/FuckYourAndroid/CVE-2026-146217">https://github.com/FuckYourAndroid/CVE-2026-146217</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-146217">https://www.cve.org/CVERecord?id=CVE-2026-146217</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146217">https://nvd.nist.gov/vuln/detail/CVE-2026-146217</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146217.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-146217.json</a></p>]]></description>
+</item>
+<item>
+<title>CVE-2026-120674 - Joomla! Project Joomla! CMS [CVSS 8.6 | PoC]</title>
+<link>https://www.cve.org/CVERecord?id=CVE-2026-120674</link>
+<guid isPermaLink="false">CVE-2026-120674#poc</guid>
+<pubDate>Sat, 02 Jan 2027 08:38:02 +0000</pubDate>
+<category>PoC</category>
+<description><![CDATA[<p><b>Motivo:</b> PoC pubblica su GitHub (1 repository indicizzati)</p><p><b>CVSS 4.0:</b> 8.6 HIGH<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N</code></p><p>Joomla! Core - [20261104] - Core - XSS in com_finder search view in Joomla 2.5.0-5.4.10, 6.0.0-6.2.0 - Inadequate escaping of the search filter values leads to a reflected XSS vulnerability in the smart search view.</p><p><b>PoC (da verificare prima dell'uso):</b><br/><a href="https://github.com/FaLLenSKiLL1/CVE-2026-120674">https://github.com/FaLLenSKiLL1/CVE-2026-120674</a></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-120674">https://www.cve.org/CVERecord?id=CVE-2026-120674</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120674">https://nvd.nist.gov/vuln/detail/CVE-2026-120674</a><br/><a href="https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-120674.json">https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-120674.json</a></p>]]></description>
+</item>
 <item>
 <title>CVE-2026-163817 - TRENDnet TEW-752DRU [CVSS 9.9]</title>
 <link>https://www.cve.org/CVERecord?id=CVE-2026-163817</link>
@@ -794,38 +826,6 @@
 <pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
 <category>CVSS</category>
 <description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the ReadRuntimeData and WriteRuntimeData function API endpoints of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128814">https://www.cve.org/CVERecord?id=CVE-2026-128814</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128814">https://nvd.nist.gov/vuln/detail/CVE-2026-128814</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-128813 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-128813</link>
-<guid isPermaLink="false">CVE-2026-128813#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the GenerateHttpsCertificate function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128813">https://www.cve.org/CVERecord?id=CVE-2026-128813</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128813">https://nvd.nist.gov/vuln/detail/CVE-2026-128813</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-128812 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-128812</link>
-<guid isPermaLink="false">CVE-2026-128812#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the MqttConnectionTest function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128812">https://www.cve.org/CVERecord?id=CVE-2026-128812</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128812">https://nvd.nist.gov/vuln/detail/CVE-2026-128812</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-128811 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-128811</link>
-<guid isPermaLink="false">CVE-2026-128811#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the Curl function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128811">https://www.cve.org/CVERecord?id=CVE-2026-128811</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128811">https://nvd.nist.gov/vuln/detail/CVE-2026-128811</a></p>]]></description>
-</item>
-<item>
-<title>CVE-2026-128810 - ICP DAS Co., Ltd. U-7526M firmware [CVSS 10.0]</title>
-<link>https://www.cve.org/CVERecord?id=CVE-2026-128810</link>
-<guid isPermaLink="false">CVE-2026-128810#cvss</guid>
-<pubDate>Thu, 31 Dec 2026 06:57:12 +0000</pubDate>
-<category>CVSS</category>
-<description><![CDATA[<p><b>Motivo:</b> CVSS 4.0 10.0 (&gt;= 9.0, fonte CNA)</p><p><b>CVSS 4.0:</b> 10.0 CRITICAL<br/><code>CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H</code></p><p>OS Command Injection in the archive operation function API endpoints of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.</p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-128810">https://www.cve.org/CVERecord?id=CVE-2026-128810</a><br/><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-128810">https://nvd.nist.gov/vuln/detail/CVE-2026-128810</a></p>]]></description>
 </item>
 </channel>
 </rss>
