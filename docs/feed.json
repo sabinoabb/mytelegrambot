@@ -1,6 +1,6 @@
 {
  "titolo": "Early Warning - CVE critiche, sfruttate o con PoC",
- "generato": "2027-01-02T11:04:37Z",
+ "generato": "2027-01-02T11:58:31Z",
  "criteri": {
   "cvss": "CVSS v3.1/v4.0 >= 9.0",
   "kev": "Presente nel CISA KEV",
@@ -854,7 +854,23 @@
     "PoC pubblica su GitHub (1 repository indicizzati)"
    ],
    "guid": "CVE-2026-163826#poc",
-   "titolo": "CVE-2026-163826 [PoC]"
+   "titolo": "CVE-2026-163826 - ISPConfig [CVSS 5.1 | PoC]",
+   "pubblicata": "2027-01-02T11:15:09.033Z",
+   "descrizione": "A weakness has been identified in ISPConfig up to 3.3.0p2. This affects an unknown function of the file interface/web/admin/language_import.php of the component Language File Import Tool. Executing a manipulation can lead to unrestricted upload. The attack may be launched remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version 3.3.0p3 mitigates this issue. Upgrading the affected component is advised.",
+   "titolo_cna": "ISPConfig Language File Import Tool language_import.php unrestricted upload",
+   "cwe": [
+    "CWE-284",
+    "CWE-434"
+   ],
+   "assigner": "VulDB",
+   "prodotto": "ISPConfig",
+   "cvss": {
+    "punteggio": 5.1,
+    "versione": "4.0",
+    "vettore": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
+    "severity": "MEDIUM",
+    "fonte": "CNA"
+   }
   },
   {
    "cve": "CVE-2026-156503",
