@@ -1,40 +1,139 @@
 {
-"aggiornato": "2027-01-02T06:44:13Z",
+"aggiornato": "2027-01-02T07:47:27Z",
 "fonti": {
 "Google News": {
 "ok": true,
-"ultima_lettura": "2027-01-02T06:44:13Z"
+"ultima_lettura": "2027-01-02T07:47:27Z"
 },
 "Google News (inglese)": {
 "ok": true,
-"ultima_lettura": "2027-01-02T06:44:13Z"
+"ultima_lettura": "2027-01-02T07:47:27Z"
 },
 "Cybersecurity360": {
 "ok": true,
-"ultima_lettura": "2027-01-02T06:44:13Z"
+"ultima_lettura": "2027-01-02T07:47:27Z"
 },
 "Security Affairs": {
 "ok": true,
-"ultima_lettura": "2027-01-02T06:44:13Z"
+"ultima_lettura": "2027-01-02T07:47:27Z"
 },
 "BleepingComputer": {
 "ok": true,
-"ultima_lettura": "2027-01-02T06:44:13Z"
+"ultima_lettura": "2027-01-02T07:47:27Z"
 },
 "DataBreaches.net": {
 "ok": true,
-"ultima_lettura": "2027-01-02T06:44:13Z"
+"ultima_lettura": "2027-01-02T07:47:27Z"
 },
 "The Record": {
 "ok": true,
-"ultima_lettura": "2027-01-02T06:44:13Z"
+"ultima_lettura": "2027-01-02T07:47:27Z"
 },
 "ransomware.live": {
 "ok": true,
-"ultima_lettura": "2027-01-02T06:44:13Z"
+"ultima_lettura": "2027-01-02T07:47:27Z"
 }
 },
 "voci": [
+{
+"id": "04d7e258be089126",
+"titolo": "Italia, 8.916 attacchi informatici",
+"vittima": "",
+"testata": "Calabria inchieste",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYU1pWVgxYzhUbldab205QWdVMHdOYkVPemhLQ0VYb3pselV4S0taaGJXTVVwWUhJd01fdFJYY0RkQS1YV0ZfUGNsQWNSYUdXMzZZUjVqTG04QnppblBhU1djQmx4aVlwWTFTQ1doYjF0WnJadlAteGdiSXY4d0JfWXZDNXdTM24zVmFhd1VtYktETGJmWF9NdVV3T3pCTzZJdVgzT29WY1FMTFZnU2szQUl1RGRWdw?oc=5",
+"data": "2027-01-02T07:39:56Z"
+},
+{
+"id": "d3d0fd607c4dccc5",
+"titolo": "Cybersecurity: DigitalSignage.com Data Breach Affects 349,000 Users",
+"vittima": "",
+"testata": "Sixteen:Nine",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT0VIZU5IQTRVWHRWTWpOV3l4Q0xjWWhuMWpvSDlKbVY2QjAxMTY0UnJfMFU5VlBteEhhT2RGN0lWSHF2RzJTTGZ1R0hHMGNJeXdOU29FSHp4RHpLMVktRHI4dmlBWC14R0MzSm5qdDFSTWh4SjFsRWRGUmdfVnZIZlBRTDVweWFqRlhjTk9ZQUEzUFo4RWZyOTlRREoyajg4?oc=5",
+"data": "2027-01-02T07:32:45Z"
+},
+{
+"id": "1532e32cc19b8bf8",
+"titolo": "Italian Utility A2A Says AI-Assisted Cyberattack Stole Customer Data",
+"vittima": "",
+"testata": "UrduPoint",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPblVlX3dSWERLRHJHdVNaUFhrMlJodGdyaUVIZ3VoeXNLSGFhMUpfMktCaXhzUElyM09nYVk1SHVrVlRBbVAyRENOYTA2MnpHOUtCc0pHcDRRdmNZX1F0MF96LWFIMHJmV2szQXJDODNNNHBuQVhVMHpUUVVFdDFtdHRseVpuV0Utcnd4d25TVG9nZXJsbWtKX1BYVDU0UDZsY0R0NnBQWlJiSkZlNlpGN01YOTRISWlnT01Bb2ktalIyMUN3SlZNd1A5WVlDTDYzZ3RqNXRB?oc=5",
+"data": "2027-01-02T07:25:01Z"
+},
+{
+"id": "35841187e5c21228",
+"titolo": "Virginia EBT Cyberattack: When to Reset Your SNAP PIN",
+"vittima": "",
+"testata": "Gridinsoft",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53NGpkMktPNG1seDIyZDVqVUpvN1c5cnZKZWZESjZOVlRCdXlwcUhsLTAxX1BYc2NWbml2UVp5U2JKQV9jOC10aHRaQXBNSmJURkpzTjhWYldtWTJpQWJJYUFKZw?oc=5",
+"data": "2027-01-02T07:19:23Z"
+},
+{
+"id": "f28b150434b1c7df",
+"titolo": "Italian utility giant A2A suffers a major data breach",
+"vittima": "",
+"testata": "NewsBytes",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeWVmdllLUGRiemc1REV3TExoVkluc09BZm0wdy1nV3VQM1NuWUY3eGNPMUlMN2hQUUItVjhCSWpYbTJMN3NvWEk3X2xRZzktVGtpN2hIZ3N3U2VTNVN2bXNlaHU0bHdqSE9HZjJaT19iakcxaUJjTWt2Q3h4S2l0Uk5RYnlvUnViWUtJdzFhTDk2OWI5cVpQbW0xNjk0Wm5JRFI2RTdtSzZhcVN5Q2M0?oc=5",
+"data": "2027-01-02T07:04:45Z"
+},
+{
+"id": "a1552a3b90613163",
+"titolo": "Attacco informatico, avviso importante per gli utenti delle Scotte",
+"vittima": "",
+"testata": "Gazzetta di Siena",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUkc1a1lKZlNTZGc2S2MxRjY4YVo2YjZ1cUMzOG0ydVRMaHl5Nkp2LWJGMXdsVE91aUJrWUxSY2tORTU4TkxkeUdfeDdKOW1mc284M05fbmtjUTVWTUp3Vjd0eTVQVk9mTWZjdndhZnlYbl9BS1BZeGlpUDZ6djVlX3FGVW5WeWgwTjgzLVc4am5ORTVlVEFONjZQQU5qZw?oc=5",
+"data": "2027-01-02T07:00:00Z"
+},
+{
+"id": "2f0f37a8d2391b1c",
+"titolo": "TJSB Bank thwarts Cyberattack on Mob Banking System",
+"vittima": "",
+"testata": "Indian Cooperative",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSjRyaGlJUjdPVnI5WmhhR29zdmZIa1h6UGVPRm93UEZFdmZab1JaY0w2REVqMnB5UVJPc2xUYkNTNjUxNkJPTFZLOHhlWDJuemI5ZlBObnpWOHNDVDE4RjVrbVAwZlEzazNVUHZ6WGZBdlFOejJMWEh1RGtLVmNXeWctM1JITkNoak5XQl9aQjgxNHJQc3VpRzE4UVM5TmlGUnBDR0t5ZUppQQ?oc=5",
+"data": "2027-01-02T06:49:51Z"
+},
+{
+"id": "a744b758ec81cd5e",
+"titolo": "Attacco hacker alla sanità toscana | bloccati fascicolo e ricette elettroniche",
+"vittima": "",
+"testata": "Zazoom Social News",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVVNoU1p0YmRKUnU3LTl6cUhQQlBsdHNKUVBpT2pDTWUyTVRBTDg0R2EyZ3Q0bUJLSGZBRXNCaXIwbjdmLTRfR3RaVmFFZFYtWkNadl8zNmh5b0d2RTVlMWhDS2RGMnNMeVBROTdVSmFtbGQ2bV95emJOcmxFWDNoN21yRTRaalZtYXFXcFlXaF9HQkg2bXZrd0dzOThBZ3d5UG83WWczWXNnS3ZqcFN2UzhsdlZ6eEFON1ZV?oc=5",
+"data": "2027-01-02T06:48:40Z"
+},
+{
+"id": "d45b3a1f95f0cb17",
+"titolo": "Rogers, data breach su internet e TV: salve carte e password",
+"vittima": "",
+"testata": "TecnoAndroid",
+"fonte": "Google News",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLVo2WUN4Z0h6dUtab2wtWjg5UGtrRXVPOENGZ0Y3QzJIZFp2NXBFNHl6NXFDcUhKb3JNX0Q0Y1VsbWlFU1VibmgxcERhRzVVN1JkczBBYWFtOUxIMkxtQ1d2cGVsNjNVc0NXYU5tRlQ5bm1ZUC1tVlB6YmRlWVJDM0FWZlN0N05mVDhjZ2tINTdjRjVxaTlZNEpid2lwLXV0NHc?oc=5",
+"data": "2027-01-02T06:45:00Z"
+},
+{
+"id": "b52352221b8f564e",
+"titolo": "Pick! Network Singapore breach: parcel and driver data",
+"vittima": "",
+"testata": "Gizmo Times",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSVJBYi1NemVrQlBvMGNLSVhPRXBFcHNfc0s2S1hydDNHRkZIdFFKVnpRZ1llbjVCVmRwQWRJN19lckdjY0gtU0syb25GaHpuMXBJRUlNTU5OX0l2YXRrLTV3ZHEyTXZKSWlEOTNJdUJTRm42eWh6S0I1YTZrN2ZGRE03Zzd3MC03dm1HSEJjdms?oc=5",
+"data": "2027-01-02T06:37:23Z"
+},
+{
+"id": "f1e90eb5b8330f9e",
+"titolo": "TJSB Bank cyber incident: NEFT, RTGS, app suspended",
+"vittima": "",
+"testata": "Gizmo Times",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWkyWFpKT1BBM3VaZWpmRVp4Sm5EZ0NqRFNiQTZ3VFVidEtocy1PdXZqcEl6bjR6QjBlbXpwUXZXM29Jdl82RWVpRVJLWXJBcmFpaTRCNk1pcXlORjN0VktWa0dGTlFvSzBISmNyMmw2YXptbzVKYWg3WEtzaDl1UUNydDNRTmJOQWJLSkZJM1RaRVliUUVjRQ?oc=5",
+"data": "2027-01-02T06:36:06Z"
+},
 {
 "id": "ea10f8ef9ff5ec4b",
 "titolo": "Cyberattack Cripples Over 20 Chhattisgarh Government Servers and Websites; Hackers Demand Up to $1,500 Ransom",
@@ -52,6 +151,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSWw2M05zS1poMlllX3VPMWRoN2ktM3ZKdlhGeFFfaHlFR2FaQi1UMUNfR08taTdZVHNEVWI4RGJKenBnTGVzRG1tZVppYUpEN28yUmNPWWhMbWVLTEt4YW5zSllrcXZfclhMc1FudjVoLUw4RUl6LS1jZnVNM1RaTG9Dc0JzR01JRHc?oc=5",
 "data": "2027-01-02T06:19:41Z"
+},
+{
+"id": "cc5a3df9e2163f57",
+"titolo": "South Korean disability program breach exposes bank and health data of 15,888 people",
+"vittima": "",
+"testata": "Hacked.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeWZwYXR4dUkwY2kyM2t5Q2pobkFwWDY2YWprYzVVM1liQzVuc0U3STlINUJaTXN2SHRaVk9fOFlrSmdyU0l4Ujh6eThxODYxem9yUXBOS0VLcDB5bWd1UVlFOG90cmlPazMtSW5Eal96U2ZoM0tsNmIxMFdkUVFJcEd0dEUwUG8?oc=5",
+"data": "2027-01-02T06:16:37Z"
 },
 {
 "id": "013f7f0eb71f1583",
@@ -90,6 +198,15 @@
 "data": "2027-01-02T05:58:24Z"
 },
 {
+"id": "33fb2f17fdfdf8d3",
+"titolo": "Emergency kit firm's sales double as Kiwis prep for cyber-attack",
+"vittima": "",
+"testata": "1News",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQlZTTWFjX1poM2JGelBUem1TQW1tMGJxSzRad0VSTmFjaVVzNEFjWjJBVlBfQXNuNWRyRXF6QUt5SU1EclA5TE5MOFFTTHI4OVNDMW9LekR4ZHFQb3VoYmVRSEU1TU4zTFFIYzk3T0pTelkyQkVRdkNFYlNPNkw4OEliRklMZ2c3TlE5MzVDZndqT29tVmF2QVR0eHBQWkdO?oc=5",
+"data": "2027-01-02T05:54:27Z"
+},
+{
 "id": "85c0912b4c45b189",
 "titolo": "CERT-In Alert: Could a mistake lead to data theft? Adobe and Windows users, beware.",
 "vittima": "",
@@ -106,6 +223,15 @@
 "fonte": "Google News",
 "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRHdEb2E1Y25ONVVpSXpiaDk1c1QydnhvMEI1V3o4TVlYdksxWjNpYjR0M3JvcV9HUXJqeDRodC1TVFFreEl4aFZEZmZqdThFUFVfajlyMk43clRmdnptanJPTDhJX3luRHZGcXd4QzF5RnozQklRVi1jM3JhZWJRQmFnc1hDS2M3ajdfVkdLa0FfSV91NFFfbk5vMU9NVkY1czZLVHRUcjNldlXSAbMBQVVfeXFMTkh6OW9Cb1pVOVVUdExzRDBiZjlTQl9hVHRiUHlHeXltRVZpQTVGcEV1aEprMkk4SjJya2czeU43WkFJbFJBYjZNcHRBRUJGYjBTb2thbnBpRXdxWWZGR1ZZMm5HUEVreTQ1NDkwVXlQejdKc1oxMUZFQ25OWmxsenI4Q0lWS2ZqLTZwdkpRRllsMW8xTGtUTkU2SjZZYThteXJzNDJTeWwzYkZjdXFlR3JXbjg?oc=5",
 "data": "2027-01-02T05:49:02Z"
+},
+{
+"id": "aaa2a36c1c6b1bae",
+"titolo": "H-E-B Mexico says online order breach exposed delivery addresses and shopping histories",
+"vittima": "",
+"testata": "Hacked.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xYl9adG1YTUN4MjFPTy0wTXh4UWZSVE9oVEZsYjRILWx0YUYteHhLZlQzZWZzZGV1RnBWNTlYUC1YY3lZNW5ZVlZ6cl9HTl8xTXdBdk0yc0RPNXp2eGpURFhPT2pSQ0RDUnlib1AyU1p0WkpUX19jU0NWM1Y?oc=5",
+"data": "2027-01-02T05:46:50Z"
 },
 {
 "id": "18eb13de8de3404a",
@@ -169,6 +295,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWlVLV3F6NUxkQ1d5dmlObHdvcnNXNlRTRDVzVW9nTVkyaEc2bnVPblczbUtPNW5BcmFJUXNPdnpqM3NiLW82V1Y1N2N1WUhhcXlKcGE4OGtUMjI3VGdINWpjaUswbWtjZzFIdHRPRzQyb2oyaGdRTnlSSnd1ZV82QVY2OEQ0NVpUM1pVbA?oc=5",
 "data": "2027-01-02T04:50:14Z"
+},
+{
+"id": "0d58d8e6a3b9bbbd",
+"titolo": "Taiwan opens MyData breach check for 458,986 households at risk",
+"vittima": "",
+"testata": "Hacked.com",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwVGNUOS1yNFRVNzU5UEUzTXRTLTBWenVxUHFJdTIyWXpHVjNMU0szTHljYTBVaDRfU1Z0YS1FdUp3LXR3bHdjRjd0WFpRV3dHNFExUWZYM3J6bVJId29QWS03Y2ZnQzlXQ09PS2IwaDBwVklVcW1Ieg?oc=5",
+"data": "2027-01-02T04:45:36Z"
 },
 {
 "id": "a6e809a14a0b9caa",
@@ -416,6 +551,15 @@
 {
 "id": "d3879fe23e247dcf",
 "titolo": "FuelWatch cyber incident disrupts Western Australia services",
+"vittima": "",
+"testata": "Gizmo Times",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPREQtUVlERDQyaGVKLV9YUUVFMEhXeTdBZDhfS0Vtb0xnWDFpTFZqcnpjeGROdzBTazk1c1AzWkU2ZGlKTExSek1xWDhJV2lKaXIwcEpfQ3g0V29mbzYwXzlnSXl4T1dGTEo2WmV6SzFrektZLUF6UklndWhSZERlUWJhZmFMNjdSb0JqRUtzUXdqVFNSaWhXRzJ5QVZhU0FkWGhQZHh3aloxQQ?oc=5",
+"data": "2027-01-02T02:33:24Z"
+},
+{
+"id": "8e48caf4e660925e",
+"titolo": "Western Australia takes FuelWatch offline after cyber incident; licence renewals and payments disrupted",
 "vittima": "",
 "testata": "Gizmo Times",
 "fonte": "Google News (inglese)",
@@ -990,6 +1134,15 @@
 "data": "2027-01-01T21:51:00Z"
 },
 {
+"id": "2bda4c1dd56c6f98",
+"titolo": "I've recently saw a movie that a cyber attack happening around th",
+"vittima": "",
+"testata": "NewsBreak: Local News & Alerts",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxQX1Fxa3BPbXRtcmxDYy1nQzVRUDJfdTJwWVZhWElpWVVhR2g4MTdMNjNyTDVVU1lydGREcW5PR243cWNZUmoyd2pLZXlzNjhfLWJSdk9sVzE2c0ZWODMway1PZ1ZkSS02Umpkdm0tREJ1a29HREtOMXgyV2xiXzI5TjFrMWJ3eUlrOWx6ejBQdkZ1RE51ZzFPUEVrQ0RRS0tSb1FiT0pBdzNYemt2ckRzZlhpVVRacU1hdkdlNS1lSDl5QVUwejV0dTZnSWJYd05Lek91ckhLSFRoSHJCQVFyVXFobVp2Qi1wNkNsMlo2ZHVDOXlXTTR3X3R2ODJ4T0wxZUdJWUREWDNYb3pKd3dIN0NNQmVHcFMtT2dtRXNkdTdMVEJBQUt0Wk1EMHU1bkdVQmFwWmc2LTVzTGdyczRPRE9MQkNpN0NGV0M3RmRLU3pYVTlPRHgtZDhPVDI0VDBsX3k3UjEwVnRMcHdKam95eTRB?oc=5",
+"data": "2027-01-01T21:28:47Z"
+},
+{
 "id": "8373add74fc63d87",
 "titolo": "Cyberattack Shuts Down Michigan's Largest Trial Court",
 "vittima": "",
@@ -1276,6 +1429,15 @@
 "fonte": "Google News (inglese)",
 "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTXQ2Ym1PamxwMEVjNzdNRmlYdlFvNEZITzQ3Wk4ydzcxUTRuOVZYTld3akpDWGo2TUhic2g3eHJJWHFjMnlCdmxhOTRRM3VVb1JJZTh6NWZQTXZqM2pDRzd6dDdFd2pkbnJtWEI1NDl2YW1KSUpZNklBUDdJblFPUUdGS0ZaQldtUkdjaGgzYk1iMVBhM2xOS19Zd0tvRmpQbnNkXw?oc=5",
 "data": "2027-01-01T19:59:01Z"
+},
+{
+"id": "868b42c324680771",
+"titolo": "Temu class action moves to arbitration as shoppers say company hid privacy breaches to steal data",
+"vittima": "",
+"testata": "Top Class Actions",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM01UMWlVa1ZDREd1djRkdFdGWGVZcWdCNkFwNUUyVk5wUUNyczQ5a19qZlVNUU1nSDNiWnA1ekNpMl9HZl9oZ3hrUXgwUHBzRGtGcHhJV0NPLVVKTXpLMnFfdE9WSV96aEJ4ckNaRkZySHdXa3BZdV9MMzdfeEFDLUZ1Z0lNZUdkMVJzTHplU2ZwcWtMcTN0d2FyWWdjQ3VmX00tSTMzUjN5QmNsOHo4?oc=5",
+"data": "2027-01-01T19:53:05Z"
 },
 {
 "id": "3c008a75ba23da9c",
@@ -6640,6 +6802,15 @@
 "fonte": "BleepingComputer",
 "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
 "data": "2026-12-31T20:56:54Z"
+},
+{
+"id": "0e2b1f31ee07de5a",
+"titolo": "Brazil's BRB Pix Payments Go Dark After Security Incident at the Bank",
+"vittima": "",
+"testata": "Cryptonews.net",
+"fonte": "Google News (inglese)",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PejJXMXZFNXBKamQ5Tm00QldGZ0s0UlFoZHJycjVielFKYzR0ejh6N3hOLUY3RW1MODY2RHRrRFlGWnhwemZ1eTZiLWJCeEJmNzY1d3JhaE1pUQ?oc=5",
+"data": "2026-12-31T20:53:50Z"
 },
 {
 "id": "ac4a51a5c70e3332",
@@ -51289,60 +51460,6 @@
 "fonte": "Google News",
 "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xZDVjX3ducWNlSGlwWkNSa3A3alJMMlEwMU1tTmw4NXNudkJUVFRva19RbXNBa1loS29sUVU1X09UQTZidEJyOUFQTUFNZ3ZzM3o3MndOMkpOMFZTb1drUmVsbmhVTHN0UDROSzBOM1dFRXdKQTZvd2V3?oc=5",
 "data": "2026-12-23T07:52:32Z"
-},
-{
-"id": "056f59011676f81d",
-"titolo": "EU Commission cyberattack: What we know so far",
-"vittima": "",
-"testata": "pandasecurity.com",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbEdqMDRsbXo5R0xCd1Z1c1Z5aGx1WDltaVEtT3FYa0pEbjBoUDRxYnBjQjRhM0hyVldMQzVKajQ5VUFONWctMDg0QnVxeTR6Vlo3MDdhMXlpR0p3RGoyWXlkNHVpRXFxbWI1M3BPLTdDRTY4N2Z4Mm9iRldYQ3BOMk0zSnUxdjc2YlRZbDYtallVQkFWckE?oc=5",
-"data": "2026-12-23T07:43:33Z"
-},
-{
-"id": "a51dff0356b0c9ec",
-"titolo": "IT Security Incident: System Recovery Is Still Ongoing",
-"vittima": "",
-"testata": "The National Tribune",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXpMc1lETldxVVlVTUVXMlQ1QzF5cGNEN1kzVFdVaFhRVzFIRjdKcENFeGo2ZHZhWnQwelNKQk9Vcjc3WUlZejludVVxSWlvR21xQm50YzBHb2duRXU1QzFQSXZ3YjNEQWdEZzlGN0lrajg2RkFWVlNEdzQ2cjV5Y0c5bEhmMWYyNWZ2MDNmcHF1TTQ?oc=5",
-"data": "2026-12-23T07:31:04Z"
-},
-{
-"id": "98caf3c8ac0217cb",
-"titolo": "AT&T to pay $38 million for customers’ data breach",
-"vittima": "",
-"testata": "South Florida Times",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLXljYjY3YV9WOWlxejU0LTRaVVA5Ry1SUVBEOGY4VlEzczdhb2pnQlFBeGJuN1VtVDRWOHRuYUdkZzVJd1RlTDZpd0VSVTBZNXF4TTBOT0dWTXdULXJVNFB5MzFWcE5rcVEydk1vcW5TOGZ6SU5jVDBucmJhQzdHTU9uUndhTEtV?oc=5",
-"data": "2026-12-23T07:25:57Z"
-},
-{
-"id": "5ed4e6129f28e961",
-"titolo": "Cyberattack Fears Grip Australia, Multiple Online Portals Suspended",
-"vittima": "",
-"testata": "NDTV",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObUdxMVh4UDFiVXpCYUZKWE84N0FRNENsMGNMelNkdGpJY3owUmtLc2xudFlnRU5vU21kempMd2xsQU52MmRCdkNqbkg4X3VHSXRoT2JwcW1ZM2t4Y1Etd0dERDRfMl9uUVlrTEloRUNfZXB2SDIwZ2RvUGMxaEJtMXZqZmxCeXRzVmEyeVVxY0pOMXhBaWp6UHhFa1hTS0ZfRi1udG00U1VXVlA1Z2ZB0gG3AUFVX3lxTE5zbFRGTktic2FqeGlFdm5pVlNWVERha2MxaVpaRV9rOVllbTI0YmlycjhaTVlIUUJWNHNXX0hpOV9nUC1fV1Z2Mzd5eE1MUnZaa3ZTb3l0STR1Q2RMQjFoUlNweHF0ZGdoSEtmOVprZUJYNzRHMjRZNDZDQW9QMi03emNyOVZYdTZMNmZmQjBHbFdfNko0Zl9LdmI4SUxfQVFmOE9tdXQ5Y3dsek5sdk15eC14YW15Zw?oc=5",
-"data": "2026-12-23T06:57:45Z"
-},
-{
-"id": "e07cb372db9d6a37",
-"titolo": "Canada's cyberattack warning sparks cash rush, leaves some bank branches short of money",
-"vittima": "",
-"testata": "Firstpost",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmtJaERNTlJ5VEpWUmU4ZDhYc0FjVWxBWDFUMm9iSDUtMTNZZ0VwZTVIX19tMGRLZ09Qd29GcF84OERXdnhON0tqUUVWNTkyT3NBejdnTEc3UzBYNVM2MVBUSnJlak1Yb3BSOUdRSGY1QWZQdkhULWsxQmRxSWcxTE9BRHEzRWFlUUhwRjEwaVBaVnRVODlHRUMwenNNMzl4NXRBbnVR0gGrAUFVX3lxTE1oTzZzR0dfdmxpaGtsd091b2dnUmR5RHRUU29VcUlZYWZpVVA1SVkyX2NDcDBhNi1kYl9Ybk1JeXFsRFFMR0prWUxKX09Kd184UU9nZWtCUmtRQXBpU0pseDJ5cjU0cHFRa1lHaHJjeU1Idk5MYXZDYUZzUmRlTW9vVjBUaFQ5MnVyTE9tUW42NTljUXB1WWE3cGRmUDFvb21xdjcxUXZaODRKOA?oc=5",
-"data": "2026-12-23T06:48:45Z"
-},
-{
-"id": "3b512a2bfa45c121",
-"titolo": "Woolworths Pauses Online Shopping and Everyday Rewards After Further Cyber Incident",
-"vittima": "",
-"testata": "Gridinsoft",
-"fonte": "Google News (inglese)",
-"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fc044cGN3QlNHbnZjMzNPampxUkE4WGEzU0p5N0dHcThKU2hDd2NzRWV0TVAzV0REUGU5cDluc24wbzdodFluWkYySVdBQ0lKTmxRNlJ4aW9hYXU1cEVlUG9GdTN5TWlmMnhIb1ZEYmpjUUtyRjhJ?oc=5",
-"data": "2026-12-23T06:47:42Z"
 },
 {
 "id": "967bbb2102b2e5b6",
